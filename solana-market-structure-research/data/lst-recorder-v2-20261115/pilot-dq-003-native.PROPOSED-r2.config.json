@@ -1,0 +1,260 @@
+{
+  "version": "2.1.1",
+  "run_label": "pilot-dq-003-native",
+  "status": "PROPOSED_R2_FOR_ROOT_REVIEW_NOT_FROZEN_NOT_RUN",
+  "purpose": "Proposed (revision 2) 600-second DATA-QUALITY pilot of recorder 2.1.1 under clock-coverage-calibration-rule-v2 with addendum A, on the existing native Mac route; not an alpha test; cannot rescue 005b or dq-002",
+  "endpoints": {
+    "rpc": "https://solana-rpc.publicnode.com",
+    "jup": "https://lite-api.jup.ag/swap/v1/quote",
+    "cb": "https://api.exchange.coinbase.com/products/SOL-USD/ticker",
+    "gt": "https://api.geckoterminal.com/api/v2"
+  },
+  "universe": [
+    {
+      "sym": "JitoSOL",
+      "pool": "Jito4APyf642JPZPx3hGc6WWJ8zPKtRbRs4P815Awbb",
+      "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+      "reserve": "BgKUXdS29YcHCFrPm5M8oLHiTzZaMDjsebggjoaQ6KFL"
+    },
+    {
+      "sym": "JupSOL",
+      "pool": "8VpRhuxa7sUUepdY3kQiTmX9rS5vx4WgaXiAnXq4KCtr",
+      "mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+      "reserve": "FMAWbzuxsgbgndArunedwxXPA6sweaVUGGgadCpSxau2"
+    },
+    {
+      "sym": "bbSOL",
+      "pool": "2aMLkB5p5gVvCwKkdSo5eZAL1WwhZbxezQr1wxiynRhq",
+      "mint": "Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B",
+      "reserve": "7huMsYqSXb1m4okiAJgQLPTamgHD2GvWhAou7vhzF51r"
+    }
+  ],
+  "sizes": {
+    "note": "fixed request sizes copied from the rec24 configuration record (about $1k and $10k at its 05:18Z setup); no price is read or used during the pilot",
+    "S1": 14080540693,
+    "S10": 140805406930,
+    "L1": {
+      "JitoSOL": 10734815862,
+      "JupSOL": 11544378423,
+      "bbSOL": 11937838628
+    },
+    "L10": {
+      "JitoSOL": 107348158620,
+      "JupSOL": 115443784230,
+      "bbSOL": 119378386280
+    }
+  },
+  "dex_pools": [
+    {
+      "lst": "JitoSOL",
+      "dex": "orca",
+      "id": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp"
+    },
+    {
+      "lst": "JitoSOL",
+      "dex": "meteora",
+      "id": "BoeMUkCLHchTD31HdXsbDExuZZfcUppSLpYtV3LZTH6U"
+    },
+    {
+      "lst": "JupSOL",
+      "dex": "orca",
+      "id": "DtYKbQELgMZ3ihFUrCcCs9gy4djcUuhwgR7UpxVpP2Tg"
+    },
+    {
+      "lst": "JupSOL",
+      "dex": "meteora",
+      "id": "bNcdL9Hy85c9qb4hRavAUFtJUiyRPh3u96jerFqZQq6"
+    },
+    {
+      "lst": "bbSOL",
+      "dex": "byreal",
+      "id": "87pbGHxigtjdMovzkAAFEe8XFVTETjDomoEFfpSFd2yD"
+    }
+  ],
+  "wall_cap_s": 600,
+  "timeout_s": 20,
+  "checkpoint_every_s": 30,
+  "caps": {
+    "reads": 60,
+    "bytes_rx": 5000000,
+    "max_response_bytes": 2000000,
+    "min_free_bytes": 5000000000,
+    "study_max_bytes": 100000000,
+    "journal_file_bytes": 16000000
+  },
+  "spacing_ms": {
+    "global": 1010,
+    "rpc": 1010,
+    "cb": 1010,
+    "jup": 3010,
+    "gt": 4010
+  },
+  "series": [
+    {
+      "name": "state",
+      "offset_s": 5,
+      "period_s": 60,
+      "count": 10,
+      "tolerance_s": 15,
+      "leg_deadline_s": 20,
+      "requests": [
+        "state_gma",
+        "state_epoch"
+      ]
+    },
+    {
+      "name": "quotes",
+      "offset_s": 20,
+      "period_s": 300,
+      "count": 2,
+      "tolerance_s": 30,
+      "leg_deadline_s": 90,
+      "requests": [
+        "cb_ticker",
+        "jup:JitoSOL:buy:1",
+        "jup:JitoSOL:sell:1",
+        "jup:JitoSOL:buy:10",
+        "jup:JitoSOL:sell:10",
+        "jup:JupSOL:buy:1",
+        "jup:JupSOL:sell:1",
+        "jup:JupSOL:buy:10",
+        "jup:JupSOL:sell:10",
+        "jup:bbSOL:buy:1",
+        "jup:bbSOL:sell:1",
+        "jup:bbSOL:buy:10",
+        "jup:bbSOL:sell:10"
+      ]
+    },
+    {
+      "name": "dex",
+      "offset_s": 60,
+      "period_s": 600,
+      "count": 1,
+      "tolerance_s": 60,
+      "leg_deadline_s": 60,
+      "requests": [
+        "gt:0",
+        "gt:1",
+        "gt:2",
+        "gt:3",
+        "gt:4"
+      ]
+    },
+    {
+      "name": "clock",
+      "offset_s": 450,
+      "period_s": 600,
+      "count": 1,
+      "tolerance_s": 60,
+      "requests": [
+        "clock_blocktime"
+      ]
+    }
+  ],
+  "required": {
+    "state": 0.95,
+    "cb": 1.0,
+    "dex": 1.0,
+    "clock": 1.0,
+    "pair_1k": 0.9,
+    "pair_10k": 0.9
+  },
+  "max_gap_units": {
+    "pair_1k": 5
+  },
+  "guards": {
+    "action": "stop",
+    "tick_s": 0.5,
+    "stall_s": 5,
+    "wall_mono_divergence_s": 2,
+    "boot_mono_divergence_s": 2,
+    "server_time_jump_s": 5
+  },
+  "budget": {
+    "preflight_max_reads": 8,
+    "scheduled_reads": 52,
+    "total_reads": 60,
+    "preflight_max_s": 120,
+    "collection_s": 600,
+    "total_max_s": 720,
+    "preflight_max_bytes": 100000,
+    "total_bytes": 5000000,
+    "min_free_bytes": 5000000000,
+    "study_max_bytes": 100000000,
+    "planned_preflight_reads": 4,
+    "worst_case_preflight_reads": 6
+  },
+  "clock_rule": {
+    "rule_version": "clock-coverage-calibration-rule-v2",
+    "target": {
+      "slot_ms": 200,
+      "nominal_slots_per_s": 5.0
+    },
+    "operating_range_over_target": [
+      0.8,
+      1.01
+    ],
+    "epoch_counter": {
+      "slots_per_epoch": 432000
+    },
+    "perf": {
+      "limit": 60,
+      "required_samples": 60,
+      "sample_period_s": 60,
+      "newest_age_slots_window": [
+        -150,
+        900
+      ],
+      "max_oldest_age_slots": 25000
+    },
+    "blocktime": {
+      "points_back_from_s_now": {
+        "b": 150,
+        "a": 5400
+      },
+      "alternative_step_back_slots": 4,
+      "max_alternatives_per_point": 1,
+      "alternative_allowed": {
+        "null_result": true,
+        "rpc_error_codes": [
+          -32004,
+          -32007,
+          -32009
+        ]
+      },
+      "min_chain_span_s": 1000
+    },
+    "agreement_max_rel": 0.02,
+    "chain_lag_window_s": [
+      -2.0,
+      4.0
+    ],
+    "server_date": {
+      "tolerance_ms": 1000,
+      "cached_cf_cache_status": [
+        "HIT",
+        "STALE",
+        "UPDATING",
+        "REVALIDATED"
+      ],
+      "audit_min_span_s": 300,
+      "audit_tolerance_s": 2.0
+    },
+    "interval_guard": {
+      "min_interval_s": 30,
+      "allowance_slots_abs": 25,
+      "allowance_rel": 0.05
+    },
+    "cumulative": {
+      "chain_tolerance_slots_abs": 25,
+      "chain_tolerance_rel": 0.02,
+      "wall_mono_tolerance_s": 2.0
+    },
+    "suspend_detector": {
+      "accept_boot_clock": true,
+      "accept_macos_monotonic_implementations": [
+        "mach_absolute_time()"
+      ]
+    }
+  }
+}

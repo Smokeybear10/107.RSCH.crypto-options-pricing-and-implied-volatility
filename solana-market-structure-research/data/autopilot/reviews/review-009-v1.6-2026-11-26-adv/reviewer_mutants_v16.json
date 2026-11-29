@@ -1,0 +1,63 @@
+[
+ {
+  "kind": "p009",
+  "mutant": "reading_false_kept",
+  "caught": true,
+  "how": "failed checks",
+  "where": [
+   "us_no_marks_negative"
+  ],
+  "failed": [
+   "us_no_marks_negative: C8 false as published, true only at x-1 (with its fills) -> unresolved by the reading, not NOT SUPPORTED",
+   "us_no_marks_negative: decision INCOMPLETE (US funding sign and unit unverifiable"
+  ],
+  "seconds": 56.0
+ },
+ {
+  "kind": "p009",
+  "mutant": "reading_lower_cash_not_merged",
+  "caught": true,
+  "how": "failed checks",
+  "where": [
+   "fred_blocked_no_marks_negative"
+  ],
+  "failed": [
+   "fred_blocked_no_marks_negative: C8 false as published, true only at x-1_at_lower_cash (with its fills) -> unresolved by the reading, not NOT SUPPORTED",
+   "fred_blocked_no_marks_negative: decision INCOMPLETE (US funding sign and unit unverifiable"
+  ],
+  "seconds": 67.4
+ },
+ {
+  "kind": "p009",
+  "mutant": "level_one_sided",
+  "caught": false,
+  "how": "failed checks",
+  "where": null,
+  "failed": [],
+  "seconds": 414.1,
+  "discriminating_world": {
+   "frozen": {
+    "verdict": "verified",
+    "corr": -0.05753597132583634,
+    "level_t": -40.58328586005223,
+    "level_ratio": 0.9941624438120649,
+    "C8": false,
+    "decision": "NOT SUPPORTED",
+    "readings_C8_true": []
+   },
+   "mutant": {
+    "verdict": "unverifiable",
+    "corr": -0.05753597132583634,
+    "level_t": -40.58328586005223,
+    "level_ratio": null,
+    "C8": null,
+    "decision": "INCOMPLETE (US funding sign and unit unverifiable (daily |corr| below 0.5 and the mean premium/24 within 5.0 standard errors of 0): the reading of the rate (x1,",
+    "readings_C8_true": [
+     "x-1",
+     "x-1_fill_high",
+     "x-1_fill_low"
+    ]
+   }
+  }
+ }
+]

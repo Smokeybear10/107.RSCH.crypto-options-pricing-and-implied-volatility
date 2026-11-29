@@ -1,0 +1,97 @@
+{
+  "as_of_utc": "2026-11-16T02:14:20.831731+00:00",
+  "status": "NOT_SUPPORTED_EXPLORATORY_INDEPENDENTLY_REPRODUCED",
+  "protocol": "007a v1.1",
+  "decision": "NOT SUPPORTED",
+  "interpretation": "The fixed provider-circulation-share rule failed five of seven predeclared support criteria. This is not proof its expected return is negative or that all Solana/crypto opportunities are exhausted.",
+  "hypothesis": "Training-p90 seven-day growth in provider-attributed Solana share of USDC circulation, assumed two-day lag, long SOL seven days; unchanged economic rule.",
+  "evaluation_decisions": [
+    "2023-05-29",
+    "2026-11-06"
+  ],
+  "sample": {
+    "scheduled": 78,
+    "entry_months": 38,
+    "evaluation_valid": 1242,
+    "evaluation_calendar": 1258,
+    "unresolved_primary_delayed_forecasts": 0
+  },
+  "summary": {
+    "mean_r": 0.022070527047855427,
+    "mean_e": 0.004073760342082834,
+    "ci_e": {
+      "dropped_no_trade": 0,
+      "hi95": 0.03200004195709417,
+      "kept": 10000,
+      "lo95": -0.023236619139940923
+    },
+    "mean_net_S1": 0.020027408064286795,
+    "ci_net_S1": {
+      "dropped_no_trade": 0,
+      "hi95": 0.048693034973610785,
+      "kept": 10000,
+      "lo95": -0.00863202213613505
+    },
+    "mean_e_half1": 0.027389884587062627,
+    "mean_e_half2": -0.02772095453743506,
+    "mean_e_without_top3": -0.01210619650141775,
+    "delay_mean_net_S1": 0.023150461568139925
+  },
+  "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift_and_momentum_rules": false,
+    "C5_both_halves": false,
+    "C6_delayed_entry_net_S1": true,
+    "C7_not_top3_driven": false
+  },
+  "cash_S1_usd_1000": {
+    "exposure_fraction": 0.4316205533596838,
+    "final": 2334.0757042178248,
+    "max_drawdown_daily_marks": -0.6790047174282099,
+    "max_drawdown_trade_closes": -0.6747241179157186,
+    "mean_cost_per_side_bps": 10.0,
+    "round_trips": 78,
+    "round_trips_per_year": 22.646661367249603,
+    "total_return": 1.3340757042178248,
+    "traded_notional": 661493.57656581
+  },
+  "capture": {
+    "reads": 6,
+    "bytes": 103109,
+    "elapsed_mono_s": 5.884400791022927,
+    "min_start_gap_s": 1.1233562919660471,
+    "all_http_200": true,
+    "acceptance_sha256": "5314f30377fa17937c888318fb97138ab700c191e15b3f129114758ebbdba57a"
+  },
+  "validation": {
+    "fresh_process_byte_identical_files": 5,
+    "independent_raw_comparisons": 27299,
+    "independent_static_cash_comparisons": 41348,
+    "independent_total": 68647,
+    "mismatch_count": 0,
+    "native_fixture_checks": 31,
+    "fixture_cases": 25,
+    "dynamic_S2_independently_checked": false
+  },
+  "artifacts": {
+    "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/protocol-007a-v1.1/protocol-007a-v1.1.frozen.json": "3f674aa8b2a364832a18c67892fbd7c0daa30613156b273bef51744605d4f54a",
+    "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/root-preflight-acceptance-007a-v1.1.json": "ebf6fe134b9873c0e9fa4b5bdf62044ba4c5c4624aed92e37731764ba5c17aa7",
+    "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/capture.root-approved.frozen.json": "28bcb73e91f641424079407be8042209852c72b330fa1726f7b9fbed88660005",
+    "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/run-007a-v1.1-001/results.json": "4b012953887ccedcb1c0ece7e12286f75dcef6b6cce73e29ab600eb4ed261745",
+    "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/root-replay-acceptance-007a-v1.1.json": "14ca208a8ecff496ae8f65537de577ab274d3d3e28e1b5fb14a22a40e1b09495",
+    "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/validation-v1.1-001/independent-raw-review.json": "8bbf725d46ab0143d78fa319355ada3d858f8eea69ad720c6380ac56fd7b08ae",
+    "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/validation-v1.1-001/cash-review/cash-review.json": "614523933a25c19e53bee9e1825550c4e7042cab5c49c02c3aa772950258b448"
+  },
+  "limitations": [
+    "Current provider vintage and assumed two-day lag are not point-in-time availability.",
+    "SOL outcomes were reused from earlier research and are not untouched holdout.",
+    "All prices are last-trade proxies and costs are scenarios; executable fills/size/latency/adverse selection are unverified.",
+    "Month clustering does not resolve cross-month regimes or multiple-screening uncertainty.",
+    "Positive hypothetical terminal cash does not establish a reliable income strategy.",
+    "Dynamic Kraken S2 results are not covered by independent static-cost cash audit."
+  ],
+  "actual_trades_or_money_movement": 0,
+  "next_gate": "Preserve this rejection and all original files. Research one economically distinct crypto mechanism; do not retune this rule or promote its naive baselines as validated alpha."
+}

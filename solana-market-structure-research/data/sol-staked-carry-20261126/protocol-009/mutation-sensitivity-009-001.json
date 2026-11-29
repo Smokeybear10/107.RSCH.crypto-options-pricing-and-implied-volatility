@@ -1,0 +1,549 @@
+{
+ "caught": 43,
+ "caught_by_failed_checks": 40,
+ "caught_by_harness_error": 3,
+ "mutants": 43,
+ "results": [
+  {
+   "caught": true,
+   "failed": [
+    "pass: US S1 replay",
+    "pass: US integer-contract replay",
+    "pass: US-window Binance comparison replay",
+    "pass: decision PROVISIONALLY SUPPORTED",
+    "pass: every criterion true"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "funding_sign",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "pass: US S1 replay",
+    "pass: US integer-contract replay",
+    "pass: US-window Binance comparison replay",
+    "pass: decision PROVISIONALLY SUPPORTED",
+    "pass: every criterion true"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "staking_ignored_in_marks",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "pass: US S1 replay",
+    "pass: US integer-contract replay",
+    "pass: US-window Binance comparison replay",
+    "pass: funding-only replay",
+    "pass: primary S1 monthly excess replay"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "rebalance_cost_omitted",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "liquidation: decision NOT SUPPORTED",
+    "liquidation: funding-only replay",
+    "liquidation: one liquidation, C5 false",
+    "liquidation: primary S1 monthly excess replay",
+    "liquidation: primary S1 statistics replay"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "liquidation_disabled",
+   "where": [
+    "liquidation"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "liquidation: decision NOT SUPPORTED",
+    "liquidation: funding-only replay",
+    "liquidation: one liquidation, C5 false",
+    "liquidation: primary S1 monthly excess replay",
+    "liquidation: primary S1 statistics replay"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "high_ignored",
+   "where": [
+    "liquidation"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "liquidation_mid: US integer-contract replay",
+    "liquidation_mid: funding-only replay",
+    "liquidation_mid: primary S1 monthly excess replay",
+    "liquidation_mid: primary S1 statistics replay",
+    "liquidation_mid: primary S3 replay"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "maintenance_5pct",
+   "where": [
+    "liquidation_mid"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "pass: US S1 replay",
+    "pass: US-window Binance comparison replay",
+    "pass: funding-only replay",
+    "pass: primary S1 monthly excess replay",
+    "pass: primary S1 statistics replay"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "cash_ignored",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "pass: primary S1 statistics replay"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "bootstrap_block_1",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "thin_carry: C1 true, C2 false (below the 2%/yr hurdle)"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "hurdle_zero",
+   "where": [
+    "thin_carry"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "pass: decision PROVISIONALLY SUPPORTED",
+    "pass: every criterion true"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "drawdown_inverted",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "us_coverage: decision INCOMPLETE (US venue unverified"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "us_coverage_080",
+   "where": [
+    "us_coverage"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "pass: US S1 replay",
+    "pass: US integer-contract replay"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "funding_at_t_end",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "pass: US S1 replay",
+    "pass: US integer-contract replay",
+    "pass: capture made phase-1 + plan2 requests, all 200, no retry"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "plan2_last_date_dropped",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "error": "KeyError: 'stats'",
+   "how": "harness error",
+   "kind": "p009",
+   "mutant": "contract_size_unchecked",
+   "trace": [
+    "    a['primary']['S1'] == b['primary']['S1'] and a['us']['stats']['S1'] == b['us']['stats']['S1'] and",
+    "                                                 ~~~~~~~^^^^^^^^^",
+    "KeyError: 'stats'"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "ratio_stale: decision INCOMPLETE (data gate: B"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "ratio_staleness_unchecked",
+   "where": [
+    "ratio_stale"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "binance_gap: decision INCOMPLETE (data gate: B"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "binance_gap_unchecked",
+   "where": [
+    "binance_gap"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "pass: US S1 replay",
+    "pass: US-window Binance comparison replay",
+    "pass: primary S1 monthly excess replay",
+    "pass: primary S1 statistics replay",
+    "pass: primary S3 replay"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "drift_never",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "pass: primary S1 statistics replay"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "halves_split",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "pass: primary S1 statistics replay"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "top3_wrong_end",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "us_negative: decision NOT SUPPORTED"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "c8_forced_true",
+   "where": [
+    "us_negative"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "pass: US S1 replay",
+    "pass: US integer-contract replay",
+    "pass: US-window Binance comparison replay",
+    "pass: funding-only replay",
+    "pass: primary S1 monthly excess replay"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "margin_target_wrong",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "cash_stale: decision INCOMPLETE (data gate: B"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "cash_staleness_unchecked",
+   "where": [
+    "cash_stale"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "sol_missing: decision INCOMPLETE (data gate: B"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "sol_missing_unchecked",
+   "where": [
+    "sol_missing"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "tamper_record_tools: A gate (tool hash)"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "tool_hash_unchecked",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "tamper_plan2: A gate (plan2 not reproduced)"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "plan2_reproduction_unchecked",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "tamper_body_and_record: A gate (receipt)"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "receipt_body_unchecked",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "fred_blocked: US S1 replay",
+    "fred_blocked: US-window Binance comparison replay",
+    "fred_blocked: cash falls back to 5.30%",
+    "fred_blocked: funding-only replay",
+    "fred_blocked: primary S1 monthly excess replay"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "fred_fallback_rate",
+   "where": [
+    "fred_blocked"
+   ]
+  },
+  {
+   "caught": true,
+   "error": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-claude/66f26574-f5d7-56fa-b415-2402c0825fdb/scratchpad/mut009c/p009-fred_html_not_fallback/g12/fred_html/out-fred_html/monthly-primary-S1.csv'",
+   "how": "harness error",
+   "kind": "p009",
+   "mutant": "fred_html_not_fallback",
+   "trace": [
+    "    got = [float(ln.split(',')[3]) for ln in open(os.path.join(out, 'monthly-primary-S1.csv')).read().split('\\n')[1:] if ln]",
+    "                                             ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-claude/66f26574-f5d7-56fa-b415-2402c0825fdb/scratchpad/mut009c/p009-fred_html_not_fallback/g12/fred_html/out-fred_html/monthly-primary-S1.csv'"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "fred_bad_rows: decision INCOMPLETE (data gate: B"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "fred_rows_unchecked",
+   "where": [
+    "fred_bad_rows"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "tamper_inputs_manifest: A gate (frozen list)"
+   ],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "frozen_list_unchecked",
+   "where": [
+    "pass"
+   ]
+  },
+  {
+   "caught": true,
+   "failed": [
+    "capture: persistent primary failure -> exit 1, record at phase1, no plan2"
+   ],
+   "how": "failed checks",
+   "kind": "capture",
+   "mutant": "retry_twice",
+   "where": "capture tests"
+  },
+  {
+   "caught": true,
+   "failed": [
+    "capture: phase-2 spacing >= 0.6 s"
+   ],
+   "how": "failed checks",
+   "kind": "capture",
+   "mutant": "spacing_ignored",
+   "where": "capture tests"
+  },
+  {
+   "caught": true,
+   "failed": [
+    "http: a 301 is returned, not followed"
+   ],
+   "how": "failed checks",
+   "kind": "capture",
+   "mutant": "redirect_followed",
+   "where": "capture tests"
+  },
+  {
+   "caught": true,
+   "failed": [
+    "capture: refuses an existing capture-009"
+   ],
+   "how": "failed checks",
+   "kind": "capture",
+   "mutant": "existing_dir_not_refused",
+   "where": "capture tests"
+  },
+  {
+   "caught": true,
+   "failed": [
+    "capture: refuses a frozen-list mismatch"
+   ],
+   "how": "failed checks",
+   "kind": "capture",
+   "mutant": "list_check_skipped",
+   "where": "capture tests"
+  },
+  {
+   "caught": true,
+   "failed": [
+    "capture: 20 consecutive phase-2 failures stop phase 2"
+   ],
+   "how": "failed checks",
+   "kind": "capture",
+   "mutant": "consecutive_stop_disabled",
+   "where": "capture tests"
+  },
+  {
+   "caught": true,
+   "failed": [
+    "capture: phase-2 retry budget capped at 40"
+   ],
+   "how": "failed checks",
+   "kind": "capture",
+   "mutant": "retry_budget_ignored",
+   "where": "capture tests"
+  },
+  {
+   "caught": true,
+   "failed": [
+    "capture: a 3xx is recorded, not retried, and fails the primary",
+    "capture: byte cap stops phase 1",
+    "capture: oversized body -> BODY_TOO_LARGE, no retry",
+    "capture: persistent primary failure -> exit 1, record at phase1, no plan2",
+    "capture: time cap stops phase 1"
+   ],
+   "how": "failed checks",
+   "kind": "capture",
+   "mutant": "primary_check_skipped",
+   "where": "capture tests"
+  },
+  {
+   "caught": true,
+   "failed": [
+    "http: body cap -> BODY_TOO_LARGE"
+   ],
+   "how": "failed checks",
+   "kind": "capture",
+   "mutant": "body_cap_ignored",
+   "where": "capture tests"
+  },
+  {
+   "caught": true,
+   "failed": [
+    "capture: 20 consecutive phase-2 failures stop phase 2"
+   ],
+   "how": "failed checks",
+   "kind": "capture",
+   "mutant": "retry_on_4xx",
+   "where": "capture tests"
+  },
+  {
+   "caught": true,
+   "failed": [
+    "capture: a FRED failure does not stop the capture"
+   ],
+   "how": "failed checks",
+   "kind": "capture",
+   "mutant": "fred_required",
+   "where": "capture tests"
+  },
+  {
+   "caught": true,
+   "failed": [
+    "capture: time cap stops phase 1"
+   ],
+   "how": "failed checks",
+   "kind": "capture",
+   "mutant": "time_cap_disabled",
+   "where": "capture tests"
+  },
+  {
+   "caught": true,
+   "error": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-claude/66f26574-f5d7-56fa-b415-2402c0825fdb/scratchpad/mut009c/capture-record_only_on_exception/cap/cap_primary_fail-m/sol-staked-carry-202611",
+   "how": "harness error",
+   "kind": "capture",
+   "mutant": "record_only_on_exception",
+   "trace": [
+    "    rec = lambda root: json.load(open(os.path.join(cdir(root), 'capture-record-009.json')))",
+    "                                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-claude/66f26574-f5d7-56fa-b415-2402c0825fdb/scratchpad/mut009c/capture-record_only_on_exception/cap/cap_primary_fail-m/sol-staked-carry-20261126/capture-009/capture-record-009.json'"
+   ]
+  }
+ ],
+ "survivors": []
+}

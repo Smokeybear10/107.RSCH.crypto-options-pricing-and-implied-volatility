@@ -1,0 +1,122 @@
+{
+ "mutant_fallback_to_file_date": {
+  "C_unchanged_by_P": {
+   "v_missing": false,
+   "v_none": false
+  },
+  "v_missing": {
+   "C": {
+    "asof_comparator": "ELIGIBLE_ASOF",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "decision_utc": "2025-06-04T00:00:00Z",
+    "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+   },
+   "P": {
+    "asof_comparator": "",
+    "availability": "UNRESOLVED_MISSING_ACCEPTANCE",
+    "decision_utc": "",
+    "role": "PRIMARY_PROXY_3_02"
+   },
+   "P0": {
+    "asof_comparator": "",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "decision_utc": "2025-05-02T00:00:00Z",
+    "role": "PRIMARY_PROXY_3_02"
+   }
+  },
+  "v_none": {
+   "C": {
+    "asof_comparator": "ELIGIBLE_ASOF",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "decision_utc": "2025-06-04T00:00:00Z",
+    "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+   },
+   "P": {
+    "asof_comparator": "",
+    "availability": "UNRESOLVED_NOT_FOUND_WITHIN_COVERAGE",
+    "decision_utc": "",
+    "role": "PRIMARY_PROXY_3_02"
+   },
+   "P0": {
+    "asof_comparator": "",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "decision_utc": "2025-05-02T00:00:00Z",
+    "role": "PRIMARY_PROXY_3_02"
+   }
+  },
+  "without_P": {
+   "C": {
+    "asof_comparator": "UNRESOLVED_AVAILABILITY",
+    "availability": "UNRESOLVED_NOT_FETCHED",
+    "decision_utc": "",
+    "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+   },
+   "P0": {
+    "asof_comparator": "",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "decision_utc": "2025-05-02T00:00:00Z",
+    "role": "PRIMARY_PROXY_3_02"
+   }
+  }
+ },
+ "v1.3": {
+  "C_unchanged_by_P": {
+   "v_missing": true,
+   "v_none": true
+  },
+  "v_missing": {
+   "C": {
+    "asof_comparator": "UNRESOLVED_AVAILABILITY",
+    "availability": "UNRESOLVED_NOT_FETCHED",
+    "decision_utc": "",
+    "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+   },
+   "P": {
+    "asof_comparator": "",
+    "availability": "UNRESOLVED_MISSING_ACCEPTANCE",
+    "decision_utc": "",
+    "role": "PRIMARY_PROXY_3_02"
+   },
+   "P0": {
+    "asof_comparator": "",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "decision_utc": "2025-05-02T00:00:00Z",
+    "role": "PRIMARY_PROXY_3_02"
+   }
+  },
+  "v_none": {
+   "C": {
+    "asof_comparator": "UNRESOLVED_AVAILABILITY",
+    "availability": "UNRESOLVED_NOT_FETCHED",
+    "decision_utc": "",
+    "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+   },
+   "P": {
+    "asof_comparator": "",
+    "availability": "UNRESOLVED_NOT_FOUND_WITHIN_COVERAGE",
+    "decision_utc": "",
+    "role": "PRIMARY_PROXY_3_02"
+   },
+   "P0": {
+    "asof_comparator": "",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "decision_utc": "2025-05-02T00:00:00Z",
+    "role": "PRIMARY_PROXY_3_02"
+   }
+  },
+  "without_P": {
+   "C": {
+    "asof_comparator": "UNRESOLVED_AVAILABILITY",
+    "availability": "UNRESOLVED_NOT_FETCHED",
+    "decision_utc": "",
+    "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+   },
+   "P0": {
+    "asof_comparator": "",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "decision_utc": "2025-05-02T00:00:00Z",
+    "role": "PRIMARY_PROXY_3_02"
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+RAY collection-link pilot 002 freeze
+frozen_utc: 2026-11-15T08:08:54Z
+statement: written before any network call of pilot 002; no pilot 002 request has been sent. Pilot 001 files, addendum A and all LST 005/005b/005c files are unchanged.
+sha256:
+  af7a8ea63de5d537dc97b275b11ef1dd646b67386bacdc27c6c255253a216cc2  ray-collection-link-pilot-002.md
+  34e16f442e3b344569c33f6140462f8f5341b7de098e659305c1805ed7ad33d8  ray_pilot_002_worker.js
+  4408df429bdcc87d1c7aa92c95776bce4f816cc4a367f5f834389706d53208a3  ray_pilot_002_launcher.js
+  b2d29ae13ccf5c21492dc6e34875e975c9d24c501057bb0867b5d9807fabb251  decode_ray_pilot_002.py
+  70abcebf5dbb6c6926242548f7ab13f8869c6c06acf6f6ea66515c88e0cd7bb2  selftest-002/run_selftest.js
+  89aca20647fec7f303563fc8bd0f100b5a3e2c83e41254a87a8c2b8f1513a9a9  selftest-002/README.md
+  27b4f22e33d7015077ef408c4ffbaf8a57296b9a9302bd0f7efa50b76030beaf  selftest-002/selftest-results.json
+  ea3a596f07555808e6141fc2cb1f7e1a520817c85251c142b61f34a4794c8f92  pilot-001-addendum-a.md
+worker_function_sha256 (expW, must equal in-page sha256(RAYP2W.toString())): 34e16f442e3b344569c33f6140462f8f5341b7de098e659305c1805ed7ad33d8
+launcher_function_sha256 (expL, must equal in-page sha256(RAYP2L.toString())): 4408df429bdcc87d1c7aa92c95776bce4f816cc4a367f5f834389706d53208a3
+launch call (javascript_tool in the existing seed tab), assembled exactly as:
+  "(async () => {\n" + <ray_pilot_002_worker.js> + "\n" + <ray_pilot_002_launcher.js> + "\nreturn await RAYP2L('<expW>', '<expL>', RAYP2W);\n})()"
+export call per part k: "(async () => await window.__raypilot002.exportPart(k))()"

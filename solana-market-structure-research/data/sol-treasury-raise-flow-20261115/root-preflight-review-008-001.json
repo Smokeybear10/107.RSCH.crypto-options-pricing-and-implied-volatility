@@ -1,0 +1,53 @@
+{
+  "as_of_utc": "2026-11-16T03:07:01.371931+00:00",
+  "status": "PRE_DATA_SOURCE_CONTRACT_REPAIR_REQUIRED_NO_ECONOMIC_RESULT",
+  "original_008_preserved": true,
+  "pins_review": "All nine inventory hashes, eight checksum entries, seven frozen file pins and source/price evidence pins match.",
+  "native_fixtures": {
+    "checks": 22,
+    "cases": 24,
+    "all_case_summaries_match": true,
+    "report": "/Users/thomasou/sol-research-staging-20261115/data/sol-treasury-raise-flow-20261115/independent-synthetic-native-audit-001.json",
+    "sha256": "4b5dac72c0f2ae23afc1b5edae15afd8fd31815fff31479c9e6aa5ae0671d3e9",
+    "runtime": "Native macOS CPython3.13.5 arm64"
+  },
+  "findings": [
+    {
+      "issue": "Filing date is not an immutable exact public timestamp or a universal acceptance/dissemination bound.",
+      "detail": "Ordinary17:30ET rule concerns transmission commencement; dates can be adjusted while acceptance times remain unchanged. Acceptance, dissemination and current EFTS indexing are distinct. Next00UTC decision/01UTC entry availability cannot be proven from date alone.",
+      "primary_sources": [
+        "https://www.ecfr.gov/current/title-17/chapter-II/part-232/section-232.13",
+        "https://www.sec.gov/submit-filings/filer-support-resources/how-do-i-guides/request-filing-date-adjustment",
+        "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data"
+      ]
+    },
+    {
+      "issue": "Item3.02 plus an unrelated treasury phrase is not a verified closed cash financing or future market purchase.",
+      "detail": "The form permits reporting conditional enforceable agreements. Current observable supports a phrase-matched filing association, not confirmed cash proceeds or mandate-driven open-market purchases. Future realized purchase evidence cannot select past trades.",
+      "primary_sources": [
+        "https://www.sec.gov/files/form8-k.pdf"
+      ]
+    },
+    {
+      "issue": "Same-issuer placebo claim differs from code.",
+      "detail": "All matching non3.02 filings become controls. No issuer match is enforced. Do not fix by filtering on issuers selected from future primary events."
+    },
+    {
+      "issue": "Search-health/completeness checks incomplete.",
+      "detail": "Parser ignores timed_out and shard failures. Stable totals/dedup pagination are insufficient when the response is partial. Current-index query completeness is distinct from historical availability or coverage of every SOL financing.",
+      "primary_sources": [
+        "https://www.sec.gov/edgar/search/efts-faq.html"
+      ]
+    }
+  ],
+  "other_qualifications": [
+    "Five-seed or few-seed fixture power is not calibrated evidence that a financial non-rejection/rejection excludes particular real effect sizes.",
+    "The identifying SEC User-Agent and native EFTS accessibility have not yet been verified. No existing root SEC User-Agent should be assumed.",
+    "Original proposed20GET/5MB/120s retrieval is not activated by this review."
+  ],
+  "what_passed": "Prior-matured OLS T-15, fixed schedules before labels, missing-price resolution and tri-state criteria look internally consistent.",
+  "target_EDGAR_requests": 0,
+  "financial_outcomes_computed": false,
+  "actual_trades": 0,
+  "next": "One separate versioned pre-outcome repair or precise metadata gate. Preserve all originals; no target retrieval/real price outcomes before source and causal input acceptance."
+}

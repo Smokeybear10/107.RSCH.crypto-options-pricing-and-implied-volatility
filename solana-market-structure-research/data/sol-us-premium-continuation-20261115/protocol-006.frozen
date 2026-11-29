@@ -1,0 +1,11 @@
+protocol-006 frozen before any retrieval or outcome computation
+frozen_utc 2026-11-15T22:32:11Z
+scope: one falsification/feasibility test of the U.S. spot premium continuation hypothesis in SOL; no data retrieved yet; no premium, return, coefficient, threshold or PnL computed
+13e924978cbcd22ebbf5e41c0e7d18fbb252035154f00bfb7522c04d368796ae  protocol-006.md
+ff5e9aae9e061d10fb156be77bb6f9125f8d6e33f709f52918222edfa97a201c  p006.js
+161387361129ab4bfb6ec85c7c42db739a6e492a876d789f2480c471499982b9  p006_check.py
+b57b36175da3e930af174384597bf8f8d2ca5848e0e98dab460666fda4e8037e  protocol-006-manifest.json
+1870466fbbaf971d90b5faa9aba8bf7e0783d0ac0d0c309e62aea2876b8f2745  tests/make_synthetic.py
+f769580fc178852d11d2bbc3d09a08121c34517990442f7683c149e273670b21  tests/run_js_on_synthetic.js
+af8687c59fdec365c54787ebf84391d04c68701f562bc26d10551cf9cbcbcb84  tests/compare.py
+679895227155bc292e6f4e008d2d68362d18e2f3c49888d4305ba53b59e5cb09  offline-checks/synthetic-tests-001.json

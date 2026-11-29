@@ -1,0 +1,19 @@
+Native dq003 frozen before any public pilot request
+frozen_utc 2026-11-15T21:36:56.793925+00:00
+One bounded data-quality attempt; no signal/alpha evaluation.
+190e23e48a7ebfd178bd4c57233452f7ea904baf12dd3eb63bd1804eafe8d157  pilot-dq-003-native.md
+2a565f0c5f50567d15cbcc10e6d6afdbe40fc64597218cb70ed976799d324e80  pilot-dq-003-native.config.json
+315c8d8bf1a789935c486b029e86ce747a7163ba93b97970f3815dc588a57bba  pilot-dq-003-native.PROPOSED-r2.md
+dc33fff23ad962f2bd7e46dd9c1cdf1d32c85c5c892f2671cd0ec266a56dd012  pilot-dq-003-native.PROPOSED-r2.config.json
+079d1e34b7ff5e4ba7568a58d1da39d0d334fae02744a2c3d7e9d8b37df94e20  lst_recorder_v2_1_1.py
+5c26439694252234ef2884a80c5ed0f0bac2b3b9f2717fb7ab7bb0e8d718e8cb  verify_run_v2_1_1.py
+9211c00908748a05f742f73aa86b457031e194a7a474d91d1ac6368906304242  test_recorder_v2_1_1.py
+aeda7fb755cce7fa8e5ab1c5ec844f8e851ac895e545b7d7d132c796e38b5c7c  verify_native_pilot_v1.py
+7e7b92010a14a61ffb061088f1e66a75cb538b383aa41ebad4f32a2ef78f84ae  clock-coverage-calibration-rule-v2.json
+532e220942acd7a9d63cab30eca16ce319ce8728623b4191d348b4e2e54196b5  clock-coverage-calibration-rule-v2.md
+e89fe7de915f4f40666139f37032ce5625df59c593dd129b42aa5ab94883e112  clock-coverage-calibration-rule-v2-addendum-a.md
+faa33ef4d7dab201232a5cd8429c49ca76f9306b58e002bb1a3ada56f81de795  offline-checks/test-recorder-v2.1.1-native-py31021.json
+f67fc5d42ea5cd4860d9d957c5c2e5a499026206981d115c2adc907329d129b4  offline-checks/audit-2.1.1.md
+fbb39c78f82bfbb898108d7be2aff7f20c70a111b4df982545b2f4f0c3014799  offline-checks/independent-review-2.1.1/review-report.json
+7712bf129a19130d0d9983849cc1a29c555ef686acaabcb919e23f455dd00cc9  offline-checks/native-audit-v1-preflight.json
+190cf78d6c70429a1d5e0ef9a5130fc186dcd895d94bf0177078a19a6cd174a8  offline-checks/native-root-review-2.1.1.json

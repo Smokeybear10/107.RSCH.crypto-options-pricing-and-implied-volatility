@@ -1,0 +1,44 @@
+{
+  "observed_at_utc": "2026-11-15T08:28:13.460294+00:00",
+  "status": "RAY_PILOT002_REPORTED_COMPLETED_EXPORT_AND_REVIEW_STILL_RUNNING",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "previous_checkpoint": "20261115-075807-ray-pilot002-preparation-still-running.json",
+  "model_visible": "Opus 5.5",
+  "effort_visible": "Max",
+  "ui_evidence": [
+    "Claude is responding",
+    "Using the browser",
+    "RAY run reported completed by itself; exporting",
+    "LST checkpointing in progress"
+  ],
+  "last_reviewed_result": "Pilot001 data feasibility only; no collection-link or trading edge independently established. No new final002 result reviewed yet.",
+  "last_prompt": "07:31 bounded RAY collection-link/identified-purchase-target pilot with20min/250reads/30MB/5GBfree/<100MB/<=1requestsecond bounds; preserve LST and all negative results, no financial/paid/access/task actions.",
+  "active_experiments": {
+    "ray_pilot002": {
+      "reported_launch_utc": "2026-11-15T08:11:19Z",
+      "reported_measurement_window_minutes": 12,
+      "reported_window_close_utc": "2026-11-15T08:23:21Z",
+      "hard_end_by_utc": "2026-11-15T08:31Z",
+      "reported_completion": "Completed automatically before current check; export/decoding ongoing.",
+      "reported_api_reads": 40,
+      "reported_received_mb": 1.95,
+      "reported_successful_in_window_candidates_fetched": 18,
+      "reported_errors": 0,
+      "independent_raw_or_gate_review_not_yet_done": true
+    },
+    "lst": {
+      "instance": "rec24-20261115T0518Z",
+      "original_end_utc": "2026-11-16T05:18:29Z",
+      "latest_claude_description": "Healthy and untouched; existing checkpoint currently in progress.",
+      "live_health_not_directly_rechecked_by_root": true,
+      "no_duplicate_restart_extension": true
+    }
+  },
+  "new_final_result": false,
+  "new_prompt_sent": false,
+  "verified_alpha": false,
+  "consecutive_external_blocker_checks": 0,
+  "root_actions": "Read checkpoint/current Claude UI and wrote append-only checkpoint. No interruption, duplicate work, new collector or outcomes.",
+  "notification_decision": "DONT_NOTIFY",
+  "next_step": "Wait for Claude export/decoder report to finish. When idle inspect frozen002method, complete raw hashes/request/byte/time counts, transaction selection/coverage and collection-vs-swap reconciliation before relying on it. Preserve LSTfinal acceptance gates from073132checkpoint."
+}

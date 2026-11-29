@@ -1,0 +1,944 @@
+{
+ "benchmark": {
+  "beta_first": [
+   0.03764158051662893,
+   0.18264091960006484,
+   -0.02817101503525693
+  ],
+  "beta_last": [
+   0.021313401050988952,
+   0.1438394252656084,
+   -0.02402270203471861
+  ],
+  "eval_days_undefined_by_reason": {
+   "insufficient_history": 0,
+   "not_feature_valid": 0,
+   "singular": 0
+  },
+  "eval_days_with_yhat": 667,
+  "label": "14-day SOL return",
+  "min_rows": 300,
+  "pivot_rel_tol": 1e-10,
+  "refit": "every evaluation decision, rows j <= T-15",
+  "regressors": [
+   "const",
+   "sol_mom7",
+   "btc_mom7"
+  ],
+  "rows_first_eval": 955,
+  "rows_last_eval": 1621
+ },
+ "bootstrap": {
+  "interval": "sorted[floor(q*(R-1)+0.5)], q = 0.025, 0.975",
+  "limitation": "clusters are calendar months; dependence across months and issuers is not captured",
+  "months": [
+   "2025-01",
+   "2025-02",
+   "2025-03",
+   "2025-04",
+   "2025-05",
+   "2025-06",
+   "2025-07",
+   "2025-08",
+   "2025-09",
+   "2025-10",
+   "2025-11",
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-09",
+   "2026-10"
+  ],
+  "prng": "mulberry32",
+  "reps": 10000,
+  "same_draws_every_statistic": true,
+  "seed": 8008,
+  "unit": "calendar month of the decision day"
+ },
+ "calendar": {
+  "comparator_days": "an ELIGIBLE_ASOF comparator decides at T and no resolved primary decided in (T-14 days, T]; scheduled like primaries",
+  "decision_instant": "T = decision_utc from 008-M v1.4: 00:00:00 UTC on the acceptance date + 1 for reading-robust regular-window acceptances; ASSUMED public availability = latest candidate acceptance + 90 min, at or before T (unverified)",
+  "delayed_entry": "entry T+1 01:00, exit T+15 01:00 (same scheduled decisions)",
+  "edgar_file_dates": [
+   "2025-01-01",
+   "2026-10-29"
+  ],
+  "entry": "close of SOL candle T 00:00 (observed T 01:00)",
+  "eval_decisions": [
+   "2025-01-02",
+   "2026-10-30"
+  ],
+  "exit": "close of SOL candle T+14 00:00 (observed T+14 01:00) = label maturity",
+  "features_observed": "SOL close of candle T-1 23:00 and T-8 23:00; BTC daily close of days T-1 and T-8 (observed by T 00:00)",
+  "first_feature_decision": "2022-05-09",
+  "schedule": "when flat and a primary filing decides at T, a trade is scheduled; next decision T+14 whether or not its prices exist",
+  "table": [
+   "2022-05-01",
+   "2026-11-14"
+  ]
+ },
+ "cash": {
+  "buyhold": {
+   "S0": {
+    "usd_1000": {
+     "exposure_fraction": 0.9985315712187959,
+     "final": 416.09641507506893,
+     "max_drawdown_daily_marks": -0.7578606538191464,
+     "max_drawdown_trade_closes": -0.583903584924931,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 1,
+     "round_trips_per_year": 0.5476011994002998,
+     "total_return": -0.583903584924931,
+     "traded_notional": 1416.096415075069
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.9985315712187959,
+     "final": 4160.964150750689,
+     "max_drawdown_daily_marks": -0.7578606538191465,
+     "max_drawdown_trade_closes": -0.583903584924931,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 1,
+     "round_trips_per_year": 0.5476011994002998,
+     "total_return": -0.583903584924931,
+     "traded_notional": 14160.96415075069
+    }
+   },
+   "S1": {
+    "usd_1000": {
+     "exposure_fraction": 0.9985315712187959,
+     "final": 415.26463834133386,
+     "max_drawdown_daily_marks": -0.7578606538191464,
+     "max_drawdown_trade_closes": -0.5847353616586661,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 1,
+     "round_trips_per_year": 0.5476011994002998,
+     "total_return": -0.5847353616586661,
+     "traded_notional": 1415.6803186599939
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.9985315712187959,
+     "final": 4152.646383413339,
+     "max_drawdown_daily_marks": -0.7578606538191464,
+     "max_drawdown_trade_closes": -0.5847353616586661,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 1,
+     "round_trips_per_year": 0.5476011994002998,
+     "total_return": -0.5847353616586661,
+     "traded_notional": 14156.80318659994
+    }
+   },
+   "S2_kraken_dynamic": {
+    "usd_1000": {
+     "exposure_fraction": 0.9985315712187959,
+     "final": 409.29215854390765,
+     "max_drawdown_daily_marks": -0.7578606538191464,
+     "max_drawdown_trade_closes": -0.5907078414560923,
+     "mean_cost_per_side_bps": 82.10000000000001,
+     "round_trips": 1,
+     "round_trips_per_year": 0.5476011994002998,
+     "total_return": -0.5907078414560923,
+     "traded_notional": 1412.6802635073027
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.9985315712187959,
+     "final": 4092.9215854390764,
+     "max_drawdown_daily_marks": -0.7578606538191464,
+     "max_drawdown_trade_closes": -0.5907078414560923,
+     "mean_cost_per_side_bps": 82.10000000000001,
+     "round_trips": 1,
+     "round_trips_per_year": 0.5476011994002998,
+     "total_return": -0.5907078414560923,
+     "traded_notional": 14126.802635073025
+    }
+   },
+   "S3": {
+    "usd_1000": {
+     "exposure_fraction": 0.9985315712187959,
+     "final": 410.9528142743336,
+     "max_drawdown_daily_marks": -0.7578606538191465,
+     "max_drawdown_trade_closes": -0.5890471857256664,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 1,
+     "round_trips_per_year": 0.5476011994002998,
+     "total_return": -0.5890471857256664,
+     "traded_notional": 1413.5166173016037
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.9985315712187959,
+     "final": 4109.528142743336,
+     "max_drawdown_daily_marks": -0.7578606538191464,
+     "max_drawdown_trade_closes": -0.5890471857256665,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 1,
+     "round_trips_per_year": 0.5476011994002998,
+     "total_return": -0.5890471857256665,
+     "traded_notional": 14135.166173016034
+    }
+   },
+   "grid_final_usd_1000": {
+    "0": 416.09641507506893,
+    "10": 415.26463834133386,
+    "100": 407.8160964150751,
+    "20": 414.43369380042896,
+    "40": 412.7743012971096,
+    "5": 415.68042268409766,
+    "62": 410.9528142743336
+   }
+  },
+  "comparator": {
+   "S0": {
+    "usd_1000": {
+     "exposure_fraction": 0.2055800293685756,
+     "final": 800.1002955654774,
+     "max_drawdown_daily_marks": -0.47140325196340993,
+     "max_drawdown_trade_closes": -0.4059630126128422,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 10,
+     "round_trips_per_year": 5.476011994002999,
+     "total_return": -0.19989970443452265,
+     "traded_notional": 19755.070841993183
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.2055800293685756,
+     "final": 8001.002955654776,
+     "max_drawdown_daily_marks": -0.4714032519634098,
+     "max_drawdown_trade_closes": -0.40596301261284196,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 10,
+     "round_trips_per_year": 5.476011994002999,
+     "total_return": -0.19989970443452243,
+     "traded_notional": 197550.70841993185
+    }
+   },
+   "S1": {
+    "usd_1000": {
+     "exposure_fraction": 0.2055800293685756,
+     "final": 784.2494004601003,
+     "max_drawdown_daily_marks": -0.4756172548032035,
+     "max_drawdown_trade_closes": -0.416565273648248,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 10,
+     "round_trips_per_year": 5.476011994002999,
+     "total_return": -0.2157505995398996,
+     "traded_notional": 19581.923988933067
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.2055800293685756,
+     "final": 7842.494004601005,
+     "max_drawdown_daily_marks": -0.47561725480320316,
+     "max_drawdown_trade_closes": -0.416565273648248,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 10,
+     "round_trips_per_year": 5.476011994002999,
+     "total_return": -0.2157505995398995,
+     "traded_notional": 195819.23988933073
+    }
+   },
+   "S2_kraken_dynamic": {
+    "usd_1000": {
+     "exposure_fraction": 0.2055800293685756,
+     "final": 679.8511393966975,
+     "max_drawdown_daily_marks": -0.5041421592375538,
+     "max_drawdown_trade_closes": -0.4868510605468689,
+     "mean_cost_per_side_bps": 81.10000000000001,
+     "round_trips": 10,
+     "round_trips_per_year": 5.476011994002999,
+     "total_return": -0.3201488606033025,
+     "traded_notional": 18418.77577642953
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.2055800293685756,
+     "final": 7170.894756423012,
+     "max_drawdown_daily_marks": -0.49655261129244943,
+     "max_drawdown_trade_closes": -0.46102614121857677,
+     "mean_cost_per_side_bps": 54.6,
+     "round_trips": 10,
+     "round_trips_per_year": 5.476011994002999,
+     "total_return": -0.2829105243576988,
+     "traded_notional": 187912.25704364202
+    }
+   },
+   "S3": {
+    "usd_1000": {
+     "exposure_fraction": 0.2055800293685756,
+     "final": 706.5197051700434,
+     "max_drawdown_daily_marks": -0.4970597118561879,
+     "max_drawdown_trade_closes": -0.46887670455418917,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 10,
+     "round_trips_per_year": 5.476011994002999,
+     "total_return": -0.29348029482995663,
+     "traded_notional": 18713.218374001823
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.2055800293685756,
+     "final": 7065.197051700436,
+     "max_drawdown_daily_marks": -0.4970597118561878,
+     "max_drawdown_trade_closes": -0.46887670455418895,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 10,
+     "round_trips_per_year": 5.476011994002999,
+     "total_return": -0.2934802948299564,
+     "traded_notional": 187132.18374001823
+    }
+   },
+   "grid_final_usd_1000": {
+    "0": 800.1002955654774,
+    "10": 784.2494004601003,
+    "100": 654.4075825165986,
+    "20": 768.697124681592,
+    "40": 738.4671813051385,
+    "5": 792.1371836014637,
+    "62": 706.5197051700434
+   }
+  },
+  "primary": {
+   "S0": {
+    "usd_1000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 1582.682712641103,
+     "max_drawdown_daily_marks": -0.11510660268480832,
+     "max_drawdown_trade_closes": -0.043470055359838944,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.5826827126411032,
+     "traded_notional": 13352.83182747568
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 15826.827126411028,
+     "max_drawdown_daily_marks": -0.1151066026848081,
+     "max_drawdown_trade_closes": -0.043470055359838944,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.5826827126411027,
+     "traded_notional": 133528.31827475678
+    }
+   },
+   "S1": {
+    "usd_1000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 1566.9269166468002,
+     "max_drawdown_daily_marks": -0.11527719821162441,
+     "max_drawdown_trade_closes": -0.045382158719174615,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.5669269166468003,
+     "traded_notional": 13288.55787856875
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 15669.269166468,
+     "max_drawdown_daily_marks": -0.11527719821162452,
+     "max_drawdown_trade_closes": -0.045382158719174504,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.5669269166468001,
+     "traded_notional": 132885.5787856875
+    }
+   },
+   "S2_kraken_dynamic": {
+    "usd_1000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 1466.2762538307356,
+     "max_drawdown_daily_marks": -0.13517828415292554,
+     "max_drawdown_trade_closes": -0.05911180301078889,
+     "mean_cost_per_side_bps": 76.10000000000001,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.4662762538307357,
+     "traded_notional": 12844.338813607048
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 15025.545904375214,
+     "max_drawdown_daily_marks": -0.1278381373957881,
+     "max_drawdown_trade_closes": -0.05512736030885135,
+     "mean_cost_per_side_bps": 51.8,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.5025545904375215,
+     "traded_notional": 129776.62225496816
+    }
+   },
+   "S3": {
+    "usd_1000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 1487.2493327772434,
+     "max_drawdown_daily_marks": -0.12814621838983264,
+     "max_drawdown_trade_closes": -0.05529425766230489,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.48724933277724336,
+     "traded_notional": 12959.999504569592
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 14872.493327772429,
+     "max_drawdown_daily_marks": -0.12814621838983276,
+     "max_drawdown_trade_closes": -0.05529425766230478,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.4872493327772429,
+     "traded_notional": 129599.99504569592
+    }
+   },
+   "grid_final_usd_1000": {
+    "0": 1582.682712641103,
+    "10": 1566.9269166468002,
+    "100": 1431.3498757389236,
+    "20": 1551.3124272062248,
+    "40": 1520.5028653633005,
+    "5": 1574.7870805389352,
+    "62": 1487.2493327772434
+   }
+  },
+  "primary_delay": {
+   "S0": {
+    "usd_1000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 1618.9098519051074,
+     "max_drawdown_daily_marks": -0.14012969750674664,
+     "max_drawdown_trade_closes": -0.04685993443465952,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.6189098519051075,
+     "traded_notional": 14360.130568643994
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 16189.098519051073,
+     "max_drawdown_daily_marks": -0.14012969750674675,
+     "max_drawdown_trade_closes": -0.046859934434659634,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.6189098519051073,
+     "traded_notional": 143601.3056864399
+    }
+   },
+   "S1": {
+    "usd_1000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 1602.7934103997734,
+     "max_drawdown_daily_marks": -0.14098956780923988,
+     "max_drawdown_trade_closes": -0.04876526142572457,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.6027934103997734,
+     "traded_notional": 14291.350212546138
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 16027.934103997732,
+     "max_drawdown_daily_marks": -0.14098956780924,
+     "max_drawdown_trade_closes": -0.04876526142572479,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.6027934103997732,
+     "traded_notional": 142913.50212546135
+    }
+   },
+   "S2_kraken_dynamic": {
+    "usd_1000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 1502.863392662227,
+     "max_drawdown_daily_marks": -0.14546949208522986,
+     "max_drawdown_trade_closes": -0.06244624876294924,
+     "mean_cost_per_side_bps": 74.1,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.502863392662227,
+     "traded_notional": 13824.820528905058
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 15374.105613579673,
+     "max_drawdown_daily_marks": -0.1433198163289967,
+     "max_drawdown_trade_closes": -0.05847592666331547,
+     "mean_cost_per_side_bps": 51.5,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.5374105613579674,
+     "traded_notional": 139592.06625603169
+    }
+   },
+   "S3": {
+    "usd_1000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 1521.2920301975669,
+     "max_drawdown_daily_marks": -0.1454608933822048,
+     "max_drawdown_trade_closes": -0.0586422325435495,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.521292030197567,
+     "traded_notional": 13939.698930490951
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.1027900146842878,
+     "final": 15212.92030197567,
+     "max_drawdown_daily_marks": -0.14546089338220491,
+     "max_drawdown_trade_closes": -0.05864223254354939,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 5,
+     "round_trips_per_year": 2.7380059970014994,
+     "total_return": 0.521292030197567,
+     "traded_notional": 139396.9893049095
+    }
+   },
+   "grid_final_usd_1000": {
+    "0": 1618.9098519051074,
+    "10": 1602.7934103997734,
+    "100": 1464.1130511181373,
+    "20": 1586.8215099133938,
+    "40": 1555.3067263108387,
+    "5": 1610.8334911190045,
+    "62": 1521.2920301975669
+   }
+  }
+ },
+ "code_sha256": "e30c1563bfdedfde9939d59bc03876750b0a05e18b1564d565b015176c1cd457",
+ "criteria": {
+  "C1_minimum_events": false,
+  "C2_incremental_excess": false,
+  "C3_economic_S1": false,
+  "C4_beats_drift": true,
+  "C5_beats_asof_same_issuer_comparator": false,
+  "C6_both_halves": false,
+  "C7_delayed_entry_net_S1": true,
+  "C8_not_top3_driven": false,
+  "C9_not_one_issuer": false
+ },
+ "decision": "INCOMPLETE (minimum event count not met)",
+ "event_rule": "primary = 008-M v1.4 PRIMARY_PROXY_3_02 with availability REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG; comparator = COMPARATOR_SAME_ISSUER_CANDIDATE with asof ELIGIBLE_ASOF; both decided at their decision_utc",
+ "gates": {
+  "A": {
+   "A1_evidence": {
+    "pass": true,
+    "problems": []
+   },
+   "A2_metadata_008M": {
+    "pass": true,
+    "problems": []
+   },
+   "A3_sol_capture": {
+    "pass": true,
+    "problems": []
+   },
+   "A4_btc_capture": {
+    "pass": true,
+    "problems": []
+   },
+   "pass": true
+  },
+  "B": {
+   "B0_metadata_reproduced_and_accepted": {
+    "data_gate": [],
+    "n_problems": 0,
+    "pass": true,
+    "problems": []
+   },
+   "B1_schema_parse": {
+    "btc_included_days": 1659,
+    "n_problems": 0,
+    "pass": true,
+    "problems": [],
+    "sol_hours": 43427,
+    "sol_rows": 43427
+   },
+   "B6_sol_fix_coverage": {
+    "days": 1659,
+    "entry_fix_days": 1659,
+    "feature_fix_days": 1659,
+    "pass": true
+   },
+   "B7_btc_close_coverage": {
+    "days": 1659,
+    "days_with_close": 1659,
+    "pass": true
+   },
+   "btc_boundary_report": [
+    {
+     "absent_days": [],
+     "absent_requested_buckets": 0,
+     "id": "cb-BTC-USD-1d-w0",
+     "included_rows": 300,
+     "index": 0,
+     "pre_start_extra_rows": 0,
+     "pre_start_extra_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "window": [
+      "2022-05-01",
+      "2023-02-24"
+     ]
+    },
+    {
+     "absent_days": [],
+     "absent_requested_buckets": 0,
+     "id": "cb-BTC-USD-1d-w1",
+     "included_rows": 300,
+     "index": 1,
+     "pre_start_extra_rows": 0,
+     "pre_start_extra_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "window": [
+      "2023-02-25",
+      "2023-12-21"
+     ]
+    },
+    {
+     "absent_days": [],
+     "absent_requested_buckets": 0,
+     "id": "cb-BTC-USD-1d-w2",
+     "included_rows": 300,
+     "index": 2,
+     "pre_start_extra_rows": 0,
+     "pre_start_extra_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "window": [
+      "2023-12-22",
+      "2024-10-16"
+     ]
+    },
+    {
+     "absent_days": [],
+     "absent_requested_buckets": 0,
+     "id": "cb-BTC-USD-1d-w3",
+     "included_rows": 300,
+     "index": 3,
+     "pre_start_extra_rows": 0,
+     "pre_start_extra_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "window": [
+      "2024-10-17",
+      "2025-08-12"
+     ]
+    },
+    {
+     "absent_days": [],
+     "absent_requested_buckets": 0,
+     "id": "cb-BTC-USD-1d-w4",
+     "included_rows": 300,
+     "index": 4,
+     "pre_start_extra_rows": 0,
+     "pre_start_extra_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "window": [
+      "2025-08-13",
+      "2026-06-08"
+     ]
+    },
+    {
+     "absent_days": [],
+     "absent_requested_buckets": 0,
+     "id": "cb-BTC-USD-1d-w5",
+     "included_rows": 159,
+     "index": 5,
+     "pre_start_extra_rows": 0,
+     "pre_start_extra_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "window": [
+      "2026-06-09",
+      "2026-11-14"
+     ]
+    }
+   ],
+   "event_counts": {
+    "capture_record": {
+     "files": 17,
+     "sha256": "445891880989ab1c97b61183a29f82f941f5abe7f415242e376504460bf40ae1",
+     "sha256_list": "2f35c2d3ed06f107c2f7015f3a2305982bce1bea0bf2d726e140000d261f9800",
+     "stopped_at": "metadata",
+     "utc": "2026-11-26T03:20:16.486426+00:00"
+    },
+    "comparator_candidates": 21,
+    "excluded": {
+     "comparator_other_issuer_untimed": 5,
+     "comparator_same_issuer_not_eligible": {
+      "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 2,
+      "UNRESOLVED_AVAILABILITY": 39
+     },
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+     }
+    },
+    "metadata_counts": {
+     "availability_by_role": {
+      "COMPARATOR_NO_EARLIER_PRIMARY_UNTIMED": {
+       "NOT_TIMED_OUT_OF_PHASE2_SCOPE": 5
+      },
+      "COMPARATOR_SAME_ISSUER_CANDIDATE": {
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG": 23,
+       "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 39
+      },
+      "PRIMARY_PROXY_3_02": {
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG": 8,
+       "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+      }
+     },
+     "comparator_asof": {
+      "ELIGIBLE_ASOF": 21,
+      "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 2,
+      "UNRESOLVED_AVAILABILITY": 39
+     },
+     "resolved_primary_accessions": 8,
+     "resolved_primary_decision_days": 8,
+     "resolved_primary_issuers_min_cik": 6
+    },
+    "metadata_denominators": {
+     "COMPARATOR_NO_EARLIER_PRIMARY_UNTIMED": {
+      "acceptance_parseable": {
+       "": 5
+      },
+      "accessions": 5,
+      "availability": {
+       "NOT_TIMED_OUT_OF_PHASE2_SCOPE": 5
+      },
+      "issuers_min_cik": 5,
+      "public_availability": {
+       "UNKNOWN": 5
+      },
+      "sources_consistent": {
+       "": 5
+      },
+      "submissions": {
+       "UNTIMED": 5
+      },
+      "timing_basis": {
+       "": 5
+      }
+     },
+     "COMPARATOR_SAME_ISSUER_CANDIDATE": {
+      "acceptance_parseable": {
+       "1": 62
+      },
+      "accessions": 62,
+      "asof_comparator": {
+       "ELIGIBLE_ASOF": 21,
+       "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 2,
+       "UNRESOLVED_AVAILABILITY": 39
+      },
+      "availability": {
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG": 23,
+       "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 39
+      },
+      "issuers_min_cik": 6,
+      "public_availability": {
+       "ASSUMED_LAG_UNVERIFIED": 23,
+       "UNKNOWN": 39
+      },
+      "sources_consistent": {
+       "1": 62
+      },
+      "submissions": {
+       "FOUND": 62
+      },
+      "timing_basis": {
+       "READING_DEPENDENT": 39,
+       "READING_ROBUST": 23
+      }
+     },
+     "PRIMARY_PROXY_3_02": {
+      "acceptance_parseable": {
+       "1": 14
+      },
+      "accessions": 14,
+      "availability": {
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG": 8,
+       "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+      },
+      "decision_days": 8,
+      "financing": {
+       "UNVERIFIED": 14
+      },
+      "issuers_min_cik": 7,
+      "public_availability": {
+       "ASSUMED_LAG_UNVERIFIED": 8,
+       "UNKNOWN": 6
+      },
+      "sources_consistent": {
+       "1": 14
+      },
+      "submissions": {
+       "FOUND": 14
+      },
+      "timing_basis": {
+       "READING_DEPENDENT": 6,
+       "READING_ROBUST": 8
+      }
+     },
+     "accessions_in_window": 81,
+     "efts_documents": 104,
+     "excluded_other_form_documents": 1,
+     "excluded_outside_window_documents": 0
+    },
+    "metadata_results_canonical_sha256": "1cb589bf7b69c1e44156243ad4e79e2f4fcde09f71da48452df375b8a59bfb84",
+    "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+    "primary_candidates": 8,
+    "primary_issuers": 6
+   }
+  },
+  "C": {
+   "C_eval_valid": {
+    "days": 667,
+    "pass": true,
+    "valid": 667
+   }
+  }
+ },
+ "inputs_config_sha256": "b0c0e6fe805d6b91a1d0f2e82071aebeca40dbb0a310b4e58acfb4712300079e",
+ "inputs_sha256": {
+  "autopilot/reviews/review-008M-v1.1-2026-11-21.md": "db15402ad5385225f4e991b76f6e3b82a877c692c60be24d8b4e1389fb2612c8",
+  "autopilot/reviews/review-008M-v1.2-008O-2026-11-21.md": "88dfc69d462e692f56fa2b2f283c36387362213867f691d8017129baec6a282c",
+  "autopilot/reviews/review-008M-v1.3-008O-v1.1-2026-11-21.md": "c18ae53733e5e1b4d465adf35f74ca2a143970f8e60f425a2fbcd391d0185830",
+  "shared-coinbase-SOL-USD-1h/coinbase-SOL-USD-1h-2021-12-01_2026-11-15.csv": "5e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae",
+  "sol-treasury-raise-flow-20261115/independent-synthetic-native-audit-001.json": "4b5dac72c0f2ae23afc1b5edae15afd8fd31815fff31479c9e6aa5ae0671d3e9",
+  "sol-treasury-raise-flow-20261115/protocol-008.frozen.json": "66db0a4d156d1ef95ccd0dbf0df9c8e43755fc5d5f8e54bc36540828153ab3d6",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.2/protocol-008M-v1.2.frozen.json": "7d203993badd771925b16e382d59ed2155d60932b5310079c663f6cb0b0b793d",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.3/protocol-008M-v1.3.frozen.json": "3a03111fffcfd77974eb959cbd09d22a83e67a4c313613adf576b2e1ec602139",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/capture-record-008M.json": "445891880989ab1c97b61183a29f82f941f5abe7f415242e376504460bf40ae1",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/capture_008m.py": "2758a57bbc94d32d0991fa7241b77ceee5568e3ba710ac49a95a5292b74bd23e",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-plan-008M-v1.4.json": "136b5096d291a3ed85861a85533ac246d618287b68f2eb3a9695843de85f9b88",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/metadata-out-001/accessions-008M.csv": "664362b05784b95ac74e83a8bdf1c553ac46adafa2fa5fb40fd055e799ced9e8",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/metadata-out-001/metadata-008M.json": "07c149c80d5f3821f2a6c4078ebc5878ab88ce39c970218a6530280ea5d99c39",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/p008m.py": "a77716f6ee404eeed70eca7469f2ee83d6be3aca176dbf9074e3ed390440879a",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/protocol-008M-v1.4-inputs.json": "c2ce7d9071c884ffbc9cf25b7aec89f82b1ffdbdfc2f2ddc66f079119b1b9250",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/protocol-008M-v1.4.frozen.json": "1f18219109aa5f9e922774f4afc5042cdbb1886b393bd5ca97bacffea339b791",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/protocol-008M-v1.4.sha256": "2f35c2d3ed06f107c2f7015f3a2305982bce1bea0bf2d726e140000d261f9800",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/run_008m_v14.py": "ee850132e5f437cbdd6f3080cb14a27ea132c3bf8601960dc0ca3207ef18ad4c",
+  "sol-treasury-raise-flow-20261115/protocol-008O-v1.1/protocol-008O-v1.1.sha256": "b4aaa7bf6620cf4e32d1d5ddd3fcef6fe3973196d20e49c46ef06c9b30acdeca",
+  "sol-treasury-raise-flow-20261115/protocol-008O/protocol-008O.sha256": "55378cb864bc763981da5a0d3f5ccd88086f127ee88cf58b66005d9bd6ad99cd",
+  "sol-treasury-raise-flow-20261115/root-preflight-review-008-001.json": "9406ae49c647c0d85956dd5d6a9e4db7e71c0fb009ea4844fe944df9bce37d45",
+  "sol-treasury-raise-flow-20261115/root-source-handoff-review-008M-001.json": "947d247ed97c56d03c2dfea7399191815c4102c3140893f8311205d49028e00e",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/capture.root-approved.frozen.json": "28bcb73e91f641424079407be8042209852c72b330fa1726f7b9fbed88660005",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/CAPTURE_ACCEPTANCE.json": "32c307455be6d502b0dadcad9d6c8a9e29e7142fa9d8e7932636b03e2cbd9619",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/INDEPENDENT_ROOT_ACCEPTANCE.json": "5314f30377fa17937c888318fb97138ab700c191e15b3f129114758ebbdba57a",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/STOPPED.json": "422a9024a4130ec6fad26fe189146533c85eb501185103d7b4aaa1e3849503bc",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/00.body": "1b252672cc098d9989f7389be202c42bb5685543019f9397b54611eea32e3986",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/01.body": "4239475cabf6995e45c3ca6546dad609c7a701be95cad9b353ea067644bf1ee3",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/02.body": "531a8352cc0374cdbf4425eeb79ca8169f261fc8c8b0ebc70b0df276ae5e8013",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/03.body": "45b0a1b175b4fbea56e60648f43e4c8d2698a24e9e605202cffcbc8115823f37",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/04.body": "df676ce981f587a386cd9e30db0177b3045969f55dd24035150cded7b3fdcb74",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/05.body": "10a250349b7caf4028cee323808d27be4ba9ddd8458f790c5ed5220dba6a3674",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/receipts.ndjson": "d3a2e222476a7f24b57fbfcc2f478649e76082b8bd892b350c2acdf9fb62b0ce",
+  "sol-usdc-share-capital-allocation-20261115/native-verdict-007a-v1.1.json": "bbd61eb03437c761770441a4ab094f426b8801d715c3e53794a2fab8d6247247",
+  "sol-usdc-share-capital-allocation-20261115/protocol-007a-v1.1/btc-request-manifest-007a-v1.1.json": "20cf69a66664aa7d9b085c39b1d4700b2c4adef96ad9a2d2bad3553c2b4e1ff4",
+  "sol-usdc-share-capital-allocation-20261115/protocol-007a-v1.1/protocol-007a-v1.1.frozen.json": "3f674aa8b2a364832a18c67892fbd7c0daa30613156b273bef51744605d4f54a"
+ },
+ "outputs_sha256": {
+  "aligned_daily_table.csv": "274855eb0fb07d9619e817118bd5d5f6c7735f0235d542401d0fecdc26774d3e",
+  "decisions.csv": "4fae50300917b09b7e25d864921dc2e0b61f683f4af4deb7624a300b63c26703",
+  "equity_daily.csv": "85ed835f44c6eb092ee00dfa925626f4ccde968b5ed6fd202ebc3e2aa1d135e7",
+  "events.csv": "d3103860d6993e705f9508d6b7c9ec4b6af03ba247887e56762d6861573ace20",
+  "trades.csv": "9974370556cf89cd5c310d1338831a9400e33856ff43e75542b477f0e063a1e6"
+ },
+ "protocol": "008O v1.2",
+ "qualification": "Exploratory association screen 008-O. Events are phrase-matched Item 3.02 8-Ks in the current EDGAR full-text index. Each was accepted in the regular window under every candidate reading of acceptanceDateTime (008-M v1.4). Public availability is ASSUMED at the latest candidate acceptance + 90 min: no per-accession dissemination time exists. Item 3.02 can report a conditional agreement, and the phrase may be unrelated to the issuance. Closing, cash proceeds, SOL allocation, purchases, venue and size are unverified, so this is not a test of mandate-driven market buying. Comparators are as-of same-issuer non-3.02 phrase-matched 8-Ks on days with no resolved primary in the preceding 14 days. That confines them to quiet periods, so C5 is a weaker control for attention if attention clusters around raises; their holds can still overlap later primaries, and unresolved primaries never block a comparator day. C5 compares raw 14-day returns, not momentum-adjusted excess. Comparators cannot separate attention from capital. Reading-dependent, adjusted, late, missing and out-of-coverage filings are excluded. Their counts are reported, and they may differ systematically. The traded set is not an as-of sample: the EFTS index, item lists and filing dates are current-vintage, and whether a filing lies inside one recent-submissions response depends on how many filings its issuer made later. The same coverage decides whether a primary is known, so later filings can remove the timing sources or the same-issuer roles of other rows; 008-M v1.4 gates the whole stage when co-registrant bodies disagree, so that can only fail closed, and a primary outside its own coverage is never traded and blocks no comparator day. SOL and BTC prices were exposed in protocols 001-007a, and this is one of several screened hypotheses. Any positive result is therefore provisional: it needs a separately frozen, genuinely unused later window with decision-time evidence, plus executable fee, fill, size, latency and adverse-selection checks, before an edge can be claimed. Non-overlapping trades are not proven independent. Momentum controls do not prove reverse causality is absorbed. A positive arithmetic mean does not guarantee compounded wealth growth. Closes are last-trade proxies.",
+ "query": "\"Solana treasury\" OR \"SOL treasury\"",
+ "resolution": {
+  "benchmark": true,
+  "comparator": true,
+  "delay": true,
+  "drift": true,
+  "primary": true
+ },
+ "results_canonical_sha256": "1c32f98b5a5004a884f521734be1a71b9ba50993f8b9374cb92642cf0535bed9",
+ "stats": {
+  "attrition": {
+   "delayed_unresolved": 0,
+   "delayed_unresolved_list": [],
+   "forecast_undefined": 0,
+   "forecast_undefined_list": [],
+   "primary_unresolved": 0,
+   "primary_unresolved_list": [],
+   "scheduled": 5
+  },
+  "breakeven_cost_per_side": 0.04721947166281615,
+  "ci_e": {
+   "dropped_no_trade": 105,
+   "hi95": 0.2744312738053989,
+   "kept": 9895,
+   "lo95": -0.06183251084032913
+  },
+  "ci_e_without_top_issuer": {
+   "hi95": null,
+   "lo95": null
+  },
+  "ci_minus_comparator": {
+   "dropped_missing_side": 106,
+   "hi95": 0.27344546350574517,
+   "kept": 9894,
+   "lo95": -0.022801408714293373
+  },
+  "ci_net_S1": {
+   "dropped_no_trade": 105,
+   "hi95": 0.2799596002803739,
+   "kept": 9895,
+   "lo95": -0.045382158719174615
+  },
+  "ci_r": {
+   "dropped_no_trade": 105,
+   "hi95": 0.28252336448598125,
+   "kept": 9895,
+   "lo95": -0.043470055359838944
+  },
+  "comparator": {
+   "mean_e": -0.04088499860164286,
+   "mean_r": -0.01184555921804048,
+   "n_scheduled": 10,
+   "rule": "008-M v1.4 ELIGIBLE_ASOF same-issuer non-3.02 phrase-matched 8-Ks deciding on days with no resolved primary decision in the preceding 14 days (that day included); C5 needs >= 10 scheduled, all resolved; cannot separate attention from capital; no unresolved primary (reading-dependent, adjusted, late, outside hours, missing, outside coverage, not found, not fetched, conflict) blocks a comparator day, and a comparator hold can overlap later primaries; C5 compares raw 14-day r",
+   "signal_days_eval": 20,
+   "unresolved": []
+  },
+  "cost_grid_mean_net": {
+   "0": 0.10157546364844453,
+   "10": 0.09937341429661128,
+   "100": 0.07965411192184046,
+   "20": 0.09717356809570528,
+   "40": 0.09278048514667539,
+   "5": 0.10047416357866215,
+   "62": 0.08795827246002648
+  },
+  "delay_mean_net_S1": 0.10978998008270824,
+  "delay_mean_r": 0.11201289385752941,
+  "drift": {
+   "feature_valid_eval_days": 667,
+   "labelled_days": 667,
+   "mean_r": -0.00702541239119402,
+   "rule": "mean 14-day r over labelled feature-valid evaluation days if >= 99% are labelled",
+   "unlabelled_days": 0
+  },
+  "eval_decision_days": 667,
+  "events_note": "non-overlapping scheduled trades; not proven independent (filings cluster in time and by issuer)",
+  "mean_e": 0.07596134950429131,
+  "mean_e_half1": 0.10629938148253487,
+  "mean_e_half2": 0.055735994852128934,
+  "mean_e_without_top3": -0.03750804415324954,
+  "mean_e_without_top_issuer": null,
+  "mean_net_S1": 0.09937341429661128,
+  "mean_net_S3": 0.08795827246002648,
+  "mean_r": 0.10157546364844453,
+  "minus_comparator": 0.113421022866485,
+  "n_companies": 5,
+  "n_entry_months": 4,
+  "n_half1": 2,
+  "n_half2": 3,
+  "n_scheduled": 5,
+  "scheduled_per_year": 2.7380059970014994,
+  "sd_r": 0.12312263383024426,
+  "signal_days_eval": 8,
+  "top_issuer_cik": "0001805526",
+  "top_issuer_trades": 1
+ },
+ "version": "p008o-1.2"
+}

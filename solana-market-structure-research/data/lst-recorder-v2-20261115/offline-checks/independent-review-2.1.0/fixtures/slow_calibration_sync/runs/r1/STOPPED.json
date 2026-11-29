@@ -1,0 +1,267 @@
+{
+ "bytes_rx": 15951,
+ "calibration": {
+  "agreement_rel": 0.0017761989342806742,
+  "blocktime_a": {
+   "alternatives_used": 0,
+   "block_time": 1794760840,
+   "label": "pf_bt_a",
+   "requested_slot": 469894598,
+   "slot": 469894598,
+   "tried": []
+  },
+  "blocktime_b": {
+   "alternatives_used": 0,
+   "block_time": 1794761967,
+   "label": "pf_bt_b",
+   "requested_slot": 469899848,
+   "slot": 469899848,
+   "tried": []
+  },
+  "boot_clock_available": true,
+  "chain_lag_s": 0.9785969257354736,
+  "chain_span_s": 1127,
+  "epoch": 1087,
+  "perf_newest_age_slots": 86,
+  "perf_newest_slot": 469899912,
+  "perf_oldest_age_slots": 16583,
+  "perf_oldest_slot": 469883415,
+  "perf_samples_used": 60,
+  "preflight_bytes": 7069,
+  "preflight_elapsed_s": 3.18,
+  "preflight_reads": 4,
+  "r_chain": 4.658385093167702,
+  "r_perf": 4.666666666666667,
+  "r_ref": 4.662525879917185,
+  "ratio_to_target": 0.932505175983437,
+  "s_now": 469899998,
+  "slot_index": 315998,
+  "suspend_detector": "boot-versus-monotonic and wall-versus-monotonic divergence"
+ },
+ "clock_provenance": {
+  "boot_clock_available": true,
+  "monotonic": {
+   "adjustable": false,
+   "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+   "monotonic": true,
+   "resolution": 1e-09
+  },
+  "python": "test",
+  "source": "fake clock (test)",
+  "sys_platform": "linux",
+  "time": {
+   "adjustable": true,
+   "implementation": "clock_gettime(CLOCK_REALTIME)",
+   "monotonic": false,
+   "resolution": 1e-09
+  }
+ },
+ "collection_started": true,
+ "config_sha256": "2013b121e1022b30606cd06d2a52f4f01cc2c37e5ff6886428b4af0e24dc2091",
+ "detail": null,
+ "elapsed_mono_s": 600.0,
+ "files": [
+  {
+   "bytes": 142201,
+   "file": "journal-000.ndjson",
+   "sha256": "31ee2f6e439614eeea53916111bcb40f3be7f804c8fa42e16215cbcd6ed6bf47"
+  },
+  {
+   "bytes": 22508,
+   "file": "checkpoints.ndjson",
+   "sha256": "b65e2aa943ebd1c1f5b9a26d81aced441e8ea87e0560a56132e9632be598da7a"
+  }
+ ],
+ "final_audit": {
+  "chain_minus_mono_s": -0.378,
+  "chain_minus_wall_s": -0.378,
+  "chain_tolerance_s": 10.8,
+  "date_span_s": 540.0,
+  "date_wall_span_s": 540.0,
+  "fails": [],
+  "server_date_minus_wall_s": 0.0,
+  "span_chain_s": 539.622,
+  "span_mono_s": 540.0,
+  "span_wall_s": 540.0,
+  "status": "PASS",
+  "wall_minus_mono_s": 0.0
+ },
+ "flock": "held",
+ "guards": [],
+ "journal_head_sha256": "88de33c5cbc4635038b9b635596e69cd152bf7a35869a3cf4e36f160353e1d24",
+ "journal_last_seq": 81,
+ "metrics": {
+  "cb": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 2
+  },
+  "clock": {
+   "expected": 1,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 1,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid"
+   ],
+   "pending": 0,
+   "required": 1,
+   "valid": 1
+  },
+  "dex": {
+   "expected": 5,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 5,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid",
+    "valid",
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 5,
+   "valid": 5
+  },
+  "pair_JitoSOL_10k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 2
+  },
+  "pair_JitoSOL_1k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 2
+  },
+  "pair_JupSOL_10k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 2
+  },
+  "pair_JupSOL_1k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 2
+  },
+  "pair_bbSOL_10k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 2
+  },
+  "pair_bbSOL_1k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 2
+  },
+  "state": {
+   "expected": 10,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 10,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid",
+    "valid",
+    "valid",
+    "valid",
+    "valid",
+    "valid",
+    "valid",
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 10,
+   "valid": 10
+  }
+ },
+ "pf0_wall_ms": 1794762000000,
+ "phase_at_stop": "collection",
+ "preflight_bytes": 7069,
+ "preflight_reads": 4,
+ "reads": 56,
+ "reason": "COMPLETED",
+ "rule": "clock-coverage-calibration-rule-v2",
+ "run_id": "r1",
+ "stop_wall_ms": 1794762728180,
+ "t0_wall_ms": 1794762128180,
+ "total_elapsed_mono_s": 728.18,
+ "version": "2.1.0"
+}

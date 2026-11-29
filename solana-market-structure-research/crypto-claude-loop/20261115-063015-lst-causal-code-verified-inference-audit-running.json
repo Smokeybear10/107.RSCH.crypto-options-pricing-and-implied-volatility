@@ -1,0 +1,53 @@
+{
+  "observed_at_utc": "2026-11-15T06:30:15.538578+00:00",
+  "status": "005B_INTEGRITY_AND_RECEIPT_LOGIC_VERIFIED_FOLLOWUP_RUNNING",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model": "Opus 5.5",
+  "effort": "Max",
+  "model_verified_before_prompt": true,
+  "last_reviewed_result": {
+    "005": "Original preserved as DATA/IMPLEMENTATION GATE, not economic rejection.",
+    "005b": "Protocol frozen05:38:08Z, codefrozen05:44:34Z. Independent11/11hashesmatch. Staticreceiptlogic fixed; allgates not yet independently replayed. No real outcomes computed by root/auditagent.",
+    "durable_data": "Bothforwardsegmentsgzip/rawhashesmatch,220recordsseq1-220through2026-11-15T06:03:02Z.",
+    "second_segment_sha256": "3d0029651df85dccc54ada63e8fe08139399e65089c386284ddb2dd90a3731e6",
+    "second_segment_raw_sha256": "ad340f9d370b223ec75d5d040f25f94b6a547425f3520e9b75fb6db4c58d554f",
+    "synthetic_test_evidence": "Claude reports futureperturbation0/430featurechanges and0/250predictionchanges, but auditagent did NOT rerun nonanticipation.py because it deletes/creates perturbationdirs and writesgzip. Staticreview supports joinlogic; do not call reported syntheticresults independently rerun.",
+    "remaining_issues": [
+      "GTrecv-5minwatermark and fewerthan300->24hcoverage not proven; causal observedfeedflow neednotallflow",
+      "CLI --tb not enforced againstfrozenprotocol; exactentrypointandhashesmustbechecked",
+      "Approx17hourlyblockspossibleversus16required,20independentepisodesunlikely; preserveINCOMPLETE",
+      "Overlappingforecastintervals across hourlygroups causebootstrapdependence",
+      "Supplydelta netmintburn not identifiedredemption; reserve/accountingNAV not provenwithdrawalcapacity"
+    ]
+  },
+  "active_experiment": {
+    "instance": "rec24-20261115T0518Z",
+    "original_end_utc": "2026-11-16T05:18:29Z",
+    "last_reported_health_utc": "2026-11-15T06:07:09Z",
+    "reported_records": 241,
+    "reported_failures": 0,
+    "reported_rate_limits": 0,
+    "reported_bytes_received": 1162622,
+    "reported_jupiter_requests": 120,
+    "jupiter_cap": 3700,
+    "current_live_health_not_directly_checked_by_root": true,
+    "next_existing_checkpoint_utc": "2026-11-15T08:30:00Z",
+    "do_not_duplicate_restart_or_extend": true
+  },
+  "last_prompt": {
+    "sent_this_turn": true,
+    "delivery_verified": "Message visible, Stopresponsebutton and Claudeisresponding.",
+    "summary": "Beforeforwardoutcomes, independently validate005b coverage/inference and allfinalgates. LookupexactofficialGTendpoint/indexcompleteness docs; ifunproven labelUNKNOWN/providerconditionalobservedflow,notall selling. Preservefrozen005b, no feature/gaterefinement. Qualifynetmintburn/reserveexecution. Freezeconservativedependencesensitivitybeforeoutcomes, neverrescuefailedoriginalgates; versionanychangedrule. VerifyexactTbandhashesatentrypoint; allgatesreplay/receiptcutoffs. Unapprovedfinaltaskeditnotactive: keeplocalwarning, follownewestamendment, nofurtherapprovals/schedules. Nofinancial/paid/accessactions, collectors/restart/extension, commits/pushes or originalfolderrestoration."
+  },
+  "approval_state": {
+    "prior_task_update_request": "Stopped/unanswered; approvalUIgone, no pendinguseraction now.",
+    "final_task_was_not_updated": true,
+    "obsolete_final_task_time_utc": "2026-11-16T05:25:00Z",
+    "safety_note": "Beforefinalrun enforce005data gate and005bexactTb/hashchecks. Do not assumeoldtaskupdated."
+  },
+  "consecutive_external_blocker_checks": 0,
+  "verified_alpha": false,
+  "root_actions": "Read-onlyfiles,auditdelegation,oneauthorizedresearchprompt,appendonlycheckpoint. No outcomes, newcollectors,trades or taskapproval.",
+  "notification_decision": "DONT_NOTIFY",
+  "next_step": "LetClaude finish. Inspectreply and anyqualifiedindependentreplay/sensitivity; do notduplicatewhileactive. Continueoriginalboundedrecording, no earlyprofitclaim."
+}

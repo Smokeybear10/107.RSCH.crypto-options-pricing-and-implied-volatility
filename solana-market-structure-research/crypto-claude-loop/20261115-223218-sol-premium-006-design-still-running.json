@@ -1,0 +1,56 @@
+{
+  "observed_at_utc": "2026-11-15T22:32:18.439187+00:00",
+  "previous_checkpoint": "20261115-220633-dq003-accepted-sol-spot-premium-test-requested.json",
+  "status": "CLAUDE_SOL_SPOT_PREMIUM_PROTOCOL006_DESIGN_STILL_RUNNING",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model_visible": "Opus 5.5",
+  "effort_visible": "Max",
+  "ui_evidence": [
+    "Claude is responding;approximately25m45s elapsed.",
+    "Opus5.5Max selected.",
+    "Overlap audit and primary-doc/route-fee review marked done;protocol006 write/test/freeze in progress. UI says estimating minimum detectable effect.",
+    "Retrieval and frozen economic-test result not yet completed; progress labels are not independently verified artifacts."
+  ],
+  "last_reviewed_result": {
+    "verdict": "DATA-QUALITY PASS FOR ONE FROZEN SHORT NATIVE RUN",
+    "evidence_path": "/Users/thomasou/sol-research-staging-20261115/data/lst-recorder-v2-20261115/pilot-dq-003-native-result.json",
+    "evidence_sha256": "c1abce376d727a2d9aefbae343f6d3e5b255badfeaa2481740fb4a6d5abff6d5",
+    "reads": 56,
+    "preflight_reads": 4,
+    "collection_reads": 52,
+    "response_bytes": 586482,
+    "http_200": 56,
+    "guards_misses_problems": 0,
+    "window_wall_s": 600.003,
+    "stopped_monotonic_s": 599.996,
+    "controller_elapsed_s": 603.274,
+    "window_qualification": "Frozen max(wall,monotonic)>=600 rule; no claim of600monotonicseconds.",
+    "frozen_pins_matching": 16,
+    "combined_audit_accepted": true,
+    "independent_metadata_accepted": true,
+    "alpha_or_execution_fill_conclusion": false,
+    "known_qualification": "Standalone verifier stream gap mitigated prospectively by pinned label-derived root auditor; normal mock passes, wrong-stream fixture fails."
+  },
+  "last_prompt": {
+    "sent_this_check": false,
+    "scope": "One distinct SOL economic mechanism: common-currency Coinbase spot premium predicts subsequent SOL appreciation beyond recent SOL/BTC returns/time-of-day, continuation direction fixed before outcomes.",
+    "required_freeze": "New unused protocol before outcomes: sources/types/coverage,bar timing/availability lag,stablecoin/USD normalization,one horizon/rule,baselines,train-only scaling,chronology/dependence,cost/cash rules,rejection criteria and exposure manifest.",
+    "data": "Prefer existingoffline and matched CoinbaseSOLUSD/BinanceSPOTSOLUSDT; do not substitute perps or assumeUSDTpeg. Missingalignment=>DATA GATE. Reusedoutcomes not untouchedholdout.",
+    "retrieval_cap": "Only ifneeded: <=120 dataHTTPreads,25MB,15min;smaller per-source budget frozen before reads;publishedrate limits;stop on transport/auth/rateerrors. No keyed/paidapi without verified includedquota.",
+    "financial_scope": "1000/10000USD long/cash,no leverage,doubleallocation or favorablecandlefills. Missing historicalexecutablequotes/depth/availability=>conditional signal/cost diagnostic,notvalidatedprofit. Positivecandidate needsuntouched/execution/cost/latency/adverseselectionchecks.",
+    "preservation": "Keepdataqualityrecorderfrozen;no rerun/extension/newforwardcollector. LSTscientificlead remainsunresolved,005b unavailable;alloriginalfails retained.",
+    "restrictions": "No financialactions,account/access/task/powersettings,othermessages,commits/pushes,READMEchurn,broadchecksumregeneration,pausedgoalrestart orfolderrestoration. Narrowverifiedinventoryupdatesonly."
+  },
+  "active_experiments": {
+    "collectors": "No new collector started by this check; native dq003 remains completed and accepted.",
+    "current_work": "Claude designing/testing/freezing protocol006 for common-currency SOLspot-premium continuation;no outcome reviewed yet.",
+    "old_runs": "dq002FAIL;rec24STOP-DATA;005bscientificresult unavailable."
+  },
+  "new_prompt_sent": false,
+  "verified_alpha": false,
+  "new_completed_trading_result": false,
+  "consecutive_external_blocker_checks": 0,
+  "notification_decision": "DONT_NOTIFY",
+  "notification_reason": "Existing research job still running;no new completed evidence or user action.",
+  "next_step": "Let Claude finish without interruption or duplicate work. Then inspect frozen006hypothesis/exposure/data gates before relying on outcomes;independently replay any positive with costs/execution/capital/untouched-data qualification."
+}

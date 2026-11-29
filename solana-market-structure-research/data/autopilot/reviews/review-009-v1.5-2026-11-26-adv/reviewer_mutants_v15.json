@@ -1,0 +1,76 @@
+[
+ {
+  "kind": "p009",
+  "mutant": "reading_false_kept",
+  "caught": false,
+  "how": "failed checks",
+  "where": null,
+  "failed": [],
+  "discriminating_world": {
+   "frozen": {
+    "decision": "INCOMPLETE (US funding sign and unit unverifiable (0 days with >= 12 marked events (min 120)): the reading of the rate (x1, x-1, /100, /12, /24) decid",
+    "C8": null,
+    "C9": null,
+    "unresolved_by": {
+     "reading": [
+      "C8_us_venue_hurdle_and_funding",
+      "C9_us_10k_contracts"
+     ]
+    },
+    "readings_C8_true": [
+     "x-1",
+     "x-1_fill_high",
+     "x-1_fill_low"
+    ]
+   },
+   "mutant": {
+    "decision": "NOT SUPPORTED",
+    "C8": false,
+    "C9": false,
+    "unresolved_by": {},
+    "readings_C8_true": [
+     "x-1",
+     "x-1_fill_high",
+     "x-1_fill_low"
+    ]
+   }
+  }
+ },
+ {
+  "kind": "p009",
+  "mutant": "reading_lower_cash_not_merged",
+  "caught": false,
+  "how": "failed checks",
+  "where": null,
+  "failed": [],
+  "discriminating_world": {
+   "frozen": {
+    "decision": "INCOMPLETE (US funding sign and unit unverifiable (0 days with >= 12 marked events (min 120)): the reading of the rate (x1, x-1, /100, /12, /24) decid",
+    "C8": null,
+    "C9": null,
+    "unresolved_by": {
+     "reading": [
+      "C8_us_venue_hurdle_and_funding",
+      "C9_us_10k_contracts"
+     ]
+    },
+    "readings_C8_true": [
+     "x-1_at_lower_cash",
+     "x-1_fill_high_at_lower_cash",
+     "x-1_fill_low_at_lower_cash"
+    ]
+   },
+   "mutant": {
+    "decision": "NOT SUPPORTED",
+    "C8": false,
+    "C9": false,
+    "unresolved_by": {},
+    "readings_C8_true": [
+     "x-1_at_lower_cash",
+     "x-1_fill_high_at_lower_cash",
+     "x-1_fill_low_at_lower_cash"
+    ]
+   }
+  }
+ }
+]

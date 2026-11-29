@@ -1,0 +1,229 @@
+{
+  "protocol": "008M",
+  "status": "PROPOSED_FOR_ROOT_NATIVE_EXECUTION_AFTER_ROOT_REVIEW; not executed; the 008-M author made zero target filing/search GETs",
+  "purpose": "Metadata only. Phase 1 re-uses the exact protocol-008 EDGAR full-text-search query and its 20 page requests; Phase 2 reads SEC acceptance times per accession from the documented submissions API. No price, document text, feature, return or PnL is requested or computed.",
+  "prerequisites": [
+    {
+      "id": "P0_user_agent",
+      "status": "UNVERIFIED",
+      "rule": "SEC fair access requires a declared User-Agent naming the requester and a contact (SEC example: \"Sample Company Name AdminContact@<sample company domain>.com\"). Root must decide and supply its own; the 008-M author supplies none, invents none and does not assume one exists. If root has none it may not make any request: the stage stays at DATA_GATE_PHASE1_NOT_RETRIEVED. Each receipt records only user_agent_declared: true, never the header text or a contact."
+    },
+    {
+      "id": "P1_root_review",
+      "status": "PENDING",
+      "rule": "Root reviews this plan, p008m.py and the fixtures before any call."
+    }
+  ],
+  "combined_budget": {
+    "reads": 20,
+    "total_bytes": 5000000,
+    "body_bytes": 600000,
+    "seconds": 120.0,
+    "spacing_s": 1.1,
+    "retries": 0,
+    "redirects": "not followed; any 3xx, or response_url != url, is a failure",
+    "scope": "Phase 1 + Phase 2 together. Reads and bytes are summed; seconds = sum over both phases of max(first send to last receive, STOPPED elapsed_s); spacing >= 1.1 s between every two request starts, including the last Phase-1 start and the first Phase-2 start."
+  },
+  "allowed_origins": [
+    {
+      "phase": 1,
+      "origin": "https://efts.sec.gov",
+      "path": "/LATEST/search-index",
+      "urls": "exactly phase1.requests[*].url"
+    },
+    {
+      "phase": 2,
+      "origin": "https://data.sec.gov",
+      "path_regex": "^/submissions/CIK[0-9]{10}\\.json$",
+      "urls": "exactly the requests of the plan2 output file"
+    }
+  ],
+  "phase1": {
+    "source": "EDGAR full-text search (efts.sec.gov), the observed public backend of the EDGAR full-text search page (https://www.sec.gov/edgar/search/efts-faq.html): not a documented or guaranteed schema. Schema contract observed in the protocol-008 probe; any deviation gates.",
+    "query": {
+      "q": "\"Solana treasury\" OR \"SOL treasury\"",
+      "dateRange": "custom",
+      "startdt": "2025-01-01",
+      "enddt": "2026-10-29",
+      "forms": "8-K",
+      "semantics": "EDGAR full-text search: quoted exact phrases, capitalised OR, case-insensitive, covers each filing and all attachments since 2001; results ranked by relevance; page size 100 (EFTS FAQ and a schema-only 2001 probe read 2026-11-16)"
+    },
+    "requests": [
+      {
+        "id": "efts-sol-treasury-8k-p00",
+        "method": "GET",
+        "from": 0,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=0"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p01",
+        "method": "GET",
+        "from": 100,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=100"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p02",
+        "method": "GET",
+        "from": 200,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=200"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p03",
+        "method": "GET",
+        "from": 300,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=300"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p04",
+        "method": "GET",
+        "from": 400,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=400"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p05",
+        "method": "GET",
+        "from": 500,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=500"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p06",
+        "method": "GET",
+        "from": 600,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=600"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p07",
+        "method": "GET",
+        "from": 700,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=700"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p08",
+        "method": "GET",
+        "from": 800,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=800"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p09",
+        "method": "GET",
+        "from": 900,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=900"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p10",
+        "method": "GET",
+        "from": 1000,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1000"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p11",
+        "method": "GET",
+        "from": 1100,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1100"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p12",
+        "method": "GET",
+        "from": 1200,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1200"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p13",
+        "method": "GET",
+        "from": 1300,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1300"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p14",
+        "method": "GET",
+        "from": 1400,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1400"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p15",
+        "method": "GET",
+        "from": 1500,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1500"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p16",
+        "method": "GET",
+        "from": 1600,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1600"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p17",
+        "method": "GET",
+        "from": 1700,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1700"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p18",
+        "method": "GET",
+        "from": 1800,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1800"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p19",
+        "method": "GET",
+        "from": 1900,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1900"
+      }
+    ],
+    "requests_canonical_sha256": "93175148d9231b8bdd1e19e9a98d2d67df6ca59b50529f38036509235df036ed",
+    "identical_to": "sol-treasury-raise-flow-20261115/edgar-request-manifest-008.json requests (sha256 b8399425be3bde6fb6eb0203946aef6ef279eb233523547aff91e72f4424976c)",
+    "stop_rule": "Sequential in manifest order, one request at a time, >= 1.1 s between starts. After page 0: if hits.total.value > 1900 stop (Phase 1 alone would need >= 20 of the 20 combined GETs; p008m gates). After each page: stop when it holds fewer than 100 hits or when 100 x pages fetched >= page-0 hits.total.value. Any non-200, transport error, redirect, byte/time cap or JSON parse failure stops all retrieval: no retry, resume or replacement.",
+    "run_dir": "sol-treasury-raise-flow-20261115/protocol-008M/edgar-metadata-008M/phase1-run-001"
+  },
+  "phase2": {
+    "source": "data.sec.gov submissions API (https://www.sec.gov/search-filings/edgar-application-programming-interfaces): CIK##########.json holds at least one year or 1,000 of the most recent filings (whichever is more) in columnar arrays, updated in real time as submissions are disseminated; older filings are listed in filings.files.",
+    "selection_rule": "From the accepted Phase-1 bodies only: keep documents with form exactly \"8-K\" and file_date 2025-01-01..2026-10-29; group by adsh; PRIMARY iff an item normalizes to 3.02; for each PRIMARY accession take the smallest 10-digit CIK in its ciks; request each distinct CIK once, ascending: id \"sec-submissions-CIK##########\", url \"https://data.sec.gov/submissions/CIK##########.json\". Comparator accessions are timed only from these same bodies; no other CIK, page, document or index is requested.",
+    "generated_by": "p008m.py plan2 writes OUT/phase2-request-plan-008M.json with the exact requests, their canonical sha256 and the residual caps. Root executes only that file, all of its requests, in order, and only when its status is PHASE2_PLAN_READY; otherwise there is no Phase 2.",
+    "residual_caps": "reads 20 - Phase-1 reads; bytes 5,000,000 - Phase-1 bytes; seconds 120 - Phase-1 duration; body cap 600,000 bytes",
+    "stop_rule": "Sequential; no early stop except on failure; any failure stops all retrieval with no retry.",
+    "run_dir": "sol-treasury-raise-flow-20261115/protocol-008M/edgar-metadata-008M/phase2-run-001"
+  },
+  "not_requested_in_008M": [
+    "filing documents or exhibits (event-class codebook; counted as DATA GATE documents_needed)",
+    "older submissions pages filings.files (rows outside filings.recent stay UNRESOLVED_NOT_IN_RECENT with the follow-up URL listed)",
+    "filing index pages, daily/full indexes, Feed archives, bulk submissions.zip, RSS",
+    "any price, market, on-chain or news source"
+  ],
+  "receipt_contract": {
+    "files": "RUN_DIR/receipts.ndjson (one JSON object per request, in order), RUN_DIR/raw/NN.body (whole body, fsynced before the next request), RUN_DIR/STOPPED.json",
+    "receipt_fields": {
+      "index": "position in the request list (0-based)",
+      "id": "request id",
+      "url": "request url",
+      "method": "GET",
+      "status": 200,
+      "response_url": "must equal url",
+      "eof": true,
+      "error": null,
+      "json_parse_success": true,
+      "body_file": "raw/NN.body",
+      "bytes": "body bytes",
+      "saved_bytes": "bytes written (must equal bytes and the file size)",
+      "raw_response_sha256": "sha256 of the saved body",
+      "send_utc": "ISO-8601 with offset",
+      "recv_utc": "ISO-8601 with offset",
+      "send_mono": "monotonic seconds",
+      "recv_mono": "monotonic seconds",
+      "gap_start_s": "null for the first request, else send_mono - previous send_mono (>= 1.1)",
+      "user_agent_declared": "true: root sent its own declared SEC User-Agent (text not recorded)"
+    },
+    "STOPPED.json": {
+      "reason": "COMPLETED",
+      "reads": "receipt count",
+      "bytes": "sum of body bytes",
+      "no_retry": true,
+      "elapsed_s": "<= 120"
+    }
+  },
+  "validator_commands": [
+    "PY=/Users/thomasou/Github/RSCH/quant-platform/.venv/bin/python; D=/Users/thomasou/sol-research-staging-20261115/data; M=$D/sol-treasury-raise-flow-20261115/protocol-008M",
+    "$PY -B -I $M/p008m.py plan2 --data-root $D --inputs $M/protocol-008M-inputs.json --out $M/plan2-out-001",
+    "$PY -B -I $M/p008m.py metadata --data-root $D --inputs $M/protocol-008M-inputs.json --out $M/metadata-out-001"
+  ],
+  "privacy": "Never write the User-Agent text, a name, an e-mail address or any other contact detail into receipts or research files."
+}

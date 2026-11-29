@@ -1,0 +1,44 @@
+{
+ "a_complete": {
+  "C8": false,
+  "C9": false,
+  "capture_exit": 0,
+  "decision": "NOT SUPPORTED",
+  "gate_A": true,
+  "gate_B": true,
+  "longest_missing_hours": 1,
+  "min_monthly_coverage": 0.9932795698924731,
+  "non_200_receipts": 0,
+  "receipts": 444,
+  "requests": 444,
+  "us_S1_annualized_excess": 0.003062028168818668,
+  "us_S1_funding_component": 0.01292409208329845,
+  "us_coverage": 0.994033062701751,
+  "us_gate": true,
+  "us_phase2_stopped": "COMPLETED",
+  "us_problems": []
+ },
+ "b_bad_dates_return_500": {
+  "C8": null,
+  "C9": null,
+  "capture_exit": 3,
+  "decision": "INCOMPLETE (US venue unverified: 37 Phase-2 session dates from 2025-08-30 were not retrieved as a JSON array (first 2025-09-01); 37 UTC days have fewer than 12 hours with funding (first 2025-09-12); US funding covers less than 0.80 of the hours in 2026-05)",
+  "gate_A": true,
+  "gate_B": true,
+  "longest_missing_hours": 96,
+  "min_monthly_coverage": 0.7379032258064516,
+  "non_200_receipts": 38,
+  "receipts": 444,
+  "requests": 444,
+  "us_S1_annualized_excess": null,
+  "us_S1_funding_component": null,
+  "us_coverage": 0.9076591998434902,
+  "us_gate": false,
+  "us_phase2_stopped": "COMPLETED",
+  "us_problems": [
+   "37 Phase-2 session dates from 2025-08-30 were not retrieved as a JSON array (first 2025-09-01)",
+   "37 UTC days have fewer than 12 hours with funding (first 2025-09-12)",
+   "US funding covers less than 0.80 of the hours in 2026-05"
+  ]
+ }
+}

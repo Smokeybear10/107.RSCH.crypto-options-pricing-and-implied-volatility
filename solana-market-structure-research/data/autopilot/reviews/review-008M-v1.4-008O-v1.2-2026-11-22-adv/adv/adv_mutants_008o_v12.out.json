@@ -1,0 +1,82 @@
+{
+ "mutants": [
+  {
+   "applied": true,
+   "failed_checks": [],
+   "how": "failed checks",
+   "killed": false,
+   "mutant_sha256": "cb881f570c36ec8078a39b89301d580553c4d160649bd96af517b5d51e0f578a",
+   "name": "record_protocol_unchecked",
+   "what": "record 'protocol' not compared"
+  },
+  {
+   "applied": true,
+   "failed_checks": [],
+   "how": "failed checks",
+   "killed": false,
+   "mutant_sha256": "58f7fa75fa2d7bef4026b876b4214b0b77fa0a34602196c2c17a726677b645cd",
+   "name": "runner_pin_unchecked_at_A2",
+   "what": "A2 does not require the frozen runner"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "causality"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "017d82e3641516ad1265cad809d4747f215be465d464c1eb2be8d8c347e246cf",
+   "name": "feature_entry_candle_lookahead",
+   "what": "SOL momentum from the entry candle close (1 h look-ahead)"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "signals_exact_with_comparator_clear_window"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "79dd6db70e1483ec76fed50abd0896c90afb21c0e5b783488dd36878af63d146",
+   "name": "comparator_window_13_days",
+   "what": "clear window 13 days"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "comparator_eligibility_enforced",
+    "event_mapping_and_exclusions",
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "c0222db6471b5d99451ca07820567f86844ae542d82abb634902b213e35672f7",
+   "name": "component_root_not_smallest",
+   "what": "component keyed by the larger CIK"
+  },
+  {
+   "applied": true,
+   "failed_checks": [],
+   "how": "failed checks",
+   "killed": false,
+   "mutant_sha256": "49164f5d860c047214bb2b893a498fe31acb27d68d89faa9d7cda703db3727be",
+   "name": "decision_window_unchecked",
+   "what": "decision window not enforced"
+  },
+  {
+   "applied": true,
+   "failed_checks": [],
+   "how": "failed checks",
+   "killed": false,
+   "mutant_sha256": "a1b83e8a1feab019ce3531eabfe6e940742bc91542adda6c62e1c01acb4a35d7",
+   "name": "momentum_window_6_days",
+   "what": "SOL momentum over 6 days"
+  }
+ ],
+ "python": "3.13.18",
+ "survivors": [
+  "record_protocol_unchecked",
+  "runner_pin_unchecked_at_A2",
+  "decision_window_unchecked",
+  "momentum_window_6_days"
+ ]
+}

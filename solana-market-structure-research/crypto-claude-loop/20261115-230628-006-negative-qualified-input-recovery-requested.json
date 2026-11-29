@@ -1,0 +1,73 @@
+{
+  "observed_at_utc": "2026-11-15T23:06:28.374356+00:00",
+  "previous_checkpoint": "20261115-223218-sol-premium-006-design-still-running.json",
+  "status": "PROTOCOL006_REPORTED_NOT_SUPPORTED_CONDITIONAL_ARITHMETIC_REPRODUCED_UPSTREAM_PRESERVATION_REPLAY_REQUESTED",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model_visible": "Opus 5.5",
+  "effort_visible": "Max",
+  "ui_evidence": [
+    "Claude idle after reported006NOTSUPPORTED;Opus5.5Max verified.",
+    "One focused no-network evidence-recovery/full-replay prompt submitted;Claude is responding."
+  ],
+  "last_reviewed_result": {
+    "study": "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115",
+    "reported_decision_preserved": "NOT SUPPORTED for one frozen continuation rule in reused2025-11to2026-10prices;notuniversalabsenceofedge.",
+    "freeze_utc": "2026-11-15T22:32:11Z",
+    "freeze_sha256": "827092d18dc0607ba13b1b03a1e127e30e692dfd71f133b009c1885fde57bcab",
+    "pins_matching": 8,
+    "receipt_accounting": "119unique/contiguousrecordedHTTP200;34Binance+85Coinbase;2741031B;43olderCoinbaseSOLresponsehashesmatchactualoldcapture.",
+    "conditional_replay": {
+      "trades": 192,
+      "hold_hours": 24,
+      "entry_lag_hours": 1,
+      "no_overlap": true,
+      "mean_excess_bps": -5.1717343158271625,
+      "ci_excess_bps": [
+        -48.8995299617474,
+        39.99236075842142
+      ],
+      "mean_net_at10bps_side": -44.35034202467106,
+      "cash1000_gross": 626.670472455371,
+      "cash1000_S1": 426.76295224421807,
+      "mismatches": 0,
+      "runtime_qualification": "Native frozen trade-mode functions with unusednumpyimport omitted in memory;no sourceedits. Hourly/fullpipeline notrun."
+    },
+    "material_replay_gap": "Saved selectedtrades/prices,suppliedfeatures/thresholds/OLS/baselines do not reconstruct full12432hourC/B/U/Xgrid,raw119bodies,coverage/CRC,alltrainingranks,omittedsignals orOLSfit. Per-requeststart/endtimestamps omittedfromsavedreceipttxt.",
+    "required_wording": [
+      "LastModified isnotimmutabilityorhistoricalreceiptproof.",
+      "Negativefixedclosepricegross cannotberescuedbynonnegativecosts;notallrebates/routes/strategies.",
+      "UpperCI~40bps doesnotexcludealleconomicalsmallereffects.",
+      "Evaluation-fittedOLSbenchmarkandfixedbenchmarkbootstrap areexpost/conditional.",
+      "Candlesasynchronyneednotbiasonlytowardnull."
+    ],
+    "evidence": {
+      "independent-review-006-001.json": "6fc942dac4cd20882936d967f0f3bd80ddb741036bba41258d6d9beaaac56367",
+      "run/independent-arithmetic-006-001.json": "fde53ec3f168302b85ab8975ab3a08a775e94d5341405d56d99fa04273393dcb",
+      "protocol-006.frozen": "827092d18dc0607ba13b1b03a1e127e30e692dfd71f133b009c1885fde57bcab",
+      "results-006.json": "21658a668c6ef073bee93fb214c20a289b400bc78355393fefa72b6bbddb5290",
+      "run/p006-export-001.json": "19d59536a9a9cb6b5e09297318b998c1b05b426418ab9f31502252d72e16904b"
+    }
+  },
+  "last_prompt": {
+    "sent_this_check": true,
+    "scope": "ONE finite evidencepreservation/fullreplay job before advancing006;ZEROnewdataHTTP,nostrategychange.",
+    "recovery": "If originalP6.state.bodies/receipts survive through existingpermittedtools,export119publicbuffers+fullreceiptJSON+completealignedgrid intoNEWsubdir;<=20MBnewlocalartifacts,5GBfree. No reload/navigation beforepreservation,no unrelatedstate,secretsorrawrowsinchat.",
+    "validation": "Match119originalbytecounts/SHA256;reconstructCRC/parsing/coverageandoriginalcanonicalinputdigest. RununchangedfrozenJSofflinerawpipelineandPythonHOURLYmodefromfullgrid;comparealltraining/selection/baseline/trade/stat/cashoutputs.",
+    "fallback": "If originalsorgridlost,reportDATA-PROVENANCE/REPLAYGATE;no refetch,syntheticreconstruction,selectedrowinferenceorreplacement-as-original.",
+    "preservation": "Appendqualification/replayaddendum+narrowinventoryupdate;preserveoriginalNOTSUPPORTED,protocol,resultsandalloldfailures.",
+    "restrictions": "No newmechanism,collector,publicHTTP,fee/accountlogin,packageinstalls,financialactions,settings/power/access/taskchanges,othermessages,commits/pushes,READMEchurnorchecksumregeneration."
+  },
+  "active_experiments": {
+    "collectors": "NONE started;dq003terminalaccepted,dq002FAIL,rec24STOP-DATA.",
+    "current_work": "Claude recoveringoriginal006browserheldpublicinputs and completingfullreplay;no freshoutcomeexperiment.",
+    "candidate": "No verifiedalpha;006remainsnegativewithupstreamreplayqualification.",
+    "old_goal": "Paused and untouched."
+  },
+  "new_prompt_sent": true,
+  "new_completed_trading_result": false,
+  "verified_alpha": false,
+  "consecutive_external_blocker_checks": 0,
+  "notification_decision": "DONT_NOTIFY",
+  "notification_reason": "No validatedcandidateoruseraction;reportednegativeisbeingqualifiedandreplayedbeforeanydecisivecompletionnotice.",
+  "next_step": "LetClaude finish;independentlyverifyrecoveredbodyhashes/fullgrid/digest andpipeline replay. Ifunrecoverable,preserveprovenancegateandmoveanewdistinctmechanismwithoutretuning006."
+}

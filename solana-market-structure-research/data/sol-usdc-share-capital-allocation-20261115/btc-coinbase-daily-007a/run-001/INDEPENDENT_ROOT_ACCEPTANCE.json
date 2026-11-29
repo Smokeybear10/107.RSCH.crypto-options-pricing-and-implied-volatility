@@ -1,0 +1,22 @@
+{
+  "accepted": true,
+  "independent_root_rehash": true,
+  "reads": 6,
+  "bytes": 103109,
+  "all_http_200": true,
+  "min_start_gap_s": 1.1233562919660471,
+  "controller_elapsed_mono_s": 5.884400791022927,
+  "controller_elapsed_wall_s": 5.884421110153198,
+  "first_send_utc": "2026-11-16T02:08:24.307993+00:00",
+  "last_receive_utc": "2026-11-16T02:08:30.043762+00:00",
+  "body_sha256": {
+    "raw/00.body": "1b252672cc098d9989f7389be202c42bb5685543019f9397b54611eea32e3986",
+    "raw/01.body": "4239475cabf6995e45c3ca6546dad609c7a701be95cad9b353ea067644bf1ee3",
+    "raw/02.body": "531a8352cc0374cdbf4425eeb79ca8169f261fc8c8b0ebc70b0df276ae5e8013",
+    "raw/03.body": "45b0a1b175b4fbea56e60648f43e4c8d2698a24e9e605202cffcbc8115823f37",
+    "raw/04.body": "df676ce981f587a386cd9e30db0177b3045969f55dd24035150cded7b3fdcb74",
+    "raw/05.body": "10a250349b7caf4028cee323808d27be4ba9ddd8458f790c5ed5220dba6a3674"
+  },
+  "financial_values_summarized": false,
+  "no_new_GETs_in_acceptance": true
+}

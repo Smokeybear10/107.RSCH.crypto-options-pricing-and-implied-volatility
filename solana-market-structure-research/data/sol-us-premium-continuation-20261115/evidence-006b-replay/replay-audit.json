@@ -1,0 +1,106 @@
+{
+  "accepted": true,
+  "additional_display_rounding_differences": 30,
+  "canonical_input_digest": "0942f5a2dce444e7742ee80b6212cb1d016e4e5df5e13a44edbc51d028a906ae",
+  "checks": {
+    "all_119_original_body_fingerprints_match": true,
+    "all_requested_strict_core_comparisons_match": true,
+    "canonical_digest_exact_before_derivation": true,
+    "eight_original_freeze_pins_match": true,
+    "extra_descriptive_differences_are_only_display_rounding": true,
+    "frozen_compare_zero_mismatches": true,
+    "full_aligned_csv_identity": true,
+    "no_network_in_replay": true,
+    "unchanged_frozen_JS_and_native_Python_hourly": true
+  },
+  "commands": [
+    {
+      "argv": [
+        "/opt/homebrew/bin/node",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/replay_frozen_006.cjs"
+      ]
+    },
+    {
+      "argv": [
+        "/Users/thomasou/Github/RSCH/quant-platform/.venv/bin/python",
+        "-B",
+        "-I",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/p006_check.py",
+        "hourly",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/aligned-hourly.csv",
+        "--out",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/python-hourly-full.json"
+      ]
+    },
+    {
+      "argv": [
+        "/Users/thomasou/Github/RSCH/quant-platform/.venv/bin/python",
+        "-B",
+        "-I",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/tests/compare.py",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/js-full.json",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/python-hourly-full.json"
+      ],
+      "capture_stdout_exclusively_to": "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/frozen-compare.txt"
+    },
+    {
+      "argv": [
+        "/Users/thomasou/Github/RSCH/quant-platform/.venv/bin/python",
+        "-B",
+        "-I",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/compare_replay.py",
+        "--study-dir",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115",
+        "--replay-dir",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay",
+        "--out",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/comparison.json"
+      ]
+    }
+  ],
+  "comparison_report_qualification": "comparison.json is deliberately preserved with accepted=false for 30 optional rounded-display comparisons. comparison-adjudication.json separates these from the requested core comparisons; no tolerance or primary criterion was relaxed.",
+  "created_utc": "2026-11-15T23:50:44.349765+00:00",
+  "csv_rows": 12432,
+  "input_bodies": 119,
+  "input_bytes": 2741031,
+  "limitations": [
+    "Original 22:35 per-request receipt timestamps remain lost; newer matching-byte retrieval timestamps do not restore them.",
+    "Historical point-in-time availability is not established.",
+    "Outcome series was previously exposed; this is retrospective falsification, not an untouched holdout.",
+    "Evaluation-fitted OLS and its fixed-fit bootstrap remain ex-post and conditional.",
+    "Candle closes are not executable bid/ask fills; route, fees, state eligibility, rebates and other strategies are not established by this replay.",
+    "All addendum-006a wording qualifications remain; the negative rule result does not prove no premium edge exists.",
+    "No tuning, replacement inputs, live trades, new confirmation window or new financial strategy was run."
+  ],
+  "original_decision_preserved": "NOT SUPPORTED",
+  "purpose": "Verification of the identical frozen 006 inputs and implementation, not another statistical trial.",
+  "result": {
+    "ci_e_bps": [
+      -48.89952996173817,
+      39.99236075845581
+    ],
+    "criteria": {
+      "C1_sample": true,
+      "C2_incremental": false,
+      "C3_economic_S1": false,
+      "C4_beats_naive": false,
+      "C5_both_halves": false,
+      "C6_delay": false,
+      "C7_not_outlier": false
+    },
+    "mean_e_bps": -5.171734315827161,
+    "mean_netS1_bps": -44.35034202467111,
+    "n_trades": 192
+  },
+  "runtime": {
+    "node": "v24.6.0",
+    "numpy": "2.5.2",
+    "python": "3.13.5",
+    "python_executable": "/Users/thomasou/Github/RSCH/quant-platform/.venv/bin/python",
+    "python_mode": "Unchanged p006_check.py hourly mode; no import omissions or installed dependencies"
+  },
+  "source_snapshot_unchanged_after_replay": true,
+  "strict_core_comparisons": 10645,
+  "strict_core_mismatches": 0,
+  "verdict": "ORIGINAL FROZEN END-TO-END REPLAY MATCH"
+}

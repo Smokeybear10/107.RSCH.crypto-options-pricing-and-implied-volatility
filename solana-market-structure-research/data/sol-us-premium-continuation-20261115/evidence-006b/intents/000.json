@@ -1,0 +1,15 @@
+{
+  "body_file": "raw/000-bn-SOLUSDT-2025-06.body",
+  "expected_bytes": 37425,
+  "expected_sha256": "082af5c4634055a860eb765f2b0549344ae6dfd9274eaa09b06859eb7125ad0f",
+  "id": "bn-SOLUSDT-2025-06",
+  "new_retrieval": true,
+  "original_index": 0,
+  "original_retrieval_timing_restored": false,
+  "send_mono": 302877.75235175,
+  "send_utc": "2026-11-15T23:38:42.859002+00:00",
+  "send_wall": 1794785922.8592482,
+  "series": "B",
+  "source": "binance",
+  "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-06.zip"
+}

@@ -1,0 +1,4 @@
+rand-default-4101 rc=0 secs=2.507177464 df=28G
+rand-default-7919 rc=0 secs=2.228533099 df=28G
+rand-v13-7919 rc=1 secs=.062169995 df=28G
+CHAIN5-DONE

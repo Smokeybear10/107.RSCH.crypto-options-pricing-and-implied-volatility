@@ -1,0 +1,2302 @@
+{
+  "all_pass": true,
+  "calendar_check_sha256": "cfe3b30f58097d5a4f90dfff54b603ea13f3d4bc052490f071f07c57f7c62e14",
+  "cases": {
+    "baseline": {
+      "metadata": {
+        "counts": {
+          "availability_by_role": {
+            "COMPARATOR_OTHER_ISSUER_UNTIMED": {
+              "NOT_TIMED_OUT_OF_PHASE2_SCOPE": 21
+            },
+            "COMPARATOR_SAME_ISSUER_CANDIDATE": {
+              "REGULAR_WINDOW_ASSUMED_LAG": 6,
+              "UNRESOLVED_NOT_FETCHED": 1
+            },
+            "PRIMARY_PROXY_3_02": {
+              "REGULAR_WINDOW_ASSUMED_LAG": 10,
+              "UNRESOLVED_AFTER_1730_DISSEMINATION_AMBIGUOUS": 2,
+              "UNRESOLVED_FILING_DATE_ADJUSTED_OR_INCONSISTENT": 3,
+              "UNRESOLVED_FORM_MISMATCH": 1,
+              "UNRESOLVED_ITEMS_MISMATCH": 1,
+              "UNRESOLVED_MISSING_ACCEPTANCE": 1,
+              "UNRESOLVED_NOT_FOUND": 1,
+              "UNRESOLVED_NOT_IN_RECENT": 1,
+              "UNRESOLVED_OUTSIDE_EDGAR_HOURS": 2,
+              "UNRESOLVED_SOURCE_CONFLICT": 1,
+              "UNRESOLVED_SOURCE_DATE_MISMATCH": 1
+            }
+          },
+          "comparator_asof": {
+            "ELIGIBLE_ASOF": 3,
+            "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 3,
+            "UNRESOLVED_AVAILABILITY": 1
+          },
+          "resolved_primary_accessions": 10,
+          "resolved_primary_decision_days": 10,
+          "resolved_primary_issuers_min_cik": 8
+        },
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "accessions-008M.csv": "477dbae4696bc1995a7f67d9e28fefa7c71f0618d5ee4542a82f35e971801ff8"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "2b56e77fb9facd449c67be41f97f54f8f1f74d997d5a436e071ffe00ad2c6514",
+        "status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+        "timezone_test": {
+          "chosen": "ET_LOCAL_DIGITS",
+          "conflicting_accessions_excluded": 1,
+          "consistency": {
+            "filing_date_equals_acceptance_date": 334,
+            "rows": 337,
+            "share": 0.9910979228486647
+          },
+          "inside_share": {
+            "ET_LOCAL_DIGITS": 0.9980237154150198,
+            "TRUE_UTC": 0.7252964426877471
+          },
+          "inside_window": {
+            "ET_LOCAL_DIGITS": 505,
+            "TRUE_UTC": 367
+          },
+          "margin_needed": 11,
+          "margin_rows": 138,
+          "midnight_placeholders_excluded": 0,
+          "problem": null,
+          "rows": 506
+        }
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "ba2fe8f28d971f9ef7b6e3c10a7cf05eb4cd341832c0ecb47ce249242595f054"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "bb651011872860b86c8fa73530d9783a83315b5fadf7523cfc300743162e1364",
+        "status": "PHASE2_PLAN_READY"
+      }
+    },
+    "baseline_utc": {
+      "metadata": {
+        "counts": {
+          "availability_by_role": {
+            "COMPARATOR_OTHER_ISSUER_UNTIMED": {
+              "NOT_TIMED_OUT_OF_PHASE2_SCOPE": 21
+            },
+            "COMPARATOR_SAME_ISSUER_CANDIDATE": {
+              "REGULAR_WINDOW_ASSUMED_LAG": 6,
+              "UNRESOLVED_NOT_FETCHED": 1
+            },
+            "PRIMARY_PROXY_3_02": {
+              "REGULAR_WINDOW_ASSUMED_LAG": 10,
+              "UNRESOLVED_AFTER_1730_DISSEMINATION_AMBIGUOUS": 2,
+              "UNRESOLVED_FILING_DATE_ADJUSTED_OR_INCONSISTENT": 3,
+              "UNRESOLVED_FORM_MISMATCH": 1,
+              "UNRESOLVED_ITEMS_MISMATCH": 1,
+              "UNRESOLVED_MISSING_ACCEPTANCE": 1,
+              "UNRESOLVED_NOT_FOUND": 1,
+              "UNRESOLVED_NOT_IN_RECENT": 1,
+              "UNRESOLVED_OUTSIDE_EDGAR_HOURS": 2,
+              "UNRESOLVED_SOURCE_CONFLICT": 1,
+              "UNRESOLVED_SOURCE_DATE_MISMATCH": 1
+            }
+          },
+          "comparator_asof": {
+            "ELIGIBLE_ASOF": 3,
+            "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 3,
+            "UNRESOLVED_AVAILABILITY": 1
+          },
+          "resolved_primary_accessions": 10,
+          "resolved_primary_decision_days": 10,
+          "resolved_primary_issuers_min_cik": 8
+        },
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "accessions-008M.csv": "09514115f893532888b871d4b6719ad655fdffb172909f052e8a64d3bb0210d2"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "fa99561dc91085606bd0156793232119cbfbe6c5475948d3d52b63d87d9b087d",
+        "status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+        "timezone_test": {
+          "chosen": "TRUE_UTC",
+          "conflicting_accessions_excluded": 1,
+          "consistency": {
+            "filing_date_equals_acceptance_date": 334,
+            "rows": 337,
+            "share": 0.9910979228486647
+          },
+          "inside_share": {
+            "ET_LOCAL_DIGITS": 0.6561264822134387,
+            "TRUE_UTC": 0.9980237154150198
+          },
+          "inside_window": {
+            "ET_LOCAL_DIGITS": 332,
+            "TRUE_UTC": 505
+          },
+          "margin_needed": 11,
+          "margin_rows": 173,
+          "midnight_placeholders_excluded": 0,
+          "problem": null,
+          "rows": 506
+        }
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "ba2fe8f28d971f9ef7b6e3c10a7cf05eb4cd341832c0ecb47ce249242595f054"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "bb651011872860b86c8fa73530d9783a83315b5fadf7523cfc300743162e1364",
+        "status": "PHASE2_PLAN_READY"
+      }
+    },
+    "budget_edge_19": {
+      "metadata": {
+        "counts": {
+          "availability_by_role": {
+            "PRIMARY_PROXY_3_02": {
+              "REGULAR_WINDOW_ASSUMED_LAG": 19
+            }
+          },
+          "comparator_asof": {},
+          "resolved_primary_accessions": 19,
+          "resolved_primary_decision_days": 19,
+          "resolved_primary_issuers_min_cik": 19
+        },
+        "enumeration": {
+          "accessions_in_window": 19,
+          "comparator_accessions": 0,
+          "documents": 38,
+          "item_tokens_per_accession": {
+            "1.01": 19,
+            "3.02": 19,
+            "9.01": 19
+          },
+          "other_form_documents": 0,
+          "outside_window_documents": 0,
+          "page_sizes": [
+            38
+          ],
+          "pages": 1,
+          "pages_needed": 1,
+          "primary_accessions": 19,
+          "primary_issuers_min_cik": 19,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 38
+        },
+        "outputs_sha256": {
+          "accessions-008M.csv": "0818e43a48d9131602cd0972c0503539dbfc216868982133996f01a28f7c37f5"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "3fc5c5b222e83f4d9c336894a5292b62ae1a7f0414dcb31d09fbf4e884f3f172",
+        "status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+        "timezone_test": {
+          "chosen": "ET_LOCAL_DIGITS",
+          "conflicting_accessions_excluded": 0,
+          "consistency": {
+            "filing_date_equals_acceptance_date": 153,
+            "rows": 153,
+            "share": 1.0
+          },
+          "inside_share": {
+            "ET_LOCAL_DIGITS": 1.0,
+            "TRUE_UTC": 0.7272727272727273
+          },
+          "inside_window": {
+            "ET_LOCAL_DIGITS": 209,
+            "TRUE_UTC": 152
+          },
+          "margin_needed": 5,
+          "margin_rows": 57,
+          "midnight_placeholders_excluded": 0,
+          "problem": null,
+          "rows": 209
+        }
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 19,
+          "comparator_accessions": 0,
+          "documents": 38,
+          "item_tokens_per_accession": {
+            "1.01": 19,
+            "3.02": 19,
+            "9.01": 19
+          },
+          "other_form_documents": 0,
+          "outside_window_documents": 0,
+          "page_sizes": [
+            38
+          ],
+          "pages": 1,
+          "pages_needed": 1,
+          "primary_accessions": 19,
+          "primary_issuers_min_cik": 19,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 38
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "a0835bf41532b63b4c68e8b3cb68c13e6950f95241c8fdcf6d33fa7e01668901"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "700edce7be1134fded6580d526772109ffbe57f7b6b0fc2ce0b5b06e401276eb",
+        "status": "PHASE2_PLAN_READY"
+      }
+    },
+    "budget_over_20": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 20,
+          "comparator_accessions": 0,
+          "documents": 40,
+          "item_tokens_per_accession": {
+            "1.01": 20,
+            "3.02": 20,
+            "9.01": 20
+          },
+          "other_form_documents": 0,
+          "outside_window_documents": 0,
+          "page_sizes": [
+            40
+          ],
+          "pages": 1,
+          "pages_needed": 1,
+          "primary_accessions": 20,
+          "primary_issuers_min_cik": 20,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 40
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "B4_combined_budget"
+        ],
+        "results_canonical_sha256": "cf4327ed215e689c67136fcfee1d4a4a4cb917594e3f03f9fe0388397a8d5004",
+        "status": "DATA_GATE_COMBINED_BUDGET"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 20,
+          "comparator_accessions": 0,
+          "documents": 40,
+          "item_tokens_per_accession": {
+            "1.01": 20,
+            "3.02": 20,
+            "9.01": 20
+          },
+          "other_form_documents": 0,
+          "outside_window_documents": 0,
+          "page_sizes": [
+            40
+          ],
+          "pages": 1,
+          "pages_needed": 1,
+          "primary_accessions": 20,
+          "primary_issuers_min_cik": 20,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 40
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "7c36b0d79443b9e293310afd1d91ea3923b4587453fc7699a940849ad172aea5"
+        },
+        "problem_keys": [
+          "B4_combined_budget"
+        ],
+        "results_canonical_sha256": "5c123042bd0265742307c40adf91c0d540481b00787a1fde0b6470224c64f354",
+        "status": "DATA_GATE_COMBINED_BUDGET"
+      }
+    },
+    "capture_bad_acceptance_format": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "D1_submissions_schema"
+        ],
+        "results_canonical_sha256": "f81cd5553806bda4c3bca302dd9c6b81ac3d5793821b3b70594ff0bf06a3c763",
+        "status": "DATA_GATE_SUBMISSIONS_SCHEMA"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "ba2fe8f28d971f9ef7b6e3c10a7cf05eb4cd341832c0ecb47ce249242595f054"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "bb651011872860b86c8fa73530d9783a83315b5fadf7523cfc300743162e1364",
+        "status": "PHASE2_PLAN_READY"
+      }
+    },
+    "capture_cik_mismatch": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "D1_submissions_schema"
+        ],
+        "results_canonical_sha256": "5873ea6e324ac7891b2a64a26bfeaf052d9ba6913f7d60eb2e5d7d47417979ee",
+        "status": "DATA_GATE_SUBMISSIONS_SCHEMA"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "ba2fe8f28d971f9ef7b6e3c10a7cf05eb4cd341832c0ecb47ce249242595f054"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "bb651011872860b86c8fa73530d9783a83315b5fadf7523cfc300743162e1364",
+        "status": "PHASE2_PLAN_READY"
+      }
+    },
+    "capture_evidence_pin_mismatch": {
+      "metadata": {
+        "outputs_sha256": {},
+        "problem_keys": [
+          "A1_pins"
+        ],
+        "results_canonical_sha256": "d667346c423408eb29f2c114a46bcc29ec85475b8b31bb967a799f65d43d3d9b",
+        "status": "DATA_GATE_EVIDENCE_PINS"
+      },
+      "plan2": {
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "a619d0486d2dbe8d9208adb83befa2979996135caa4af3d15d953dff40b0fa17"
+        },
+        "problem_keys": [
+          "A1_pins"
+        ],
+        "results_canonical_sha256": "54db873759b7c14eab85978add212317b84bbd3b4dc7e3cdfbc2f9f20a12a0bb",
+        "status": "DATA_GATE_EVIDENCE_PINS"
+      }
+    },
+    "capture_phase1_missing": {
+      "metadata": {
+        "outputs_sha256": {},
+        "problem_keys": [
+          "A2_phase1"
+        ],
+        "results_canonical_sha256": "81a8e30acf56fbea89c2c09aba3c5249aaffaac5aa48e6defaac9fc5a1b23623",
+        "status": "DATA_GATE_PHASE1_NOT_RETRIEVED"
+      },
+      "plan2": {
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "f7567471ba641ca837ca754141e07a703dd0c7dea04aa2024861ebd533e96639"
+        },
+        "problem_keys": [
+          "A2_phase1"
+        ],
+        "results_canonical_sha256": "8bfa75e50726d3ce03f80bbe887a50afe7b583a6468861789bdb754c17145741",
+        "status": "DATA_GATE_PHASE1_NOT_RETRIEVED"
+      }
+    },
+    "capture_phase1_partial_no_receipts": {
+      "metadata": {
+        "outputs_sha256": {},
+        "problem_keys": [
+          "A2_phase1"
+        ],
+        "results_canonical_sha256": "a42accb6d843d8187ffcfb3f2c7645a2013b65bef9be5c8fbfbe022f23421482",
+        "status": "DATA_GATE_PHASE1_CAPTURE"
+      },
+      "plan2": {
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "f26dbf8d82392f9287ac564011f71a3416c1304f19acab405d50a2fb762b0b67"
+        },
+        "problem_keys": [
+          "A2_phase1"
+        ],
+        "results_canonical_sha256": "57a80c926b2f802e05cef69a6440ea5b78ba63d9acd35ab1d66841797fa1b5ed",
+        "status": "DATA_GATE_PHASE1_CAPTURE"
+      }
+    },
+    "capture_phase1_short_gap": {
+      "metadata": {
+        "outputs_sha256": {},
+        "problem_keys": [
+          "A2_phase1"
+        ],
+        "results_canonical_sha256": "6acaa972ca784564427b7bb6bf68efbb397accec901776e1af6f98fc8e4d3b4a",
+        "status": "DATA_GATE_PHASE1_CAPTURE"
+      },
+      "plan2": {
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "cb4c54ab461819822659785988793d844d9ea1ff24d2eed899bcaea4595e9216"
+        },
+        "problem_keys": [
+          "A2_phase1"
+        ],
+        "results_canonical_sha256": "e6753914656ca1d29edc653712598df57c0c05c3fdf81940d846c8c94f7e554a",
+        "status": "DATA_GATE_PHASE1_CAPTURE"
+      }
+    },
+    "capture_phase1_ua_missing": {
+      "metadata": {
+        "outputs_sha256": {},
+        "problem_keys": [
+          "A2_phase1_user_agent"
+        ],
+        "results_canonical_sha256": "76a7185efe914851ba61e3407404ba6030013546cb0748d5847b9dd6f66a168f",
+        "status": "DATA_GATE_UA_PREREQUISITE"
+      },
+      "plan2": {
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "4c39386a0659e20a9cd85004a780430d26a368366fd14d0886d12051db33194d"
+        },
+        "problem_keys": [
+          "A2_phase1_user_agent"
+        ],
+        "results_canonical_sha256": "dfa6726391fe4a93bc5a72284042d3960d5a4d5582f3bad2336653f9477dc6b1",
+        "status": "DATA_GATE_UA_PREREQUISITE"
+      }
+    },
+    "capture_phase2_extra_request": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "C1_phase2"
+        ],
+        "results_canonical_sha256": "3412f0bd8f0c81c4a12f53b47391664e746610242e2922a9098893ce5e8747e7",
+        "status": "DATA_GATE_PHASE2_CAPTURE"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "ba2fe8f28d971f9ef7b6e3c10a7cf05eb4cd341832c0ecb47ce249242595f054"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "bb651011872860b86c8fa73530d9783a83315b5fadf7523cfc300743162e1364",
+        "status": "PHASE2_PLAN_READY"
+      }
+    },
+    "capture_phase2_missing": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "C1_phase2"
+        ],
+        "results_canonical_sha256": "1242fce337a4b76ae3d67e2f51c32952c5feae11ff5fafc2a9a9460551d17131",
+        "status": "DATA_GATE_PHASE2_NOT_RETRIEVED"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "ba2fe8f28d971f9ef7b6e3c10a7cf05eb4cd341832c0ecb47ce249242595f054"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "bb651011872860b86c8fa73530d9783a83315b5fadf7523cfc300743162e1364",
+        "status": "PHASE2_PLAN_READY"
+      }
+    },
+    "capture_phase2_order_swapped": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "C1_phase2"
+        ],
+        "results_canonical_sha256": "49495d86818967535b57d59e8a2a74cfd93186cfd461503b58b472ddc9f1971d",
+        "status": "DATA_GATE_PHASE2_CAPTURE"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "ba2fe8f28d971f9ef7b6e3c10a7cf05eb4cd341832c0ecb47ce249242595f054"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "bb651011872860b86c8fa73530d9783a83315b5fadf7523cfc300743162e1364",
+        "status": "PHASE2_PLAN_READY"
+      }
+    },
+    "capture_phase2_redirect": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "C1_phase2"
+        ],
+        "results_canonical_sha256": "72a20ee31ba55513e117e7332ce3c6781917b184ed2278f486d46549fa12a9fa",
+        "status": "DATA_GATE_PHASE2_CAPTURE"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "ba2fe8f28d971f9ef7b6e3c10a7cf05eb4cd341832c0ecb47ce249242595f054"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "bb651011872860b86c8fa73530d9783a83315b5fadf7523cfc300743162e1364",
+        "status": "PHASE2_PLAN_READY"
+      }
+    },
+    "capture_phase2_ua_missing": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "C1_phase2_user_agent"
+        ],
+        "results_canonical_sha256": "19c92561c89224cec4079c97f76fe180f491831180a8903cf5ea800b002d5104",
+        "status": "DATA_GATE_UA_PREREQUISITE"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "ba2fe8f28d971f9ef7b6e3c10a7cf05eb4cd341832c0ecb47ce249242595f054"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "bb651011872860b86c8fa73530d9783a83315b5fadf7523cfc300743162e1364",
+        "status": "PHASE2_PLAN_READY"
+      }
+    },
+    "combined_time": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "C2_combined"
+        ],
+        "results_canonical_sha256": "36580e02c4a3c5158b2bad84f7494e2b3e8059c12322e674960b6f720de146f4",
+        "status": "DATA_GATE_COMBINED_BUDGET"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "c5e6bce59cd443d06c1e2928a24fd3ad9c519e9cb041f1ad4ca7d8db0e7b3291"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "607db38663cfbc158721c3738137dc98a5fdbed395a343b3920fef2354e50aff",
+        "status": "PHASE2_PLAN_READY"
+      }
+    },
+    "health_docs_disagree_ciks": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 11,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "B1_schema"
+        ],
+        "results_canonical_sha256": "46fea69096f7f8586f7db2b4ea146431b2ac3cb531518c901f2f16b4d9ed31e2",
+        "status": "DATA_GATE_ENUMERATION_SCHEMA"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 11,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "fe90ec6c9b05924c369aa4d97b00df144a4498f35e305c5d572d73bc303d9def"
+        },
+        "problem_keys": [
+          "B1_schema"
+        ],
+        "results_canonical_sha256": "b700053e1bfa074aa52de6918cb143642b7835d9aa26d3daf271e68ee8193c62",
+        "status": "DATA_GATE_ENUMERATION_SCHEMA"
+      }
+    },
+    "health_duplicate_id": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "46d48382c8af21087718bdfc1483f1039b30ece2a2b22c05f8cb6a94561b3732",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "9916e96e364be30d9602fd58edd346f01f1dfd96e8e1e80c911455ea29d2f770"
+        },
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "42baf9f3dec2eda04003eb592553264563aaeb9c123a890da784ab928d733fd4",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      }
+    },
+    "health_malformed_source": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "B1_schema"
+        ],
+        "results_canonical_sha256": "bb6ccd094610871d95de1693bfaddc31a1d94893dda3111d5cf0cac1bed1bac7",
+        "status": "DATA_GATE_ENUMERATION_SCHEMA"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "da092c9d9801316ac6dc691825822f4e7e3d963af5d9b294106626fe6e6012e4"
+        },
+        "problem_keys": [
+          "B1_schema"
+        ],
+        "results_canonical_sha256": "c1bdbe27be39a0745efc42450c2a1601e0d195c80eafe022b5daa9d56800dafe",
+        "status": "DATA_GATE_ENUMERATION_SCHEMA"
+      }
+    },
+    "health_missing_hit": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 109,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            9
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "7f5fcbfea8fa3123cc086163e20d04b18dba1beec717146646cec66b641c599d",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 109,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            9
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "b46ad1105ea5f9e32dde61cff6c896d78da14b89bfd7be43d1b3dcf12cce4a46"
+        },
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "9b7077898379fb5418b759b0926496c028f0753b6ea799698a7b7fab789177cd",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      }
+    },
+    "health_relation_gte": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "d2fbc3a0f48903d7cf24de4b5db86202ea1170434da3fc04a0ee426b66a31bbf",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "2687a60ce31db7574f180aff04e50f3957e017c0a9f1b221c23f0a48a1a3ad0c"
+        },
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "6e9d53251d0d468cbf9dc0bf46b43f37c531a488066bd7b067b3d193c0d98b34",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      }
+    },
+    "health_shard_failed": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "0f3949b93704c93a3ba77851a8768221d0e35a96fcbd6bc5220a98d9f88d7e1c",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "e4a7b5b275e2900c23a7fde3914c1d21368106a9b95701fabd84f99d8c27cf9c"
+        },
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "057de008199acf28878e33fe46eb1cd01dec7e9cfbbfd32f883f4dbd17df1648",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      }
+    },
+    "health_shard_failures_listed": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "e5b0d3773761f07ac04bc7ba58329e684c5b2c6c42704af8c04b497d811ccd22",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "a51684bbb1493fb22e7466620d5ebcf304969bb1dff2bb6e80cb95cc9a3e9303"
+        },
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "57ff7f3ece2cbf69ef0aea153c32f98dac854375a22b81324a5c4f1453cd4e1e",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      }
+    },
+    "health_shard_sum": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "bbe44c1aeb34e3f1e68201082e931da9b0436f899a781d61e9ee027db7a6a04c",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "41f9daa167108de5909e96d4322da4e18d966f854067c8469a2a0a680c878944"
+        },
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "cece69b4e694be37d0fdd3edd419f5458741b64f3543abbfc4b07c47c36ebfb5",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      }
+    },
+    "health_shards_missing": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "0f00dcd3ac9dc9761e906e6fbe9c4f5acfca7d94dd0c8a3e3565afb1d08b794e",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "bcf4a1a41dedab201ab3b2a6078f28ffba95587478e9ab7b39e9d2b6ecced528"
+        },
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "91da87e7d68c8cc7314b0b162449dd39416ed46fb264776391ec74d01969dc23",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      }
+    },
+    "health_timed_out": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "64744b3c6aa72eb21e4b7f82753aeff2d609acdd1d72251e5a8a70dc2ba8e2de",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "6232ef3d11b1df057b610173d9d28a60f75fc3258141f83ad3f6ab0f78492e05"
+        },
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "4bcb0f977b0675e8188ef75e11312f1ad82e516249deb874c1b0e25d14ada09f",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      }
+    },
+    "health_timed_out_missing": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "73fd1103bb9f5338ebb812406091fe396e2a9f8c8e85cf5d6dbd2c70c99dcf46",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "f3d9c6e861fa9c4de266028dae28e4bc8033d9cdc6b0dc396274ec07b638b48d"
+        },
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "f7edd0db399d1421c9b436dddcd2e4eee254258884f37e642a8207e606b88387",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      }
+    },
+    "health_total_changes": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "1f3d37deb56bf9514f060d9a1f8e966b75e4d65c492e2f8fe2aac67bd983feac",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 52,
+          "comparator_accessions": 28,
+          "documents": 110,
+          "item_tokens_per_accession": {
+            "1.01": 24,
+            "3.02": 24,
+            "7.01": 21,
+            "8.01": 7,
+            "9.01": 52
+          },
+          "other_form_documents": 2,
+          "outside_window_documents": 2,
+          "page_sizes": [
+            100,
+            10
+          ],
+          "pages": 2,
+          "pages_needed": 2,
+          "primary_accessions": 24,
+          "primary_issuers_min_cik": 12,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 110
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "938fb862399bb325967b8ab6eee1de5388534fd9d1aad620d84e8c0b5675c53a"
+        },
+        "problem_keys": [
+          "B2_health"
+        ],
+        "results_canonical_sha256": "f9b542e25d396b634be7ae9722bb51391cfd49df8423d296a3952917e7895841",
+        "status": "DATA_GATE_ENUMERATION_HEALTH"
+      }
+    },
+    "no_primary": {
+      "metadata": {
+        "counts": {
+          "availability_by_role": {
+            "COMPARATOR_OTHER_ISSUER_UNTIMED": {
+              "NOT_TIMED_OUT_OF_PHASE2_SCOPE": 3
+            }
+          },
+          "comparator_asof": {},
+          "resolved_primary_accessions": 0,
+          "resolved_primary_decision_days": 0,
+          "resolved_primary_issuers_min_cik": 0
+        },
+        "enumeration": {
+          "accessions_in_window": 3,
+          "comparator_accessions": 3,
+          "documents": 6,
+          "item_tokens_per_accession": {
+            "8.01": 3,
+            "9.01": 3
+          },
+          "other_form_documents": 0,
+          "outside_window_documents": 0,
+          "page_sizes": [
+            6
+          ],
+          "pages": 1,
+          "pages_needed": 1,
+          "primary_accessions": 0,
+          "primary_issuers_min_cik": 0,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 6
+        },
+        "outputs_sha256": {
+          "accessions-008M.csv": "79233e84e92d5bdfefd719d3aa8a464b38a6c24299af8fbebf04afb94f14f214"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "d9fdaabd1d579d6a6b8d46bb953dcbb85d3afbc1a30dcc8fd40a14e52bdc7fec",
+        "status": "METADATA_ACCEPTED_EMPTY_PRIMARY_SET"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 3,
+          "comparator_accessions": 3,
+          "documents": 6,
+          "item_tokens_per_accession": {
+            "8.01": 3,
+            "9.01": 3
+          },
+          "other_form_documents": 0,
+          "outside_window_documents": 0,
+          "page_sizes": [
+            6
+          ],
+          "pages": 1,
+          "pages_needed": 1,
+          "primary_accessions": 0,
+          "primary_issuers_min_cik": 0,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 6
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "55881446bd5d3fd12a5c824a0c76adf69f2f63cd97f63a74a5ca30a0d2c2a808"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "be74bf3821b097afe58ee4f955306efc20ab09b18ccff9f13d87fd849656996b",
+        "status": "NO_PHASE2_NEEDED_EMPTY_PRIMARY_SET"
+      }
+    },
+    "no_primary_unplanned_phase2": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 3,
+          "comparator_accessions": 3,
+          "documents": 6,
+          "item_tokens_per_accession": {
+            "8.01": 3,
+            "9.01": 3
+          },
+          "other_form_documents": 0,
+          "outside_window_documents": 0,
+          "page_sizes": [
+            6
+          ],
+          "pages": 1,
+          "pages_needed": 1,
+          "primary_accessions": 0,
+          "primary_issuers_min_cik": 0,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 6
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "C1_phase2"
+        ],
+        "results_canonical_sha256": "8e6263d1ab096c8d6eb2420af4e8873dc5106a3fe33ad7a5982d9129241e3ce7",
+        "status": "DATA_GATE_PHASE2_CAPTURE"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 3,
+          "comparator_accessions": 3,
+          "documents": 6,
+          "item_tokens_per_accession": {
+            "8.01": 3,
+            "9.01": 3
+          },
+          "other_form_documents": 0,
+          "outside_window_documents": 0,
+          "page_sizes": [
+            6
+          ],
+          "pages": 1,
+          "pages_needed": 1,
+          "primary_accessions": 0,
+          "primary_issuers_min_cik": 0,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 6
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "55881446bd5d3fd12a5c824a0c76adf69f2f63cd97f63a74a5ca30a0d2c2a808"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "be74bf3821b097afe58ee4f955306efc20ab09b18ccff9f13d87fd849656996b",
+        "status": "NO_PHASE2_NEEDED_EMPTY_PRIMARY_SET"
+      }
+    },
+    "tz_ambiguous": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 3,
+          "comparator_accessions": 0,
+          "documents": 6,
+          "item_tokens_per_accession": {
+            "1.01": 3,
+            "3.02": 3,
+            "9.01": 3
+          },
+          "other_form_documents": 0,
+          "outside_window_documents": 0,
+          "page_sizes": [
+            6
+          ],
+          "pages": 1,
+          "pages_needed": 1,
+          "primary_accessions": 3,
+          "primary_issuers_min_cik": 3,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 6
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "D2_timezone"
+        ],
+        "results_canonical_sha256": "9b411ca583beb29245d69da6212899da170dd4217be34fa375032419f106f3b8",
+        "status": "DATA_GATE_TIMEZONE",
+        "timezone_test": {
+          "chosen": null,
+          "conflicting_accessions_excluded": 0,
+          "inside_share": {
+            "ET_LOCAL_DIGITS": 1.0,
+            "TRUE_UTC": 1.0
+          },
+          "inside_window": {
+            "ET_LOCAL_DIGITS": 93,
+            "TRUE_UTC": 93
+          },
+          "margin_needed": 5,
+          "margin_rows": 0,
+          "midnight_placeholders_excluded": 0,
+          "problem": "readings not separated: inside ET_LOCAL_DIGITS 93/93, TRUE_UTC 93/93 (need >= 99% inside and a margin >= 5 rows)",
+          "rows": 93
+        }
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 3,
+          "comparator_accessions": 0,
+          "documents": 6,
+          "item_tokens_per_accession": {
+            "1.01": 3,
+            "3.02": 3,
+            "9.01": 3
+          },
+          "other_form_documents": 0,
+          "outside_window_documents": 0,
+          "page_sizes": [
+            6
+          ],
+          "pages": 1,
+          "pages_needed": 1,
+          "primary_accessions": 3,
+          "primary_issuers_min_cik": 3,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 6
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "945ed7f46a0aec148c34f381f6e062864913fb9559f5bdf6ec033cd5ea07a27c"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "bd1f38b16235c51bee682245834eb6fb7164a4a05cc95f41971ee5c212ae67a4",
+        "status": "PHASE2_PLAN_READY"
+      }
+    },
+    "tz_few_rows": {
+      "metadata": {
+        "enumeration": {
+          "accessions_in_window": 2,
+          "comparator_accessions": 0,
+          "documents": 4,
+          "item_tokens_per_accession": {
+            "1.01": 2,
+            "3.02": 2,
+            "9.01": 2
+          },
+          "other_form_documents": 0,
+          "outside_window_documents": 0,
+          "page_sizes": [
+            4
+          ],
+          "pages": 1,
+          "pages_needed": 1,
+          "primary_accessions": 2,
+          "primary_issuers_min_cik": 2,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 4
+        },
+        "outputs_sha256": {},
+        "problem_keys": [
+          "D2_timezone"
+        ],
+        "results_canonical_sha256": "730443a3312326400880afd1dc7c0ec0dc12e18f64ce30aa73cce1deaf696a29",
+        "status": "DATA_GATE_TIMEZONE",
+        "timezone_test": {
+          "chosen": null,
+          "conflicting_accessions_excluded": 0,
+          "inside_share": {
+            "ET_LOCAL_DIGITS": 1.0,
+            "TRUE_UTC": 1.0
+          },
+          "inside_window": {
+            "ET_LOCAL_DIGITS": 2,
+            "TRUE_UTC": 2
+          },
+          "midnight_placeholders_excluded": 0,
+          "problem": "only 2 calibration rows (need 50)",
+          "rows": 2
+        }
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 2,
+          "comparator_accessions": 0,
+          "documents": 4,
+          "item_tokens_per_accession": {
+            "1.01": 2,
+            "3.02": 2,
+            "9.01": 2
+          },
+          "other_form_documents": 0,
+          "outside_window_documents": 0,
+          "page_sizes": [
+            4
+          ],
+          "pages": 1,
+          "pages_needed": 1,
+          "primary_accessions": 2,
+          "primary_issuers_min_cik": 2,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 4
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "8630d3c7f13dae95d5790d83ec7536b438dc5b0d1b955bdceff31ab0c2bcea47"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "68282ac1d58725188c58a790d6e703d77163a199025190a259ea616950e01b53",
+        "status": "PHASE2_PLAN_READY"
+      }
+    },
+    "zero_hits": {
+      "metadata": {
+        "counts": {
+          "availability_by_role": {},
+          "comparator_asof": {},
+          "resolved_primary_accessions": 0,
+          "resolved_primary_decision_days": 0,
+          "resolved_primary_issuers_min_cik": 0
+        },
+        "enumeration": {
+          "accessions_in_window": 0,
+          "comparator_accessions": 0,
+          "documents": 0,
+          "item_tokens_per_accession": {},
+          "other_form_documents": 0,
+          "outside_window_documents": 0,
+          "page_sizes": [
+            0
+          ],
+          "pages": 1,
+          "pages_needed": 1,
+          "primary_accessions": 0,
+          "primary_issuers_min_cik": 0,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 0
+        },
+        "outputs_sha256": {
+          "accessions-008M.csv": "56b95d90566491ea826e4ef5a3553b40b3bc8bd7d2eb735dbc1bfcad70fbba92"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "749a626db0f87302995d9e695d5f3ca081136687838b92de90187b2455a33d0b",
+        "status": "METADATA_ACCEPTED_EMPTY_PRIMARY_SET"
+      },
+      "plan2": {
+        "enumeration": {
+          "accessions_in_window": 0,
+          "comparator_accessions": 0,
+          "documents": 0,
+          "item_tokens_per_accession": {},
+          "other_form_documents": 0,
+          "outside_window_documents": 0,
+          "page_sizes": [
+            0
+          ],
+          "pages": 1,
+          "pages_needed": 1,
+          "primary_accessions": 0,
+          "primary_issuers_min_cik": 0,
+          "query_echo_identical_across_pages_without_from": true,
+          "query_echo_sha256_page0_without_from": "fe9d524199a2a5188931bcc37ffa6ba8a0b29f29147585bcab619f40edbf51cd",
+          "total": 0
+        },
+        "outputs_sha256": {
+          "phase2-request-plan-008M.json": "2a53f4be63125dfe79f99991d14e4fa03717591a0a9d2b3dcf2b81eab919271c"
+        },
+        "problem_keys": [],
+        "results_canonical_sha256": "52c8f5e9fbb2f5d6407a697f1baa32c4cab78c9fa0c740ab25e934a60a8e5814",
+        "status": "NO_PHASE2_NEEDED_EMPTY_PRIMARY_SET"
+      }
+    }
+  },
+  "checks": {
+    "baseline_every_accession_class_and_asof_as_planted": true,
+    "baseline_status_accepted": true,
+    "baseline_timezone_reading_ET": true,
+    "budget_edge_1_page_plus_19_ciks_ok": true,
+    "budget_gate_before_phase2": true,
+    "calendar_decision_margin_at_least_90_min": true,
+    "combined_time_gate": true,
+    "conditional_and_in_kind_filings_keep_proxy_label": true,
+    "counts_as_planted": true,
+    "decision_mapping_edges": true,
+    "et_conversion_matches_zoneinfo": true,
+    "event_class_gate_counts_primary_documents": true,
+    "exclusions_counted": true,
+    "fresh_process_identical": true,
+    "gate_bad_acceptance_format": true,
+    "gate_cik_mismatch": true,
+    "gate_docs_disagree_ciks": true,
+    "gate_duplicate_id": true,
+    "gate_evidence_pin_mismatch": true,
+    "gate_malformed_source": true,
+    "gate_missing_hit": true,
+    "gate_phase1_missing": true,
+    "gate_phase1_partial_no_receipts": true,
+    "gate_phase1_short_gap": true,
+    "gate_phase1_ua_missing": true,
+    "gate_phase2_extra_request": true,
+    "gate_phase2_missing": true,
+    "gate_phase2_order_swapped": true,
+    "gate_phase2_redirect": true,
+    "gate_phase2_ua_missing": true,
+    "gate_relation_gte": true,
+    "gate_shard_failed": true,
+    "gate_shard_failures_listed": true,
+    "gate_shard_sum": true,
+    "gate_shards_missing": true,
+    "gate_timed_out": true,
+    "gate_timed_out_missing": true,
+    "gate_total_changes": true,
+    "invariants_all_cases": true,
+    "no_network_code_in_validator": true,
+    "no_primary_universe_valid": true,
+    "phase2_plan_exact_allowlisted_min_cik_per_primary": true,
+    "tz_ambiguous_gates": true,
+    "tz_insufficient_rows_gates": true,
+    "unplanned_phase2_retrieval_gates": true,
+    "utc_encoding_detected_and_table_identical": true,
+    "zero_hit_search_valid": true
+  },
+  "code_sha256": "f101593dc6a615f596a1d74a29ba983b6360d0e814662f02f7ddc267a87449a8",
+  "inputs_sha256": "b0b56b68f24ce5bbe14883bc20d1239e2262daaac455c3f7a317f308fbe1d91b",
+  "plan_sha256": "301480837263176f5804c163725ac30a12f76aaa3ebe6667fe8dd0f5f5c5b732",
+  "runtime": {
+    "implementation": "CPython",
+    "libc": "glibc-2.35",
+    "machine": "aarch64",
+    "python": "3.10.12",
+    "system": "Linux"
+  },
+  "tz_crosscheck_points": 3920,
+  "what": "Protocol 008-M synthetic metadata-gate fixtures (no network, no real data, no prices)"
+}

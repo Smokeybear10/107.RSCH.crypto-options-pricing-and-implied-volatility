@@ -1,0 +1,17 @@
+[
+ {
+  "case": "list_malformed_line",
+  "crash": "ValueError: not enough values to unpack (expected 2, got 1)",
+  "at": "h, name = ln.split(None, 1)"
+ },
+ {
+  "case": "record_tools_not_object",
+  "crash": "AttributeError: 'list' object has no attribute 'get'",
+  "at": "if rec.get('protocol') != PROTOCOL or tools.get(CAPTURE_TOOL) != CAPTURE_SHA256 or tools.get('p009.py') != own:"
+ },
+ {
+  "case": "plan2_ready_without_requests",
+  "crash": "KeyError: 'requests'",
+  "at": "recs2 = check_run(p2, pl2['requests'], problems, 'phase2', digests, root)"
+ }
+]

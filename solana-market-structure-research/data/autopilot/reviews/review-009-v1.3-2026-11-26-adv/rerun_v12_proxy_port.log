@@ -1,0 +1,3 @@
+http://proxy.invalid {"urllib_connects_to": [["proxy.invalid", 443]], "preflight_connects_to": [["proxy.invalid", 443]], "preflight_result": "OSError: recorder: no connection made"}
+proxy.invalid {"urllib_connects_to": [["proxy.invalid", 443]], "preflight_connects_to": [["proxy.invalid", 443]], "preflight_result": "OSError: recorder: no connection made"}
+http://proxy.invalid:3128 {"urllib_connects_to": [["proxy.invalid", 3128]], "preflight_connects_to": [["proxy.invalid", 3128]], "preflight_result": "OSError: recorder: no connection made"}

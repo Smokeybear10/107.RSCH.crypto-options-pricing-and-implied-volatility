@@ -1,0 +1,271 @@
+{
+ "bytes_rx": 586482,
+ "calibration": {
+  "agreement_rel": 0.003577817531305891,
+  "blocktime_a": {
+   "alternatives_used": 0,
+   "block_time": 1794777484,
+   "label": "pf_bt_a",
+   "requested_slot": 469877430,
+   "slot": 469877430,
+   "tried": []
+  },
+  "blocktime_b": {
+   "alternatives_used": 0,
+   "block_time": 1794778609,
+   "label": "pf_bt_b",
+   "requested_slot": 469882680,
+   "slot": 469882680,
+   "tried": []
+  },
+  "boot_clock_available": false,
+  "chain_lag_s": 0.4131484031677246,
+  "chain_span_s": 1125,
+  "epoch": 1087,
+  "perf_newest_age_slots": 236,
+  "perf_newest_slot": 469882594,
+  "perf_oldest_age_slots": 16723,
+  "perf_oldest_slot": 469866107,
+  "perf_samples_used": 60,
+  "preflight_bytes": 7067,
+  "preflight_elapsed_s": 3.19015,
+  "preflight_reads": 4,
+  "r_chain": 4.666666666666667,
+  "r_perf": 4.65,
+  "r_ref": 4.658333333333333,
+  "ratio_to_target": 0.9316666666666666,
+  "s_now": 469882830,
+  "slot_index": 298830,
+  "suspend_detector": "wall-versus-monotonic divergence only (no boot clock; mach_absolute_time is documented not to advance during sleep; not observed on this route)"
+ },
+ "clock_provenance": {
+  "boot_clock_available": false,
+  "executable": "/Users/thomasou/.local/share/uv/python/cpython-3.10.21-macos-aarch64-none/bin/python3.10",
+  "monotonic": {
+   "adjustable": false,
+   "implementation": "mach_absolute_time()",
+   "monotonic": true,
+   "resolution": 4.166666666666667e-08
+  },
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.10.21",
+  "python_implementation": "CPython",
+  "source": "CPython runtime self-report (time.get_clock_info, platform, sys); not an OS attestation",
+  "sys_platform": "darwin",
+  "time": {
+   "adjustable": true,
+   "implementation": "clock_gettime(CLOCK_REALTIME)",
+   "monotonic": false,
+   "resolution": 1.0000000000000002e-06
+  }
+ },
+ "collection_started": true,
+ "config_sha256": "2d6e9e1e1f3319fa12c36175e5ab433e5a91f5e441f3d4ee61e9e3cf3f58d343",
+ "detail": null,
+ "elapsed_mono_s": 599.996,
+ "files": [
+  {
+   "bytes": 756389,
+   "file": "journal-000.ndjson",
+   "sha256": "77087b69fdcd5d52f66f8795a93cea92adc0fe341275ded56b9a606772fcd7a5"
+  },
+  {
+   "bytes": 22532,
+   "file": "checkpoints.ndjson",
+   "sha256": "438a2d4fe1a4810b3af69ceb49d9da18e302902c753774a44e7881a528a58959"
+  }
+ ],
+ "final_audit": {
+  "chain_minus_mono_s": -1.398,
+  "chain_minus_wall_s": -1.41,
+  "chain_tolerance_s": 10.8,
+  "date_span_s": 540.0,
+  "date_wall_span_s": 540.015,
+  "fails": [],
+  "server_date_minus_wall_s": -0.015,
+  "span_chain_s": 538.605,
+  "span_mono_s": 540.003,
+  "span_wall_s": 540.015,
+  "status": "PASS",
+  "wall_minus_mono_s": 0.012
+ },
+ "flock": "held",
+ "guards": [],
+ "journal_head_sha256": "9f7c4f3b1e776e4eb157be933023953c5250f3f80457ef301c45bd462d4ec31b",
+ "journal_last_seq": 81,
+ "metrics": {
+  "cb": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 2
+  },
+  "clock": {
+   "expected": 1,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 1,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid"
+   ],
+   "pending": 0,
+   "required": 1,
+   "valid": 1
+  },
+  "dex": {
+   "expected": 5,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 5,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid",
+    "valid",
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 5,
+   "valid": 5
+  },
+  "pair_JitoSOL_10k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 2
+  },
+  "pair_JitoSOL_1k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 2
+  },
+  "pair_JupSOL_10k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 2
+  },
+  "pair_JupSOL_1k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 2
+  },
+  "pair_bbSOL_10k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 2
+  },
+  "pair_bbSOL_1k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 2
+  },
+  "state": {
+   "expected": 10,
+   "invalid": 0,
+   "longest_failed_run": 0,
+   "max_achievable": 10,
+   "missed": 0,
+   "not_run": 0,
+   "outcomes": [
+    "valid",
+    "valid",
+    "valid",
+    "valid",
+    "valid",
+    "valid",
+    "valid",
+    "valid",
+    "valid",
+    "valid"
+   ],
+   "pending": 0,
+   "required": 10,
+   "valid": 10
+  }
+ },
+ "pf0_wall_ms": 1794778641289,
+ "phase_at_stop": "collection",
+ "preflight_bytes": 7067,
+ "preflight_reads": 4,
+ "reads": 56,
+ "reason": "COMPLETED",
+ "rule": "clock-coverage-calibration-rule-v2",
+ "run_id": "pilot-dq-003-native",
+ "stop_wall_ms": 1794779244488,
+ "t0_wall_ms": 1794778644479,
+ "total_elapsed_mono_s": 603.187,
+ "total_over_budget_s": 0.0,
+ "version": "2.1.1"
+}

@@ -1,0 +1,238 @@
+{
+ "amendment_005c": "amendment-005c-dependence.md (frozen 2026-11-15T06:38:20Z, protocol-005c.frozen): frozen 005b CI is descriptive; thinned 3-h block sensitivity can only downgrade",
+ "assumptions_register": "assumptions-005b.md: GeckoTerminal completeness UNKNOWN (d_lag = provider-conditional observed-feed flow); supply delta = net mint/burn; reserve lamports != executable withdrawal capacity",
+ "data_locations_utc_06_07": {
+  "browser_memory_only": "built-in browser tab seed (kalshi.com/robots.txt) worker: all segments retained plus records after 06:03:02Z not yet checkpointed (lost if the tab, app or Mac session ends)",
+  "cloud_container_copy": "ephemeral working copy of the same verified segments",
+  "durable_mac_staging": "raw/rec24-20261115T0518Z/seg-0000..0001.ndjson.gz, 220 records, 05:18:29-06:03:02Z, sha256 verified on the Mac"
+ },
+ "final_acceptance_criteria": [
+  "every raw segment: gzip sha256 and raw sha256 match segments.json, verified on the Mac",
+  "records contiguous: seq values run without gaps or duplicates across all segments of rec24-20261115T0518Z",
+  "T_b exactly 2026-11-15T05:38:08Z as read from protocol-005b.frozen; all frozen hashes verified (final_check_005b.py)",
+  "run time at or after 2026-11-16T05:28:29Z",
+  "replay comparison mismatch list empty (final-compare-005b.json); a zero exit code alone is not acceptance"
+ ],
+ "final_message_note": "TERMINAL STOP-DATA since 2026-11-15T18:01:03Z. The scheduled final-analysis message (2026-11-16T05:25Z) still contains the old protocol-005 commands; its update was not approved and it is unchanged. Do not run them, and do not run final_check_005b.py --run or any analysis for decisions.",
+ "final_run": {
+  "T_b_source": "protocol-005b.frozen (analysis_005b.py does not enforce --tb; never call it with another cutoff)",
+  "entry_point": "python3 -I final_check_005b.py . --run   (refuses before 2026-11-16T05:28:29Z; verifies 30 frozen hashes first)",
+  "exact_commands": [
+   "python3 -I analysis_005b.py . rec24-20261115T0518Z --tb 2026-11-15T05:38:08Z --out analysis-005b-output.json",
+   "python3 -I replay_005b.py . rec24-20261115T0518Z --out replay-005b-output.json"
+  ]
+ },
+ "guards": {
+  "24h_request_caps": {
+   "cb": 320,
+   "cfg": 6,
+   "gt": 90,
+   "jup": 3700,
+   "rpc": 4800
+  },
+  "bytes_received_cap": 150000000.0,
+  "mac_disk_min_free_gb": 5,
+  "segment_memory_cap": 50000000.0,
+  "study_folder_max_mb": 300,
+  "wall_time": "pilot 20 min; 24h instance stops at start + 24h00m; no automatic restart"
+ },
+ "guards_check_utc_06_07": {
+  "bytes_cap": 150000000.0,
+  "bytes_received": 1162622,
+  "mac_free_gb": 16.4,
+  "requests": {
+   "cb": "10/320",
+   "gt": "5/90",
+   "jup": "120/3700",
+   "rpc": "103/4800"
+  },
+  "segment_memory_bytes": 218232,
+  "study_folder_mb": 0.89
+ },
+ "health_at_05_20_31Z": "rec24 alive (heartbeat 2 s); state, DEX and quote loops running; 0 failed requests, 0 HTTP 429",
+ "history": [
+  {
+   "next": "checkpoint about every 3 h (export, sha-verify, Mac commit, ack); final analysis after 2026-11-16T05:18:29Z",
+   "note": "pilot passed all gates; analysis code frozen 05:18:21Z; 24h instance rec24-20261115T0518Z started 05:18:29Z",
+   "utc": "2026-11-15T05:18:48Z"
+  },
+  {
+   "next": "next checkpoint 08:30Z; final analysis after 2026-11-16T05:18:29Z must follow amendment-005a-availability.md and protocol-005b-lagged-flow.md (analysis_005b.py --tb 2026-11-15T05:38:08Z); do not use analysis_005.py for any decision",
+   "note": "checkpoint 06:06Z: rec24 alive, 0 failures; segments 0-1 (220 records, 05:18:29-06:03:02Z) sha-verified on the Mac. Amendment 005a: protocol 005 forecast test = DATA/IMPLEMENTATION GATE; protocol 005b frozen (T_b 05:38:08Z), code frozen 05:44:34Z",
+   "utc": "2026-11-15T06:07:09Z"
+  },
+  {
+   "next": "next checkpoint 11:30Z; final analysis only after 2026-11-16T05:28:29Z via final_check_005b.py --run and final_acceptance_criteria; never use analysis_005.py or the old 05:25 task's 005 commands for decisions",
+   "note": "checkpoint 08:33Z: rec24 alive, 0 failures, 0 HTTP 429; segments 2-5 (573 records, 06:04:02-08:03:02Z) sha-verified on the Mac and acked; 793 records ingested, contiguous seq 1-793. No outcomes computed. RAY pilot 002 (separate study) ran 08:11-08:24Z in the same tab with its own worker; the LST instance was not touched.",
+   "utc": "2026-11-15T08:33:16Z"
+  },
+  {
+   "next": "Scheduled checkpoints 17:30Z, 20:30Z, 23:30Z, 02:30Z (export, ingest, verify on Mac, ack). Final check at or after 2026-11-16T05:28:29Z: python3 -I final_check_005b.py . --run, then the final acceptance criteria.",
+   "note": "16:35Z checkpoint, replacing the missed 11:30Z and 14:30Z checkpoints (Mac unreachable then). rec24 alive; not restarted or extended. Segments 6-20 (seq 794-1540, 08:04:02-16:10:07Z) exported, ingested, sha-verified on the Mac, then acked: 21/21 segments, 1540 contiguous records. Throughput fell from about 142 records per 30-min segment to 18-56 between 09:33Z and about 16:10Z, with zero records 12:30:10-12:45:33Z; likely Mac sleep (inferred, not verified). One RPC fetch failure at 14:01:57Z (10 s pause). Gaps documented, never filled; coverage gates are evaluated only by final_check_005b.py --run.",
+   "utc": "2026-11-15T16:35:38Z"
+  },
+  {
+   "next": "Scheduled checkpoints 20:30Z, 23:30Z, 02:30Z (export, ingest, verify on Mac, ack). Final check at or after 2026-11-16T05:28:29Z: python3 -I final_check_005b.py . --run, then the final acceptance criteria.",
+   "note": "17:31Z scheduled checkpoint: rec24 alive, not restarted or extended; segments 21-22 (seq 1541-1775) exported, ingested, sha-verified on the Mac, then acked: 23/23 segments, 1775 contiguous records through 17:10:10Z; recording rate back to normal (61 state samples last hour, all valid); 1 RPC failure total (14:01:57Z), 0 HTTP 429. Free 23.3 GB, staging 53.8 MB.",
+   "utc": "2026-11-15T17:31:54Z"
+  },
+  {
+   "next": "TERMINAL (STOP-DATA). Checkpoints only re-verify the terminal state and archived hashes; never run original 005 or any 005b/005c analysis for decisions.",
+   "note": "18:01:03Z rec24 STOPPED gracefully for irrecoverable 005b DATA GATE (reason DATA_GATE_IRRECOVERABLE_005B_COVERAGE): buffer flushed to segment 24 first, then stop; final flush done; segments 23-24 exported and, with all 25 segments, gzip/raw sha256, sizes, manifest and contiguous seq 1-1974 verified on the Mac before ack. Configured end, config, raw gaps and frozen 005/005b/005c code unchanged; no restart, extension, backfill or denominator shrink. No outcome computed; mechanism untested.",
+   "utc": "2026-11-15T18:01:41Z"
+  }
+ ],
+ "how_to_check": "In the built-in browser tab (kalshi.com/robots.txt), window.__lstrec005_all holds instances; await window.__lstrec005.call(\"status\") returns live counters. Start is refused while a live instance has a heartbeat under 180 s. Never start a second recorder without checking this file and the page.",
+ "instances": {
+  "pilot-20261115T0456Z": {
+   "bytes_received": 904147,
+   "capped_streams": {},
+   "errors_tail": [],
+   "failed": {},
+   "heartbeat_age_s": 45894.344,
+   "http429": {},
+   "ingested_records": 102,
+   "ingested_through_utc": "2026-11-15T05:16:02Z",
+   "min_gap_ms": {
+    "cb": 300001,
+    "cfg": 157,
+    "gt": 4006,
+    "jup": 3006,
+    "rpc": 505
+   },
+   "mode": "pilot",
+   "observed_utc": "2026-11-15T18:01:41Z",
+   "ok": {
+    "cb": 4,
+    "cfg": 2,
+    "gt": 5,
+    "jup": 48,
+    "rpc": 42
+   },
+   "records": 102,
+   "requests": {
+    "cb": 4,
+    "cfg": 2,
+    "gt": 5,
+    "jup": 48,
+    "rpc": 42
+   },
+   "running": false,
+   "scheduled_end_utc": "2026-11-15T05:16:46Z",
+   "segments_in_browser": 2,
+   "segments_ingested_and_verified": 2,
+   "started_utc": "2026-11-15T04:56:46Z",
+   "state_valid_fraction_last_hour": 1,
+   "stop_reason": "END_TIME",
+   "stopped_utc": "2026-11-15T05:16:47Z"
+  },
+  "rec24-20261115T0518Z": {
+   "bytes_received": 8417196,
+   "capped_streams": {},
+   "errors_tail": [
+    [
+     1794751317666,
+     "rpc",
+     "state_gma",
+     -1,
+     "Failed to fetch"
+    ]
+   ],
+   "failed": {
+    "rpc": 1
+   },
+   "heartbeat_age_s": 29.483,
+   "http429": {},
+   "ingested_records": 1974,
+   "ingested_through_utc": "2026-11-15T18:01:02Z",
+   "min_gap_ms": {
+    "cb": 258136,
+    "cfg": 206,
+    "gt": 4006,
+    "jup": 3001,
+    "rpc": 0
+   },
+   "mode": "24h",
+   "observed_utc": "2026-11-15T18:01:41Z",
+   "ok": {
+    "cb": 84,
+    "cfg": 2,
+    "gt": 35,
+    "jup": 1008,
+    "rpc": 843
+   },
+   "records": 1974,
+   "requests": {
+    "cb": 84,
+    "cfg": 2,
+    "gt": 35,
+    "jup": 1008,
+    "rpc": 831
+   },
+   "running": false,
+   "scheduled_end_utc": "2026-11-16T05:18:29Z",
+   "segments_in_browser": 25,
+   "segments_ingested_and_verified": 25,
+   "started_utc": "2026-11-15T05:18:29Z",
+   "state_valid_fraction_last_hour": 1,
+   "stop_reason": "DATA_GATE_IRRECOVERABLE_005B_COVERAGE",
+   "stopped_utc": "2026-11-15T18:01:03Z"
+  }
+ },
+ "next_action": "TERMINAL. rec24 is stopped (STOP-DATA). A scheduled checkpoint may only re-verify the terminal state and the archived segment hashes. The 2026-11-16T05:25Z message must not run original 005 commands, and no 005b/005c analysis is run on this recording for decisions. Next collection work uses the file-backed recorder v2 (data/lst-recorder-v2-20261115/).",
+ "protocol": "protocol-005.md (sha256 2d79971d58e3611beb3e94c8ee349b9bbb0f920e2dff6e2bea8f5399da78f957)",
+ "protocol_005_status": "DATA/IMPLEMENTATION GATE (amendment-005a-availability.md): exact trailing-60-min DEX flow d60 is never available at prediction time with 120-min polling; the frozen analysis_005.py is non-causal and must not be used for any decision",
+ "protocol_005b": {
+  "T_b_utc": "2026-11-15T05:38:08Z",
+  "causality_checks": "causality_check/README.md (future-perturbation invariance: 0 of 430 features and 0 of 250 predictions changed)",
+  "code_frozen": "protocol-005b-analysis.frozen (2026-11-15T05:44:34Z)",
+  "protocol": "protocol-005b-lagged-flow.md",
+  "test_sample": "observations whose inputs were all received after T_b; earlier rec24 data are development-only"
+ },
+ "readonly_replay_check_utc_06_40": {
+  "admissible_005b_observations_so_far": 0,
+  "hashes_ok": 25,
+  "raw_unchanged": true,
+  "reason": "no DEX poll received after T_b yet (first scheduled ~07:19:29Z)",
+  "replay": "replay_005b.py --timestamps-only"
+ },
+ "result_available": "STOP-DATA (recording failure); no outcome computed; mechanism untested",
+ "scheduled_checkpoints_utc": [
+  "2026-11-15T06:05:00Z",
+  "2026-11-15T08:30:00Z",
+  "2026-11-15T11:30:00Z",
+  "2026-11-15T14:30:00Z",
+  "2026-11-15T17:30:00Z",
+  "2026-11-15T20:30:00Z",
+  "2026-11-15T23:30:00Z",
+  "2026-11-16T02:30:00Z"
+ ],
+ "scheduled_final_analysis_utc": "2026-11-16T05:25:00Z",
+ "terminal_status": {
+  "audit_sha256": "3ddad99c02aa4f8ef947ca0d4e8b1e0543248d122064c49f0d0793303fda4b83",
+  "configured_end_utc_unchanged": "2026-11-16T05:18:29Z",
+  "decision": "STOP-DATA: the frozen 005b data gate became irrecoverable (recording/data-completeness failure). No outcome was computed; the LST mechanism remains untested.",
+  "final_counts_full_denominators": {
+   "pairs_observed": {
+    "JitoSOL": 80,
+    "JupSOL": 80,
+    "bbSOL": 80
+   },
+   "quote_cycles_after_T_b": 284,
+   "required_pairs": 256,
+   "required_state": 1349,
+   "state_slots_after_T_b": 1420,
+   "state_slots_observed": 359
+  },
+  "instance": "rec24-20261115T0518Z",
+  "not_done": "no restart, extension, backfill, denominator shrink or edit of frozen 005/005b/005c code; raw gaps preserved",
+  "records": 1974,
+  "report": "stop-data-report-005b.md",
+  "segments_in_browser": 25,
+  "segments_ingested_and_verified": 25,
+  "state": "STOPPED_TERMINAL (final flush done)",
+  "stop_reason": "DATA_GATE_IRRECOVERABLE_005B_COVERAGE",
+  "stop_utc": "2026-11-15T18:01:03Z"
+ },
+ "updated_utc": "2026-11-15T18:01:41Z"
+}

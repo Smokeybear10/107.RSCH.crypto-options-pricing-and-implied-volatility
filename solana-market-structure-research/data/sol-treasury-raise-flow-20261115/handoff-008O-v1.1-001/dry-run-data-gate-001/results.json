@@ -1,0 +1,89 @@
+{
+ "calendar": {
+  "comparator_days": "an ELIGIBLE_ASOF comparator decides at T and no resolved primary decided in (T-14 days, T]; scheduled like primaries",
+  "decision_instant": "T = decision_utc from 008-M v1.3: 00:00:00 UTC on the acceptance date + 1 for reading-robust regular-window acceptances; ASSUMED public availability = latest candidate acceptance + 90 min, at or before T (unverified)",
+  "delayed_entry": "entry T+1 01:00, exit T+15 01:00 (same scheduled decisions)",
+  "edgar_file_dates": [
+   "2025-01-01",
+   "2026-10-29"
+  ],
+  "entry": "close of SOL candle T 00:00 (observed T 01:00)",
+  "eval_decisions": [
+   "2025-01-02",
+   "2026-10-30"
+  ],
+  "exit": "close of SOL candle T+14 00:00 (observed T+14 01:00) = label maturity",
+  "features_observed": "SOL close of candle T-1 23:00 and T-8 23:00; BTC daily close of days T-1 and T-8 (observed by T 00:00)",
+  "first_feature_decision": "2022-05-09",
+  "schedule": "when flat and a primary filing decides at T, a trade is scheduled; next decision T+14 whether or not its prices exist",
+  "table": [
+   "2022-05-01",
+   "2026-11-14"
+  ]
+ },
+ "code_sha256": "6464b5752fcb951ce3e7bd159f2a7a30d304d2cf74c9b7fd280f07f49c0c295c",
+ "decision": "DATA GATE",
+ "event_rule": "primary = 008-M v1.3 PRIMARY_PROXY_3_02 with availability REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG; comparator = COMPARATOR_SAME_ISSUER_CANDIDATE with asof ELIGIBLE_ASOF; both decided at their decision_utc",
+ "gates": {
+  "A": {
+   "A1_evidence": {
+    "pass": true,
+    "problems": []
+   },
+   "A2_metadata_008M": {
+    "pass": false,
+    "problems": [
+     "008-M v1.3 output metadata-008M.json missing: the metadata stage has not produced accepted outputs",
+     "008-M v1.3 output accessions-008M.csv missing: the metadata stage has not produced accepted outputs",
+     "008-M v1.3 capture record missing: the stage was not captured by run_008m_v13.py"
+    ]
+   },
+   "A3_sol_capture": {
+    "pass": true,
+    "problems": []
+   },
+   "A4_btc_capture": {
+    "pass": true,
+    "problems": []
+   },
+   "pass": false
+  }
+ },
+ "inputs_config_sha256": "d1828ec0912457aa4b4370df293432b176666d3e97f9994db794fc861f094cc7",
+ "inputs_sha256": {
+  "autopilot/reviews/review-008M-v1.1-2026-11-21.md": "db15402ad5385225f4e991b76f6e3b82a877c692c60be24d8b4e1389fb2612c8",
+  "autopilot/reviews/review-008M-v1.2-008O-2026-11-21.md": "88dfc69d462e692f56fa2b2f283c36387362213867f691d8017129baec6a282c",
+  "shared-coinbase-SOL-USD-1h/coinbase-SOL-USD-1h-2021-12-01_2026-11-15.csv": "5e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae",
+  "sol-treasury-raise-flow-20261115/independent-synthetic-native-audit-001.json": "4b5dac72c0f2ae23afc1b5edae15afd8fd31815fff31479c9e6aa5ae0671d3e9",
+  "sol-treasury-raise-flow-20261115/protocol-008.frozen.json": "66db0a4d156d1ef95ccd0dbf0df9c8e43755fc5d5f8e54bc36540828153ab3d6",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.2/protocol-008M-v1.2.frozen.json": "7d203993badd771925b16e382d59ed2155d60932b5310079c663f6cb0b0b793d",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.3/edgar-metadata-plan-008M-v1.3.json": "8d84b4448bd94a735bc32e02cf3f50473b73de1fc706656ef1b502bdbdb67812",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.3/p008m.py": "312734ee54d37c98ab1ddbedb1a02ce9b37215df8741548fbe02a81b63a2bcbb",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.3/protocol-008M-v1.3-inputs.json": "c3df5986bc28075e6817640d0c28130900ffed5839c14d0dc85bf42e932c9159",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.3/protocol-008M-v1.3.frozen.json": "3a03111fffcfd77974eb959cbd09d22a83e67a4c313613adf576b2e1ec602139",
+  "sol-treasury-raise-flow-20261115/protocol-008M-v1.3/protocol-008M-v1.3.sha256": "ef780d9b5e6b25f5080f2e1866f1b0fe8306b2036856069f1433bb0eb03611a1",
+  "sol-treasury-raise-flow-20261115/protocol-008O/protocol-008O.sha256": "55378cb864bc763981da5a0d3f5ccd88086f127ee88cf58b66005d9bd6ad99cd",
+  "sol-treasury-raise-flow-20261115/root-preflight-review-008-001.json": "9406ae49c647c0d85956dd5d6a9e4db7e71c0fb009ea4844fe944df9bce37d45",
+  "sol-treasury-raise-flow-20261115/root-source-handoff-review-008M-001.json": "947d247ed97c56d03c2dfea7399191815c4102c3140893f8311205d49028e00e",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/capture.root-approved.frozen.json": "28bcb73e91f641424079407be8042209852c72b330fa1726f7b9fbed88660005",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/CAPTURE_ACCEPTANCE.json": "32c307455be6d502b0dadcad9d6c8a9e29e7142fa9d8e7932636b03e2cbd9619",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/INDEPENDENT_ROOT_ACCEPTANCE.json": "5314f30377fa17937c888318fb97138ab700c191e15b3f129114758ebbdba57a",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/STOPPED.json": "422a9024a4130ec6fad26fe189146533c85eb501185103d7b4aaa1e3849503bc",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/00.body": "1b252672cc098d9989f7389be202c42bb5685543019f9397b54611eea32e3986",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/01.body": "4239475cabf6995e45c3ca6546dad609c7a701be95cad9b353ea067644bf1ee3",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/02.body": "531a8352cc0374cdbf4425eeb79ca8169f261fc8c8b0ebc70b0df276ae5e8013",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/03.body": "45b0a1b175b4fbea56e60648f43e4c8d2698a24e9e605202cffcbc8115823f37",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/04.body": "df676ce981f587a386cd9e30db0177b3045969f55dd24035150cded7b3fdcb74",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/05.body": "10a250349b7caf4028cee323808d27be4ba9ddd8458f790c5ed5220dba6a3674",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/receipts.ndjson": "d3a2e222476a7f24b57fbfcc2f478649e76082b8bd892b350c2acdf9fb62b0ce",
+  "sol-usdc-share-capital-allocation-20261115/native-verdict-007a-v1.1.json": "bbd61eb03437c761770441a4ab094f426b8801d715c3e53794a2fab8d6247247",
+  "sol-usdc-share-capital-allocation-20261115/protocol-007a-v1.1/btc-request-manifest-007a-v1.1.json": "20cf69a66664aa7d9b085c39b1d4700b2c4adef96ad9a2d2bad3553c2b4e1ff4",
+  "sol-usdc-share-capital-allocation-20261115/protocol-007a-v1.1/protocol-007a-v1.1.frozen.json": "3f674aa8b2a364832a18c67892fbd7c0daa30613156b273bef51744605d4f54a"
+ },
+ "outputs_sha256": {},
+ "protocol": "008O v1.1",
+ "qualification": "Exploratory association screen 008-O. Events are phrase-matched Item 3.02 8-Ks in the current EDGAR full-text index. Each was accepted in the regular window under every candidate reading of acceptanceDateTime (008-M v1.3). Public availability is ASSUMED at the latest candidate acceptance + 90 min: no per-accession dissemination time exists. Item 3.02 can report a conditional agreement, and the phrase may be unrelated to the issuance. Closing, cash proceeds, SOL allocation, purchases, venue and size are unverified, so this is not a test of mandate-driven market buying. Comparators are as-of same-issuer non-3.02 phrase-matched 8-Ks on days with no resolved primary in the preceding 14 days. That confines them to quiet periods, so C5 is a weaker control for attention if attention clusters around raises; their holds can still overlap later primaries, and unresolved primaries never block a comparator day. C5 compares raw 14-day returns, not momentum-adjusted excess. Comparators cannot separate attention from capital. Reading-dependent, adjusted, late, missing and out-of-coverage filings are excluded. Their counts are reported, and they may differ systematically. The traded set is not an as-of sample: the EFTS index, item lists and filing dates are current-vintage, and whether a filing lies inside one recent-submissions response depends on how many filings its issuer made later. SOL and BTC prices were exposed in protocols 001-007a, and this is one of several screened hypotheses. Any positive result is therefore provisional: it needs a separately frozen, genuinely unused later window with decision-time evidence, plus executable fee, fill, size, latency and adverse-selection checks, before an edge can be claimed. Non-overlapping trades are not proven independent. Momentum controls do not prove reverse causality is absorbed. A positive arithmetic mean does not guarantee compounded wealth growth. Closes are last-trade proxies.",
+ "query": "\"Solana treasury\" OR \"SOL treasury\"",
+ "results_canonical_sha256": "621499aa505afb8d53ae136c4904312cb5e7ed353e7588a6fc32f81a106968f2",
+ "version": "p008o-1.1"
+}

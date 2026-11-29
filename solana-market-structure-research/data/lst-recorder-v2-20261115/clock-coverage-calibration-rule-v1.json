@@ -1,0 +1,114 @@
+{
+  "rule": "clock-coverage-calibration-rule-v1",
+  "status": "PROPOSED",
+  "proposed_utc": "2026-11-15",
+  "scope": "Future recorder versions and data-quality pilots only. Never applied retroactively: pilot-dq-002-native stays DATA-QUALITY FAIL under its frozen 2.0.1 rule. Authorizes no run.",
+  "replaces": "the absolute slot-rate band guards.slot_rate_min / guards.slot_rate_max of recorder 2.0.0 and 2.0.1",
+  "calibration_inputs": [
+    "timing-diagnostic-001 over rec24-20261115T0518Z clock fields (timing-diagnostic-001/timing-diagnostic-001.json)",
+    "official documentation read 2026-11-15: solana.com reduced slot times, getRecentPerformanceSamples, getBlockTime, getEpochInfo; Python time; Apple mach_absolute_time"
+  ],
+  "excluded_inputs": [
+    "pilot-dq-002-native: none of its readings sets or checks any constant here"
+  ],
+  "official_schedule": {
+    "source": "https://solana.com/upgrades/reduced-slot-times",
+    "read_utc": "2026-11-15",
+    "slot_ms": 200,
+    "nominal_slots_per_s": 5.0,
+    "since_epoch": 1053,
+    "since_epoch_start_slot": 454896000,
+    "slots_per_epoch": 432000
+  },
+  "preflight": {
+    "when": "after the run lock and before t0; every reply journaled as a preflight record",
+    "reads": "public no-key reads only, counted in the run's read cap and subject to its spacing rules",
+    "P0_schedule": {
+      "method": "getEpochInfo",
+      "commitment": "confirmed",
+      "require": "slotsInEpoch == 432000 and absoluteSlot - slotIndex == 454896000 + 432000 * (epoch - 1053)",
+      "s_now": "absoluteSlot of this reply",
+      "fail": "DATA_GATE_SCHEDULE_CHANGED"
+    },
+    "P1_node_rate": {
+      "method": "getRecentPerformanceSamples",
+      "limit": 720,
+      "use": "samples with samplePeriodSecs == 60 and numSlots > 0",
+      "min_samples": 60,
+      "r_perf": "median of numSlots / samplePeriodSecs",
+      "fail": "DATA_GATE_PERF_INSUFFICIENT"
+    },
+    "P2_chain_rate": {
+      "method": "getBlockTime",
+      "points": ["s_a = s_now - 6000", "s_b = s_now - 300"],
+      "on_null_or_rpc_error": "a null result or a JSON-RPC error (for example a skipped slot) steps that point down by one slot, at most 20 times; this preflight exception does not apply to in-run reads, which still stop on any error",
+      "min_chain_dt_s": 1000,
+      "r_chain": "(s_b - s_a) / (T_b - T_a)",
+      "fail": "DATA_GATE_CHAIN_TIME_UNAVAILABLE"
+    },
+    "P3_agreement": {
+      "r_ref": "(r_perf + r_chain) / 2",
+      "max_abs_difference_over_r_ref": 0.02,
+      "r_ref_over_nominal_min": 0.80,
+      "r_ref_over_nominal_max": 1.01,
+      "fail": ["DATA_GATE_TIMING_REFERENCES_DISAGREE", "DATA_GATE_OUTSIDE_OFFICIAL_REGIME"]
+    },
+    "P4_local_clocks": {
+      "record": "time.get_clock_info('time') and time.get_clock_info('monotonic') (implementation, adjustable, resolution); whether CLOCK_BOOTTIME exists",
+      "server_date_offset_ms_window": [-2000, 1000],
+      "server_date_offset_definition": "HTTP Date of each preflight reply minus local wall time at receipt; truncated Dates put an accurate clock in (-1000, 0]",
+      "chain_lag_s_window": [-2.0, 4.0],
+      "chain_lag_definition": "local wall time at receipt of the P0 reply minus (T_b + (s_now - s_b) / r_ref)",
+      "fail": ["DATA_GATE_SERVER_CLOCK", "DATA_GATE_CHAIN_WALL_OFFSET"]
+    },
+    "P5_suspend_detector": {
+      "require": "a boot clock (Linux CLOCK_BOOTTIME), or on macOS time.get_clock_info('monotonic').implementation == 'mach_absolute_time()'",
+      "why": "Python documents macOS time.monotonic as mach_absolute_time; Apple documents that clock as not incrementing while the system is asleep, so a sleep appears as wall-versus-monotonic divergence",
+      "fail": "DATA_GATE_NO_SUSPEND_DETECTOR"
+    }
+  },
+  "in_run": {
+    "r_ref": "fixed from the preflight; never updated during the run",
+    "interval_guard": {
+      "applies_to": "consecutive valid state samples with max(dmono_s, dwall_s) >= 30",
+      "check": "for dt in (dmono_s, dwall_s): abs(dslot - r_ref * dt) <= max(25, 0.05 * r_ref * dt)",
+      "allowance_slots_abs": 25,
+      "allowance_rel": 0.05,
+      "min_interval_s": 30,
+      "fail": "GUARD_SLOT_RATE_ANOMALY",
+      "journal": "r_ref, dslot, dmono_s, dwall_s, both residuals and the allowance"
+    },
+    "wall_mono_divergence_max_s": 2,
+    "boot_mono_divergence_max_s": 2,
+    "chain_lag_each_clock_read_s_window": [-2.0, 4.0],
+    "chain_lag_each_clock_read_definition": "local wall receipt time of the state reply that returned slot s minus getBlockTime(s)",
+    "chain_lag_fail": "GUARD_CHAIN_WALL_OFFSET"
+  },
+  "coverage_audit": {
+    "denominators": "fixed by the frozen schedule over the planned window; never recomputed from any clock and never shrunk",
+    "when": "every checkpoint and the stop",
+    "span": "first to latest valid state sample",
+    "elapsed_bases": {
+      "mono": "monotonic receipt times",
+      "wall": "wall receipt times",
+      "chain": "dslot / r_ref",
+      "server_date": "HTTP Date of the two state replies (1-s resolution)"
+    },
+    "tolerances": {
+      "abs_wall_minus_mono_s": 2,
+      "abs_chain_minus_mono_s": "max(25 / r_ref, 0.02 * elapsed_mono_s)",
+      "abs_server_date_minus_wall_s": 2
+    },
+    "fail": "DATA_QUALITY_FAIL_ELAPSED_TIME_DISAGREE",
+    "observed_sample": "sent before its deadline, valid, and not inside an interval that failed a guard; anything else is MISSED, with its reason, and is never backfilled",
+    "verdict": "a DATA-QUALITY PASS needs the frozen coverage thresholds on the fixed denominators and this audit passing at the stop"
+  },
+  "change_control": [
+    "The constants above were set from rec24 clock fields and official documentation before any run uses them; pilot-dq-002-native was not used.",
+    "Run-specific values (r_perf, r_chain, r_ref) come only from that run's own preflight and are journaled before t0.",
+    "A future pilot freezes this file's sha256 in its freeze file before its first request; any change makes a new version (v2), never an edit.",
+    "Recorder 2.0.0 and 2.0.1 configs must not be reused for collection: their absolute band trips on every healthy minute of the 200 ms regime.",
+    "Implementation needs a new recorder version with the offline mocked tests listed in clock-coverage-calibration-rule-v1.md; no test uses the network.",
+    "This file launches and authorizes no run."
+  ]
+}

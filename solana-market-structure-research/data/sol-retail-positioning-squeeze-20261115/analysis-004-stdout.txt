@@ -1,0 +1,125 @@
+{
+ "window_hours": 42289,
+ "ratio_rows": 517091,
+ "ratio_invalid_rows": 5790,
+ "window_hours_missing_L": 457,
+ "window_hours_missing_price": 15,
+ "signals": 4121,
+ "trades": 177,
+ "trade_months": 51,
+ "B1_clock": {
+  "n": 42259,
+  "meanNet_bps": -2.86
+ },
+ "B2_recent_drop": {
+  "n": 217,
+  "meanNet_bps": 9.42
+ },
+ "B3_low_funding": {
+  "n": 166,
+  "meanNet_bps": -56.82
+ },
+ "meanGross_bps": 40.16,
+ "meanNet_bps": 20.1,
+ "ci1_bps": [
+  -95.15,
+  135.97
+ ],
+ "diffVsB2_bps": 10.68,
+ "ci2_bps": [
+  -130.65,
+  155.22
+ ],
+ "diffVsB3_bps": 76.93,
+ "halves_bps": [
+  86.91,
+  -45.95
+ ],
+ "without5best_bps": -33.03,
+ "meanNetStress_bps": -83.57,
+ "delay1h": {
+  "n": 177,
+  "meanNet_bps": 12.38
+ },
+ "cash_accounts": [
+  {
+   "start": 1000,
+   "cost_per_side": 0.001,
+   "entries": 177,
+   "final_cash": 853.53,
+   "return_pct": -14.65,
+   "annualized_pct": -3.23,
+   "max_drawdown_pct": -70.99
+  },
+  {
+   "start": 10000,
+   "cost_per_side": 0.001,
+   "entries": 177,
+   "final_cash": 8535.32,
+   "return_pct": -14.65,
+   "annualized_pct": -3.23,
+   "max_drawdown_pct": -70.99
+  },
+  {
+   "start": 1000,
+   "cost_per_side": 0.0062,
+   "entries": 177,
+   "final_cash": 135.44,
+   "return_pct": -86.46,
+   "annualized_pct": -33.9,
+   "max_drawdown_pct": -88.11
+  }
+ ],
+ "pass": {
+  "c1": false,
+  "c2": false,
+  "c3": true,
+  "c4": false,
+  "c5": false,
+  "c6": true,
+  "c7": false,
+  "c8": true
+ },
+ "decision": "NOT SUPPORTED",
+ "descriptive": {
+  "hold24h_meanNet_bps": 17.36,
+  "hold72h_meanNet_bps": 65.23,
+  "crowded_long_mirror": {
+   "n": 202,
+   "meanNet_bps": -140.89
+  },
+  "by_year": {
+   "2022": [
+    35,
+    -179.21
+   ],
+   "2023": [
+    27,
+    413.51
+   ],
+   "2024": [
+    43,
+    88.96
+   ],
+   "2025": [
+    36,
+    -82.93
+   ],
+   "2026": [
+    36,
+    -60.38
+   ]
+  },
+  "gross": {
+   "median_bps": 81.46,
+   "q25_bps": -347.84,
+   "q75_bps": 420.81,
+   "share_positive": 0.554
+  },
+  "minute_entry_h+15m": {
+   "n": 177,
+   "missing": 0,
+   "meanNet_bps": 7.39
+  }
+ }
+}

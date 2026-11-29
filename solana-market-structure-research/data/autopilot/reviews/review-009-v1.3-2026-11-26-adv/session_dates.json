@@ -1,0 +1,90 @@
+{
+ "0_control_frozen_generator": {
+  "C8": true,
+  "C9": true,
+  "capture_exit": 0,
+  "days_below_min_hours": [],
+  "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, margin and eligibility checks and a later unused window)",
+  "failed_session_dates": 0,
+  "gate_A": true,
+  "gate_B": true,
+  "hours": 10223,
+  "hours_with_funding": 10223,
+  "missing_hours_bounds": null,
+  "non_200": 0,
+  "requests": 441,
+  "us_coverage": 1.0,
+  "us_gate": true,
+  "us_problems": []
+ },
+ "a_documented_dates_weekend_empty": {
+  "C8": null,
+  "C9": null,
+  "capture_exit": 0,
+  "days_below_min_hours": [
+   "2026-10-31"
+  ],
+  "decision": "INCOMPLETE (US venue unverified: 1 UTC days have fewer than 12 hours with funding (first 2026-10-31))",
+  "failed_session_dates": 0,
+  "gate_A": true,
+  "gate_B": true,
+  "hours": 10223,
+  "hours_with_funding": 10136,
+  "missing_hours_bounds": null,
+  "non_200": 0,
+  "requests": 441,
+  "us_coverage": 0.9914897779516776,
+  "us_gate": false,
+  "us_problems": [
+   "1 UTC days have fewer than 12 hours with funding (first 2026-10-31)"
+  ]
+ },
+ "b_documented_dates_weekend_400": {
+  "C8": null,
+  "C9": null,
+  "capture_exit": 3,
+  "days_below_min_hours": [
+   "2026-10-31"
+  ],
+  "decision": "INCOMPLETE (US venue unverified: 124 Phase-2 session dates from 2025-08-30 were not retrieved as a JSON array (first 2025-08-30); 1 UTC days have fewer than 12 hours with funding (first 2026-10-31))",
+  "failed_session_dates": 50,
+  "gate_A": true,
+  "gate_B": true,
+  "hours": 10223,
+  "hours_with_funding": 10136,
+  "missing_hours_bounds": null,
+  "non_200": 126,
+  "requests": 441,
+  "us_coverage": 0.9914897779516776,
+  "us_gate": false,
+  "us_problems": [
+   "124 Phase-2 session dates from 2025-08-30 were not retrieved as a JSON array (first 2025-08-30)",
+   "1 UTC days have fewer than 12 hours with funding (first 2026-10-31)"
+  ]
+ },
+ "c_documented_dates_plan_to_2026-11-04": {
+  "C8": true,
+  "C9": true,
+  "capture_exit": 0,
+  "days_below_min_hours": [],
+  "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, margin and eligibility checks and a later unused window)",
+  "failed_session_dates": 0,
+  "gate_A": true,
+  "gate_B": true,
+  "hours": 10223,
+  "hours_with_funding": 10162,
+  "missing_hours_bounds": 61,
+  "non_200": 0,
+  "requests": 444,
+  "us_coverage": 0.994033062701751,
+  "us_gate": true,
+  "us_problems": []
+ },
+ "trading_date_of": {
+  "2025-09-01T01:00Z": "2025-09-01",
+  "2026-10-30T20:00Z": "2026-10-30",
+  "2026-10-30T22:00Z": "2026-11-02",
+  "2026-10-31T12:00Z": "2026-11-02",
+  "2026-10-31T23:00Z": "2026-11-02"
+ }
+}

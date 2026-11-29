@@ -1,0 +1,14 @@
+{
+  "body_file": "raw/00.body",
+  "bytes": 0,
+  "eof": false,
+  "error": null,
+  "headers": {},
+  "id": "usdc-solana-chart",
+  "index": 0,
+  "json_parse_success": false,
+  "method": "GET",
+  "original_historical_receipt": false,
+  "status": null,
+  "url": "https://stablecoins.llama.fi/stablecoincharts/Solana?stablecoin=2"
+}

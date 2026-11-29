@@ -1,0 +1,29 @@
+{
+ "study": "sol-funding-settlement-rebound-20261115 (protocol 002) and lead-1 timing export",
+ "route": "built-in browser pane on Thomas's Mac; public endpoints; no account or key",
+ "funding": {
+  "source": "data.binance.vision data/futures/um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-YYYY-MM.zip and .zip.CHECKSUM",
+  "months": 60,
+  "first": "2021-11",
+  "last": "2026-10",
+  "records": 5553,
+  "all_checksums_match": true,
+  "digest_of_verbatim_csvs_joined_by_NUL": "4fae2d110cc28c7c324a3ba128a0ec06c0de3838aaef3a06709837da98826d74",
+  "encoding": "#file marker per month; then header; rows = calc_time delta ms from previous row (whole series), interval, rate (verbatim string)"
+ },
+ "coinbase_hourly": {
+  "source": "api.exchange.coinbase.com/products/SOL-USD/candles granularity=3600",
+  "windows": "300-hour requests from 2021-12-01T00:00Z to 2024-02-01T00:00Z (64) and 2024-02-01T00:00Z to 2026-11-15T01:00Z (82)",
+  "digest_requests_part1": "be4b779f2e205129c4d3e4d147f2f4a8c6ce3b9b78aa896ad440fd7f4270dcb5",
+  "digest_requests_part2": "a4c683ce1856083a9c2ce684aca74c5f036c3b13e709ce8083fe19ab308be865",
+  "opens_saved_hours": 21650,
+  "canonical_opens_csv_sha256": "19b05fdeef1adc50d95018a61caa0956edd18321128cf49292ac3c7e3b26dba6",
+  "encoding": "unit 1e-3 USD; rows = hours since previous row, open change in units; decodes to hour_start_unix,open"
+ },
+ "coinbase_minute": {
+  "source": "same endpoint granularity=60, one request per traded settlement for [T-5min, T+70min]",
+  "requests": 170,
+  "digest": "8eba96857ea60ebdeb923b01c9a0b6de041fefbcddc18fd41cafee5db748268a"
+ },
+ "retrieved_utc": "2026-11-15T01:36Z to 01:45Z"
+}

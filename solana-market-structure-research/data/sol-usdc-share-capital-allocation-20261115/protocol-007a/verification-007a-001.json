@@ -1,0 +1,43 @@
+{
+  "protocol": "007a",
+  "what": "Author verification after the 007a freeze. Fixtures plus one provenance-only dry run; no real-data value parsed, no outcome computed, zero data requests.",
+  "verified_utc": "2026-11-16T00:59:18Z",
+  "freeze": {
+    "file": "protocol-007a.frozen.json",
+    "sha256": "77e47fd6ae949af1fa68182c2263c6d399cc05753973ac9fc0859048c21cf14e",
+    "checksum_list": "protocol-007a.sha256",
+    "checksum_list_sha256": "b7206163a42754e392ec30d9d165781d318f4df14ffe28d13bbecbd334e753fb",
+    "all_7_ok_on_mac": true
+  },
+  "synthetic_tests": {
+    "container": {
+      "file": "synthetic-tests-007a-001.json",
+      "sha256": "fd63d4c3fe29f62c34ec2169bdc11120ece6b275596ea448a438123cd901796a",
+      "python": "3.13.18",
+      "all_pass": true
+    },
+    "mac_linux_vm": {
+      "file": "synthetic-tests-007a-002-macvm-py310.json",
+      "sha256": "0f17c151c09f4a79ce4fb60db606301366088a799f73fc543bb74cd72dd80986",
+      "python": "3.10.12",
+      "all_pass": true,
+      "numpy_for_ols_crosscheck_only": "2.2.6"
+    },
+    "cross_platform_identical_digests": "25/25 cases (canonical results and every output file)",
+    "native_macos_python_3_13_5": "not run by the author (not reachable from the bridge shell); root command step 2 replays the same checks natively"
+  },
+  "dry_run_real_inputs": {
+    "dir": "dry-run-data-gate-001",
+    "results_sha256": "732f80c16ef0de1667e1d8f36e3b31773151b9a8fb1736836781333575c2f903",
+    "decision": "DATA GATE",
+    "gates": {
+      "A1_source_contract_evidence": true,
+      "A2_provider_receipts_bodies": true,
+      "A3_sol_capture": true,
+      "A4_btc_manifest_retrieval": false
+    },
+    "meaning": "All pinned provider receipts/bodies, contract evidence and the SOL capture hash-match the frozen pins; stage A stops on the absent BTC retrieval before any body, row or value is parsed. Not a data result.",
+    "inputs_hashed": 11,
+    "results_canonical_sha256": "7d2bde5ccad731394e85a7cc00eb065bfaedb9708f7d82cfcb317a05848a4913"
+  }
+}

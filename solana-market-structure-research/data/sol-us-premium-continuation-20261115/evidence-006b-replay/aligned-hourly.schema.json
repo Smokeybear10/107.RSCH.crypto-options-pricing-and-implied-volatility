@@ -1,0 +1,24 @@
+{
+  "header": [
+    "i",
+    "C",
+    "B",
+    "U",
+    "X"
+  ],
+  "rows": 12432,
+  "first_bucket_utc": "2025-06-01T00:00:00.000Z",
+  "bucket_seconds": 3600,
+  "timestamp_definition": "Bucket open time = T0 + 3600 * i; each close belongs to that completed bucket",
+  "series": {
+    "C": "Coinbase SOL-USD close",
+    "B": "Binance spot SOLUSDT close",
+    "U": "Coinbase USDT-USD close",
+    "X": "Binance spot BTCUSDT close"
+  },
+  "missing_value": "Empty CSV field, loaded as NaN; no filling",
+  "number_encoding": "Unchanged JavaScript String(Number), shortest round-trip IEEE754 binary64 decimal",
+  "canonical_digest_definition": "SHA256 of UTF-8 CSV data lines including their final LF, excluding the header; exactly P6.digest(S)",
+  "canonical_input_digest": "0942f5a2dce444e7742ee80b6212cb1d016e4e5df5e13a44edbc51d028a906ae",
+  "complete_csv_sha256": "58044846f5f3ae5554d1df534a70312f73f9aa99889f48bd444a137f9bf63ca0"
+}

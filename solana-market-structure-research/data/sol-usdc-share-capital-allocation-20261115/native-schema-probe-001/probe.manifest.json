@@ -1,0 +1,29 @@
+{
+  "status": "FROZEN_FOR_ONE_ROOT_NATIVE_SCHEMA_PROBE",
+  "provider_asset_id": 2,
+  "provider_asset_id_note": "Root verified USDC id 2 at primary source pin 3a9df0a8c19b0cae0a5bbfbbc466de7aef32bd9d, peggedData.ts lines 46-50",
+  "route_provenance": {
+    "verified_by": "root; no duplicate source fetch by the probe author",
+    "official_sdk_pin": "5afce71ff77424e64e3c71537549daaf435137a8",
+    "files": [
+      "src/client.ts",
+      "src/modules/stablecoins.ts"
+    ],
+    "qualification": "Dedicated stablecoin base and unauthenticated chart routes verified; schema, measurement semantics and historical availability remain to be assessed"
+  },
+  "allowed_origins": [
+    "https://stablecoins.llama.fi"
+  ],
+  "requests": [
+    {
+      "id": "usdc-solana-chart",
+      "method": "GET",
+      "url": "https://stablecoins.llama.fi/stablecoincharts/Solana?stablecoin=2"
+    },
+    {
+      "id": "usdc-global-chart",
+      "method": "GET",
+      "url": "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2"
+    }
+  ]
+}

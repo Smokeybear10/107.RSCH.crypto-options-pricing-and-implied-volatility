@@ -1,0 +1,89 @@
+{
+  "automation_id": "continue-crypto-research-with-claude",
+  "checked_utc": "2026-11-16T02:15:53.139336+00:00",
+  "prior_checkpoint": "/Users/thomasou/sol-research-staging-20261115/crypto-claude-loop/20261116-013744-007a-v1.1-handoff-recovery-running.json",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model": {
+    "selected": "Opus 5.5",
+    "effort": "Max",
+    "verified_before_prompt": true,
+    "Fable": "Previously credit blocked; user-authorized fallback, no credit retry/purchase."
+  },
+  "handoff_recovered": {
+    "eight_inventory_hashes_match": true,
+    "seven_checksum_entries_match": true,
+    "six_freeze_pins_match": true,
+    "original_three_retained_pins_match": true,
+    "native_fixtures_pass": 31,
+    "fixture_cases": 25,
+    "author_provenance_note": "Actual author fixture runtime cloud CPython3.13.18; frozen protocol paragraph also mentions an unconfirmed VM replay. Root native3.13.5 independently passed all checks; original text preserved."
+  },
+  "last_reviewed_result": {
+    "status": "NOT_SUPPORTED_EXPLORATORY_INDEPENDENTLY_REPRODUCED",
+    "verdict_path": "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/native-verdict-007a-v1.1.json",
+    "verdict_sha256": "bbd61eb03437c761770441a4ab094f426b8801d715c3e53794a2fab8d6247247",
+    "scheduled_trades": 78,
+    "entry_months": 38,
+    "criteria_failed": 5,
+    "criteria_total": 7,
+    "mean_gross_bps": 220.70527047855427,
+    "mean_excess_bps": 40.73760342082834,
+    "excess_ci95_bps": [
+      -232.36619139940922,
+      320.0004195709417
+    ],
+    "second_half_excess_bps": -277.2095453743506,
+    "excess_without_top3_bps": -121.0619650141775,
+    "cash_S1_start_usd": 1000,
+    "cash_S1_end_usd": 2334.0757042178248,
+    "cash_S1_daily_close_drawdown": -0.6790047174282099,
+    "qualification": "Positive gross/conditional terminal cash does not establish incremental predictive advantage or executable income; lack of support is not proof of negative expected return or exhaustion of crypto edges."
+  },
+  "validation": {
+    "fresh_process_output_files_byte_identical": 5,
+    "canonical_sha256": "afa548f428edcc375b784c32dcf081d9520ce961c9316084e3f0a985dd11dbd2",
+    "independent_raw_checks": 27299,
+    "independent_static_cash_checks": 41348,
+    "independent_total": 68647,
+    "mismatches": 0,
+    "raw_audit_sha256": "8bbf725d46ab0143d78fa319355ada3d858f8eea69ad720c6380ac56fd7b08ae",
+    "cash_audit_sha256": "614523933a25c19e53bee9e1825550c4e7042cab5c49c02c3aa772950258b448",
+    "dynamic_S2_independently_audited": false,
+    "all_measurement_coverage_and_resolution_gates_pass": true,
+    "all_frozen_files_preserved": true
+  },
+  "BTC_capture": {
+    "reads": 6,
+    "bytes": 103109,
+    "http_200": 6,
+    "elapsed_mono_s": 5.884400791022927,
+    "min_start_gap_s": 1.1233562919660471,
+    "run_dir": "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001",
+    "root_approval_sha256": "28bcb73e91f641424079407be8042209852c72b330fa1726f7b9fbed88660005",
+    "independent_acceptance_sha256": "5314f30377fa17937c888318fb97138ab700c191e15b3f129114758ebbdba57a",
+    "state": "Completed, no active worker and no retry/resume."
+  },
+  "prompt": {
+    "kind": "One distinct crypto economic mechanism test after completed rejection",
+    "content_summary": "Load updated inventory and native-verdict. Preserve 007a and all earlier failures; do not retune or promote naive baselines. Choose ONE economically distinct crypto mechanism, preferably Solana, with concrete payer/forced uninformed flow, decision-time predictor and plausible small-capital friction. At most three targeted primary-source/metadata checks to select it. Freeze hypothesis, fixed decision-time universe, data/publication/label/entry/exit times, chronological training/evaluation/purging, baselines, missing-data behavior, costs/execution risks, finite $1k/$10k cash, uncertainty and rejection criteria BEFORE outcomes. Prepare compact replayable source/input contracts, exact request manifest, protocol/code/hashes and meaningful synthetic/causal/cash checks; root owns native real-data retrieval/execution after independent review. No real new features/thresholds/returns/PnL or market GETs during preparation. Proposed extra-data budget at most20GET/5MB/120s/1.1s starts/no retries or redirects; no forward collector. Data-gated mechanisms stay untested rather than economically rejected. No accounts/paid/keyed assumptions, secrets/licensed raw data, trades/signatures/transfers/purchases/messages elsewhere/settings/access changes/Git/old-goal resume/missing-folder restore. Stop after preparing one test for root review.",
+    "exact_text_location": "Latest user message in authorized Claude chat, submitted and visibly confirmed responding this check."
+  },
+  "active_experiment": "Preparation of one next distinct mechanism (selection pending) under Opus5.5 Max; Claude responding. Completed007a must not be restarted or retuned.",
+  "source_inventory": {
+    "path": "/Users/thomasou/.codex/context/research-sources.json",
+    "sha256": "1bb8bdbe2a82df543c6a5c1ecc49fb98ee7d830a6719201ab313809b27e0d734",
+    "updated_this_check": true,
+    "new_key": "research_state.parallel_studies.sol_usdc_share_capital_allocation.root_native_result_007a_v1_1"
+  },
+  "external_access_blocker_consecutive_checks": 0,
+  "blocker_cleared": "Versioned handoff independently verified and native capture/analysis completed.",
+  "new_active_collector": false,
+  "actual_trades_or_money_movement": 0,
+  "paused_old_goal_resumed": false,
+  "missing_original_folder_restored": false,
+  "notification": {
+    "decision": "NOTIFY",
+    "reason": "A new economic lead completed, failed five of seven frozen support criteria, and was independently reproduced with zero audit mismatches. No validated candidate or deployment."
+  },
+  "next_check": "Load newest checkpoint/inventory. Inspect exact chat running/model state; do not interrupt or duplicate. When idle review ONE next mechanism preparation against existing failures and source availability; root owns bounded native execution. Preserve all negative outcomes, no alpha claim without independent unused chronological and execution/cost validation."
+}

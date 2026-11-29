@@ -1,0 +1,49 @@
+{
+  "recorded_at_utc": "2026-11-15T04:30:36.507727+00:00",
+  "automation_id": "continue-crypto-research-with-claude",
+  "claude_chat": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "status": "PROTOCOL004_REJECTED_FORWARD_STATE_PILOT_REQUESTED",
+  "model": "Opus 5.5",
+  "effort": "Max",
+  "verified_before_prompt": true,
+  "last_completed_result": "/Users/thomasou/sol-research-staging-20261115/data/sol-retail-positioning-squeeze-20261115/results-004.md",
+  "independent_replay": {
+    "agent": "handoff_state_audit",
+    "mismatches": 0,
+    "trades": 177,
+    "months": 51,
+    "mean_net_bps_at10bps_side": 20.1,
+    "month95_bps": [
+      -95.15,
+      135.97
+    ],
+    "price_baseline_increment_bps": 10.68,
+    "increment95_bps": [
+      -130.65,
+      155.22
+    ],
+    "second_half_bps": -45.95,
+    "without5best_net_bps": -33.03,
+    "cash_start": 1000,
+    "cash_end": 853.53,
+    "completion_drawdown_percent": -70.99,
+    "gates_passed": 3,
+    "gates_total": 8
+  },
+  "qualifications": [
+    "Account ratio counts accounts, not net notional/leverage/retail identities/forced covering.",
+    "Clock-only B1 overlaps despite frozen nonoverlap baseline specification; no decision gate depends on B1.",
+    "Cash ledger proportional costs/reinvestment/no borrowing works, but actual fees/fills/eligibility and intraholding losses unverified.",
+    "Retrospective reused history; archived snapshot is not live publication proof.",
+    "One6minute execution-cost snapshot is not a stress-cost distribution; negative sequential quoted roundtrip is not atomic executable arbitrage."
+  ],
+  "ray_lst_status": "Untested/data-gated, not disproven economically. No invented historical reserve/fee state.",
+  "followup_sent_and_verified": true,
+  "followup_summary": "Choose feasible RAY earlier-accrual flow forecast or LST state-conditional discount data-quality pilot, followed by a prospective24h recorder only if data gate passes. Freeze universe/state timing/receipt clocks/baseline/horizon/minimum independent episodes and resource/stop limits first. No paidquota assumptions, duplicate processes or wallet actions. If neither feasible, document exact missingfield and select distinct accessible mechanism. Avoid more exposed SOL funding/price slicing.",
+  "active_work": "Claude responding; no pilot/collector process yet independently observed. Next check must inspect actual status before duplicate starts.",
+  "verified_alpha": false,
+  "financial_actions": 0,
+  "consecutive_external_blocker_checks": 0,
+  "workspace_warning": "No new information; original missing-folder warning not repeated.",
+  "notification_decision": "NOTIFY: independent rejection of low-cost variant and shift to prospective state-data feasibility."
+}

@@ -1,0 +1,15 @@
+{
+  "body_file": "raw/024-bn-BTCUSDT-2026-01.body",
+  "expected_bytes": 43807,
+  "expected_sha256": "a40e86beb4f1e6d4b19ca022c87b8b2f0e4e40874d349a5a75b27baa9634c858",
+  "id": "bn-BTCUSDT-2026-01",
+  "new_retrieval": true,
+  "original_index": 24,
+  "original_retrieval_timing_restored": false,
+  "send_mono": 302904.266751958,
+  "send_utc": "2026-11-15T23:39:09.373683+00:00",
+  "send_wall": 1794785949.373704,
+  "series": "X",
+  "source": "binance",
+  "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-01.zip"
+}

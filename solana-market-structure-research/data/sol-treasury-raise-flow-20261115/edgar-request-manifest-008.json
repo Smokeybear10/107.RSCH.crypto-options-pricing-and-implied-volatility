@@ -1,0 +1,158 @@
+{
+  "status": "PROPOSED_FOR_SEPARATE_ROOT_NATIVE_RETRIEVAL; not executed; zero requests made by the protocol-008 author",
+  "protocol": "008",
+  "purpose": "Enumerate every EDGAR 8-K document (primary documents and exhibits) filed 2025-01-01..2026-10-29 whose full text matches the frozen query, to define SOL-treasury capital-raise events (Item 3.02) and same-universe placebo filings. Filing metadata only; no market data.",
+  "allowed_origins": [
+    "https://efts.sec.gov"
+  ],
+  "query": {
+    "q": "\"Solana treasury\" OR \"SOL treasury\"",
+    "dateRange": "custom",
+    "startdt": "2025-01-01",
+    "enddt": "2026-10-29",
+    "forms": "8-K",
+    "semantics": "EDGAR full-text search: quoted exact phrases, capitalised OR, case-insensitive, covers each filing and all attachments since 2001; results ranked by relevance; page size 100 (EFTS FAQ and a schema-only 2001 probe read 2026-11-16)"
+  },
+  "anonymous": "No account, API key, cookie or login. SEC fair-access policy (read 2026-11-16): max 10 requests/second and a declared User-Agent of the form 'Sample Company Name AdminContact@<domain>'. Root supplies its existing declared EDGAR User-Agent; the protocol author supplies none.",
+  "limits": {
+    "reads": 20,
+    "total_bytes": 5000000,
+    "body_bytes": 600000,
+    "seconds": 120,
+    "spacing_s": 1.1,
+    "retries": 0,
+    "redirects": "not followed; a redirect is a failure"
+  },
+  "stop_rule": "Sequential, one request at a time, >= 1.1 s between request starts, in manifest order. After each page: stop when that page holds fewer than 100 hits, or when 100 x pages fetched >= hits.total.value of page 0. Any non-200, transport error, redirect, byte or time cap, or JSON parse failure stops all retrieval: no retry, resume or replacement. If hits.total.value of page 0 exceeds 2000 the enumeration cannot complete within this budget and p008 stops with DATA GATE.",
+  "save_rule": "Every response body is written whole to disk and fsynced, and its receipt appended, before the next request; hashes computed from the saved bytes (same durability rules as the 007a v1.1 BTC capture).",
+  "expected_layout": {
+    "run_dir": "sol-treasury-raise-flow-20261115/edgar-efts-008/run-001 (relative to the data root)",
+    "bodies": "raw/00.body .. raw/NN.body, index = position in requests[] (pages fetched are a prefix of requests[])",
+    "receipts": "receipts.ndjson, one JSON object per request in order: index, id, url, method, status, response_url, eof, error, json_parse_success, body_file, bytes, saved_bytes, raw_response_sha256, send_utc, recv_utc, send_mono, recv_mono, gap_start_s (null for the first request)",
+    "required_terminal_status": "STOPPED.json with reason COMPLETED, reads equal to the receipts count, no_retry true, bytes equal to the receipts' total and elapsed_s <= 120"
+  },
+  "completeness_checked_by_p008": "every page reports the same hits.total.value with relation 'eq'; pages before the last hold exactly 100 hits; document _id values are unique across pages and their count equals hits.total.value; the pages fetched equal ceil(total/100) (or one more empty page)",
+  "estimated_bytes": "about 60-120 KB per 100-hit page (estimate from the schema probe's row shape, not measured)",
+  "requests": [
+    {
+      "id": "efts-sol-treasury-8k-p00",
+      "method": "GET",
+      "from": 0,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=0"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p01",
+      "method": "GET",
+      "from": 100,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=100"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p02",
+      "method": "GET",
+      "from": 200,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=200"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p03",
+      "method": "GET",
+      "from": 300,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=300"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p04",
+      "method": "GET",
+      "from": 400,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=400"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p05",
+      "method": "GET",
+      "from": 500,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=500"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p06",
+      "method": "GET",
+      "from": 600,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=600"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p07",
+      "method": "GET",
+      "from": 700,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=700"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p08",
+      "method": "GET",
+      "from": 800,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=800"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p09",
+      "method": "GET",
+      "from": 900,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=900"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p10",
+      "method": "GET",
+      "from": 1000,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1000"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p11",
+      "method": "GET",
+      "from": 1100,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1100"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p12",
+      "method": "GET",
+      "from": 1200,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1200"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p13",
+      "method": "GET",
+      "from": 1300,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1300"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p14",
+      "method": "GET",
+      "from": 1400,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1400"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p15",
+      "method": "GET",
+      "from": 1500,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1500"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p16",
+      "method": "GET",
+      "from": 1600,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1600"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p17",
+      "method": "GET",
+      "from": 1700,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1700"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p18",
+      "method": "GET",
+      "from": 1800,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1800"
+    },
+    {
+      "id": "efts-sol-treasury-8k-p19",
+      "method": "GET",
+      "from": 1900,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1900"
+    }
+  ]
+}

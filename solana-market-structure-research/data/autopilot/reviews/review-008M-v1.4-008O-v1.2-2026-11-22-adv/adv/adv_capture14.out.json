@@ -1,0 +1,212 @@
+{
+ "capture_sha256": "2758a57bbc94d32d0991fa7241b77ceee5568e3ba710ac49a95a5292b74bd23e",
+ "list_check_listed_not_required_file_changed": {
+  "calls": [],
+  "exit": 2,
+  "why": "frozen list check failed: protocol-008M-v1.4.md missing or differs from the frozen list"
+ },
+ "privacy": {
+  "E1": {
+   "bytes": 74,
+   "headers_saved": [
+    "content-length",
+    "content-type",
+    "x-echo"
+   ],
+   "on_disk": {
+    "address_prefix": [
+     "receipts.ndjson"
+    ],
+    "local_part": [
+     "receipts.ndjson"
+    ],
+    "pct": [
+     "receipts.ndjson"
+    ]
+   },
+   "received_bytes": 74,
+   "status": 200,
+   "stop_reason": "COMPLETED"
+  },
+  "E10": {
+   "bytes": 0,
+   "headers_saved": [
+    "content-length"
+   ],
+   "on_disk": {},
+   "received_bytes": 0,
+   "status": 404,
+   "stop_reason": "FAILED: HTTP 404"
+  },
+  "E2": {
+   "bytes": 120,
+   "headers_saved": [
+    "content-length",
+    "content-type"
+   ],
+   "on_disk": {
+    "address_prefix": [
+     "raw/00.body"
+    ],
+    "json_u": [
+     "raw/00.body"
+    ],
+    "local_part": [
+     "raw/00.body"
+    ]
+   },
+   "received_bytes": 120,
+   "status": 200,
+   "stop_reason": "COMPLETED"
+  },
+  "E3": {
+   "bytes": 74,
+   "headers_saved": [
+    "content-length",
+    "x-echo"
+   ],
+   "on_disk": {
+    "address_prefix": [
+     "receipts.ndjson"
+    ],
+    "html_entity": [
+     "receipts.ndjson"
+    ],
+    "local_part": [
+     "receipts.ndjson"
+    ]
+   },
+   "received_bytes": 74,
+   "status": 200,
+   "stop_reason": "COMPLETED"
+  },
+  "E4": {
+   "bytes": 0,
+   "headers_saved": [],
+   "on_disk": {},
+   "received_bytes": 0,
+   "status": 403,
+   "stop_reason": "FAILED: privacy: the response echoed the declared User-Agent; neither body nor headers saved"
+  },
+  "E5": {
+   "bytes": 0,
+   "headers_saved": [
+    "content-length",
+    "x-echo"
+   ],
+   "on_disk": {
+    "address_prefix": [
+     "receipts.ndjson"
+    ],
+    "local_part": [
+     "receipts.ndjson"
+    ],
+    "pct": [
+     "receipts.ndjson"
+    ]
+   },
+   "received_bytes": 9,
+   "status": 403,
+   "stop_reason": "FAILED: HTTP 403"
+  },
+  "E6": {
+   "bytes": 74,
+   "headers_saved": [
+    "content-length",
+    "x-echo"
+   ],
+   "on_disk": {
+    "address_prefix": [
+     "receipts.ndjson"
+    ],
+    "name": [
+     "receipts.ndjson"
+    ]
+   },
+   "received_bytes": 74,
+   "status": 200,
+   "stop_reason": "COMPLETED"
+  },
+  "E7": {
+   "bytes": 74,
+   "headers_saved": [
+    "content-length",
+    "x-echo"
+   ],
+   "on_disk": {
+    "b64": [
+     "receipts.ndjson"
+    ]
+   },
+   "received_bytes": 74,
+   "status": 200,
+   "stop_reason": "COMPLETED"
+  },
+  "E8": {
+   "bytes": 74,
+   "headers_saved": [
+    "content-length",
+    "x-echo"
+   ],
+   "on_disk": {
+    "address_prefix": [
+     "receipts.ndjson"
+    ],
+    "local_part": [
+     "receipts.ndjson"
+    ]
+   },
+   "received_bytes": 74,
+   "status": 200,
+   "stop_reason": "COMPLETED"
+  },
+  "E9": {
+   "bytes": 0,
+   "headers_saved": [],
+   "on_disk": {},
+   "received_bytes": 0,
+   "status": 200,
+   "stop_reason": "FAILED: privacy: the response echoed the declared User-Agent; neither body nor headers saved"
+  }
+ },
+ "runner_interrupt": {
+  "phase1": {
+   "calls": [
+    "phase1"
+   ],
+   "outcome": "raised KeyboardInterrupt",
+   "phase1_run_dir_exists": true,
+   "record_written": false
+  },
+  "plan2": {
+   "calls": [
+    "phase1",
+    "plan2"
+   ],
+   "outcome": "raised KeyboardInterrupt",
+   "phase1_run_dir_exists": true,
+   "record_written": false
+  }
+ },
+ "runner_sha256": "ee850132e5f437cbdd6f3080cb14a27ea132c3bf8601960dc0ca3207ef18ad4c",
+ "scrub_examples": {
+  "address_inside_a_token": "ValueError: xsynthetic.<ua>@example.invalid",
+  "name_word_HTTP": "<ua> 403",
+  "single_letter_name": "TimeoutError: a request deadline"
+ },
+ "ua_ok": {
+  "HTTP synthetic.probe@example.invalid": true,
+  "S synthetic.probe@example.invalid": true,
+  "Synthetic  Probe   synthetic.probe@example.invalid": true,
+  "Synthetic ( synthetic.probe@example.invalid )": true,
+  "Synthetic .probe@example.invalid": true,
+  "Synthetic < synthetic.probe@example.invalid >": true,
+  "Synthetic Probe synthetic.probe@example.invalid": true,
+  "Synthetic probe..x@example.invalid": true,
+  "Synthetic synthetic.probe%40x@example.invalid": true,
+  "Synthetic synthetic.probe@-example.invalid": true,
+  "Synthetic synthetic.probe@example.invalid\t": false,
+  "Synthetic synthetic.probe@example.invalid synthetic": true,
+  "Synthetic synthetic.probe@localhost": false
+ }
+}

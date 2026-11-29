@@ -1,0 +1,158 @@
+{
+  "every_mutant_caught": true,
+  "protocol_code_sha256": "233cadfe17eb31c9939511539cb9a9f49daf7661a71092035e83ee8ab21b210c",
+  "results": {
+    "asof_uses_any_primary_of_issuer": {
+      "code_sha256": "d5bc97a15ee56d1b786e56fb56104df03603ca92bc41c6fa32b8812bb1aea20a",
+      "failed_checks": [
+        "baseline_every_accession_class_and_asof_as_planted",
+        "counts_as_planted"
+      ],
+      "mutation": {
+        "new": "earlier = [p for p in prim if set(p['ciks'].split(';')) & mine]",
+        "old": "earlier = [p for p in prim if set(p['ciks'].split(';')) & mine and p['_dec'] < r['_dec']]"
+      }
+    },
+    "assumed_lag_shortened_to_60_min": {
+      "code_sha256": "345d3eab00da587d6301c96ac02163c9f17c67c2dc8bd92c2ccdd1c121d7b882",
+      "failed_checks": [
+        "decision_mapping_edges"
+      ],
+      "mutation": {
+        "new": "ASSUMED_LAG_S = 3600 ",
+        "old": "ASSUMED_LAG_S = 5400 "
+      }
+    },
+    "coverage_boundary_ignored": {
+      "code_sha256": "051026f00a1c77acc3b2f0a9a0cee2283de39bbbb67ab6b50408fc9eb5f46642",
+      "failed_checks": [
+        "baseline_every_accession_class_and_asof_as_planted",
+        "denominators_as_planted",
+        "status_vector_as_planted"
+      ],
+      "mutation": {
+        "new": "            if True:\n",
+        "old": "            if within:\n"
+      }
+    },
+    "cutoff_treated_as_22h": {
+      "code_sha256": "b2eea95a0124727ce36863652ac399bd715df89ba5629608a3794ef38d9ec4ab",
+      "failed_checks": [
+        "TEST_HARNESS_ERROR: AssertionError: reading-robust decision invariant broken at 2025-12-16T17:30:01"
+      ],
+      "mutation": {
+        "new": "CUTOFF = datetime.time(22, 0, 59)",
+        "old": "CUTOFF = datetime.time(17, 30, 0)"
+      }
+    },
+    "filing_date_consistency_ignored": {
+      "code_sha256": "d54ad5016da2b8ef8d12fa345f92e9266b0146dda9c7f0106a084ee2187ff6f5",
+      "failed_checks": [
+        "baseline_every_accession_class_and_asof_as_planted",
+        "classes_by_reading_as_planted",
+        "counts_as_planted",
+        "denominators_as_planted",
+        "oracle_agrees_every_timed_row",
+        "utc_encoding_oracle_agrees_no_reading_chosen"
+      ],
+      "mutation": {
+        "new": "        return ('REG', decision_for(u))",
+        "old": "        return ('REG', decision_for(u)) if fd == wall.date() else (A_ADJ, None)"
+      }
+    },
+    "phase2_fetches_every_issuer": {
+      "code_sha256": "d89abf8125a496357adeb7abcea83c0a65ce32d101f71e97ed4ebad787952ed2",
+      "failed_checks": [
+        "baseline_every_accession_class_and_asof_as_planted",
+        "counts_as_planted",
+        "coverage_unknown_not_replaced",
+        "denominators_as_planted",
+        "event_class_gate_counts_primary_documents",
+        "no_primary_universe_valid",
+        "oracle_agrees_every_timed_row",
+        "phase2_plan_exact_allowlisted_min_cik_per_primary",
+        "status_vector_as_planted",
+        "unplanned_phase2_retrieval_gates"
+      ],
+      "mutation": {
+        "new": "    fetch = sorted(set(a['ciks'][0] for a in acc.values()))",
+        "old": "    fetch = sorted(set(a['ciks'][0] for a in acc.values() if a['primary']))"
+      }
+    },
+    "semantics_gate_disabled": {
+      "code_sha256": "a3a0a45be1cf91516e17f36261ee56cf8b51837ae28a9b06311dc68a2a14e801",
+      "failed_checks": [
+        "implausible_semantics_gate"
+      ],
+      "mutation": {
+        "new": "    elif False:",
+        "old": "    elif best * 100 < DIAG['inside_min_pct'] * n:"
+      }
+    },
+    "shard_health_ignored": {
+      "code_sha256": "622596b96748f1444e35f2443f8d85897a182c728baac9a85cf8574d6b012100",
+      "failed_checks": [
+        "gate_shard_failed",
+        "gate_shard_failures_listed",
+        "gate_shard_sum",
+        "gate_shards_missing"
+      ],
+      "mutation": {
+        "new": "        sp = None\n",
+        "old": "        sp = shards_problem(data.get('_shards'))\n"
+      }
+    },
+    "single_reading_et_wall_only": {
+      "code_sha256": "d9e3cc45278b58d1a8edd6bacbcad0c9984bd274f3d5f80f9efa0a8f82e4a8b3",
+      "failed_checks": [
+        "ambiguous_world_classified_without_choosing",
+        "baseline_every_accession_class_and_asof_as_planted",
+        "calendar_robust_window_edges_and_margin",
+        "classes_by_reading_as_planted",
+        "counts_as_planted",
+        "decision_mapping_edges",
+        "denominators_as_planted",
+        "oracle_agrees_every_timed_row",
+        "status_vector_as_planted",
+        "utc_encoding_oracle_agrees_no_reading_chosen"
+      ],
+      "mutation": {
+        "new": "READINGS = (R_ET,)",
+        "old": "READINGS = (R_ET, R_EST, R_UTC)"
+      }
+    },
+    "timed_out_ignored": {
+      "code_sha256": "baddad3b6a46bf39d08bf4e0e13ec4091dbce9f5951e1f5a7c4e91592245ca49",
+      "failed_checks": [
+        "gate_timed_out",
+        "gate_timed_out_missing"
+      ],
+      "mutation": {
+        "new": "        if False:\n",
+        "old": "        if to is not False:\n"
+      }
+    },
+    "ua_attestation_ignored": {
+      "code_sha256": "5447451a3607e2879dd0f3a5be3c24e1ab2803ee5290250ef2b219959942e69b",
+      "failed_checks": [
+        "gate_phase1_ua_missing",
+        "gate_phase2_ua_missing"
+      ],
+      "mutation": {
+        "new": "    if False:",
+        "old": "    if rec.get('user_agent_declared') is not True:"
+      }
+    },
+    "unmutated": {
+      "code_sha256": "233cadfe17eb31c9939511539cb9a9f49daf7661a71092035e83ee8ab21b210c",
+      "failed_checks": [],
+      "mutation": null
+    }
+  },
+  "runtime": {
+    "machine": "aarch64",
+    "python": "3.10.12",
+    "system": "Linux"
+  },
+  "what": "Protocol 008-M v1.1 fixture sensitivity: seeded mutants of p008m.py against test_p008m.py"
+}

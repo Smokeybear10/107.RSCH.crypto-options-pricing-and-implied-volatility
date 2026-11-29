@@ -1,0 +1,136 @@
+{
+ "mutants": 14,
+ "survivors": [
+  "premium_band_accepts_x12",
+  "premium_annual_cap_removed",
+  "cde_symbol_unchecked",
+  "cde_rate_cap_removed",
+  "kobe_dup_ignored",
+  "kobe_unreadable_date_ignored",
+  "binance_dup_ignored",
+  "binance_rate_cap_removed",
+  "us_min_months_8",
+  "fund_gap_edges_ignored",
+  "phase2_dir_absent_ignored",
+  "retry_after_cap_ignored",
+  "retry_after_floor_ignored"
+ ],
+ "results": [
+  {
+   "kind": "p009",
+   "mutant": "premium_band_accepts_x12",
+   "caught": false,
+   "how": "failed checks",
+   "where": null,
+   "failed": []
+  },
+  {
+   "kind": "p009",
+   "mutant": "premium_spread_unchecked",
+   "caught": true,
+   "how": "harness error",
+   "error": "ZeroDivisionError: float division by zero",
+   "trace": [
+    "    slope = math.fsum((x - mx) * (y - my) for x, y in zip(xs, ys)) / math.fsum((x - mx) ** 2 for x in xs)",
+    "            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "ZeroDivisionError: float division by zero"
+   ]
+  },
+  {
+   "kind": "p009",
+   "mutant": "premium_annual_cap_removed",
+   "caught": false,
+   "how": "failed checks",
+   "where": null,
+   "failed": []
+  },
+  {
+   "kind": "p009",
+   "mutant": "cde_symbol_unchecked",
+   "caught": false,
+   "how": "failed checks",
+   "where": null,
+   "failed": []
+  },
+  {
+   "kind": "p009",
+   "mutant": "cde_rate_cap_removed",
+   "caught": false,
+   "how": "failed checks",
+   "where": null,
+   "failed": []
+  },
+  {
+   "kind": "p009",
+   "mutant": "kobe_dup_ignored",
+   "caught": false,
+   "how": "failed checks",
+   "where": null,
+   "failed": []
+  },
+  {
+   "kind": "p009",
+   "mutant": "kobe_unreadable_date_ignored",
+   "caught": false,
+   "how": "failed checks",
+   "where": null,
+   "failed": []
+  },
+  {
+   "kind": "p009",
+   "mutant": "binance_dup_ignored",
+   "caught": false,
+   "how": "failed checks",
+   "where": null,
+   "failed": []
+  },
+  {
+   "kind": "p009",
+   "mutant": "binance_rate_cap_removed",
+   "caught": false,
+   "how": "failed checks",
+   "where": null,
+   "failed": []
+  },
+  {
+   "kind": "p009",
+   "mutant": "us_min_months_8",
+   "caught": false,
+   "how": "failed checks",
+   "where": null,
+   "failed": []
+  },
+  {
+   "kind": "p009",
+   "mutant": "fund_gap_edges_ignored",
+   "caught": false,
+   "how": "failed checks",
+   "where": null,
+   "failed": []
+  },
+  {
+   "kind": "p009",
+   "mutant": "phase2_dir_absent_ignored",
+   "caught": false,
+   "how": "failed checks",
+   "where": null,
+   "failed": []
+  },
+  {
+   "kind": "capture",
+   "mutant": "retry_after_cap_ignored",
+   "caught": false,
+   "how": "failed checks",
+   "where": "capture tests",
+   "failed": []
+  },
+  {
+   "kind": "capture",
+   "mutant": "retry_after_floor_ignored",
+   "caught": false,
+   "how": "failed checks",
+   "where": "capture tests",
+   "failed": []
+  }
+ ]
+}

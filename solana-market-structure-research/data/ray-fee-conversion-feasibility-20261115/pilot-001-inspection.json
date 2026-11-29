@@ -1,0 +1,314 @@
+{
+ "pools": [
+  {
+   "pool": "5mfjy2Ns9MWuVB6z3N1oFGJKSd6RyG2PAdyH2wDKDaMY",
+   "type": "CLMM",
+   "pair": "CC/USDC",
+   "api_tvl_usd": 95912102.34,
+   "api_volume24h_usd": 100167.91923668473,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "7LvpRn17sxFxeouxoQPjdmG8EqbfffA9wrVgUXwaedz8",
+   "type": "CLMM",
+   "pair": "XYL/XRHY",
+   "api_tvl_usd": 54555415.59,
+   "api_volume24h_usd": 0,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "CMXyniJsiaXztUWxSfw8pSJa8V8P9cFy4q8GceQbBvjn",
+   "type": "CLMM",
+   "pair": "NIGHT/USDC",
+   "api_tvl_usd": 49698334.82,
+   "api_volume24h_usd": 144550.73981051866,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "5tFBJjP6dUpFBuzu9Zq7bzyijL74TFdnQpTZz3dThWP5",
+   "type": "CLMM",
+   "pair": "XDC/USDC",
+   "api_tvl_usd": 33688071.67,
+   "api_volume24h_usd": 432883.37125840277,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "A7CghWAv6mjM7odbj3q7THpHVMvnx8F1D8z81FmSd7pM",
+   "type": "CLMM",
+   "pair": "UODF/USDC",
+   "api_tvl_usd": 32128383.86,
+   "api_volume24h_usd": 279822.5193332587,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "EKyUMRipKW7iorYqmA3NJvttrGSGQGixSQHM9v4r2V9q",
+   "type": "CLMM",
+   "pair": "USDA/USDC",
+   "api_tvl_usd": 32128352.04,
+   "api_volume24h_usd": 279822.51934081025,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "2947S8urosfEypvCN1bQAV3nBhjx7r8mXGmzFD7HC9F3",
+   "type": "CLMM",
+   "pair": "NATF/USDC",
+   "api_tvl_usd": 32128333.87,
+   "api_volume24h_usd": 298246.80230683676,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "7K3DsmJKW2gfKN9sLH6RQa7nKP11xFi7gCBqByBfcxtV",
+   "type": "CLMM",
+   "pair": "USDC/AODF",
+   "api_tvl_usd": 32128323.19,
+   "api_volume24h_usd": 279822.50795659685,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "D2MZqbeq6sdBgwFi723fWNKxMC9ozPb5LP71jjmHG5FL",
+   "type": "CLMM",
+   "pair": "GRAM/USDC",
+   "api_tvl_usd": 32128314.92,
+   "api_volume24h_usd": 279823.9130038931,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "58wbyA5FfSV9jrepce3W3vGukxNhmpYgaW4ZcMGQSADx",
+   "type": "CLMM",
+   "pair": "DOG/USDC",
+   "api_tvl_usd": 32128302.32,
+   "api_volume24h_usd": 279822.51934608555,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "BMdRis9jSPqmzVf1zUKW8SFCgFqPPLRaXaMwd97kzzRp",
+   "type": "CLMM",
+   "pair": "DOOM/USDC",
+   "api_tvl_usd": 32128301.2,
+   "api_volume24h_usd": 279822.5193452941,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "BqPC5X4d3DM7JyQBRQnA5D6HbGDque4C6r3451S7ciVN",
+   "type": "CPMM",
+   "pair": "XYL/XRHY",
+   "api_tvl_usd": 30874533.82,
+   "api_volume24h_usd": 0,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "53nHvrfyjmtQ1R1kiBZExGxxLTyv6w1FHUhXcAU6R1vW",
+   "type": "CPMM",
+   "pair": "XYL/XPTY",
+   "api_tvl_usd": 30726113.35,
+   "api_volume24h_usd": 0,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "C8zRJVPZdPQSNuAStWpGbNYAkcVR6WpQCtHZmN55x1v8",
+   "type": "CLMM",
+   "pair": "UITP/USDT",
+   "api_tvl_usd": 19475359.53,
+   "api_volume24h_usd": 0,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "De8ckf1ReEnZRzzqTpyBmhGvoUwzLsgk1JjqnsyifUVF",
+   "type": "CLMM",
+   "pair": "GFT/USD1",
+   "api_tvl_usd": 19383643.35,
+   "api_volume24h_usd": 0,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "HpgV2jnzgrGfrZjeZGkHgTnEgRFAhtzCVuk3BRFTFJwk",
+   "type": "CLMM",
+   "pair": "USDC/TRX",
+   "api_tvl_usd": 11945286.73,
+   "api_volume24h_usd": 33819.300455939156,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "BCDdHonby65iduz3Ev3c9v5XjNkzyu5e56KRFHpBM4T9",
+   "type": "CLMM",
+   "pair": "USD1/USDC",
+   "api_tvl_usd": 9897951.84,
+   "api_volume24h_usd": 520850.59763471194,
+   "bytes_changed_snapshot1_to_3": 21,
+   "fields_changed": [
+    "sqrtPrice",
+    "feeGrowthA",
+    "feeGrowthB",
+    "protocolA",
+    "protocolB",
+    "fundA",
+    "fundB"
+   ]
+  },
+  {
+   "pool": "2dnDuuXXXH9fMcgpB1mTxrxW5aeN6ahKxhwdSeV17FMM",
+   "type": "CPMM",
+   "pair": "XYL/USDY",
+   "api_tvl_usd": 9169780.31,
+   "api_volume24h_usd": 0,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "34a1MavYdHqhXwvP64TtHenhEUYYB7SHPPUDo5ufVvFs",
+   "type": "CLMM",
+   "pair": "ARGUS/USDC",
+   "api_tvl_usd": 6097640.17,
+   "api_volume24h_usd": 609.8076156584926,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  },
+  {
+   "pool": "68QmpW7N5Rf9vgKtBAjeNegztxNpUF2D7rWxp4eoKena",
+   "type": "CPMM",
+   "pair": "USDY/XRHY",
+   "api_tvl_usd": 5404970.14,
+   "api_volume24h_usd": 0,
+   "bytes_changed_snapshot1_to_3": 0,
+   "fields_changed": []
+  }
+ ],
+ "active_pools": 1,
+ "configs": [
+  {
+   "config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+   "type": "CLMM",
+   "tradeFeeRate": 100,
+   "protocolFeeRate": 120000,
+   "fundFeeRate": 40000
+  },
+  {
+   "config": "E64NGkDLLCdQ2yFNPcavaKptrEgmiQaNykUuLC1Qgwyp",
+   "type": "CLMM",
+   "tradeFeeRate": 2500,
+   "protocolFeeRate": 120000,
+   "fundFeeRate": 40000
+  },
+  {
+   "config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+   "type": "CPMM",
+   "tradeFeeRate": 2500,
+   "protocolFeeRate": 120000,
+   "fundFeeRate": 40000,
+   "creatorFeeRate": 500
+  },
+  {
+   "config": "6tBc3ABLaYTTWu94DiRD5PWi92HML34UpAQ8pPTYgudw",
+   "type": "CLMM",
+   "tradeFeeRate": 40000,
+   "protocolFeeRate": 120000,
+   "fundFeeRate": 40000
+  },
+  {
+   "config": "3XCQJQryqpDvvZBfGxR7CLAw5dpGJ9aa7kt1jRLdyxuZ",
+   "type": "CLMM",
+   "tradeFeeRate": 500,
+   "protocolFeeRate": 120000,
+   "fundFeeRate": 40000
+  },
+  {
+   "config": "BgxH5ifebqHDuiADWKhLjXGP5hWZeZLoCdmeWJLkRqLP",
+   "type": "CPMM",
+   "tradeFeeRate": 3000,
+   "protocolFeeRate": 120000,
+   "fundFeeRate": 40000,
+   "creatorFeeRate": 500
+  }
+ ],
+ "transactions": {
+  "S5_transaction_clmm_collection": {
+   "slot": 469639320,
+   "blockTime": 1794726314,
+   "programs": [
+    "ComputeBudget111111111111111111111111111111",
+    "routeUGWgWzqBWFcrCfv8tritsqukccJPu3q5GPP3xS"
+   ],
+   "token_deltas": [
+    {
+     "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "owner": "projjosVCPQH49d5em7VYS7fJZzaqKixqKtus7yk416",
+     "delta_raw_units": -11082184,
+     "decimals": 6
+    },
+    {
+     "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+     "owner": "projjosVCPQH49d5em7VYS7fJZzaqKixqKtus7yk416",
+     "delta_raw_units": 8029459,
+     "decimals": 6
+    },
+    {
+     "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "owner": "7DFVkReyQT52W1ocZ6Xuva1QSqa6KeGuk9boGALi9C4H",
+     "delta_raw_units": 11082184,
+     "decimals": 6
+    },
+    {
+     "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+     "owner": "7DFVkReyQT52W1ocZ6Xuva1QSqa6KeGuk9boGALi9C4H",
+     "delta_raw_units": -8029459,
+     "decimals": 6
+    }
+   ]
+  },
+  "S5_transaction_ray_buyback_holding": {
+   "slot": 469634449,
+   "blockTime": 1794725266,
+   "programs": [
+    "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+    "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+   ],
+   "token_deltas": [
+    {
+     "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+     "owner": "PNLCEXttgDdmAe7KoPgWDXWWAEHW14yPcGJRTA8BpvF",
+     "delta_raw_units": -102,
+     "decimals": 6
+    },
+    {
+     "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+     "owner": "DdHDoz94o2WJmD9myRobHCwtx1bESpHTd4SSPe6VEZaz",
+     "delta_raw_units": 102,
+     "decimals": 6
+    }
+   ]
+  }
+ },
+ "signature_lists": {
+  "S5_signatures_clmm_collection": {
+   "n": 10,
+   "failed": 0,
+   "span_s": 75
+  },
+  "S5_signatures_cpmm_collection": {
+   "n": 10,
+   "failed": 10,
+   "span_s": 33
+  },
+  "S5_signatures_ray_buyback_holding": {
+   "n": 10,
+   "failed": 0,
+   "span_s": 36248
+  }
+ }
+}

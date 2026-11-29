@@ -1,0 +1,48 @@
+{
+  "automation_id": "continue-crypto-research-with-claude",
+  "checked_utc": "2026-11-16T02:33:30.635688+00:00",
+  "prior_checkpoint": "/Users/thomasou/sol-research-staging-20261115/crypto-claude-loop/20261116-021553-007a-reproduced-rejection-next-mechanism-running.json",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model": {
+    "selected": "Opus 5.5",
+    "effort": "Max",
+    "observed_current_selector": true,
+    "Fable": "Previously credit blocked; authorized fallback unchanged. No blocked-model retry or purchase."
+  },
+  "current_observation": {
+    "running": true,
+    "visible_activity": "Creating test_p008.py",
+    "visible_elapsed": "17m 42s",
+    "new_completed_result": false
+  },
+  "last_reviewed_result": {
+    "status": "007a v1.1 NOT_SUPPORTED_EXPLORATORY_INDEPENDENTLY_REPRODUCED",
+    "verdict_path": "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/native-verdict-007a-v1.1.json",
+    "verdict_sha256": "bbd61eb03437c761770441a4ab094f426b8801d715c3e53794a2fab8d6247247",
+    "independent_checks": 68647,
+    "mismatches": 0,
+    "already_notified": true
+  },
+  "prompt": {
+    "new_prompt_sent_this_check": false,
+    "unchanged_active_prompt": "Previous checkpoint prompt requests one economically distinct crypto mechanism, preferably Solana; freeze source/data/causal timing/universe/controls/costs/finite cash/rejection rules and replayable code plus fixtures before root-owned real outcomes. No market GETs during preparation; all financial/account/access/Git/collector boundaries remain.",
+    "exact_text_location": "Latest user message in exact authorized Claude chat."
+  },
+  "active_experiment": "Protocol008 preparation. Claude is writing test_p008.py; mechanism and new artifacts await completed idle review. No interruption, duplicate prompt, test, collector or data retrieval started by root.",
+  "source_inventory": {
+    "path": "/Users/thomasou/.codex/context/research-sources.json",
+    "sha256": "1bb8bdbe2a82df543c6a5c1ecc49fb98ee7d830a6719201ab313809b27e0d734",
+    "updated_this_check": false
+  },
+  "external_access_blocker_consecutive_checks": 0,
+  "data_GETs_this_check": 0,
+  "real_financial_outcomes_this_check": 0,
+  "actual_trades_or_money_movement": 0,
+  "paused_old_goal_resumed": false,
+  "missing_original_folder_restored": false,
+  "notification": {
+    "decision": "DONT_NOTIFY",
+    "reason": "Claude is still running the previously authorized preparation; no new completed result or actionable blocker."
+  },
+  "next_check": "Read latest checkpoint and canonical inventory, inspect exact chat running/model state. Do not interrupt or duplicate while responding. Once idle review protocol008 mechanism, source availability, freeze/causal/execution rules and local code artifacts before any root-owned real run. Preserve all007a and older failures; no alpha claim without independent unused chronological and executable validation."
+}

@@ -1,0 +1,18 @@
+Morpho Midnight probe 001 freeze
+frozen_utc: 2026-11-15T09:17:14Z
+statement: written before any market or position read of probe 001; only official docs, the morpho-org/midnight and morpho-org/sdks sources, and the docs example market (offline) were read. T_SAMPLE = 1794733920 (2026-11-15T09:12:00Z).
+sha256:
+  2d8299c54c796b04612c01bb05e47a774d586677f90d9fd6ca65d4d87901df0e  probe-001.md
+  289e4a7ecbcbfb247910cc4d3c4c46db2a7e7847dae71bc9c51df6bdc28a6d80  morpho_probe_001_worker.js
+  f823bd0749f152673f9e097f9e0e81d62dbf63ef2550ff45aaa0803f5e7376a5  morpho_probe_001_launcher.js
+  20b0c8868ee0f7094d53a07c030840c412fa2cb461c2124ad6a839288170482e  decode_probe_001.py
+  fb3236f2a2d783e75e5a49c287e2d9ffc41bb56c872c51cd66d69283b27c56a6  keccak_abi.py
+  c5fa2c621fafc780b84360f4088442ae30db360c82a30befaf0a19a59ceacd7a  sources-SHA256SUMS.txt
+  f3f6c856ebb2d445d58104c997e04dc2540e5e66577ed2f2019b524d8a3d8fc6  selftest-001/run_selftest.js
+  f71079483574221fc3c0bd31d8d4decb609fa003f4449de0e589666273b4f6e4  selftest-001/fixture.json
+  c26fe5a7ae7bd047b6873ea77be72e4cbe583d919a27ae5ffe66c3894ca78117  selftest-001/selftest-results.json
+  2bf7d570a3f13f0a0188d44961d3aea2fcf61a504bcbedc72830ca4ac5af0f2b  selftest-001/README.md
+worker_function_sha256 (expW): 289e4a7ecbcbfb247910cc4d3c4c46db2a7e7847dae71bc9c51df6bdc28a6d80
+launcher_function_sha256 (expL): f823bd0749f152673f9e097f9e0e81d62dbf63ef2550ff45aaa0803f5e7376a5
+launch call: "(async () => {\n" + <worker file> + "\n" + <launcher file> + "\nreturn await MORPL(<expW>, <expL>, MORPW);\n})()"
+export call per part k: "(async () => await window.__morpho001.exportPart(k))()"

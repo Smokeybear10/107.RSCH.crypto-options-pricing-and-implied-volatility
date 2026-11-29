@@ -1,0 +1,289 @@
+{
+ "none": {
+  "kobe.mainnet.jito.network": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "data.binance.vision": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "fred.stlouisfed.org": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "api.exchange.fairx.net": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  }
+ },
+ "https_proxy_with_port": {
+  "kobe.mainnet.jito.network": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  },
+  "data.binance.vision": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  },
+  "fred.stlouisfed.org": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  },
+  "api.exchange.fairx.net": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  }
+ },
+ "HTTPS_PROXY_upper_only": {
+  "kobe.mainnet.jito.network": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  },
+  "data.binance.vision": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  },
+  "fred.stlouisfed.org": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  },
+  "api.exchange.fairx.net": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  }
+ },
+ "schemeless_no_port": {
+  "kobe.mainnet.jito.network": {
+   "urllib": "proxy.example:443",
+   "preflight": "proxy.example:443",
+   "match": true
+  },
+  "data.binance.vision": {
+   "urllib": "proxy.example:443",
+   "preflight": "proxy.example:443",
+   "match": true
+  },
+  "fred.stlouisfed.org": {
+   "urllib": "proxy.example:443",
+   "preflight": "proxy.example:443",
+   "match": true
+  },
+  "api.exchange.fairx.net": {
+   "urllib": "proxy.example:443",
+   "preflight": "proxy.example:443",
+   "match": true
+  }
+ },
+ "https_scheme_proxy": {
+  "kobe.mainnet.jito.network": {
+   "urllib": "proxy.example:443",
+   "preflight": "proxy.example:443",
+   "match": true
+  },
+  "data.binance.vision": {
+   "urllib": "proxy.example:443",
+   "preflight": "proxy.example:443",
+   "match": true
+  },
+  "fred.stlouisfed.org": {
+   "urllib": "proxy.example:443",
+   "preflight": "proxy.example:443",
+   "match": true
+  },
+  "api.exchange.fairx.net": {
+   "urllib": "proxy.example:443",
+   "preflight": "proxy.example:443",
+   "match": true
+  }
+ },
+ "user_only": {
+  "kobe.mainnet.jito.network": {
+   "urllib": "proxy.example:8080",
+   "preflight": "proxy.example:8080",
+   "match": true
+  },
+  "data.binance.vision": {
+   "urllib": "proxy.example:8080",
+   "preflight": "proxy.example:8080",
+   "match": true
+  },
+  "fred.stlouisfed.org": {
+   "urllib": "proxy.example:8080",
+   "preflight": "proxy.example:8080",
+   "match": true
+  },
+  "api.exchange.fairx.net": {
+   "urllib": "proxy.example:8080",
+   "preflight": "proxy.example:8080",
+   "match": true
+  }
+ },
+ "no_proxy_suffix": {
+  "kobe.mainnet.jito.network": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  },
+  "data.binance.vision": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "fred.stlouisfed.org": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "api.exchange.fairx.net": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  }
+ },
+ "no_proxy_star": {
+  "kobe.mainnet.jito.network": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "data.binance.vision": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "fred.stlouisfed.org": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "api.exchange.fairx.net": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  }
+ },
+ "no_proxy_upper": {
+  "kobe.mainnet.jito.network": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "data.binance.vision": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  },
+  "fred.stlouisfed.org": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  },
+  "api.exchange.fairx.net": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  }
+ },
+ "http_proxy_only": {
+  "kobe.mainnet.jito.network": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "data.binance.vision": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "fred.stlouisfed.org": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "api.exchange.fairx.net": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  }
+ },
+ "all_proxy_only": {
+  "kobe.mainnet.jito.network": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "data.binance.vision": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "fred.stlouisfed.org": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  },
+  "api.exchange.fairx.net": {
+   "urllib": null,
+   "preflight": null,
+   "match": true
+  }
+ },
+ "ipv6_proxy": {
+  "kobe.mainnet.jito.network": {
+   "urllib": "[::1]:3128",
+   "preflight": "::1:3128",
+   "match": false
+  },
+  "data.binance.vision": {
+   "urllib": "[::1]:3128",
+   "preflight": "::1:3128",
+   "match": false
+  },
+  "fred.stlouisfed.org": {
+   "urllib": "[::1]:3128",
+   "preflight": "::1:3128",
+   "match": false
+  },
+  "api.exchange.fairx.net": {
+   "urllib": "[::1]:3128",
+   "preflight": "::1:3128",
+   "match": false
+  }
+ },
+ "trailing_slash": {
+  "kobe.mainnet.jito.network": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  },
+  "data.binance.vision": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  },
+  "fred.stlouisfed.org": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  },
+  "api.exchange.fairx.net": {
+   "urllib": "proxy.example:3128",
+   "preflight": "proxy.example:3128",
+   "match": true
+  }
+ },
+ "all_match": false
+}

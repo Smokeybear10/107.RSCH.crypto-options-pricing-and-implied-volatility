@@ -1,0 +1,600 @@
+{
+ "summary": {
+  "SIGHUP second=None": {
+   "trials": 3,
+   "record_and_STOPPED": 3,
+   "record_missing_or_unreadable": 0,
+   "STOPPED_missing": 0
+  },
+  "SIGHUP second=0": {
+   "trials": 3,
+   "record_and_STOPPED": 3,
+   "record_missing_or_unreadable": 0,
+   "STOPPED_missing": 0
+  },
+  "SIGHUP second=1": {
+   "trials": 3,
+   "record_and_STOPPED": 1,
+   "record_missing_or_unreadable": 2,
+   "STOPPED_missing": 0
+  },
+  "SIGHUP second=3": {
+   "trials": 3,
+   "record_and_STOPPED": 0,
+   "record_missing_or_unreadable": 3,
+   "STOPPED_missing": 0
+  },
+  "SIGHUP second=10": {
+   "trials": 3,
+   "record_and_STOPPED": 3,
+   "record_missing_or_unreadable": 0,
+   "STOPPED_missing": 0
+  },
+  "SIGHUP second=30": {
+   "trials": 3,
+   "record_and_STOPPED": 3,
+   "record_missing_or_unreadable": 0,
+   "STOPPED_missing": 0
+  },
+  "SIGINT second=None": {
+   "trials": 3,
+   "record_and_STOPPED": 3,
+   "record_missing_or_unreadable": 0,
+   "STOPPED_missing": 0
+  },
+  "SIGINT second=0": {
+   "trials": 3,
+   "record_and_STOPPED": 3,
+   "record_missing_or_unreadable": 0,
+   "STOPPED_missing": 0
+  },
+  "SIGINT second=1": {
+   "trials": 3,
+   "record_and_STOPPED": 2,
+   "record_missing_or_unreadable": 1,
+   "STOPPED_missing": 0
+  },
+  "SIGINT second=3": {
+   "trials": 3,
+   "record_and_STOPPED": 0,
+   "record_missing_or_unreadable": 3,
+   "STOPPED_missing": 0
+  },
+  "SIGINT second=10": {
+   "trials": 3,
+   "record_and_STOPPED": 3,
+   "record_missing_or_unreadable": 0,
+   "STOPPED_missing": 0
+  },
+  "SIGINT second=30": {
+   "trials": 3,
+   "record_and_STOPPED": 3,
+   "record_missing_or_unreadable": 0,
+   "STOPPED_missing": 0
+  },
+  "SIGTERM second=None": {
+   "trials": 3,
+   "record_and_STOPPED": 3,
+   "record_missing_or_unreadable": 0,
+   "STOPPED_missing": 0
+  },
+  "SIGTERM second=0": {
+   "trials": 3,
+   "record_and_STOPPED": 1,
+   "record_missing_or_unreadable": 0,
+   "STOPPED_missing": 2
+  },
+  "SIGTERM second=1": {
+   "trials": 3,
+   "record_and_STOPPED": 1,
+   "record_missing_or_unreadable": 2,
+   "STOPPED_missing": 0
+  },
+  "SIGTERM second=3": {
+   "trials": 3,
+   "record_and_STOPPED": 0,
+   "record_missing_or_unreadable": 3,
+   "STOPPED_missing": 0
+  },
+  "SIGTERM second=10": {
+   "trials": 3,
+   "record_and_STOPPED": 3,
+   "record_missing_or_unreadable": 0,
+   "STOPPED_missing": 0
+  },
+  "SIGTERM second=30": {
+   "trials": 3,
+   "record_and_STOPPED": 3,
+   "record_missing_or_unreadable": 0,
+   "STOPPED_missing": 0
+  }
+ },
+ "rows": [
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": null,
+   "rep": 0,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": null,
+   "rep": 1,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": null,
+   "rep": 2,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 0,
+   "rep": 0,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 0,
+   "rep": 1,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 0,
+   "rep": 2,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 1,
+   "rep": 0,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 1,
+   "rep": 1,
+   "exit": -1,
+   "files": 511,
+   "record_readable": false,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 1,
+   "rep": 2,
+   "exit": -1,
+   "files": 511,
+   "record_readable": false,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 3,
+   "rep": 0,
+   "exit": -1,
+   "files": 511,
+   "record_readable": false,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 3,
+   "rep": 1,
+   "exit": -1,
+   "files": 511,
+   "record_readable": false,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 3,
+   "rep": 2,
+   "exit": -1,
+   "files": 511,
+   "record_readable": false,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 10,
+   "rep": 0,
+   "exit": -1,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 10,
+   "rep": 1,
+   "exit": -1,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 10,
+   "rep": 2,
+   "exit": -1,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 30,
+   "rep": 0,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 30,
+   "rep": 1,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGHUP",
+   "second_after_ms": 30,
+   "rep": 2,
+   "exit": -1,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": null,
+   "rep": 0,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": null,
+   "rep": 1,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": null,
+   "rep": 2,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 0,
+   "rep": 0,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 0,
+   "rep": 1,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 0,
+   "rep": 2,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 1,
+   "rep": 0,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 1,
+   "rep": 1,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 1,
+   "rep": 2,
+   "exit": -2,
+   "files": 511,
+   "record_readable": false,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 3,
+   "rep": 0,
+   "exit": -2,
+   "files": 511,
+   "record_readable": false,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 3,
+   "rep": 1,
+   "exit": -2,
+   "files": 511,
+   "record_readable": false,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 3,
+   "rep": 2,
+   "exit": -2,
+   "files": 511,
+   "record_readable": false,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 10,
+   "rep": 0,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 10,
+   "rep": 1,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 10,
+   "rep": 2,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 30,
+   "rep": 0,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 30,
+   "rep": 1,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGINT",
+   "second_after_ms": 30,
+   "rep": 2,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": null,
+   "rep": 0,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": null,
+   "rep": 1,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": null,
+   "rep": 2,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 0,
+   "rep": 0,
+   "exit": -2,
+   "files": 511,
+   "record_readable": true,
+   "phase2_STOPPED": false
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 0,
+   "rep": 1,
+   "exit": -2,
+   "files": 511,
+   "record_readable": true,
+   "phase2_STOPPED": false
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 0,
+   "rep": 2,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 1,
+   "rep": 0,
+   "exit": -15,
+   "files": 511,
+   "record_readable": false,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 1,
+   "rep": 1,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 1,
+   "rep": 2,
+   "exit": -15,
+   "files": 511,
+   "record_readable": false,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 3,
+   "rep": 0,
+   "exit": -15,
+   "files": 511,
+   "record_readable": false,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 3,
+   "rep": 1,
+   "exit": -15,
+   "files": 511,
+   "record_readable": false,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 3,
+   "rep": 2,
+   "exit": -15,
+   "files": 511,
+   "record_readable": false,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 10,
+   "rep": 0,
+   "exit": -15,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 10,
+   "rep": 1,
+   "exit": -15,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 10,
+   "rep": 2,
+   "exit": -15,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 30,
+   "rep": 0,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 30,
+   "rep": 1,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  },
+  {
+   "signal": "SIGTERM",
+   "second_after_ms": 30,
+   "rep": 2,
+   "exit": -2,
+   "files": 512,
+   "record_readable": true,
+   "phase2_STOPPED": true
+  }
+ ]
+}

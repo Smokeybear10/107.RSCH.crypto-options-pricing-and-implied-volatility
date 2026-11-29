@@ -1,0 +1,661 @@
+{
+  "capture_sha256": "2758a57bbc94d32d0991fa7241b77ceee5568e3ba710ac49a95a5292b74bd23e",
+  "caught_by_an_intended_check": 33,
+  "caught_by_failed_checks": 33,
+  "caught_by_harness_error": 0,
+  "every_mutant_caught": true,
+  "results": {
+    "capture_does_not_check_error_text": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "real_upper_case_echoes_stopped",
+        "worker_failure_is_a_result_never_a_crash"
+      ],
+      "intended": [
+        "real_upper_case_echoes_stopped",
+        "worker_failure_is_a_result_never_a_crash"
+      ],
+      "mutated_sha256": "ae0ea6e989776669f27b62495540ac6a312bf7c5578458c4baacbadb4fc3974b",
+      "mutation": [
+        {
+          "new": "        if echoes(ua, headers, body):",
+          "old": "        if echoes(ua, headers, body, raw_err):"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "content_length_isdigit": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "real_malformed_content_length_fails_cleanly"
+      ],
+      "intended": [
+        "real_malformed_content_length_fails_cleanly"
+      ],
+      "mutated_sha256": "6b059fdc577ddad278ade8195dd3d1af399de3d85162891b96a6d62ac4bdb6f2",
+      "mutation": [
+        {
+          "new": "    if cl is not None and not cl.strip().isdigit():",
+          "old": "    if cl is not None and re.fullmatch(r'[0-9]+', cl.strip()) is None:"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "echoes_case_sensitive": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "echoes_uses_the_bare_address_any_case_and_error_text",
+        "real_upper_case_echoes_stopped"
+      ],
+      "intended": [
+        "echoes_uses_the_bare_address_any_case_and_error_text",
+        "real_upper_case_echoes_stopped"
+      ],
+      "mutated_sha256": "9c38e16cf4b028a0409316f5e7a398c0952c1225fb3e1c7845e34eda4b2c34a3",
+      "mutation": [
+        {
+          "new": "    needles = [n for n in (ua, ua_address(ua) or '') if n]",
+          "old": "    needles = [n for n in (ua.lower(), (ua_address(ua) or '').lower()) if n]"
+        },
+        {
+          "new": "    hay = ([body.decode('latin-1')] + ['%s: %s' % (str(k), str(v)) for k, v in headers.items()]\n           + ([str(err)] if err else []))",
+          "old": "    hay = ([body.decode('latin-1').lower()] + ['%s: %s' % (str(k).lower(), str(v).lower()) for k, v in headers.items()]\n           + ([str(err).lower()] if err else []))"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "echoes_full_user_agent_only": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "echoes_uses_the_bare_address_any_case_and_error_text",
+        "real_upper_case_echoes_stopped"
+      ],
+      "intended": [
+        "echoes_uses_the_bare_address_any_case_and_error_text",
+        "real_upper_case_echoes_stopped"
+      ],
+      "mutated_sha256": "ed62a6b4659d793ebe55ad6acd26029f7f972a57624ce72cc098972e153ed753",
+      "mutation": [
+        {
+          "new": "    needles = [ua.lower()]",
+          "old": "    needles = [n for n in (ua.lower(), (ua_address(ua) or '').lower()) if n]"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "echoes_ignores_error_text": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "echoes_uses_the_bare_address_any_case_and_error_text",
+        "real_upper_case_echoes_stopped",
+        "worker_failure_is_a_result_never_a_crash"
+      ],
+      "intended": [
+        "echoes_uses_the_bare_address_any_case_and_error_text",
+        "real_upper_case_echoes_stopped"
+      ],
+      "mutated_sha256": "927b7787d672abcccf5ff47f854ab3e6ad83766cf2cf6e882d5ad85b2b6550d7",
+      "mutation": [
+        {
+          "new": ")",
+          "old": "\n           + ([str(err).lower()] if err else []))"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "error_text_shortened_before_scrub": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "error_text_scrubbed_before_it_is_shortened"
+      ],
+      "intended": [
+        "error_text_scrubbed_before_it_is_shortened"
+      ],
+      "mutated_sha256": "b6336ccb4f9760484825ca125f7e61eac515e7a59d731062fcda59edcbeb9513",
+      "mutation": [
+        {
+          "new": "        err = None if raw_err is None else scrub(raw_err[:300], ua)",
+          "old": "        err = None if raw_err is None else scrub(raw_err, ua)[:300]"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "failed_bodies_saved": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "real_echo_across_byte_cap_not_saved",
+        "real_failed_body_never_saved"
+      ],
+      "intended": [
+        "real_failed_body_never_saved",
+        "real_echo_across_byte_cap_not_saved"
+      ],
+      "mutated_sha256": "cc47fb74b840b2cc1efe44673c39938356b15d37d8412baca996414eb922b53d",
+      "mutation": [
+        {
+          "new": "            pass\n",
+          "old": "            body = b''                                   # the body of a failed response is never saved (F2)\n"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "no_result_fallback_removed": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "worker_failure_is_a_result_never_a_crash"
+      ],
+      "intended": [
+        "worker_failure_is_a_result_never_a_crash"
+      ],
+      "mutated_sha256": "7ad5e98dadd0db66e47b1b10c47ad2d561a0abb5f0d71972e7391ea3bd248286",
+      "mutation": [
+        {
+          "new": "    return box['r']",
+          "old": "    return box.get('r') or (None, url, b'', 'request worker ended without a result', False, {})"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "phase1_preflight_efts_only": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "phase1_preflight_checks_both_hosts",
+        "refuses_reused_run_dir_and_invalid_user_agents"
+      ],
+      "intended": [
+        "phase1_preflight_checks_both_hosts"
+      ],
+      "mutated_sha256": "17495c6c3a12a94f7009c3948ab5fb1f9ffa7f455d22201cd7848af6fbdf18c2",
+      "mutation": [
+        {
+          "new": "        hosts, limits, stop, nb = ('efts.sec.gov',), PHASE1_LIMITS, phase1_stop({}), None",
+          "old": "        hosts, limits, stop, nb = ('efts.sec.gov', 'data.sec.gov'), PHASE1_LIMITS, phase1_stop({}), None   # Phase 2's host too"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "privacy_stop_disabled": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "real_echoed_user_agent_never_written",
+        "real_upper_case_echoes_stopped",
+        "worker_failure_is_a_result_never_a_crash"
+      ],
+      "intended": [
+        "real_echoed_user_agent_never_written",
+        "user_agent_never_written"
+      ],
+      "mutated_sha256": "49f3b3695fcef9517cebfbf962f5bd2961a0ad49738cf3944e6c7a8f24a62046",
+      "mutation": [
+        {
+          "new": "        if False:",
+          "old": "        if echoes(ua, headers, body, raw_err):            # privacy stop: neither body nor headers are written"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "retry_once_after_server_error": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "phase2_failure_no_retry_gates",
+        "server_error_no_retry_gates"
+      ],
+      "intended": [
+        "server_error_no_retry_gates",
+        "phase2_failure_no_retry_gates"
+      ],
+      "mutated_sha256": "64761f6e8f2f17f50964dfff32a79fa25b32462960fc3091b8ba8749b59b0c1c",
+      "mutation": [
+        {
+          "new": "        if err is not None and status is not None and status >= 500:\n            status, rurl, body, err, eof, headers = fetch(rq['url'], ua, cap, min(send_mono + REQUEST_DEADLINE_S, phase_end))\n        raw_err = err\n",
+          "old": "        raw_err = err\n"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "runner_crash_leaves_no_record": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "runner_crash_in_a_step_still_writes_the_record"
+      ],
+      "intended": [
+        "runner_crash_in_a_step_still_writes_the_record"
+      ],
+      "mutated_sha256": "7ccc7df015e567d60c2b6fb4d4fd33502480bea0691e8b090973a112ea1b5f75",
+      "mutation": [
+        {
+          "new": "    except ZeroDivisionError as err:",
+          "old": "    except Exception as err:                          # a crash still leaves a record of what was captured"
+        }
+      ],
+      "target": "run_008m_v14.py"
+    },
+    "runner_gated_stage_exits_0": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "runner_gated_stage_writes_record_and_exits_1"
+      ],
+      "intended": [
+        "runner_gated_stage_writes_record_and_exits_1"
+      ],
+      "mutated_sha256": "0c603d9bc1d5ff341cf4cadd5fef202a01441262b480c3d9215269a932e864e0",
+      "mutation": [
+        {
+          "new": "        code = 0",
+          "old": "        code = 1                                      # exit 0 only when the metadata stage is accepted"
+        }
+      ],
+      "target": "run_008m_v14.py"
+    },
+    "runner_list_check_skipped": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "runner_list_check_refuses_before_any_step"
+      ],
+      "intended": [
+        "runner_list_check_refuses_before_any_step"
+      ],
+      "mutated_sha256": "cfed469c75bf96cea04a84fad8d77ceb656e0901b5ac1ea0c7fe944c154024dc",
+      "mutation": [
+        {
+          "new": "    bad = []\n",
+          "old": "    bad = check_list(m)\n"
+        }
+      ],
+      "target": "run_008m_v14.py"
+    },
+    "runner_no_record_after_phase2_refusal": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "runner_phase2_refusal_writes_the_record"
+      ],
+      "intended": [
+        "runner_phase2_refusal_writes_the_record"
+      ],
+      "mutated_sha256": "78e00c9ebd85504cc5ef648c2bfa11900c7da1a4d28f0c6b169feb301ea6afeb",
+      "mutation": [
+        {
+          "new": "                raise SystemExit(q.returncode)\n",
+          "old": "                return 'phase2 refused (exit %d)' % q.returncode, q.returncode\n"
+        }
+      ],
+      "target": "run_008m_v14.py"
+    },
+    "runner_record_after_a_phase1_refusal": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "runner_phase1_refusal_leaves_no_record"
+      ],
+      "intended": [
+        "runner_phase1_refusal_leaves_no_record"
+      ],
+      "mutated_sha256": "f618b8684610e93fd6302c0780f651cf5881b05e4543a4830b19c80f7964a8c7",
+      "mutation": [
+        {
+          "new": "    if False:",
+          "old": "    if r.returncode in (2, 3) and not os.path.exists(p1):"
+        }
+      ],
+      "target": "run_008m_v14.py"
+    },
+    "runner_record_lists_metadata_only": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "runner_crash_in_a_step_still_writes_the_record",
+        "runner_full_path_writes_one_complete_record",
+        "runner_gated_stage_writes_record_and_exits_1",
+        "runner_phase2_refusal_writes_the_record"
+      ],
+      "intended": [
+        "runner_full_path_writes_one_complete_record",
+        "runner_phase2_refusal_writes_the_record"
+      ],
+      "mutated_sha256": "b38567047be67a79484f50cda65eeebedb0cb556477ac984f86cea2f26897223",
+      "mutation": [
+        {
+          "new": "    for rel in (os.path.relpath(meta_dir, root),):",
+          "old": "    for rel in (cfg['phase1_run_dir'], cfg['phase2_run_dir'], os.path.relpath(plan2_dir, root), os.path.relpath(meta_dir, root)):"
+        }
+      ],
+      "target": "run_008m_v14.py"
+    },
+    "runner_record_overwritten": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "runner_refuses_a_second_run_and_never_overwrites_the_record"
+      ],
+      "intended": [
+        "runner_refuses_a_second_run_and_never_overwrites_the_record"
+      ],
+      "mutated_sha256": "ea0965bd36c0f314271c2cb2650e7a642953a358f5d5250b7bf28b7d9a85408d",
+      "mutation": [
+        {
+          "new": "    with open(path, 'w') as f:",
+          "old": "    with open(path, 'x') as f:                       # never overwritten"
+        }
+      ],
+      "target": "run_008m_v14.py"
+    },
+    "runner_record_without_list_hash": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "runner_crash_in_a_step_still_writes_the_record",
+        "runner_full_path_writes_one_complete_record",
+        "runner_gated_stage_writes_record_and_exits_1",
+        "runner_phase2_refusal_writes_the_record"
+      ],
+      "intended": [
+        "runner_full_path_writes_one_complete_record"
+      ],
+      "mutated_sha256": "f2a0c0b5c8ff689cbdad4089fc86b80274aae1ae0c56688d1b108a2f1a4244cb",
+      "mutation": [
+        {
+          "new": "'sha256_list': None,",
+          "old": "'sha256_list': sha_file(os.path.join(m, LIST)),"
+        }
+      ],
+      "target": "run_008m_v14.py"
+    },
+    "runner_record_without_tool_hashes": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "runner_crash_in_a_step_still_writes_the_record",
+        "runner_full_path_writes_one_complete_record",
+        "runner_gated_stage_writes_record_and_exits_1",
+        "runner_phase2_refusal_writes_the_record"
+      ],
+      "intended": [
+        "runner_full_path_writes_one_complete_record"
+      ],
+      "mutated_sha256": "e415a47247754569ec0fc0c0519abb5dff10c7379db6f60096c2d4d1e2066857",
+      "mutation": [
+        {
+          "new": "'tools_sha256': {},",
+          "old": "'tools_sha256': {t: sha_file(os.path.join(m, t)) for t in TOOLS},"
+        }
+      ],
+      "target": "run_008m_v14.py"
+    },
+    "runner_required_files_not_enforced": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "runner_list_check_refuses_before_any_step"
+      ],
+      "intended": [
+        "runner_list_check_refuses_before_any_step"
+      ],
+      "mutated_sha256": "ed823feb2577a2b6d312361b738a72506cbdd2c6a72b098faa15c33f1a0e6c57",
+      "mutation": [
+        {
+          "new": "    missing = []\n",
+          "old": "    missing = [t for t in REQUIRED if t not in names]\n"
+        }
+      ],
+      "target": "run_008m_v14.py"
+    },
+    "runner_requires_tools_only": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "runner_list_check_refuses_before_any_step"
+      ],
+      "intended": [
+        "runner_list_check_refuses_before_any_step"
+      ],
+      "mutated_sha256": "4e25f7e8686b16b159ffc14888f0342d39ea00a8e1c74e77ac9c8719f525e2ad",
+      "mutation": [
+        {
+          "new": "REQUIRED = TOOLS",
+          "old": "REQUIRED = TOOLS + (INPUTS, PLAN)"
+        }
+      ],
+      "target": "run_008m_v14.py"
+    },
+    "runner_reuses_existing_dirs": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "runner_refuses_existing_run_or_output_dirs"
+      ],
+      "intended": [
+        "runner_refuses_existing_run_or_output_dirs"
+      ],
+      "mutated_sha256": "6d754ac5775ed8093d5a32e88edb00a8f16460ead0d65ff971a307d60f01df45",
+      "mutation": [
+        {
+          "new": "    if False:",
+          "old": "    if any(os.path.exists(x) for x in (p1, p2, out2, out3)):"
+        }
+      ],
+      "target": "run_008m_v14.py"
+    },
+    "scrub_case_sensitive": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "scrub_is_case_insensitive"
+      ],
+      "intended": [
+        "scrub_is_case_insensitive"
+      ],
+      "mutated_sha256": "420409c7818f6cf6d00d103dd8b026d8b17a61e88f1c7a9c5493cc283f96c642",
+      "mutation": [
+        {
+          "new": "    text = text.replace(ua, '<declared-user-agent>')",
+          "old": "    text = re.sub(re.escape(ua), '<declared-user-agent>', text, flags=re.IGNORECASE)"
+        },
+        {
+          "new": "        text = re.sub(r'(?<![A-Za-z0-9])' + re.escape(tok) + r'(?![A-Za-z0-9])', '<ua>', text)",
+          "old": "        text = re.sub(r'(?<![A-Za-z0-9])' + re.escape(tok) + r'(?![A-Za-z0-9])', '<ua>', text, flags=re.IGNORECASE)"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "send_check_reads_watchdog_flag_only": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "real_clock_check_never_sends_after_deadline"
+      ],
+      "intended": [
+        "real_clock_check_never_sends_after_deadline"
+      ],
+      "mutated_sha256": "f636ffa6e8abd8c628764c8699dd2b02a428791f969a5f101b96b9f56ad1a36f",
+      "mutation": [
+        {
+          "new": "        if hold.get('killed'):",
+          "old": "        if hold.get('killed') or time.monotonic() >= deadline:     # never send late, whether or not the watchdog woke yet"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "send_check_removed": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "real_clock_check_never_sends_after_deadline",
+        "real_watchdog_never_sends_after_deadline"
+      ],
+      "intended": [
+        "real_watchdog_never_sends_after_deadline",
+        "real_clock_check_never_sends_after_deadline"
+      ],
+      "mutated_sha256": "1765f8ddecbe6058a707dca6bf34ac904211354f4d1fbfd40fc90235c30a10ae",
+      "mutation": [
+        {
+          "new": "",
+          "old": "        if hold.get('killed') or time.monotonic() >= deadline:     # never send late, whether or not the watchdog woke yet\n            raise TimeoutError('request deadline reached while connecting; nothing sent')\n"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "spacing_1_0_s": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "e2e_baseline_two_pages_twelve_ciks_accepted",
+        "e2e_three_issuer_world_accepted",
+        "phase2_failure_no_retry_gates",
+        "plan2_feasibility_matches_capture_rule",
+        "runner_full_path_writes_one_complete_record"
+      ],
+      "intended": [
+        "e2e_baseline_two_pages_twelve_ciks_accepted"
+      ],
+      "mutated_sha256": "2ef46b9a65a8c2255376fd1c9eb7f34ecb0b6f5ab5ddd303f592aa8000cf2185",
+      "mutation": [
+        {
+          "new": "            wait = last_send_mono + 1.0 - time.monotonic()",
+          "old": "            wait = last_send_mono + SPACING_S - time.monotonic()"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "stop_rule_ignores_page0_total": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "oversized_total_stops_after_page0"
+      ],
+      "intended": [
+        "oversized_total_stops_after_page0"
+      ],
+      "mutated_sha256": "dc1f861d9e557c090d03b4886b6a3f0fe9b876cf6e14399f47c17615498ef8bd",
+      "mutation": [
+        {
+          "new": "            if not isinstance(tot, int):",
+          "old": "            if not isinstance(tot, int) or tot > PHASE1_STOP_TOTAL:"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "time_cap_check_removed": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "plan2_feasibility_matches_capture_rule"
+      ],
+      "intended": [
+        "plan2_feasibility_matches_capture_rule"
+      ],
+      "mutated_sha256": "91e9edc1f7f7660161da64ae56940e28180f020cc1cad162a048114bf7cdd6bf",
+      "mutation": [
+        {
+          "new": "            if False:",
+          "old": "            if (time.monotonic() - first_send) + REQUEST_DEADLINE_S > limits['seconds']:"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "ua_bracketed_address_accepted": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "refuses_reused_run_dir_and_invalid_user_agents",
+        "runner_phase1_refusal_leaves_no_record"
+      ],
+      "intended": [
+        "refuses_reused_run_dir_and_invalid_user_agents"
+      ],
+      "mutated_sha256": "4afce1530d775d6c9edd71b6456153575385676c42e1a3162b6dfb47dfa1ea17",
+      "mutation": [
+        {
+          "new": "    return toks[0] if len(toks) == 1 else None",
+          "old": "    return toks[0] if len(toks) == 1 and EMAIL_RE.fullmatch(toks[0]) else None"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "ua_name_not_required": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "refuses_reused_run_dir_and_invalid_user_agents"
+      ],
+      "intended": [
+        "refuses_reused_run_dir_and_invalid_user_agents"
+      ],
+      "mutated_sha256": "50b80a30ae0a02ff28100d6b5bfd72f502d5054c6ae6661011a6025dc7803548",
+      "mutation": [
+        {
+          "new": "            )",
+          "old": "            and any('@' not in t for t in ua.split()))"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "ua_two_addresses_accepted": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "refuses_reused_run_dir_and_invalid_user_agents"
+      ],
+      "intended": [
+        "refuses_reused_run_dir_and_invalid_user_agents"
+      ],
+      "mutated_sha256": "9b12808dc818d3e99b1055d2a13ed4ad3fa75527c0435b7724fe656906cd4a4d",
+      "mutation": [
+        {
+          "new": "    return toks[0] if len(toks) >= 1 and EMAIL_RE.fullmatch(toks[0]) else None",
+          "old": "    return toks[0] if len(toks) == 1 and EMAIL_RE.fullmatch(toks[0]) else None"
+        }
+      ],
+      "target": "capture_008m.py"
+    },
+    "unmutated": {
+      "caught_by": null,
+      "caught_by_intended_check": null,
+      "failed_checks": [],
+      "intended": [],
+      "mutated_sha256": null,
+      "mutation": null,
+      "target": null
+    },
+    "worker_guard_removed": {
+      "caught_by": "failed_checks",
+      "caught_by_intended_check": true,
+      "failed_checks": [
+        "worker_failure_is_a_result_never_a_crash"
+      ],
+      "intended": [
+        "worker_failure_is_a_result_never_a_crash"
+      ],
+      "mutated_sha256": "1a7d3a931474cd80c3e8eada23919667538125675a51172095550276fec9de27",
+      "mutation": [
+        {
+          "new": "        box['r'] = _fetch_once(url, ua, cap, deadline, hold)\n",
+          "old": "        try:\n            box['r'] = _fetch_once(url, ua, cap, deadline, hold)\n        except Exception as e:                       # outside _fetch_once's own handler: report, never crash\n            box['r'] = (None, url, b'', '%s: %s' % (type(e).__name__, str(e)), False, {})\n"
+        }
+      ],
+      "target": "capture_008m.py"
+    }
+  },
+  "runner_sha256": "ee850132e5f437cbdd6f3080cb14a27ea132c3bf8601960dc0ca3207ef18ad4c",
+  "runtime": {
+    "machine": "x86_64",
+    "python": "3.13.18",
+    "system": "Linux"
+  },
+  "what": "Protocol 008-M v1.4 sensitivity of test_capture_008m.py: seeded mutants of capture_008m.py and run_008m_v14.py"
+}

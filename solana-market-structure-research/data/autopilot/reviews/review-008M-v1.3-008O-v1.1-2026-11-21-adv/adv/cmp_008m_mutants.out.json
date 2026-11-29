@@ -1,0 +1,286 @@
+{
+ "all_same": true,
+ "mine_by_checks": 23,
+ "mine_by_harness": 1,
+ "mine_every_caught": true,
+ "per_mutant": {
+  "acceptance_year_unbounded": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "gate_acceptance_year_0001",
+    "gate_acceptance_year_9999"
+   ],
+   "n_failed": 2,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "asof_uses_any_primary_of_issuer": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "baseline_every_accession_class_and_asof_as_planted",
+    "counts_as_planted",
+    "r1_known_date_invariance_generated_worlds"
+   ],
+   "n_failed": 3,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "assumed_lag_shortened_to_60_min": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "decision_mapping_edges"
+   ],
+   "n_failed": 1,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "coverage_boundary_ignored": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "baseline_every_accession_class_and_asof_as_planted",
+    "denominators_as_planted",
+    "later_primary_cannot_upgrade_earlier_primary_A2",
+    "r1_backdated_primary_cannot_upgrade_earlier_primary",
+    "status_vector_as_planted"
+   ],
+   "n_failed": 5,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "cutoff_treated_as_22h": {
+   "caught_by": "harness_error",
+   "failed": [
+    "TEST_HARNESS_ERROR: AssertionError: reading-robust decision invariant broken at 2025-12-16T17:30:01"
+   ],
+   "n_failed": 1,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "feasibility_v1_1_spacing_only": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "phase2_feasibility_equals_capture_rule"
+   ],
+   "n_failed": 1,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "file_type_unsanitised": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "file_type_newline_cannot_split_table"
+   ],
+   "n_failed": 1,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "files_key_optional": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "gate_files_key_missing"
+   ],
+   "n_failed": 1,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "filing_date_consistency_ignored": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "baseline_every_accession_class_and_asof_as_planted",
+    "classes_by_reading_as_planted",
+    "counts_as_planted",
+    "denominators_as_planted",
+    "oracle_agrees_every_timed_row",
+    "r1_backdated_primary_cannot_upgrade_earlier_primary",
+    "utc_encoding_oracle_agrees_no_reading_chosen"
+   ],
+   "n_failed": 7,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "impossible_acceptance_crashes": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "gate_acceptance_feb30",
+    "gate_acceptance_hour24"
+   ],
+   "n_failed": 2,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "item_token_regex_v1_2": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "gate_items_leading_zero",
+    "gate_items_section_13",
+    "gate_items_unicode_digits"
+   ],
+   "n_failed": 3,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "item_tokens_unchecked": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "gate_items_comma_joined",
+    "gate_items_empty",
+    "gate_items_leading_zero",
+    "gate_items_section_13",
+    "gate_items_unicode_digits",
+    "invariants_all_cases"
+   ],
+   "n_failed": 6,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "phase2_fetches_every_issuer": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "coverage_unknown_not_replaced",
+    "event_class_gate_counts_primary_documents",
+    "no_primary_universe_valid",
+    "phase2_plan_exact_allowlisted_min_cik_per_primary",
+    "unplanned_phase2_retrieval_gates"
+   ],
+   "n_failed": 5,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "receipt_method_optional": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "gate_receipt_no_method"
+   ],
+   "n_failed": 1,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "role_from_whole_window": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "baseline_every_accession_class_and_asof_as_planted",
+    "counts_as_planted",
+    "denominators_as_planted",
+    "r1_backdated_primary_cannot_time_or_relabel_earlier_comparator",
+    "r1_known_date_invariance_generated_worlds"
+   ],
+   "n_failed": 5,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "semantics_gate_disabled": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "implausible_semantics_gate"
+   ],
+   "n_failed": 1,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "shard_health_ignored": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "gate_shard_failed",
+    "gate_shard_failures_listed",
+    "gate_shard_sum",
+    "gate_shards_impossible",
+    "gate_shards_missing"
+   ],
+   "n_failed": 5,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "shards_v1_1_sum_rule": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "gate_shards_impossible",
+    "shards_skipped_counted_as_successful_accepted"
+   ],
+   "n_failed": 2,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "single_reading_et_wall_only": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "ambiguous_world_classified_without_choosing",
+    "baseline_every_accession_class_and_asof_as_planted",
+    "calendar_robust_window_edges_and_margin",
+    "classes_by_reading_as_planted",
+    "counts_as_planted",
+    "decision_mapping_edges",
+    "denominators_as_planted",
+    "oracle_agrees_every_timed_row",
+    "status_vector_as_planted",
+    "utc_encoding_oracle_agrees_no_reading_chosen"
+   ],
+   "n_failed": 10,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "timed_out_ignored": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "gate_timed_out",
+    "gate_timed_out_missing"
+   ],
+   "n_failed": 2,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "timing_from_any_fetched_cik": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "later_primary_cannot_upgrade_earlier_primary_A2",
+    "later_primary_changes_no_earlier_row_A1",
+    "prefix_invariance_rows_before_cutoff_identical",
+    "r1_backdated_primary_cannot_time_or_relabel_earlier_comparator",
+    "r1_backdated_primary_cannot_upgrade_earlier_primary",
+    "r1_known_date_invariance_generated_worlds"
+   ],
+   "n_failed": 6,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "ua_attestation_ignored": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "gate_phase1_ua_missing",
+    "gate_phase2_ua_missing"
+   ],
+   "n_failed": 2,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "unmutated": {
+   "caught_by": null,
+   "failed": [],
+   "n_failed": 0,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "validator_sha_not_recorded": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "outputs_record_validator_sha256"
+   ],
+   "n_failed": 1,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  },
+  "watch_list_by_file_date": {
+   "caught_by": "failed_checks",
+   "failed": [
+    "r1_backdated_primary_cannot_time_or_relabel_earlier_comparator",
+    "r1_backdated_primary_cannot_upgrade_earlier_primary",
+    "r1_known_date_invariance_generated_worlds"
+   ],
+   "n_failed": 3,
+   "same_failed_set": true,
+   "same_mutant_sha": true
+  }
+ },
+ "stored_by_checks": 23,
+ "stored_by_harness": 1,
+ "stored_every_caught": true
+}

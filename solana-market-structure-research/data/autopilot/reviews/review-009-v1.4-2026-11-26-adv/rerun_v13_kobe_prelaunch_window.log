@@ -1,0 +1,2 @@
+window_000_404 {"capture_exit": 1, "gate_B": false, "gate_B_problems": ["kobe-ratio-000: not retrieved", "ratio: no ratio observation at or before 2022-12-01T00:00:00Z"], "decision": "INCOMPLETE (data gate: B series)"}
+window_000_ratios_null {"capture_exit": 0, "gate_B": false, "gate_B_problems": ["kobe-ratio-000: no ratios array", "ratio: no ratio observation at or before 2022-12-01T00:00:00Z"], "decision": "INCOMPLETE (data gate: B series)"}

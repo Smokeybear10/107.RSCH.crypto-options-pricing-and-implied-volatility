@@ -1,0 +1,1015 @@
+{
+ "benchmark": {
+  "beta_first": [
+   -0.0011140700225933694,
+   0.33650602251130085,
+   -0.6723468562038138
+  ],
+  "beta_last": [
+   0.010665936993452585,
+   0.09106299922002178,
+   -0.10009894475058582
+  ],
+  "eval_days_undefined_by_reason": {
+   "insufficient_history": 0,
+   "not_feature_valid": 16,
+   "singular": 0
+  },
+  "eval_days_with_yhat": 1242,
+  "min_rows": 300,
+  "pivot_rel_tol": 1e-10,
+  "refit": "every evaluation decision, rows j <= T-8 (labels matured before T)",
+  "regressors": [
+   "const",
+   "sol_mom7",
+   "btc_mom7"
+  ],
+  "rows_first_eval": 365,
+  "rows_last_eval": 1606
+ },
+ "bootstrap": {
+  "interval": "sorted[floor(q*(R-1)+0.5)], q = 0.025, 0.975",
+  "limitation": "clusters are calendar months; dependence across months is not captured",
+  "months": [
+   "2023-05",
+   "2023-06",
+   "2023-07",
+   "2023-08",
+   "2023-09",
+   "2023-10",
+   "2023-11",
+   "2023-12",
+   "2024-01",
+   "2024-02",
+   "2024-03",
+   "2024-04",
+   "2024-05",
+   "2024-06",
+   "2024-07",
+   "2024-08",
+   "2024-09",
+   "2024-10",
+   "2024-11",
+   "2024-12",
+   "2025-01",
+   "2025-02",
+   "2025-03",
+   "2025-04",
+   "2025-05",
+   "2025-06",
+   "2025-07",
+   "2025-08",
+   "2025-09",
+   "2025-10",
+   "2025-11",
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-09",
+   "2026-10",
+   "2026-11"
+  ],
+  "prng": "mulberry32",
+  "reps": 10000,
+  "same_draws_every_statistic": true,
+  "seed": 7007,
+  "unit": "calendar month of the decision day"
+ },
+ "calendar": {
+  "J0_table_first_day": "2022-05-12",
+  "Z_table_last_day": "2026-11-14",
+  "decision_instant": "T 00:00:00 UTC",
+  "delayed_entry": "entry T+1 01:00, exit T+8 01:00 (same scheduled decisions; cannot select the primary sample)",
+  "entry": "close of SOL candle T 00:00 (observed T 01:00)",
+  "eval_decisions": [
+   "2023-05-29",
+   "2026-11-06"
+  ],
+  "eval_half2_first_decision": "2025-02-16",
+  "exit": "close of SOL candle T+7 00:00 (observed T+7 01:00) = label maturity",
+  "features_observed": "SOL close of candle T-1 23:00 and T-8 23:00; BTC daily close of days T-1 and T-8 (observed at T 00:00 and T-7 00:00)",
+  "first_decision": "2022-05-21",
+  "provider_keys": "T-9 .. T-2 (2-day lag ASSUMED, not evidenced)",
+  "purge": [
+   "2023-05-21",
+   "2023-05-28"
+  ],
+  "schedule": "when flat and signalled at T, a trade is scheduled; next decision T+7 whether or not its prices exist",
+  "train_decisions": [
+   "2022-05-21",
+   "2023-05-20"
+  ]
+ },
+ "cash": {
+  "btcmom": {
+   "S0": {
+    "usd_1000": {
+     "exposure_fraction": 0.1715415019762846,
+     "final": 3472.1647524653663,
+     "max_drawdown_daily_marks": -0.28236096102682184,
+     "max_drawdown_trade_closes": -0.2635417558965065,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 31,
+     "round_trips_per_year": 9.000596184419713,
+     "total_return": 2.4721647524653663,
+     "traded_notional": 142986.2838460111
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.1715415019762846,
+     "final": 34721.64752465363,
+     "max_drawdown_daily_marks": -0.28236096102682195,
+     "max_drawdown_trade_closes": -0.2635417558965065,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 31,
+     "round_trips_per_year": 9.000596184419713,
+     "total_return": 2.4721647524653627,
+     "traded_notional": 1429862.8384601101
+    }
+   },
+   "S1": {
+    "usd_1000": {
+     "exposure_fraction": 0.1715415019762846,
+     "final": 3263.3269987616018,
+     "max_drawdown_daily_marks": -0.2909254228438529,
+     "max_drawdown_trade_closes": -0.2664831730685523,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 31,
+     "round_trips_per_year": 9.000596184419713,
+     "total_return": 2.2633269987616016,
+     "traded_notional": 137996.20054334274
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.1715415019762846,
+     "final": 32633.269987616026,
+     "max_drawdown_daily_marks": -0.2909254228438528,
+     "max_drawdown_trade_closes": -0.2664831730685524,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 31,
+     "round_trips_per_year": 9.000596184419713,
+     "total_return": 2.2633269987616025,
+     "traded_notional": 1379962.0054334276
+    }
+   },
+   "S2_kraken_dynamic": {
+    "usd_1000": {
+     "exposure_fraction": 0.1715415019762846,
+     "final": 2230.772307497115,
+     "max_drawdown_daily_marks": -0.3379324676086439,
+     "max_drawdown_trade_closes": -0.2845540608190985,
+     "mean_cost_per_side_bps": 71.1,
+     "round_trips": 31,
+     "round_trips_per_year": 9.000596184419713,
+     "total_return": 1.2307723074971149,
+     "traded_notional": 111840.64491358992
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.1715415019762846,
+     "final": 26325.05128511905,
+     "max_drawdown_daily_marks": -0.3178706730577556,
+     "max_drawdown_trade_closes": -0.274045980500231,
+     "mean_cost_per_side_bps": 44.535483870967745,
+     "round_trips": 31,
+     "round_trips_per_year": 9.000596184419713,
+     "total_return": 1.6325051285119052,
+     "traded_notional": 1219613.175898476
+    }
+   },
+   "S3": {
+    "usd_1000": {
+     "exposure_fraction": 0.1715415019762846,
+     "final": 2361.227613384872,
+     "max_drawdown_daily_marks": -0.3339697342117236,
+     "max_drawdown_trade_closes": -0.28163676460711906,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 31,
+     "round_trips_per_year": 9.000596184419713,
+     "total_return": 1.3612276133848717,
+     "traded_notional": 115203.44582177949
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.1715415019762846,
+     "final": 23612.276133848718,
+     "max_drawdown_daily_marks": -0.3339697342117235,
+     "max_drawdown_trade_closes": -0.28163676460711917,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 31,
+     "round_trips_per_year": 9.000596184419713,
+     "total_return": 1.3612276133848717,
+     "traded_notional": 1152034.458217795
+    }
+   },
+   "grid_final_usd_1000": {
+    "0": 3472.1647524653663,
+    "10": 3263.3269987616018,
+    "100": 1862.0116294315467,
+    "20": 3066.8595245125953,
+    "40": 2708.191098717084,
+    "5": 3366.1528167261063,
+    "62": 2361.227613384872
+   }
+  },
+  "buyhold": {
+   "S0": {
+    "usd_1000": {
+     "exposure_fraction": 0.9992094861660079,
+     "final": 3909.7888675623803,
+     "max_drawdown_daily_marks": -0.7598189064737066,
+     "max_drawdown_trade_closes": 0.0,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 1,
+     "round_trips_per_year": 0.29034181240063595,
+     "total_return": 2.9097888675623804,
+     "traded_notional": 4909.78886756238
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.9992094861660079,
+     "final": 39097.888675623806,
+     "max_drawdown_daily_marks": -0.7598189064737066,
+     "max_drawdown_trade_closes": 0.0,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 1,
+     "round_trips_per_year": 0.29034181240063595,
+     "total_return": 2.9097888675623804,
+     "traded_notional": 49097.888675623806
+    }
+   },
+   "S1": {
+    "usd_1000": {
+     "exposure_fraction": 0.9992094861660079,
+     "final": 3901.973199616123,
+     "max_drawdown_daily_marks": -0.7598189064737066,
+     "max_drawdown_trade_closes": 0.0,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 1,
+     "round_trips_per_year": 0.29034181240063595,
+     "total_return": 2.901973199616123,
+     "traded_notional": 4905.8790786948175
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.9992094861660079,
+     "final": 39019.73199616123,
+     "max_drawdown_daily_marks": -0.7598189064737066,
+     "max_drawdown_trade_closes": 0.0,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 1,
+     "round_trips_per_year": 0.29034181240063595,
+     "total_return": 2.901973199616123,
+     "traded_notional": 49058.79078694818
+    }
+   },
+   "S2_kraken_dynamic": {
+    "usd_1000": {
+     "exposure_fraction": 0.9992094861660079,
+     "final": 3845.853670156814,
+     "max_drawdown_daily_marks": -0.7598189064737066,
+     "max_drawdown_trade_closes": 0.0,
+     "mean_cost_per_side_bps": 82.10000000000001,
+     "round_trips": 1,
+     "round_trips_per_year": 0.29034181240063595,
+     "total_return": 2.845853670156814,
+     "traded_notional": 4877.689500959694
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.9992094861660079,
+     "final": 38458.53670156814,
+     "max_drawdown_daily_marks": -0.7598189064737066,
+     "max_drawdown_trade_closes": 0.0,
+     "mean_cost_per_side_bps": 82.10000000000001,
+     "round_trips": 1,
+     "round_trips_per_year": 0.29034181240063595,
+     "total_return": 2.845853670156814,
+     "traded_notional": 48776.895009596934
+    }
+   },
+   "S3": {
+    "usd_1000": {
+     "exposure_fraction": 0.9992094861660079,
+     "final": 3861.4577778886764,
+     "max_drawdown_daily_marks": -0.7598189064737066,
+     "max_drawdown_trade_closes": 0.0,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 1,
+     "round_trips_per_year": 0.29034181240063595,
+     "total_return": 2.8614577778886763,
+     "traded_notional": 4885.548176583494
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.9992094861660079,
+     "final": 38614.577778886756,
+     "max_drawdown_daily_marks": -0.7598189064737066,
+     "max_drawdown_trade_closes": 0.0,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 1,
+     "round_trips_per_year": 0.29034181240063595,
+     "total_return": 2.861457777888676,
+     "traded_notional": 48855.481765834935
+    }
+   },
+   "grid_final_usd_1000": {
+    "0": 3909.7888675623803,
+    "10": 3901.973199616123,
+    "100": 3831.984069097889,
+    "20": 3894.165351247601,
+    "40": 3878.5731132437622,
+    "5": 3905.880056142035,
+    "62": 3861.4577778886764
+   }
+  },
+  "primary": {
+   "S0": {
+    "usd_1000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 2728.341787414433,
+     "max_drawdown_daily_marks": -0.6588040494347909,
+     "max_drawdown_trade_closes": -0.6545998119299363,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 1.7283417874144331,
+     "traded_notional": 717049.7596510559
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 27283.417874144372,
+     "max_drawdown_daily_marks": -0.6588040494347909,
+     "max_drawdown_trade_closes": -0.6545998119299362,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 1.7283417874144371,
+     "traded_notional": 7170497.596510567
+    }
+   },
+   "S1": {
+    "usd_1000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 2334.0757042178248,
+     "max_drawdown_daily_marks": -0.6790047174282099,
+     "max_drawdown_trade_closes": -0.6747241179157186,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 1.3340757042178248,
+     "traded_notional": 661493.57656581
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 23340.757042178248,
+     "max_drawdown_daily_marks": -0.6790047174282101,
+     "max_drawdown_trade_closes": -0.6747241179157188,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 1.3340757042178248,
+     "traded_notional": 6614935.765658102
+    }
+   },
+   "S2_kraken_dynamic": {
+    "usd_1000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 1211.0216983262558,
+     "max_drawdown_daily_marks": -0.7872801994337421,
+     "max_drawdown_trade_closes": -0.7881332058340127,
+     "mean_cost_per_side_bps": 51.92051282051282,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 0.21102169832625584,
+     "traded_notional": 482023.24329539237
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 16565.350447318284,
+     "max_drawdown_daily_marks": -0.7364408211486209,
+     "max_drawdown_trade_closes": -0.737155066523308,
+     "mean_cost_per_side_bps": 31.926923076923078,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 0.6565350447318283,
+     "traded_notional": 5572602.6831802735
+    }
+   },
+   "S3": {
+    "usd_1000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 1034.0501230388572,
+     "max_drawdown_daily_marks": -0.8115368627629189,
+     "max_drawdown_trade_closes": -0.8127053342137889,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 0.03405012303885724,
+     "traded_notional": 444334.34476155916
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 10340.50123038856,
+     "max_drawdown_daily_marks": -0.8115368627629191,
+     "max_drawdown_trade_closes": -0.8127053342137891,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 0.034050123038855906,
+     "traded_notional": 4443343.44761559
+    }
+   },
+   "grid_final_usd_1000": {
+    "0": 2728.341787414433,
+    "10": 2334.0757042178248,
+    "100": 568.8386957118545,
+    "20": 1996.4719626062013,
+    "40": 1460.0091207048495,
+    "5": 2523.5698703086437,
+    "62": 1034.0501230388572
+   }
+  },
+  "primary_delay": {
+   "S0": {
+    "usd_1000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 3828.5109464950583,
+     "max_drawdown_daily_marks": -0.5488110144814548,
+     "max_drawdown_trade_closes": -0.4811779004792264,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 2.8285109464950584,
+     "traded_notional": 620625.6931258492
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 38285.10946495057,
+     "max_drawdown_daily_marks": -0.5488110144814546,
+     "max_drawdown_trade_closes": -0.4811779004792264,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 2.8285109464950566,
+     "traded_notional": 6206256.931258493
+    }
+   },
+   "S1": {
+    "usd_1000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 3275.2620748496834,
+     "max_drawdown_daily_marks": -0.5559761474181242,
+     "max_drawdown_trade_closes": -0.4944999990994994,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 2.2752620748496835,
+     "traded_notional": 568852.2756071899
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 32752.620748496804,
+     "max_drawdown_daily_marks": -0.5559761474181242,
+     "max_drawdown_trade_closes": -0.4944999990994996,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 2.2752620748496803,
+     "traded_notional": 5688522.756071895
+    }
+   },
+   "S2_kraken_dynamic": {
+    "usd_1000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 1615.7342365529305,
+     "max_drawdown_daily_marks": -0.5860765425145296,
+     "max_drawdown_trade_closes": -0.5790031721792746,
+     "mean_cost_per_side_bps": 55.13846153846154,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 0.6157342365529306,
+     "traded_notional": 391471.55755630543
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 23108.032184933105,
+     "max_drawdown_daily_marks": -0.570795650422262,
+     "max_drawdown_trade_closes": -0.5243762421880067,
+     "mean_cost_per_side_bps": 32.305128205128206,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 1.3108032184933105,
+     "traded_notional": 4691381.044035129
+    }
+   },
+   "S3": {
+    "usd_1000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 1451.0176963680642,
+     "max_drawdown_daily_marks": -0.6154359591915279,
+     "max_drawdown_trade_closes": -0.6030148527317343,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 0.4510176963680641,
+     "traded_notional": 370571.1979647635
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.4316205533596838,
+     "final": 14510.17696368064,
+     "max_drawdown_daily_marks": -0.6154359591915279,
+     "max_drawdown_trade_closes": -0.6030148527317343,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 78,
+     "round_trips_per_year": 22.646661367249603,
+     "total_return": 0.4510176963680641,
+     "traded_notional": 3705711.979647634
+    }
+   },
+   "grid_final_usd_1000": {
+    "0": 3828.5109464950583,
+    "10": 3275.2620748496834,
+    "100": 798.215672013236,
+    "20": 2801.5239140737694,
+    "40": 2048.739247547972,
+    "5": 3541.1673556771175,
+    "62": 1451.0176963680642
+   }
+  },
+  "solmom": {
+   "S0": {
+    "usd_1000": {
+     "exposure_fraction": 0.19367588932806323,
+     "final": 1624.2874556889835,
+     "max_drawdown_daily_marks": -0.3967363026419328,
+     "max_drawdown_trade_closes": -0.3261955067589042,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 35,
+     "round_trips_per_year": 10.161963434022256,
+     "total_return": 0.6242874556889835,
+     "traded_notional": 117429.9484850898
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.19367588932806323,
+     "final": 16242.874556889834,
+     "max_drawdown_daily_marks": -0.3967363026419327,
+     "max_drawdown_trade_closes": -0.3261955067589042,
+     "mean_cost_per_side_bps": 0.0,
+     "round_trips": 35,
+     "round_trips_per_year": 10.161963434022256,
+     "total_return": 0.6242874556889835,
+     "traded_notional": 1174299.4848508982
+    }
+   },
+   "S1": {
+    "usd_1000": {
+     "exposure_fraction": 0.19367588932806323,
+     "final": 1514.42254435423,
+     "max_drawdown_daily_marks": -0.4180780116112942,
+     "max_drawdown_trade_closes": -0.3500327432111817,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 35,
+     "round_trips_per_year": 10.161963434022256,
+     "total_return": 0.5144225443542301,
+     "traded_notional": 113188.22626733143
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.19367588932806323,
+     "final": 15144.225443542286,
+     "max_drawdown_daily_marks": -0.41807801161129454,
+     "max_drawdown_trade_closes": -0.3500327432111823,
+     "mean_cost_per_side_bps": 10.0,
+     "round_trips": 35,
+     "round_trips_per_year": 10.161963434022256,
+     "total_return": 0.5144225443542285,
+     "traded_notional": 1131882.262673314
+    }
+   },
+   "S2_kraken_dynamic": {
+    "usd_1000": {
+     "exposure_fraction": 0.19367588932806323,
+     "final": 990.6367472983264,
+     "max_drawdown_daily_marks": -0.5366811116159589,
+     "max_drawdown_trade_closes": -0.47758354446470297,
+     "mean_cost_per_side_bps": 70.38571428571429,
+     "round_trips": 35,
+     "round_trips_per_year": 10.161963434022256,
+     "total_return": -0.009363252701673597,
+     "traded_notional": 91390.44302161614
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.19367588932806323,
+     "final": 11960.30893513089,
+     "max_drawdown_daily_marks": -0.4910686451161166,
+     "max_drawdown_trade_closes": -0.4278801701843439,
+     "mean_cost_per_side_bps": 43.614285714285714,
+     "round_trips": 35,
+     "round_trips_per_year": 10.161963434022256,
+     "total_return": 0.196030893513089,
+     "traded_notional": 1005138.3562671067
+    }
+   },
+   "S3": {
+    "usd_1000": {
+     "exposure_fraction": 0.19367588932806323,
+     "final": 1050.9749359894863,
+     "max_drawdown_daily_marks": -0.5213209457698709,
+     "max_drawdown_trade_closes": -0.4613612055176377,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 35,
+     "round_trips_per_year": 10.161963434022256,
+     "total_return": 0.050974935989486214,
+     "traded_notional": 93940.20362561417
+    },
+    "usd_10000": {
+     "exposure_fraction": 0.19367588932806323,
+     "final": 10509.749359894868,
+     "max_drawdown_daily_marks": -0.5213209457698708,
+     "max_drawdown_trade_closes": -0.4613612055176376,
+     "mean_cost_per_side_bps": 62.0,
+     "round_trips": 35,
+     "round_trips_per_year": 10.161963434022256,
+     "total_return": 0.05097493598948666,
+     "traded_notional": 939402.036256142
+    }
+   },
+   "grid_final_usd_1000": {
+    "0": 1624.2874556889835,
+    "10": 1514.42254435423,
+    "100": 803.7602273785669,
+    "20": 1411.8897338725899,
+    "40": 1226.9209435677194,
+    "5": 1568.4070365746231,
+    "62": 1050.9749359894863
+   }
+  }
+ },
+ "code_sha256": "800726787c9c13b54f1349cb03e1aa3d41f976292a4746c331b4de9ea8e86517",
+ "criteria": {
+  "C1_minimum_events": true,
+  "C2_incremental_excess": false,
+  "C3_economic_S1": false,
+  "C4_beats_drift_and_momentum_rules": false,
+  "C5_both_halves": false,
+  "C6_delayed_entry_net_S1": true,
+  "C7_not_top3_driven": false
+ },
+ "decision": "NOT SUPPORTED",
+ "gates": {
+  "A": {
+   "A1_source_contract_evidence": {
+    "pass": true,
+    "problems": []
+   },
+   "A2_provider_receipts_bodies": {
+    "pass": true,
+    "problems": []
+   },
+   "A3_sol_capture": {
+    "pass": true,
+    "problems": []
+   },
+   "A4_btc_manifest_retrieval": {
+    "pass": true,
+    "problems": []
+   },
+   "pass": true
+  },
+  "B": {
+   "B1_schema_parse": {
+    "btc_included_days": 1659,
+    "global_keys": 2988,
+    "n_problems": 0,
+    "pass": true,
+    "problems": [],
+    "sol_hours": 43427,
+    "sol_rows": 43427,
+    "solana_keys": 1649
+   },
+   "B2_finite_nonnegative_positive_denominator_share_le_1": {
+    "pass": true,
+    "settled_days": 1647,
+    "violations": 0
+   },
+   "B3_exact_daily_join_coverage": {
+    "days": 1647,
+    "pass": true,
+    "valid_share_days": 1647
+   },
+   "B4_flat_provider_days": {
+    "days": 1647,
+    "flat_global": 9,
+    "flat_solana": 9,
+    "pass": true
+   },
+   "B5_share_breaks": {
+    "break_days": 0,
+    "days": 1647,
+    "pass": true
+   },
+   "B6_sol_fix_coverage": {
+    "days": 1648,
+    "entry_fix_days": 1648,
+    "feature_fix_days": 1648,
+    "pass": true
+   },
+   "B7_btc_close_coverage": {
+    "days": 1648,
+    "days_with_close": 1648,
+    "pass": true
+   },
+   "btc_boundary_report": [
+    {
+     "absent_days": [],
+     "absent_requested_buckets": 0,
+     "after_end_rows": 0,
+     "duplicate_bucket_rows": 0,
+     "id": "cb-BTC-USD-1d-w0",
+     "included_rows": 300,
+     "included_rows_sha256": "64384eb024988b94171c1fc4620ffd9c6e0eae07bacab024334fb9d9c86a42fa",
+     "index": 0,
+     "malformed_rows": 0,
+     "pre_start_extra_range": null,
+     "pre_start_extra_rows": 0,
+     "pre_start_extra_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "pre_start_extras_differing_from_included_row": 0,
+     "pre_start_extras_equal_to_included_row": 0,
+     "pre_start_extras_outside_every_window": 0,
+     "raw_order": "descending",
+     "requested_buckets": 300,
+     "rows_in_body": 300,
+     "window": [
+      "2022-05-01",
+      "2023-02-24"
+     ]
+    },
+    {
+     "absent_days": [],
+     "absent_requested_buckets": 0,
+     "after_end_rows": 0,
+     "duplicate_bucket_rows": 0,
+     "id": "cb-BTC-USD-1d-w1",
+     "included_rows": 300,
+     "included_rows_sha256": "7c08796a3980617d0def2405a47caeffbd3a3504f5617d1ff7d4f46f197d4d5c",
+     "index": 1,
+     "malformed_rows": 0,
+     "pre_start_extra_range": null,
+     "pre_start_extra_rows": 0,
+     "pre_start_extra_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "pre_start_extras_differing_from_included_row": 0,
+     "pre_start_extras_equal_to_included_row": 0,
+     "pre_start_extras_outside_every_window": 0,
+     "raw_order": "descending",
+     "requested_buckets": 300,
+     "rows_in_body": 300,
+     "window": [
+      "2023-02-25",
+      "2023-12-21"
+     ]
+    },
+    {
+     "absent_days": [],
+     "absent_requested_buckets": 0,
+     "after_end_rows": 0,
+     "duplicate_bucket_rows": 0,
+     "id": "cb-BTC-USD-1d-w2",
+     "included_rows": 300,
+     "included_rows_sha256": "81f995624405289f6d68d2d283d9626c1547086fac28693f6c6e541001357bde",
+     "index": 2,
+     "malformed_rows": 0,
+     "pre_start_extra_range": null,
+     "pre_start_extra_rows": 0,
+     "pre_start_extra_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "pre_start_extras_differing_from_included_row": 0,
+     "pre_start_extras_equal_to_included_row": 0,
+     "pre_start_extras_outside_every_window": 0,
+     "raw_order": "descending",
+     "requested_buckets": 300,
+     "rows_in_body": 300,
+     "window": [
+      "2023-12-22",
+      "2024-10-16"
+     ]
+    },
+    {
+     "absent_days": [],
+     "absent_requested_buckets": 0,
+     "after_end_rows": 0,
+     "duplicate_bucket_rows": 0,
+     "id": "cb-BTC-USD-1d-w3",
+     "included_rows": 300,
+     "included_rows_sha256": "14486e74e3d3f96ca64a9930658be18260d4703645d297137159c0a157755a33",
+     "index": 3,
+     "malformed_rows": 0,
+     "pre_start_extra_range": null,
+     "pre_start_extra_rows": 0,
+     "pre_start_extra_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "pre_start_extras_differing_from_included_row": 0,
+     "pre_start_extras_equal_to_included_row": 0,
+     "pre_start_extras_outside_every_window": 0,
+     "raw_order": "descending",
+     "requested_buckets": 300,
+     "rows_in_body": 300,
+     "window": [
+      "2024-10-17",
+      "2025-08-12"
+     ]
+    },
+    {
+     "absent_days": [],
+     "absent_requested_buckets": 0,
+     "after_end_rows": 0,
+     "duplicate_bucket_rows": 0,
+     "id": "cb-BTC-USD-1d-w4",
+     "included_rows": 300,
+     "included_rows_sha256": "9307037e548c1409e8b5157c7af8ce962dbcea0b52cebb03f201426fe48cd4e1",
+     "index": 4,
+     "malformed_rows": 0,
+     "pre_start_extra_range": null,
+     "pre_start_extra_rows": 0,
+     "pre_start_extra_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "pre_start_extras_differing_from_included_row": 0,
+     "pre_start_extras_equal_to_included_row": 0,
+     "pre_start_extras_outside_every_window": 0,
+     "raw_order": "descending",
+     "requested_buckets": 300,
+     "rows_in_body": 300,
+     "window": [
+      "2025-08-13",
+      "2026-06-08"
+     ]
+    },
+    {
+     "absent_days": [],
+     "absent_requested_buckets": 0,
+     "after_end_rows": 0,
+     "duplicate_bucket_rows": 0,
+     "id": "cb-BTC-USD-1d-w5",
+     "included_rows": 159,
+     "included_rows_sha256": "c8a33d0d8e933455b46942064ba6102bedc593135c060c0bd4dc3401c55dd5c6",
+     "index": 5,
+     "malformed_rows": 0,
+     "pre_start_extra_range": null,
+     "pre_start_extra_rows": 0,
+     "pre_start_extra_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "pre_start_extras_differing_from_included_row": 0,
+     "pre_start_extras_equal_to_included_row": 0,
+     "pre_start_extras_outside_every_window": 0,
+     "raw_order": "descending",
+     "requested_buckets": 159,
+     "rows_in_body": 159,
+     "window": [
+      "2026-06-09",
+      "2026-11-14"
+     ]
+    }
+   ],
+   "provider_tail": {
+    "first_send_utc": "2026-11-16T00:13:43.269926+00:00",
+    "last_settled_day": "2026-11-13",
+    "rule": "keys >= UTC day of first provider send - 2 days are excluded",
+    "unsettled_from_day": "2026-11-14"
+   }
+  },
+  "C": {
+   "C_eval_valid": {
+    "days": 1258,
+    "pass": true,
+    "valid": 1242
+   },
+   "C_train_valid": {
+    "days": 365,
+    "pass": true,
+    "valid": 364
+   },
+   "provider_window_invalid_days": 17
+  }
+ },
+ "inputs_config_sha256": "b11ce978b505e3813bc9b9e8cf8ea7bbe318e1d2f663903a832bea40aea045d9",
+ "inputs_sha256": {
+  "shared-coinbase-SOL-USD-1h/coinbase-SOL-USD-1h-2021-12-01_2026-11-15.csv": "5e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/STOPPED.json": "422a9024a4130ec6fad26fe189146533c85eb501185103d7b4aaa1e3849503bc",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/00.body": "1b252672cc098d9989f7389be202c42bb5685543019f9397b54611eea32e3986",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/01.body": "4239475cabf6995e45c3ca6546dad609c7a701be95cad9b353ea067644bf1ee3",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/02.body": "531a8352cc0374cdbf4425eeb79ca8169f261fc8c8b0ebc70b0df276ae5e8013",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/03.body": "45b0a1b175b4fbea56e60648f43e4c8d2698a24e9e605202cffcbc8115823f37",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/04.body": "df676ce981f587a386cd9e30db0177b3045969f55dd24035150cded7b3fdcb74",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/05.body": "10a250349b7caf4028cee323808d27be4ba9ddd8458f790c5ed5220dba6a3674",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/receipts.ndjson": "d3a2e222476a7f24b57fbfcc2f478649e76082b8bd892b350c2acdf9fb62b0ce",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/acceptance.json": "f3c68ee21099621e678e119f616b6360704fafe87f725f9742fa69162c4b3d21",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/probe.frozen.json": "08701e5296409ca6ff598d81ffabb51352828832fd4fb635124fd30ef1ce1318",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/probe.manifest.json": "ef05ca0ab21c6911721858941ad697823fd9ad30abf44a37a43eed0a41bed354",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/STOPPED.json": "8277f34b0e6e5d53061147d588bbe42d3c58a60ec1fa663d7f14896f145cde63",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/raw/00.body": "021e11f8c8b2d0fab6f5be5597b077eac821dce2a037e56bacbb632029c2a83c",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/raw/01.body": "33251f608ba9e1a89d18cc7b704cfa8f03e920891b61211ed75765b9ba50838a",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/receipts.ndjson": "14772be17c64eedc2c4d83deee4452d4a46dabe4fe6a0d1d43cabb2262dc322c",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/source-contract-review.json": "663b12f38390c5f658de05884c2ac4be62eec19000493c49a460f9d92e722d4b",
+  "sol-usdc-share-capital-allocation-20261115/protocol-007a-v1.1/btc-request-manifest-007a-v1.1.json": "20cf69a66664aa7d9b085c39b1d4700b2c4adef96ad9a2d2bad3553c2b4e1ff4",
+  "sol-usdc-share-capital-allocation-20261115/source-review-007a-001.json": "663b12f38390c5f658de05884c2ac4be62eec19000493c49a460f9d92e722d4b"
+ },
+ "measure": "q = Solana.totalCirculating.peggedUSD / all.totalCirculating.peggedUSD on exact day keys (provider-attributed circulation capacity share; not Circle issuance, buying or deployed capital)",
+ "outputs_sha256": {
+  "aligned_daily_table.csv": "8d21fe16b3f6300b0e997f8ab7d5af93a0c3787cc8d3e8a02a2599e71761ef6f",
+  "decisions.csv": "e214d5d330ead1449faa27241619f3b1bca099f287a5602bdd1553d43abf5ee7",
+  "equity_daily.csv": "c4117eaf2bf9fcd6763602face1db50aaa99f5bade7d7773d4e075b4810ba188",
+  "trades.csv": "498a4fa0f98e60aeb8c9667501fcefb2c3f98b4c29cce6feb246032db460179b"
+ },
+ "protocol": "007a",
+ "qualification": "Exploratory test 007a v1.1 of a provider-defined, current-vintage USDC circulation-capacity share (DefiLlama asset 2); not point-in-time, not Circle issuance, buying or deployed capital; the 2-day availability lag is assumed. SOL outcomes were exposed in protocols 001-006 and this is one of several screened hypotheses, so any positive result is provisional and needs a separately frozen, genuinely unused later window with decision-time evidence plus executable fee/fill/size/latency/adverse-selection checks before alpha can be claimed. Non-overlapping trades are not proven independent events (supply regimes persist across months); momentum controls do not prove reverse causality is absorbed; a positive arithmetic mean does not guarantee compounded wealth growth. Closes are proxies.",
+ "resolution": {
+  "baselines": true,
+  "benchmark": true,
+  "delay": true,
+  "drift": true,
+  "primary": true
+ },
+ "results_canonical_sha256": "afa548f428edcc375b784c32dcf081d9520ce961c9316084e3f0a985dd11dbd2",
+ "stats": {
+  "attrition": {
+   "delayed_unresolved": 0,
+   "delayed_unresolved_list": [],
+   "forecast_undefined": 0,
+   "forecast_undefined_list": [],
+   "primary_unresolved": 0,
+   "primary_unresolved_list": [],
+   "scheduled": 78
+  },
+  "baseline_btcmom": {
+   "mean_e": 0.03583263626634949,
+   "mean_r": 0.04792403519656512,
+   "n_scheduled": 31,
+   "signal_days_eval": 113,
+   "unresolved": []
+  },
+  "baseline_solmom": {
+   "mean_e": -0.009485003474559647,
+   "mean_r": 0.01949012266643211,
+   "n_scheduled": 35,
+   "signal_days_eval": 119,
+   "unresolved": []
+  },
+  "breakeven_cost_per_side": 0.010855893950189821,
+  "ci_e": {
+   "dropped_no_trade": 0,
+   "hi95": 0.03200004195709417,
+   "kept": 10000,
+   "lo95": -0.023236619139940923
+  },
+  "ci_net_S1": {
+   "dropped_no_trade": 0,
+   "hi95": 0.048693034973610785,
+   "kept": 10000,
+   "lo95": -0.00863202213613505
+  },
+  "ci_r": {
+   "dropped_no_trade": 0,
+   "hi95": 0.05079357132268479,
+   "kept": 10000,
+   "lo95": -0.006646308106039056
+  },
+  "cost_grid_mean_net": {
+   "0": 0.022070527047855427,
+   "10": 0.020027408064286795,
+   "100": 0.0017313235596030745,
+   "20": 0.017986333221772195,
+   "40": 0.013910315959905354,
+   "5": 0.02104871203843948,
+   "62": 0.009436140903521737
+  },
+  "delay_mean_net_S1": 0.023150461568139925,
+  "delay_mean_r": 0.025199836040384626,
+  "drift": {
+   "feature_valid_eval_days": 1242,
+   "labelled_days": 1242,
+   "mean_r": 0.0144472618575492,
+   "rule": "mean r over labelled feature-valid evaluation days if >= 99% are labelled",
+   "unlabelled_days": 0
+  },
+  "eval_decision_days": 1258,
+  "events_note": "non-overlapping scheduled trades; not proven independent (supply regimes persist across months)",
+  "mean_e": 0.004073760342082834,
+  "mean_e_half1": 0.027389884587062627,
+  "mean_e_half2": -0.02772095453743506,
+  "mean_e_without_top3": -0.01210619650141775,
+  "mean_net_S1": 0.020027408064286795,
+  "mean_net_S3": 0.009436140903521737,
+  "mean_r": 0.022070527047855427,
+  "n_entry_months": 38,
+  "n_episodes": 55,
+  "n_half1": 45,
+  "n_half2": 33,
+  "n_scheduled": 78,
+  "scheduled_per_year": 22.646661367249603,
+  "sd_r": 0.14094219489744608,
+  "signal_days_eval": 351
+ },
+ "training": {
+  "decision_days": 365,
+  "quantile": 0.9,
+  "tau_btc_mom7": 0.0913597941967974,
+  "tau_s": 0.027386713880159563,
+  "tau_sol_mom7": 0.16407706650093234,
+  "train_fire_rate_s": 0.10164835164835165,
+  "valid_days": 364
+ },
+ "version": "p007a-1.1"
+}

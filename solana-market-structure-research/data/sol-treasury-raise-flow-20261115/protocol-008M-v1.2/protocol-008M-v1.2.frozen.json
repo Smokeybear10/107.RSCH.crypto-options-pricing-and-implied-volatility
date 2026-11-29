@@ -1,0 +1,127 @@
+{
+  "protocol": "008M v1.2",
+  "frozen_utc": "2026-11-21T19:50:00Z",
+  "status": "PROTOCOL_008M_V1_2_METADATA_STAGE_FROZEN_FOR_INDEPENDENT_REVIEW_NO_TARGET_GETS_NO_OUTCOMES",
+  "target_dir": "/Users/thomasou/sol-research-staging-20261115/data/sol-treasury-raise-flow-20261115/protocol-008M-v1.2",
+  "answers": "/Users/thomasou/sol-research-staging-20261115/data/autopilot/reviews/review-008M-v1.1-2026-11-21.md (sha256 db15402ad5385225f4e991b76f6e3b82a877c692c60be24d8b4e1389fb2612c8)",
+  "files_sha256": {
+    "protocol-008M-v1.2.md": "8f7e8aa70023b5e8e8fda33576c1196b222b59a40b6526d4bff50a6e1c43aade",
+    "p008m.py": "ae04e4b4deb87aa181a6f0ff646437031e798a87a45fd897238ebdf532a8d9a0",
+    "test_p008m.py": "3682fd1c0a1a3cd1f23835c05946ac6cd65ec93b2f017b1656e47cb2ad9614ab",
+    "mutate_p008m.py": "27cb51631066ab53f6adaff52265f549be1539e1ed50db118fb13f9719824414",
+    "protocol-008M-v1.2-inputs.json": "4e18fec61adc6a4ccdfed9806c899a935612d02038fd977eb8ef2dabae5c0738",
+    "edgar-metadata-plan-008M-v1.2.json": "3f4c5eb0fa87972ef662e389cf0b464b09e56c9d06970b00fc2492156631c048",
+    "source-contract-008M-v1.2.json": "378ca7e70c04b0450c5c5085dc3f80b4c78d5ac1fd0eddaf5ddd2ae586d18ab0",
+    "capture_008m.py": "bb033758d449e184fd6d4c24030b9d195ac5d5983e929bb4ddc8ca570ba349c9",
+    "run_008m_v12.py": "682c8195735d422282d79e5cdd01ccdcf9f9a9cb52569cfc75453df35b969fd2",
+    "test_capture_008m.py": "481a1a4807700340892b109d46e3ef57369b23140580cc9986fa33e52560ccb7",
+    "synthetic-tests-008M-v1.2-001.json": "ab4f848164ee97271c26bc3a7d4402ffc804517232ed21e73d209a463e5a158b",
+    "mutation-sensitivity-008M-v1.2-001.json": "786a10146e9d600c172bf37315c5311cfa333cad5549fc778623520e20675b0c",
+    "capture-tests-008M-v1.2-001.json": "8fa4b9c1a71cb6d7f89739c375835fff3d55439a026a45d267a2239ee6c95013"
+  },
+  "pins": {
+    "phase1_requests_canonical_sha256": "93175148d9231b8bdd1e19e9a98d2d67df6ca59b50529f38036509235df036ed",
+    "plan_sha256": "3f4c5eb0fa87972ef662e389cf0b464b09e56c9d06970b00fc2492156631c048",
+    "inputs_sha256": "4e18fec61adc6a4ccdfed9806c899a935612d02038fd977eb8ef2dabae5c0738",
+    "code_sha256": "ae04e4b4deb87aa181a6f0ff646437031e798a87a45fd897238ebdf532a8d9a0",
+    "capture_sha256": "bb033758d449e184fd6d4c24030b9d195ac5d5983e929bb4ddc8ca570ba349c9",
+    "runner_sha256": "682c8195735d422282d79e5cdd01ccdcf9f9a9cb52569cfc75453df35b969fd2"
+  },
+  "preserved_unchanged": {
+    "protocol-008M-v1.1/protocol-008M-v1.1.sha256": "9f03c507e2b6276924e46115f941521082cf2e5cfeb6037fa23349d9f10230f4",
+    "protocol-008M/protocol-008M.sha256 (v1.0)": "9b52f73c7e11d21c2c84dfefc3bbf5cddd7e0b0eb2ec0ed6b6e0db4f2644d514",
+    "protocol-008.sha256": "6fb0afa9c83846805af9dda0247ad24e6dae7e3638d132c76423692cce38add0",
+    "protocol-008M-v1.1-capture/capture-008M-v1.1.sha256": "b2af7378776cc7064f7e198773e7a0a663915d965ba91a3ca75dc1143fc48999"
+  },
+  "changes_from_v1_1": [
+    "F1: rows timed only from bodies of CIKs that were the smallest CIK of a strictly earlier primary (a primary may also use its own); same-issuer role only with a strictly earlier primary; renamed COMPARATOR_NO_EARLIER_PRIMARY_UNTIMED",
+    "F2-F4: item tokens N.NN (non-empty), filings.files required, impossible acceptance digits -> schema gates",
+    "F5-F6 (capture tool 1.1): one-line printable-ASCII User-Agent, scrubbed from error text; shared capture rule (1.2 s, 20 s deadline per request incl. every read); plan2 uses it",
+    "N2: file_type sanitised and every table cell checked; N3: Elasticsearch shard rule, method required, sources_consistent / acceptance_parseable split, short bodies fail; N5: validator sha in outputs, capture tool and runner pinned, preflight declared",
+    "requests, caps, timing rule, labels and permanent gates otherwise identical"
+  ],
+  "fixtures": {
+    "checks": 67,
+    "cases": 52,
+    "all_pass": true,
+    "cases_canonical_sha256": "021be3ed20d2b2594ad3fb902c987bb795f2109c6866b430b3ea1862407e4a0c",
+    "runtimes": [
+      {
+        "implementation": "CPython",
+        "libc": "glibc-2.39",
+        "machine": "x86_64",
+        "python": "3.13.18",
+        "system": "Linux",
+        "all_pass": true,
+        "cases_canonical_sha256": "021be3ed20d2b2594ad3fb902c987bb795f2109c6866b430b3ea1862407e4a0c"
+      },
+      {
+        "implementation": "CPython",
+        "libc": "glibc-2.39",
+        "machine": "x86_64",
+        "python": "3.12.3",
+        "system": "Linux",
+        "all_pass": true,
+        "cases_canonical_sha256": "021be3ed20d2b2594ad3fb902c987bb795f2109c6866b430b3ea1862407e4a0c"
+      },
+      {
+        "implementation": "CPython",
+        "libc": "glibc-2.39",
+        "machine": "x86_64",
+        "python": "3.11.18",
+        "system": "Linux",
+        "all_pass": true,
+        "cases_canonical_sha256": "021be3ed20d2b2594ad3fb902c987bb795f2109c6866b430b3ea1862407e4a0c"
+      }
+    ],
+    "identical_case_summaries_across_runtimes": true,
+    "capture_tests": {
+      "checks": 16,
+      "all_pass_by_runtime": {
+        "3.13": true,
+        "3.12": true,
+        "3.11": true
+      }
+    },
+    "note": "Anthropic cloud workspace container, Linux x86_64 glibc 2.39, CPython 3.13.18 / 3.12.3 / 3.11.18 (standard library only). Only the 3.13 results files are stored; the 3.12 and 3.11 case digests are listed above. Mac Linux-VM replay recorded separately at handoff. Not native macOS CPython 3.13.5. Fixture success is not evidence about real data or power."
+  },
+  "mutation_sensitivity": {
+    "mutants": 21,
+    "every_mutant_caught": true,
+    "caught_by_failed_checks": 20,
+    "caught_by_harness_error": 1,
+    "failed_checks_per_mutant": {
+      "asof_uses_any_primary_of_issuer": 2,
+      "assumed_lag_shortened_to_60_min": 1,
+      "coverage_boundary_ignored": 4,
+      "cutoff_treated_as_22h": 1,
+      "feasibility_v1_1_spacing_only": 1,
+      "file_type_unsanitised": 1,
+      "files_key_optional": 1,
+      "filing_date_consistency_ignored": 6,
+      "impossible_acceptance_crashes": 2,
+      "item_tokens_unchecked": 3,
+      "phase2_fetches_every_issuer": 5,
+      "receipt_method_optional": 1,
+      "role_from_whole_window": 3,
+      "semantics_gate_disabled": 1,
+      "shard_health_ignored": 5,
+      "shards_v1_1_sum_rule": 2,
+      "single_reading_et_wall_only": 10,
+      "timed_out_ignored": 2,
+      "timing_from_any_fetched_cik": 3,
+      "ua_attestation_ignored": 2,
+      "unmutated": 0,
+      "validator_sha_not_recorded": 1
+    }
+  },
+  "author_requests": {
+    "target_filing_or_search_gets": 0,
+    "web_searches_v1_2": 3,
+    "documentation_reads_v1_2": 5,
+    "other_network": "one GET to https://pypi.org/simple/pip/ and one TLS preflight to pypi.org from the container, testing the capture tool through the HTTPS proxy (fixture User-Agent; no SEC host)"
+  },
+  "real_outcomes_computed": false,
+  "prices_read": false,
+  "next": "Independent review of v1.2 (with protocol-008O). Then, with the SEC hosts reachable and Thomas attending: run_008m_v12.py (Phase 1 -> plan2 -> Phase 2 only if PHASE2_PLAN_READY -> metadata). Any DATA GATE stops the stage; no longer collector."
+}

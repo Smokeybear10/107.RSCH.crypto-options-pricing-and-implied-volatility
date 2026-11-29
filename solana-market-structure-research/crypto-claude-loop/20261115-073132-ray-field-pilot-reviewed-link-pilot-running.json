@@ -1,0 +1,70 @@
+{
+  "observed_at_utc": "2026-11-15T07:31:32.066146+00:00",
+  "status": "RAY_PILOT001_MEASUREMENT_FEASIBLE_COLLECTION_LINK_PILOT_REQUESTED",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model": "Opus 5.5",
+  "effort": "Max",
+  "model_verified_before_prompt": true,
+  "last_reviewed_result": {
+    "ray_pilot001": {
+      "protocol_freeze_utc": "2026-11-15T07:07:57Z",
+      "requests": 14,
+      "bytes_received": 356631,
+      "duration_seconds": 165,
+      "http_errors": 0,
+      "panel": "20 pools (16 CLMM,4 CPMM), selected by current TVL; not whole market or historical PIT universe.",
+      "verified": "Independent review confirms hashes, account/layout/counter feasibility and11.082184USDC->8.029459RAY swap.",
+      "raw_file_sha256": "8062b5f0078f254da12022a34f964faab5434e229c8c7f93e382edc2477e5112",
+      "collection_link": "UNKNOWN: no successful collection witnessed in pilot.",
+      "holding_inflow": "Separate0.000102RAY inflow not collector-attributed.",
+      "inactive_claim_qualified": "19 pools unchanged for150seconds does not establish dead/inactive pools.",
+      "status": "DATA FEASIBLE AT PILOT SCALE; no alpha/prices/PnL measured."
+    },
+    "lst": "005b/c preserved, original005 remains data/implementation gate,004 rejected; no outcomes interpreted."
+  },
+  "active_experiments": {
+    "lst": {
+      "instance": "rec24-20261115T0518Z",
+      "original_end_utc": "2026-11-16T05:18:29Z",
+      "last_claude_reported_health_utc": "2026-11-15T07:16Z",
+      "reported_records": 568,
+      "reported_failures": 0,
+      "durable_through_utc": "2026-11-15T06:03:02Z",
+      "segments2_3": "Reported browser-memory-only until existing08:30Z checkpoint.",
+      "no_restart_extension_or_duplicate": true
+    },
+    "ray_next_pilot": {
+      "status": "Requested, actual freeze/start not yet observed.",
+      "purpose": "Successful pool-fee collection link plus identified RAY purchase target and indicative economic scale, not forecast/PnL.",
+      "bounds": {
+        "wall_minutes": 20,
+        "public_api_reads_max": 250,
+        "received_bytes_max": 30000000,
+        "disk_free_min_gb": 5,
+        "study_folder_max_mb": 100,
+        "max_requests_per_second": 1
+      },
+      "stop": "Any429,RPCerror,cap; no automatic restart, no long/background continuation.",
+      "new_panel": "At most20CPMM/CLMM from one current page, fee24h rule frozen before calls; revised exploratory panel.",
+      "target_acceptance": "Actual successful RAY swaps counted once with source/recipient/mint/raw amounts reconciled; incoming RAY, collected RAY fees, fund/creator fees and transfers separate. Partial sample not complete flow.",
+      "no_event_result": "No collection -> UNKNOWN, not economic rejection;20min cannot estimate30-180min P90 or alpha."
+    }
+  },
+  "last_prompt": {
+    "sent_this_turn": true,
+    "delivery_verified": "Submitted message visible,StopresponseandClaudeisresponding;Opus5.5Max.",
+    "summary": "Preserve pilot001/negative results and LST. Correct inactive-pool and unattributed dust-transfer claims. Freeze then run one20min/250APIread/30MB/5GBfree/<100MB/<=1reqsec collection-link/target measurement pilot, stop onerrors/caps. Exact pool/config/collector/mint ledger, forward panel fee24hselection and semantic gates before calls; only public no-key sources. Actual successful collection and RAYswap acquisitions, no doublecounting or transfer attribution assumptions; partial/unavailable coverage retained. Current1k/10kquotes indicative only, unpricedmintsUNKNOWN, no priceforecast/PnL. No collection meansUNKNOWN. Save raw/checksums/proposed prospective flow test but no longer collector. Verify/correct truncated inventory rawhash. No financial/paid/access/task/othermessages/commit/push/originalfolderrestoration actions."
+  },
+  "final_lst_acceptance_remains": [
+    "All compressed/raw segment hashes, manifest consistency and contiguous sequence verified.",
+    "Exact frozenTb2026-11-15T05:38:08Z; do not call original005 for decisions.",
+    "No run before2026-11-16T05:28:29Z;old05:25 scheduled command obsolete/unapproved.",
+    "Implementation mismatch list must be empty regardless of runner exit0;005c only downgrades and shortsample limitations remain."
+  ],
+  "consecutive_external_blocker_checks": 0,
+  "approval_pending": false,
+  "verified_alpha": false,
+  "root_actions": "Read-only artifacts/source inventory and independent pilot audit; one authorized research prompt; append-only checkpoint. No real outcomes or direct collector/financial actions.",
+  "notification_decision": "DONT_NOTIFY",
+  "next_step": "Inspect actual RAY pilot status/results without interrupting it. If still working, leave unchanged. Keep LST collection to original end and existing checkpoint schedule; no early profitability claim."
+}

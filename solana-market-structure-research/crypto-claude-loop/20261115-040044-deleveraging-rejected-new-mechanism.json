@@ -1,0 +1,52 @@
+{
+  "recorded_at_utc": "2026-11-15T04:00:44.347207+00:00",
+  "automation_id": "continue-crypto-research-with-claude",
+  "claude_chat": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "status": "PROTOCOL003_REJECTED_NEW_MECHANISM_REQUESTED",
+  "model": "Opus 5.5",
+  "effort": "Max",
+  "model_verified_before_prompt": true,
+  "completed_result": "/Users/thomasou/sol-research-staging-20261115/data/sol-perp-deleveraging-rebound-20261115/results-003.md",
+  "independent_audit": {
+    "agent": "handoff_state_audit",
+    "read_only_replay_mismatches": 0,
+    "trades": 157,
+    "months": 53,
+    "all1796_raw_zips_rehashed": true,
+    "protocol_pin_matches": true,
+    "gross_mean_bps": 35.95,
+    "net_mean_bps_at40bps_per_side": -44.05,
+    "net95_bps": [
+      -109.97,
+      20.08
+    ],
+    "gross95_bps": [
+      -29.97,
+      100.08
+    ],
+    "gross_without5best_bps": -3.96,
+    "OI_increment_bps": 18.8,
+    "OI_increment95_bps": [
+      -36.76,
+      76.3
+    ],
+    "economic_gates_passed": 0,
+    "sample_gate_passed": true
+  },
+  "audit_qualifications": [
+    "Publication time not proven by OI snapshot time; late archive modification does not prove changed values.",
+    "ZeroOI cleaning unregistered but disclosed; literal sensitivity also fails.",
+    "Correct invalidOIhours32 including22zeroOI hours,0.0756percent; still below2percentgate.",
+    "Fixed-notional dollars do not enforce available cash or funding constraints.",
+    "Coinbase prices and Kraken fees do not prove actual fills or a universal crypto fee floor."
+  ],
+  "followup_sent_and_visible": true,
+  "followup_summary": "Preserve003 rejection. Verify realistic route-specific primary-source/quote costs rather than impose Kraken fees on all crypto. Rank new distinct mechanism-led hypotheses, consider prior RAY accrual and LST conditional-discount ideas only if truly new/data-feasible, freeze/test one with full cash constraints and portable no-cost inputs. No retuning003 to cheaper fees, no financial actions or original-folder restoration.",
+  "observed_after_send": "Claude is responding under Opus5.5Max; no new protocol selected yet.",
+  "automation_status": "ACTIVE; stale003-run directive replaced with checkpoint-driven progress and cost/accounting qualifications.",
+  "verified_alpha": false,
+  "financial_actions": 0,
+  "consecutive_external_blocker_checks": 0,
+  "workspace_warning": "Previously reported; no new information, no repeat notification.",
+  "notification_decision": "NOTIFY: completed distinct hypothesis rejected and next research direction initiated."
+}

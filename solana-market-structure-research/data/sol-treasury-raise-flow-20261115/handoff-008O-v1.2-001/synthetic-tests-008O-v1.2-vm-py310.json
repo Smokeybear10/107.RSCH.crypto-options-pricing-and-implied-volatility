@@ -1,0 +1,2283 @@
+{
+ "all_pass": true,
+ "cases": {
+  "attention_only-s801": {
+   "comparator_mean_r_bps": 1375.2,
+   "comparator_n": 18,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": false,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 984.1,
+   "events": {
+    "comparator_candidates": 70,
+    "excluded": {
+     "comparator_other_issuer_untimed": 10,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 8
+     }
+    },
+    "primary_candidates": 32,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 588.9,
+   "mean_e_without_top_issuer_bps": 391.1,
+   "mean_r_bps": 765.3,
+   "metadata_results_canonical_sha256": "a236818997a73f3f8f790e51d9240da0e63d8a397992b27e4293f86d87689d5e",
+   "n_companies": 7,
+   "n_entry_months": 16,
+   "n_scheduled": 18,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "5e467979764b883ffa24f02ae2c95e79d427dc18d389a318080925b282d71286",
+    "decisions.csv": "73a7f6b78ff44a228fac7efb3e3026d1a86fb6a0e387ec43cdcd1f4cc0473bde",
+    "equity_daily.csv": "a03c7dc9d4342bf11d76478605cde47ea599d379a19859a886c51b23cab28fa1",
+    "events.csv": "4b1e7f42b8d6923899113da3de66b44a45f83016e20f89815ba592e623f9552a",
+    "trades.csv": "b5813620bbb21d70eaff2e436c3b2b38c5cd76c1dd4d04f65f3ec13b109d216e"
+   },
+   "portable_results_sha256": "a2a12468985cacb231a4af8cfe45f9a4630cf34443cb22f404ff4ca2ffce0a07",
+   "top_issuer_trades": 4
+  },
+  "attention_only-s802": {
+   "comparator_mean_r_bps": 1230.4,
+   "comparator_n": 11,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": false,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 1499.9,
+   "events": {
+    "comparator_candidates": 67,
+    "excluded": {
+     "comparator_other_issuer_untimed": 13,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+     }
+    },
+    "primary_candidates": 37,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 1113.9,
+   "mean_e_without_top_issuer_bps": 874.9,
+   "mean_r_bps": 1369.3,
+   "metadata_results_canonical_sha256": "cd65ad7d038d8b94b86349f6fdefb14c16989cfdfb7e5cb227a9449eca1fbb5d",
+   "n_companies": 7,
+   "n_entry_months": 13,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "314024edec8ab75cb8127eb07d7f705e74cf417133d46ce2298e1d808a597c1d",
+    "decisions.csv": "b6ec70753a20b2aecbc7770fd79cd0d6fb2f7fad0a15b7c03303b3ca9e20382a",
+    "equity_daily.csv": "dc0fb8416b42772eb8c31079d9d0d431e42b741512e667927efadd54a133d553",
+    "events.csv": "663d5fb7ef3196d2b6b500a65e824eb1244ffc9b932e3740a528e107a6a27e23",
+    "trades.csv": "81fdde18403dddb5edcb5dcc8f39934950e61ac59f73f4ede2775844f18b0106"
+   },
+   "portable_results_sha256": "9a5477e2074b0830e69238ebd9b5144e975ffc4ba0753d450dba9035c4d3c2f2",
+   "top_issuer_trades": 4
+  },
+  "attention_only-s803": {
+   "comparator_mean_r_bps": 1651.1,
+   "comparator_n": 21,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 1702.2,
+   "events": {
+    "comparator_candidates": 74,
+    "excluded": {
+     "comparator_other_issuer_untimed": 6,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 7
+     }
+    },
+    "primary_candidates": 30,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 1598.8,
+   "mean_e_without_top_issuer_bps": 1058.6,
+   "mean_r_bps": 2105.2,
+   "metadata_results_canonical_sha256": "7c0d0cbc90b478fbf46e4b7386eebf56f636dadf50700863766abee691bcfda6",
+   "n_companies": 8,
+   "n_entry_months": 15,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "a302cac6750d4187692c83c25f5055efc38181d3165801143ed3bb6985b2a7f5",
+    "decisions.csv": "cb9ec9bcf0bd12039ca08e078fa176a1f089e31f1d827663ff039c9201bbf584",
+    "equity_daily.csv": "242a5a71589695cec44cc2a4ae71f17241e1f1a31fab393173344cb425b984ae",
+    "events.csv": "1b1959b862bb1af0a956d3bf2e4dbb2a9915cd093d6c1c07b7db17d8e52fe098",
+    "trades.csv": "f2b1ae6731ac2b80d5da44b9c89c286933b4d0cc7769424f89c202bd7e6eb70b"
+   },
+   "portable_results_sha256": "9afe642f3c7c5cd7d7748408510533ac90b7fe9f423f0738913c3a88ade5ad44",
+   "top_issuer_trades": 3
+  },
+  "attention_only-s804": {
+   "comparator_mean_r_bps": 1321.8,
+   "comparator_n": 12,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 1426.4,
+   "events": {
+    "comparator_candidates": 57,
+    "excluded": {
+     "comparator_other_issuer_untimed": 19,
+     "comparator_same_issuer_not_eligible": {
+      "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 4
+     },
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+     }
+    },
+    "primary_candidates": 36,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 1141.5,
+   "mean_e_without_top_issuer_bps": 409.5,
+   "mean_r_bps": 1457.8,
+   "metadata_results_canonical_sha256": "e1be92b2c695cde57bbdd87b0805712b0965d5d95d4b5906c0e3be52d58acaf9",
+   "n_companies": 7,
+   "n_entry_months": 18,
+   "n_scheduled": 21,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "4f7cebc926c9ceaa7fb8fda879bf594e315dfdbc52d0891bd5634d66525b8ad3",
+    "decisions.csv": "4e01478133477c975be2fc43cb4d0a88273073c7d9707317ed1b6a966cf96370",
+    "equity_daily.csv": "bc6f351790d5051a7dd0aa23c4bc8a203d015e4fb01d06e0d7f90c04702680d8",
+    "events.csv": "6b28ad7fa65206438eff2ce6b3a488268d9c665f41d853e801fd475033217006",
+    "trades.csv": "d96741913a1b813bced4294d33ac4437a2246653366c051d8189e2a6bc1d9bf7"
+   },
+   "portable_results_sha256": "ed2b0f3fee130d032bcea55c0d3e68cfa800553369a21aeaca295e5fc17d9bda",
+   "top_issuer_trades": 4
+  },
+  "issuer_concentrated-s801": {
+   "comparator_mean_r_bps": 834.3,
+   "comparator_n": 7,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": null,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 1225.0,
+   "events": {
+    "comparator_candidates": 23,
+    "excluded": {
+     "comparator_other_issuer_untimed": 54,
+     "comparator_same_issuer_not_eligible": {
+      "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 3
+     },
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 4
+     }
+    },
+    "primary_candidates": 28,
+    "primary_issuers": 7
+   },
+   "gates_failed": [],
+   "mean_e_bps": 3007.0,
+   "mean_e_without_top_issuer_bps": -120.3,
+   "mean_r_bps": 3182.5,
+   "metadata_results_canonical_sha256": "9b4f31e8c63a92002f8e9053a1708511dd8f3d006255f8f972fe37de7ca60485",
+   "n_companies": 6,
+   "n_entry_months": 14,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "768cf363388214042df0f12142077aa8a048e611f1b1e5ff66a75e22b9bb0710",
+    "decisions.csv": "4b8bc765cdad4ad5032e16914802d2ad4d42e6b1bb9029a692d0de2888e4986c",
+    "equity_daily.csv": "1d2249336f070090e1428055556e879b382b5da29bd8c77c3155418461b2525f",
+    "events.csv": "4e84ac6c1c99e52179d61147d4b34dae7da1b17589a2d451fb6c952aa0a72b91",
+    "trades.csv": "f68ce3549e121deb269e24faa7cf0fc7beb306707ac77e4521670652c929e15f"
+   },
+   "portable_results_sha256": "0f317ed60f5348d70a680e98703e565451447e2cca050596c8fd346c81dacb23",
+   "top_issuer_trades": 11
+  },
+  "issuer_concentrated-s802": {
+   "comparator_mean_r_bps": 964.6,
+   "comparator_n": 14,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 1510.2,
+   "events": {
+    "comparator_candidates": 48,
+    "excluded": {
+     "comparator_other_issuer_untimed": 31,
+     "comparator_same_issuer_not_eligible": {
+      "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 1
+     },
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 4
+     }
+    },
+    "primary_candidates": 28,
+    "primary_issuers": 6
+   },
+   "gates_failed": [],
+   "mean_e_bps": 3403.1,
+   "mean_e_without_top_issuer_bps": -81.6,
+   "mean_r_bps": 3463.8,
+   "metadata_results_canonical_sha256": "6b5fcbb333aa47986e35d21bfba11e248535493e18322701e9414f570ff8c75f",
+   "n_companies": 6,
+   "n_entry_months": 16,
+   "n_scheduled": 19,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "27d7a46ed8a20a79e65d1fc88552db7939fe0f35e0585522fb2b1e82ccb80961",
+    "decisions.csv": "6b94f25a8fab08e0483f96fa02bdcabcb1dbd2f0bf33d45c44285a52c845320d",
+    "equity_daily.csv": "f8d094b248bb6c4881ff3a053aac42757eeeeeb1ef0da722b053e5aa3ba4717c",
+    "events.csv": "d76a56dc030ba70954837875504c16032b83ba66c97f550e7b42e8c24cabd3a8",
+    "trades.csv": "52a83981a4a199a2e663a2f20fe7ac4fe0dcbbfe05b02cb59404e393cf95f095"
+   },
+   "portable_results_sha256": "418d92ad15dbb9d882bf54a0d985aa36c7f36987d74f5ff07711f8376b18d774",
+   "top_issuer_trades": 12
+  },
+  "issuer_concentrated-s803": {
+   "comparator_mean_r_bps": 1105.9,
+   "comparator_n": 10,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 2045.8,
+   "events": {
+    "comparator_candidates": 53,
+    "excluded": {
+     "comparator_other_issuer_untimed": 26,
+     "comparator_same_issuer_not_eligible": {
+      "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 1
+     },
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 3
+     }
+    },
+    "primary_candidates": 29,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 3603.2,
+   "mean_e_without_top_issuer_bps": 370.8,
+   "mean_r_bps": 4156.8,
+   "metadata_results_canonical_sha256": "930b6af8dbdc6d0b099749e86973755a4f67d41f0b7777626c8e0e1d1f1505d4",
+   "n_companies": 5,
+   "n_entry_months": 18,
+   "n_scheduled": 21,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "d0800d1f3687a6d6f2ec9e7ffe5e8a94e7a369ecdba3ebf1e6f5826b3058f735",
+    "decisions.csv": "3bfe7a1245435aeb7b45f222845b42f483c182132613dfc6804bfd1ab7ef45a1",
+    "equity_daily.csv": "82cd75049d850e75cbfdaa807cdf4d0cec38b603c148bc5394df2ee831fea81d",
+    "events.csv": "83e6ab00562a043b4a9c08eac0b2561680cd08b40c85c0b09a48648b51e23464",
+    "trades.csv": "2bee290fc10d4e70d50cf55d069dbc6ec073c1ffa58fb644607d9c17a052edea"
+   },
+   "portable_results_sha256": "04039145088ac54c3175d8f1917eeadc6d70f6b6e7a113471c531ad4da7f921d",
+   "top_issuer_trades": 15
+  },
+  "issuer_concentrated-s804": {
+   "comparator_mean_r_bps": 1348.5,
+   "comparator_n": 16,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 1737.3,
+   "events": {
+    "comparator_candidates": 49,
+    "excluded": {
+     "comparator_other_issuer_untimed": 31,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 2
+     }
+    },
+    "primary_candidates": 30,
+    "primary_issuers": 7
+   },
+   "gates_failed": [],
+   "mean_e_bps": 3259.0,
+   "mean_e_without_top_issuer_bps": -567.7,
+   "mean_r_bps": 3614.5,
+   "metadata_results_canonical_sha256": "fc138060cd5c3a76b8e2bee18e7a2eeb25cd3ae3bf92275954f696c725b376f7",
+   "n_companies": 5,
+   "n_entry_months": 17,
+   "n_scheduled": 19,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "897e0b7aba5e318008b91d2221cae26b030500854d6abd676e9abe91039ed627",
+    "decisions.csv": "cdec5f35ac685163432efd720da86c0a6c0babc54741809005e97ffbb0e1c512",
+    "equity_daily.csv": "c68a1b7fe0ffc7f0920f401ae13bf715243a5021245a757b6ecc498962676a05",
+    "events.csv": "aef864ec748967230b32d79c38b327ab379a38bcfd55d84df481c0b021d8c176",
+    "trades.csv": "f4bcba695d07cdac002f62d9bff5949992e79ffe87b767664bfe63cc6eba39fc"
+   },
+   "portable_results_sha256": "47b9a5cb758c02bfebfe9895e4cf50d7bf933ee14d1a87a10aded02f8a041c21",
+   "top_issuer_trades": 13
+  },
+  "null-s801": {
+   "comparator_mean_r_bps": -109.8,
+   "comparator_n": 18,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": false,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": false,
+    "C7_delayed_entry_net_S1": false,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": -210.3,
+   "events": {
+    "comparator_candidates": 70,
+    "excluded": {
+     "comparator_other_issuer_untimed": 10,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 8
+     }
+    },
+    "primary_candidates": 32,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": -505.4,
+   "mean_e_without_top_issuer_bps": -637.3,
+   "mean_r_bps": -640.9,
+   "metadata_results_canonical_sha256": "a236818997a73f3f8f790e51d9240da0e63d8a397992b27e4293f86d87689d5e",
+   "n_companies": 7,
+   "n_entry_months": 16,
+   "n_scheduled": 18,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "6ece82ddc33504c9645ca38ecb227784afcf6e880820a9b149add87f126ccef3",
+    "decisions.csv": "f4350658305ecc11e8d8a10c2c7a8ff93d76db8591cd84d14a88d09e76629a35",
+    "equity_daily.csv": "43ff20bfd83b9f0cd419b60e05d28ca9c32e42574ebb1e28400962e06a8256dd",
+    "events.csv": "4b1e7f42b8d6923899113da3de66b44a45f83016e20f89815ba592e623f9552a",
+    "trades.csv": "7c71a8147a9c82b7d5aff535d993a516b78ef402b13145cd04b19223684bae79"
+   },
+   "portable_results_sha256": "3918a5590a32f98572be36479f5d44ee7b0e60fe17e1b688d0da56011c23d468",
+   "top_issuer_trades": 2
+  },
+  "null-s802": {
+   "comparator_mean_r_bps": -236.2,
+   "comparator_n": 11,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": false,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": false,
+    "C7_delayed_entry_net_S1": false,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 139.5,
+   "events": {
+    "comparator_candidates": 67,
+    "excluded": {
+     "comparator_other_issuer_untimed": 13,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+     }
+    },
+    "primary_candidates": 37,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 79.1,
+   "mean_e_without_top_issuer_bps": -164.6,
+   "mean_r_bps": -115.6,
+   "metadata_results_canonical_sha256": "cd65ad7d038d8b94b86349f6fdefb14c16989cfdfb7e5cb227a9449eca1fbb5d",
+   "n_companies": 7,
+   "n_entry_months": 13,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "8082dc2596f5f5ee648ccfc4b79695e9516de4bc22831ed60b3773b7f8ae1e28",
+    "decisions.csv": "bdc16d501de80852acd7c5dd47c7a8e8010003806e4a0e3e18a7bd75b8c410f7",
+    "equity_daily.csv": "690293b57a0a9c3cbfb28c5aaf29ca00fff3dfdba009ed4a8d423045d64cde2b",
+    "events.csv": "663d5fb7ef3196d2b6b500a65e824eb1244ffc9b932e3740a528e107a6a27e23",
+    "trades.csv": "6edd6f8d85a02ef42a1f6518011cebcbfe3df672859eb008e828039b3f49a425"
+   },
+   "portable_results_sha256": "b6ece710f2ee02189d24539a90f3efac8088ed3b67b9fc2750645ceb4895a88e",
+   "top_issuer_trades": 4
+  },
+  "null-s803": {
+   "comparator_mean_r_bps": 129.8,
+   "comparator_n": 21,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": false,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 297.7,
+   "events": {
+    "comparator_candidates": 74,
+    "excluded": {
+     "comparator_other_issuer_untimed": 6,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 7
+     }
+    },
+    "primary_candidates": 30,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 457.2,
+   "mean_e_without_top_issuer_bps": 19.7,
+   "mean_r_bps": 524.6,
+   "metadata_results_canonical_sha256": "7c0d0cbc90b478fbf46e4b7386eebf56f636dadf50700863766abee691bcfda6",
+   "n_companies": 8,
+   "n_entry_months": 15,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "441871526083a2234363de987733d474a070644c42260fc0693430c9fae5e247",
+    "decisions.csv": "168b468e8cc18e05fa00e0fdd5403b39aa3dfe7fcc39fc69f3e5ed0c3c2eb2a3",
+    "equity_daily.csv": "362baff7f8673f88c1e42086552377376cb3fbfb7c9ab9ecd32cc94d64f2a561",
+    "events.csv": "1b1959b862bb1af0a956d3bf2e4dbb2a9915cd093d6c1c07b7db17d8e52fe098",
+    "trades.csv": "8aa75a4dd2bda694ace391a640a82b4dbc41b20ed995909e6d17ce4537064be3"
+   },
+   "portable_results_sha256": "2ea9fda8019c1b11d7f985e2212282ebb13bbe4e7c1b5fe0967960c45fc99a36",
+   "top_issuer_trades": 3
+  },
+  "null-s804": {
+   "comparator_mean_r_bps": -156.7,
+   "comparator_n": 12,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": false,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": false,
+    "C7_delayed_entry_net_S1": false,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 5.4,
+   "events": {
+    "comparator_candidates": 57,
+    "excluded": {
+     "comparator_other_issuer_untimed": 19,
+     "comparator_same_issuer_not_eligible": {
+      "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 4
+     },
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+     }
+    },
+    "primary_candidates": 36,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": -49.2,
+   "mean_e_without_top_issuer_bps": -669.1,
+   "mean_r_bps": -38.7,
+   "metadata_results_canonical_sha256": "e1be92b2c695cde57bbdd87b0805712b0965d5d95d4b5906c0e3be52d58acaf9",
+   "n_companies": 7,
+   "n_entry_months": 18,
+   "n_scheduled": 21,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "142b0608e9d0b11ec53f053dbc3d3633e80f05dc5ab1a1d8a5e5c2d834cfae44",
+    "decisions.csv": "f2a2c4e959111f692f25aa972e6b4349e116af7565a6d08821dfe450ad9f22f5",
+    "equity_daily.csv": "40d16fb1bf78ab0b86b3b3116f3ffc4c2e95ccb3f406a5364d0c39c190417f6b",
+    "events.csv": "6b28ad7fa65206438eff2ce6b3a488268d9c665f41d853e801fd475033217006",
+    "trades.csv": "13c67d2cba851936bf4fe59a3f33664df071a4bb3a7e44ac3f61759b1f45ce0a"
+   },
+   "portable_results_sha256": "9a082138394f4d1c3c5ffbd9aa21cefd7dc60cb3bdc269fdfa9895ce81276531",
+   "top_issuer_trades": 4
+  },
+  "planted_k0.010-s801": {
+   "comparator_mean_r_bps": 366.0,
+   "comparator_n": 18,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 465.7,
+   "events": {
+    "comparator_candidates": 70,
+    "excluded": {
+     "comparator_other_issuer_untimed": 10,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 8
+     }
+    },
+    "primary_candidates": 32,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 730.7,
+   "mean_e_without_top_issuer_bps": 541.3,
+   "mean_r_bps": 764.2,
+   "metadata_results_canonical_sha256": "a236818997a73f3f8f790e51d9240da0e63d8a397992b27e4293f86d87689d5e",
+   "n_companies": 7,
+   "n_entry_months": 16,
+   "n_scheduled": 18,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "c6cf99ec5c53230f3abd31c19f54ec57b73cb75c314f37db9ff00c92998b971f",
+    "decisions.csv": "c91d148c6827a54b4df0ef5341fbd6080c74e2bbc2e9ad9118a7e3420ba9172b",
+    "equity_daily.csv": "98e0d627c264368b083ef3d0804613cb0ce0d4300fda2ca1ee47c34a3a69d71c",
+    "events.csv": "4b1e7f42b8d6923899113da3de66b44a45f83016e20f89815ba592e623f9552a",
+    "trades.csv": "7ebde99b87da17b3ea8501b224694da81650cc39483c10aa4c908f6305caed24"
+   },
+   "portable_results_sha256": "2ba528bf87ac5a3a7505e7aec5d625f71d77aaad439a241a37453a48f46a8673",
+   "top_issuer_trades": 4
+  },
+  "planted_k0.010-s802": {
+   "comparator_mean_r_bps": -71.3,
+   "comparator_n": 11,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)",
+   "drift_mean_r_bps": 838.1,
+   "events": {
+    "comparator_candidates": 67,
+    "excluded": {
+     "comparator_other_issuer_untimed": 13,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+     }
+    },
+    "primary_candidates": 37,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 1386.8,
+   "mean_e_without_top_issuer_bps": 1119.1,
+   "mean_r_bps": 1368.1,
+   "metadata_results_canonical_sha256": "cd65ad7d038d8b94b86349f6fdefb14c16989cfdfb7e5cb227a9449eca1fbb5d",
+   "n_companies": 7,
+   "n_entry_months": 13,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "11e2e72bb222dc5daf83af931366abe054688bc2e38d01b72673235496ede8c1",
+    "decisions.csv": "cba75a00f99e93fdb0157cb8c22a8dd640506ecdf7eccfdd549a784dcddd011e",
+    "equity_daily.csv": "3e4dcb247e84823fb07ed37c8d347d1011df5e0d7c1a5d64590cc8d85abad802",
+    "events.csv": "663d5fb7ef3196d2b6b500a65e824eb1244ffc9b932e3740a528e107a6a27e23",
+    "trades.csv": "3d67516fa20436e1f54657cfc9e572b243b35a8046b63120c87a2021fc4c4b27"
+   },
+   "portable_results_sha256": "7a672eb7e506fbe900fa238386b32e79c796e28191e96e313534b84f37b9d9f5",
+   "top_issuer_trades": 4
+  },
+  "planted_k0.010-s803": {
+   "comparator_mean_r_bps": 692.4,
+   "comparator_n": 21,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)",
+   "drift_mean_r_bps": 1080.9,
+   "events": {
+    "comparator_candidates": 74,
+    "excluded": {
+     "comparator_other_issuer_untimed": 6,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 7
+     }
+    },
+    "primary_candidates": 30,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 1840.8,
+   "mean_e_without_top_issuer_bps": 1316.7,
+   "mean_r_bps": 2103.3,
+   "metadata_results_canonical_sha256": "7c0d0cbc90b478fbf46e4b7386eebf56f636dadf50700863766abee691bcfda6",
+   "n_companies": 8,
+   "n_entry_months": 15,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "a25a78ae845aa2826c531f71da8e89348e9c3d54ecd1e2644346c228b2c15450",
+    "decisions.csv": "b54c315c2e7687e0870e26087f02f410f89f720c5926262c8551be32433586f1",
+    "equity_daily.csv": "b77184a43f5ac813de2992b03061866bef74067fb2c5accbf271f4f070fe5542",
+    "events.csv": "1b1959b862bb1af0a956d3bf2e4dbb2a9915cd093d6c1c07b7db17d8e52fe098",
+    "trades.csv": "bd6aeb0166c2f5bc05e9d25a6823aef33c0cd173e3c050d87c9693fe43c5abd5"
+   },
+   "portable_results_sha256": "522686224ee05dde62026191abdc59d5a7ce78af32f63a8452de0142f5408177",
+   "top_issuer_trades": 3
+  },
+  "planted_k0.010-s804": {
+   "comparator_mean_r_bps": 223.2,
+   "comparator_n": 12,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 856.4,
+   "events": {
+    "comparator_candidates": 57,
+    "excluded": {
+     "comparator_other_issuer_untimed": 19,
+     "comparator_same_issuer_not_eligible": {
+      "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 4
+     },
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+     }
+    },
+    "primary_candidates": 36,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 1273.5,
+   "mean_e_without_top_issuer_bps": 549.9,
+   "mean_r_bps": 1455.3,
+   "metadata_results_canonical_sha256": "e1be92b2c695cde57bbdd87b0805712b0965d5d95d4b5906c0e3be52d58acaf9",
+   "n_companies": 7,
+   "n_entry_months": 18,
+   "n_scheduled": 21,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "dc38ddabc884ca81e199f84d1b9c9c85aeae692c92bbe19a10c77ea7a5abf1ce",
+    "decisions.csv": "210dab9b03b815a8c9e8bc694b9ee5a2b077b9eb60f312a8838dc23132f17088",
+    "equity_daily.csv": "c37e36887936718a23f50e4ff78193d013f22817c96354076aab151281485214",
+    "events.csv": "6b28ad7fa65206438eff2ce6b3a488268d9c665f41d853e801fd475033217006",
+    "trades.csv": "dc20d1843bf47c51d98ff59b22dc4dc38b48b754819aa0ac6786c3779652965a"
+   },
+   "portable_results_sha256": "76125f4ba38bce95ff977d8093ce480abf6e17d07f8fc580e534a9cf8eef1b81",
+   "top_issuer_trades": 4
+  },
+  "planted_k0.020-s801": {
+   "comparator_mean_r_bps": 893.4,
+   "comparator_n": 18,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)",
+   "drift_mean_r_bps": 1224.3,
+   "events": {
+    "comparator_candidates": 70,
+    "excluded": {
+     "comparator_other_issuer_untimed": 10,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 8
+     }
+    },
+    "primary_candidates": 32,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 2141.0,
+   "mean_e_without_top_issuer_bps": 1920.0,
+   "mean_r_bps": 2379.4,
+   "metadata_results_canonical_sha256": "a236818997a73f3f8f790e51d9240da0e63d8a397992b27e4293f86d87689d5e",
+   "n_companies": 7,
+   "n_entry_months": 16,
+   "n_scheduled": 18,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "29311c54902ada0e439ec46f3c03eace13def456943e0995356721d174b068da",
+    "decisions.csv": "37f40bd06d3ff065ce38a9620f69b6a788d5db86165944970d25cd0058c3e284",
+    "equity_daily.csv": "b672907f74de40f72c777b574c6c7a1e802a601869ace02b1c01b7a9fe05d9da",
+    "events.csv": "4b1e7f42b8d6923899113da3de66b44a45f83016e20f89815ba592e623f9552a",
+    "trades.csv": "7991a2362e9f7f8a091b88ca852675f4ab14a393a0680da71da547c17ee40b6d"
+   },
+   "portable_results_sha256": "2627ca12010d2d346c36b0e58e6de9a4159f88b8065b9c2dcf4b8c89d58e3009",
+   "top_issuer_trades": 4
+  },
+  "planted_k0.020-s802": {
+   "comparator_mean_r_bps": 109.2,
+   "comparator_n": 11,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)",
+   "drift_mean_r_bps": 1622.4,
+   "events": {
+    "comparator_candidates": 67,
+    "excluded": {
+     "comparator_other_issuer_untimed": 13,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+     }
+    },
+    "primary_candidates": 37,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 2850.5,
+   "mean_e_without_top_issuer_bps": 2556.6,
+   "mean_r_bps": 3073.8,
+   "metadata_results_canonical_sha256": "cd65ad7d038d8b94b86349f6fdefb14c16989cfdfb7e5cb227a9449eca1fbb5d",
+   "n_companies": 7,
+   "n_entry_months": 13,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "c6c6031e057d4232a5b3bb69fb91f8b5b612014e786c565e89c0b80297f4e3e5",
+    "decisions.csv": "237efdb0fe1717167e5b2edccc47d1efe47ed9bc8d5e1c902feb479580620a5a",
+    "equity_daily.csv": "dd9d542074f176a329c251524c4f5e185994834fbb5378a3aecd3ff88cf5b1d9",
+    "events.csv": "663d5fb7ef3196d2b6b500a65e824eb1244ffc9b932e3740a528e107a6a27e23",
+    "trades.csv": "29bcb2ab070cab9fb4155a40be6de3327a32d67fc8804ca19eba9e5f791da5db"
+   },
+   "portable_results_sha256": "844d156e3fa82ea6420ca0fae823989a9ef72eebb7c22a8ad92eb575462c986c",
+   "top_issuer_trades": 4
+  },
+  "planted_k0.020-s803": {
+   "comparator_mean_r_bps": 1326.1,
+   "comparator_n": 21,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)",
+   "drift_mean_r_bps": 1957.8,
+   "events": {
+    "comparator_candidates": 74,
+    "excluded": {
+     "comparator_other_issuer_untimed": 6,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 7
+     }
+    },
+    "primary_candidates": 30,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 3356.6,
+   "mean_e_without_top_issuer_bps": 2706.5,
+   "mean_r_bps": 3918.0,
+   "metadata_results_canonical_sha256": "7c0d0cbc90b478fbf46e4b7386eebf56f636dadf50700863766abee691bcfda6",
+   "n_companies": 8,
+   "n_entry_months": 15,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "3ba4e6c72fe0d77fdbba8d3c4e929b70fadff8a37aa6301271cb3fd7be632e1a",
+    "decisions.csv": "6a357f34983d7fd66e0ed8dc4552cdd48a41884d738f1a3e6f49b112952a226a",
+    "equity_daily.csv": "d4b68b052ec3dfce6972ddc4d71f7e56cbdd7c55349d0a1b41d3046e37d5638e",
+    "events.csv": "1b1959b862bb1af0a956d3bf2e4dbb2a9915cd093d6c1c07b7db17d8e52fe098",
+    "trades.csv": "079434fe1d1737a74173e649ef6d8044005c102f9f35d30182fddd6de0706957"
+   },
+   "portable_results_sha256": "0fcc7cfe46d344056c2f059e7d2ce9eabb55bab816e89cd89fc6110fc77970a2",
+   "top_issuer_trades": 3
+  },
+  "planted_k0.020-s804": {
+   "comparator_mean_r_bps": 645.7,
+   "comparator_n": 12,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)",
+   "drift_mean_r_bps": 1810.5,
+   "events": {
+    "comparator_candidates": 57,
+    "excluded": {
+     "comparator_other_issuer_untimed": 19,
+     "comparator_same_issuer_not_eligible": {
+      "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 4
+     },
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+     }
+    },
+    "primary_candidates": 36,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 2774.4,
+   "mean_e_without_top_issuer_bps": 1928.4,
+   "mean_r_bps": 3172.7,
+   "metadata_results_canonical_sha256": "e1be92b2c695cde57bbdd87b0805712b0965d5d95d4b5906c0e3be52d58acaf9",
+   "n_companies": 7,
+   "n_entry_months": 18,
+   "n_scheduled": 21,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "cf138ec6e3b41f34414108e919b1fa02f53d3696ae0971ae14c3e4bccdbae4c1",
+    "decisions.csv": "82a599bbd0dda320501cc1773d25a2cbe068dfcc7b4fcdffaccd0515088e9fc5",
+    "equity_daily.csv": "a1f065daad909540010314dea9bb5b80ef3ccae7f2f3774f509aa306fb99c966",
+    "events.csv": "6b28ad7fa65206438eff2ce6b3a488268d9c665f41d853e801fd475033217006",
+    "trades.csv": "3a8746bdb6410c142579f1aa289377c8509c135b5930511d3da8464ae47a6184"
+   },
+   "portable_results_sha256": "cff33bb7abb2cfae6aa13d74cea0568041d27d04399b80db83937a6d7e5dd5de",
+   "top_issuer_trades": 4
+  },
+  "planted_k0.020_few_comparators-s801": {
+   "comparator_mean_r_bps": 1250.3,
+   "comparator_n": 7,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": null,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "INCOMPLETE (unresolved: C5_beats_asof_same_issuer_comparator)",
+   "drift_mean_r_bps": 1224.3,
+   "events": {
+    "comparator_candidates": 14,
+    "excluded": {
+     "comparator_other_issuer_untimed": 2,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 8
+     }
+    },
+    "primary_candidates": 32,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 2141.0,
+   "mean_e_without_top_issuer_bps": 1920.0,
+   "mean_r_bps": 2379.4,
+   "metadata_results_canonical_sha256": "709594f6a09f1f1837e3838645d5dc06607272d54e5cfe3aa630dce8b990cf55",
+   "n_companies": 7,
+   "n_entry_months": 16,
+   "n_scheduled": 18,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "d66243bb7e920bbcd5f90d7a2d78dfaf8fa1a7aad8cd63758a84727b4c912a99",
+    "decisions.csv": "337f255986b9ba9830848765688f58a8d444a86f95d360790c2a0bb9ec6d2512",
+    "equity_daily.csv": "bf7ffc665e21f3457a3e60aac9c47208fe9dca9cb4186084d5661cf940fbe392",
+    "events.csv": "38d60c1dcd1b1408b744d1d07e16c589cbac1fb348dc11ad712a9dfd603d054a",
+    "trades.csv": "e3f293eeea658535f55c78c8dcc0e905899b93d2786461df3506672834fbef77"
+   },
+   "portable_results_sha256": "4207798e76e1a4f31f61bdc38e21b9e82b26ccb9e2c07c86c614a65196ba8032",
+   "top_issuer_trades": 4
+  },
+  "reverse_causality-s801": {
+   "comparator_mean_r_bps": 806.1,
+   "comparator_n": 8,
+   "criteria": {
+    "C1_minimum_events": false,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": false,
+    "C5_beats_asof_same_issuer_comparator": null,
+    "C6_both_halves": false,
+    "C7_delayed_entry_net_S1": false,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "INCOMPLETE (minimum event count not met)",
+   "drift_mean_r_bps": -227.0,
+   "events": {
+    "comparator_candidates": 24,
+    "excluded": {
+     "comparator_other_issuer_untimed": 9,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {}
+    },
+    "primary_candidates": 31,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": -365.9,
+   "mean_e_without_top_issuer_bps": -595.9,
+   "mean_r_bps": -91.6,
+   "metadata_results_canonical_sha256": "017b5daebefb9f4d9440660c6d215e3047d77d7e38cee6deb26d454491899002",
+   "n_companies": 6,
+   "n_entry_months": 12,
+   "n_scheduled": 14,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "b0b7797262534dc258157cb658726065b5b3441e69bc9902363587c0c578bc36",
+    "decisions.csv": "d751d827b3dc5cb9ca61a961fe9fcf1be62930af4e41ac92dbbd52b16f21dc83",
+    "equity_daily.csv": "f588dd35044fe1094e056d98d7d120a8c9e2c9186dcb69906ed255050e97d9b8",
+    "events.csv": "87ca56a5c77f40713604a19f34347eb757a54d1700c2d6adba47ac990b57aada",
+    "trades.csv": "cece8e4e642823533a4f1986b7d3897519f12f16b47ef8feb7de7e2f44b9da6d"
+   },
+   "portable_results_sha256": "2ffc8360426eb844893da2519515d2cd6c4cb6c770e4d61b6f6bd1b0593797ba",
+   "top_issuer_trades": 2
+  },
+  "reverse_causality-s802": {
+   "comparator_mean_r_bps": 180.5,
+   "comparator_n": 11,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": false,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 278.2,
+   "events": {
+    "comparator_candidates": 35,
+    "excluded": {
+     "comparator_other_issuer_untimed": 3,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {}
+    },
+    "primary_candidates": 45,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 66.5,
+   "mean_e_without_top_issuer_bps": -256.3,
+   "mean_r_bps": 351.7,
+   "metadata_results_canonical_sha256": "12ff8352e9d4ba2ab3c938e48e7dd33d09bf658edd771b498b4000a0ce3e974f",
+   "n_companies": 7,
+   "n_entry_months": 15,
+   "n_scheduled": 18,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "3f14373dd8b5dee240a18d513dde4439a2a35ab40e216db107f6a5319d5e0458",
+    "decisions.csv": "a675e11364095f941417450c6476f3b743b8822de71ce31879f90b4bdabf70af",
+    "equity_daily.csv": "c2c4c646153e07c1e28399320b708a5c2a4575d7b6e8fe726ac2f33383f024ac",
+    "events.csv": "d717e981795285dd1788fa4eccec3e7b7e2b65aa9268f73d0baf779a394bf02a",
+    "trades.csv": "840817a4977f512050d9497e28107dd6c73ebb3bd3c363034c151411f57050ea"
+   },
+   "portable_results_sha256": "7e96237c08272a8312c5312ef257b1513ac41dfc5fe62e0c8faef0283e92d0cb",
+   "top_issuer_trades": 6
+  },
+  "reverse_causality-s803": {
+   "comparator_mean_r_bps": -489.9,
+   "comparator_n": 9,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": null,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 538.1,
+   "events": {
+    "comparator_candidates": 27,
+    "excluded": {
+     "comparator_other_issuer_untimed": 2,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {}
+    },
+    "primary_candidates": 57,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 385.7,
+   "mean_e_without_top_issuer_bps": 77.7,
+   "mean_r_bps": 792.0,
+   "metadata_results_canonical_sha256": "b6766800e9efd275ee964d59647c3e4df6e2c8cbdcc3bb258f3a7209f99410bb",
+   "n_companies": 8,
+   "n_entry_months": 15,
+   "n_scheduled": 20,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "d3799b1f7f7de7c639f3d425796340c60f59734c5d9ef6f148e65a7b03c6e6ec",
+    "decisions.csv": "9e614c3dfc3b01f348d3dc00de2457fb20eb86b0d00c96c352f63c7a07440afb",
+    "equity_daily.csv": "24cbf92aeab128ac7c9afb48d75b267f7c19772fea39d05d915854daf3e2afd8",
+    "events.csv": "1b05f78f1619cefa585f4ff51da4a05c7cd745e694ce197d8280c0936a935ec0",
+    "trades.csv": "13849b931f2277ab206b07d9d67e1cf80e117075ad3c186031ecc512aee012f7"
+   },
+   "portable_results_sha256": "77721f28da373fb45eb9351d606a3ce3c3b20759525ccbb7bd0e0406e13c8afb",
+   "top_issuer_trades": 3
+  },
+  "reverse_causality-s804": {
+   "comparator_mean_r_bps": 2.2,
+   "comparator_n": 7,
+   "criteria": {
+    "C1_minimum_events": false,
+    "C2_incremental_excess": null,
+    "C3_economic_S1": null,
+    "C4_beats_drift": null,
+    "C5_beats_asof_same_issuer_comparator": null,
+    "C6_both_halves": null,
+    "C7_delayed_entry_net_S1": false,
+    "C8_not_top3_driven": null,
+    "C9_not_one_issuer": null
+   },
+   "decision": "INCOMPLETE (minimum event count not met)",
+   "drift_mean_r_bps": 54.1,
+   "events": {
+    "comparator_candidates": 13,
+    "excluded": {
+     "comparator_other_issuer_untimed": 10,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {}
+    },
+    "primary_candidates": 25,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": null,
+   "mean_e_without_top_issuer_bps": null,
+   "mean_r_bps": null,
+   "metadata_results_canonical_sha256": "6146f1158b6aa1db0a1addc7618669f5aaed875649fda0b4b4af625865efd8a5",
+   "n_companies": 7,
+   "n_entry_months": 11,
+   "n_scheduled": 12,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "8d3a457786020e78c1e4b9a056eb8ca6f9e121ce7f0673b75cd0eefd080aec54",
+    "decisions.csv": "011a26d128e17a7689000b0c8aa150d2f6c69a358cecee749683266669615b11",
+    "equity_daily.csv": "7ded4847ae5964f570d345cdd072950bf9ebfaaace5c9595ca160a0392377197",
+    "events.csv": "d93d169c69468c6e2f0cf6e387d12f6b705c26fd3ec61faf215ed21840858fcd",
+    "trades.csv": "264fea747a4a9f81343effe5382e1ffaa74b8523d91934b99a41a07c3f1065f7"
+   },
+   "portable_results_sha256": "5ac2ce81e360726f93c9c2c803faceca87a18e25be4541255df5604684cde2a5",
+   "top_issuer_trades": null
+  },
+  "single_issuer-s801": {
+   "comparator_mean_r_bps": 279.9,
+   "comparator_n": 18,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 283.6,
+   "events": {
+    "comparator_candidates": 70,
+    "excluded": {
+     "comparator_other_issuer_untimed": 10,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 8
+     }
+    },
+    "primary_candidates": 32,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 580.1,
+   "mean_e_without_top_issuer_bps": 151.1,
+   "mean_r_bps": 528.9,
+   "metadata_results_canonical_sha256": "a236818997a73f3f8f790e51d9240da0e63d8a397992b27e4293f86d87689d5e",
+   "n_companies": 7,
+   "n_entry_months": 16,
+   "n_scheduled": 18,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "513ad881b65101cc82fb7d42dae88f1b9824822481c2dbaaf452bd95592fb71f",
+    "decisions.csv": "a37306c6bf01806a2654db0b81f61516669755aeab1ede36783b975b0a1342ea",
+    "equity_daily.csv": "b29848cb84a00d19c73084933963bd0ebcc058855153882060b2765e72c5add3",
+    "events.csv": "4b1e7f42b8d6923899113da3de66b44a45f83016e20f89815ba592e623f9552a",
+    "trades.csv": "7da9f1b1bb3315bb391c3d5c7fa91c1beb08015270a4a0ddeb36a24d42e00fcf"
+   },
+   "portable_results_sha256": "fdc61dbb35272edc25ba631dfe2979345ef804d07fd846a122aef31963d25908",
+   "top_issuer_trades": 4
+  },
+  "single_issuer-s802": {
+   "comparator_mean_r_bps": -235.4,
+   "comparator_n": 11,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 431.3,
+   "events": {
+    "comparator_candidates": 67,
+    "excluded": {
+     "comparator_other_issuer_untimed": 13,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+     }
+    },
+    "primary_candidates": 37,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 613.0,
+   "mean_e_without_top_issuer_bps": 163.7,
+   "mean_r_bps": 504.1,
+   "metadata_results_canonical_sha256": "cd65ad7d038d8b94b86349f6fdefb14c16989cfdfb7e5cb227a9449eca1fbb5d",
+   "n_companies": 7,
+   "n_entry_months": 13,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "ff17e4a61616c599f4ec6428e563f6ac3e16a38d01c32bfd4e6cbffee47bcb25",
+    "decisions.csv": "0167ce311593e936a429b38070619afb6d02f369c12868210ea9535e01d224e7",
+    "equity_daily.csv": "faf15d9f626f906ecd7da71b3df3977b798655412e2b558dafc77c2b953fdb85",
+    "events.csv": "663d5fb7ef3196d2b6b500a65e824eb1244ffc9b932e3740a528e107a6a27e23",
+    "trades.csv": "e6f3d17036fb654c781f523be16beee07d2e5494b0cde1e32e506a5374b74326"
+   },
+   "portable_results_sha256": "d673c5f497cc1570da349acc4058551356ab5b025765df7b0364b69e8b0c837f",
+   "top_issuer_trades": 2
+  },
+  "single_issuer-s803": {
+   "comparator_mean_r_bps": 504.8,
+   "comparator_n": 21,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": false,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 656.0,
+   "events": {
+    "comparator_candidates": 74,
+    "excluded": {
+     "comparator_other_issuer_untimed": 6,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 7
+     }
+    },
+    "primary_candidates": 30,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 1143.5,
+   "mean_e_without_top_issuer_bps": 5.8,
+   "mean_r_bps": 1353.7,
+   "metadata_results_canonical_sha256": "7c0d0cbc90b478fbf46e4b7386eebf56f636dadf50700863766abee691bcfda6",
+   "n_companies": 8,
+   "n_entry_months": 15,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "b62d75fc42c917a24e3fb841f6b35abc43aa5a84452f365e3f0282b2dfa01116",
+    "decisions.csv": "42145d2ed9644ce2e324c348305a57dff7354bf9e52160220706486074bc0323",
+    "equity_daily.csv": "fc846f07a0ef9101d05924a145fe8bc35b684f94ff3e17ab501c1741f71d0006",
+    "events.csv": "1b1959b862bb1af0a956d3bf2e4dbb2a9915cd093d6c1c07b7db17d8e52fe098",
+    "trades.csv": "77e9e7a739e6518de2ec8ded8d36437d92f5fe8310ac1a698813645aaed158b3"
+   },
+   "portable_results_sha256": "cb602e33335a548d69770dcef44b12e158749654a68c23d60ceb06d89712a7d6",
+   "top_issuer_trades": 3
+  },
+  "single_issuer-s804": {
+   "comparator_mean_r_bps": -111.3,
+   "comparator_n": 12,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 206.1,
+   "events": {
+    "comparator_candidates": 57,
+    "excluded": {
+     "comparator_other_issuer_untimed": 19,
+     "comparator_same_issuer_not_eligible": {
+      "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 4
+     },
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+     }
+    },
+    "primary_candidates": 36,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 224.6,
+   "mean_e_without_top_issuer_bps": -323.2,
+   "mean_r_bps": 282.2,
+   "metadata_results_canonical_sha256": "e1be92b2c695cde57bbdd87b0805712b0965d5d95d4b5906c0e3be52d58acaf9",
+   "n_companies": 7,
+   "n_entry_months": 18,
+   "n_scheduled": 21,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "00ca40a48b95c6f680b06d19ce8da2e8847ffc4b4b7059449359a3c65acf1ee3",
+    "decisions.csv": "bfe69c0f459427b236005226a0d5101585db5e947deb6f5394663918b494c7e6",
+    "equity_daily.csv": "5fdba8902480a28c4f497ef1daf1740a309f133adc9ea45e8917b09d4ad4384c",
+    "events.csv": "6b28ad7fa65206438eff2ce6b3a488268d9c665f41d853e801fd475033217006",
+    "trades.csv": "3cb7ed086df1785e03844d334362466be7b5744385640aef8e0ddcddfc0c359b"
+   },
+   "portable_results_sha256": "953267a8b6c427a272047b6e583206fce18f720fafd7af19fe263c02f90b51d0",
+   "top_issuer_trades": 4
+  },
+  "single_issuer_split-s801": {
+   "comparator_mean_r_bps": 279.9,
+   "comparator_n": 18,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 283.6,
+   "events": {
+    "comparator_candidates": 69,
+    "excluded": {
+     "comparator_other_issuer_untimed": 10,
+     "comparator_same_issuer_not_eligible": {
+      "UNRESOLVED_AVAILABILITY": 1
+     },
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 8
+     }
+    },
+    "primary_candidates": 32,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 580.1,
+   "mean_e_without_top_issuer_bps": 151.1,
+   "mean_r_bps": 528.9,
+   "metadata_results_canonical_sha256": "d5255836c5ef94dfac101e74fdbca6c65f2d8fac9c4f1d2341175d64f39658a4",
+   "n_companies": 7,
+   "n_entry_months": 16,
+   "n_scheduled": 18,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "e4798c20454c400fc47d19725fffad814b0b7798941dd980f5fa94b70fa143f8",
+    "decisions.csv": "a37306c6bf01806a2654db0b81f61516669755aeab1ede36783b975b0a1342ea",
+    "equity_daily.csv": "b29848cb84a00d19c73084933963bd0ebcc058855153882060b2765e72c5add3",
+    "events.csv": "255fcedff544c4e5e143265b52b3338c824e741c9d075cdcd604e87488570119",
+    "trades.csv": "ce64479e1088fd616f7c36783106e019842566dbf7c07724a9b18554a50eacbd"
+   },
+   "portable_results_sha256": "0c27bcd03cd020403ad461636802fb84e2a8e383e5feb85ee332d9a977dc1330",
+   "top_issuer_trades": 4
+  },
+  "single_issuer_split-s802": {
+   "comparator_mean_r_bps": -235.4,
+   "comparator_n": 11,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 431.3,
+   "events": {
+    "comparator_candidates": 67,
+    "excluded": {
+     "comparator_other_issuer_untimed": 13,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+     }
+    },
+    "primary_candidates": 37,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 613.0,
+   "mean_e_without_top_issuer_bps": 163.7,
+   "mean_r_bps": 504.1,
+   "metadata_results_canonical_sha256": "362999cc4274b0839ecda3febe803022eb2fdc23a9ddd66aba7abc3aeb458faf",
+   "n_companies": 7,
+   "n_entry_months": 13,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "910e99cfe9c4830440961a9c6535e3a248069850cd9e90dfd50f63348273b17c",
+    "decisions.csv": "0167ce311593e936a429b38070619afb6d02f369c12868210ea9535e01d224e7",
+    "equity_daily.csv": "faf15d9f626f906ecd7da71b3df3977b798655412e2b558dafc77c2b953fdb85",
+    "events.csv": "c30dd1a575f77de7e04661549c2db12ead8de6fce1e9f65553253512536c9f03",
+    "trades.csv": "00d6ade64e2293a1cd80f6d7cc2cde400d76fb80094612cacda90eb62a7c4b82"
+   },
+   "portable_results_sha256": "26e33bc879e6a4f3bb9ddfad815ef3dfbd926160ffc967fc5e24e34db92bd53f",
+   "top_issuer_trades": 2
+  },
+  "single_issuer_split-s803": {
+   "comparator_mean_r_bps": 504.8,
+   "comparator_n": 21,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": false,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 656.0,
+   "events": {
+    "comparator_candidates": 74,
+    "excluded": {
+     "comparator_other_issuer_untimed": 6,
+     "comparator_same_issuer_not_eligible": {},
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 7
+     }
+    },
+    "primary_candidates": 30,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 1143.5,
+   "mean_e_without_top_issuer_bps": 5.8,
+   "mean_r_bps": 1353.7,
+   "metadata_results_canonical_sha256": "76aa140c29fc470d0087b308ba09aec3fd5788e6978becb0507e0d9fee62c5e3",
+   "n_companies": 8,
+   "n_entry_months": 15,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "2cbcf8dbb504fc5073d3f911beb7a9d2d43c8a2a8d0e0943d0ef46851ead6aac",
+    "decisions.csv": "42145d2ed9644ce2e324c348305a57dff7354bf9e52160220706486074bc0323",
+    "equity_daily.csv": "fc846f07a0ef9101d05924a145fe8bc35b684f94ff3e17ab501c1741f71d0006",
+    "events.csv": "5e3b8a9c960ff05caf3125ebc865811778791523466205f5999580c8951fb30e",
+    "trades.csv": "0e36677844bc834ace39a45ee8d75de22d912c2c59e6356d19b2879082e0a924"
+   },
+   "portable_results_sha256": "16caff1fc93d1d25ad36ea5a6c8b2fa1f9a1ee83b5a8dc37d9379831e9d0e58e",
+   "top_issuer_trades": 3
+  },
+  "single_issuer_split-s804": {
+   "comparator_mean_r_bps": -111.3,
+   "comparator_n": 12,
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_asof_same_issuer_comparator": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 206.1,
+   "events": {
+    "comparator_candidates": 57,
+    "excluded": {
+     "comparator_other_issuer_untimed": 19,
+     "comparator_same_issuer_not_eligible": {
+      "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 4
+     },
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+     }
+    },
+    "primary_candidates": 36,
+    "primary_issuers": 8
+   },
+   "gates_failed": [],
+   "mean_e_bps": 224.6,
+   "mean_e_without_top_issuer_bps": -323.2,
+   "mean_r_bps": 282.2,
+   "metadata_results_canonical_sha256": "3849a42cf59c74e54096922d415530017f6e5eb20949d3037c9e91c6403df4c2",
+   "n_companies": 7,
+   "n_entry_months": 18,
+   "n_scheduled": 21,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "d38b3463399f4fa8c91b4925c58aaa0ea94a8689732211ad10277779fe254361",
+    "decisions.csv": "bfe69c0f459427b236005226a0d5101585db5e947deb6f5394663918b494c7e6",
+    "equity_daily.csv": "5fdba8902480a28c4f497ef1daf1740a309f133adc9ea45e8917b09d4ad4384c",
+    "events.csv": "fdba8a693f8c4a953f323f5f75d43145f16eb1a1e48befc291686d15ac8c877e",
+    "trades.csv": "44d17c7c435c74bb033d77ee31ee32ee29cd16b1c35afb833b46bf10f5d91ae6"
+   },
+   "portable_results_sha256": "626d86182d0fd7e011edf4728831ab8cab40de379b647bc818fdeccab1636959",
+   "top_issuer_trades": 4
+  }
+ },
+ "checks": {
+  "bootstrap_replay": {
+   "hi": 0.29413926387942124,
+   "lo": 0.11921924066844453,
+   "pass": true
+  },
+  "c5_unresolved_below_ten_comparators": {
+   "comparator_trades": 7,
+   "decision": "INCOMPLETE (unresolved: C5_beats_asof_same_issuer_comparator)",
+   "pass": true
+  },
+  "c9_bites_when_flow_is_one_issuer": {
+   "c9_false_by_seed": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "only_c9_fails_by_seed": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "pass": true,
+   "rule": "C9 fails in every seed, and in at least 3 of 4 seeds it is the only criterion that fails"
+  },
+  "calendar_as_frozen": {
+   "pass": true
+  },
+  "capture_record_quoted": {
+   "pass": true
+  },
+  "cash_and_return_replay": {
+   "cash_series_equal": {
+    "S0.1000": true,
+    "S0.10000": true,
+    "S1.1000": true,
+    "S1.10000": true,
+    "S2_kraken_dynamic.1000": true,
+    "S2_kraken_dynamic.10000": true,
+    "S3.1000": true,
+    "S3.10000": true
+   },
+   "mismatches": [],
+   "pass": true,
+   "trades_checked": 18
+  },
+  "causality": {
+   "decision_rows_changed_after": 333,
+   "decision_rows_changed_on_or_before": 0,
+   "pass": true,
+   "perturbed_from": "2025-12-01"
+  },
+  "co_registrant_with_smaller_cik_joins_its_issuer": {
+   "by_seed": {
+    "801": {
+     "base": [
+      18,
+      7,
+      4
+     ],
+     "same": true,
+     "split": [
+      18,
+      7,
+      4
+     ]
+    },
+    "802": {
+     "base": [
+      17,
+      7,
+      2
+     ],
+     "same": true,
+     "split": [
+      17,
+      7,
+      2
+     ]
+    },
+    "803": {
+     "base": [
+      17,
+      8,
+      3
+     ],
+     "same": true,
+     "split": [
+      17,
+      8,
+      3
+     ]
+    },
+    "804": {
+     "base": [
+      21,
+      7,
+      4
+     ],
+     "same": true,
+     "split": [
+      21,
+      7,
+      4
+     ]
+    }
+   },
+   "pass": true,
+   "split_primary_trades": 8
+  },
+  "cofiled_comparator_joins_two_issuers": {
+   "co_filers": [
+    "0001900300",
+    "0001900307"
+   ],
+   "components_primaries_only": 7,
+   "components_whole_table": 6,
+   "issuers_traded_without_it": 7,
+   "n_companies": 6,
+   "pass": true
+  },
+  "comparator_eligibility_enforced": {
+   "mapping": {
+    "co_registrant_events": 1,
+    "comparator_events": 70,
+    "excluded_expected": {
+     "comparator_other_issuer_untimed": 10,
+     "comparator_same_issuer_not_eligible": {
+      "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 1,
+      "UNRESOLVED_AVAILABILITY": 1
+     },
+     "primary_not_traded_by_availability": {
+      "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 9
+     }
+    },
+    "excluded_unresolved_primaries": 9,
+    "issuers_traded": 8,
+    "pass": true,
+    "primary_events": 33,
+    "problems": []
+   },
+   "pass": true,
+   "planted": {
+    "ZC1": [
+     "COMPARATOR_SAME_ISSUER_CANDIDATE",
+     "UNRESOLVED_TIMEZONE_READING_DEPENDENT",
+     "UNRESOLVED_AVAILABILITY"
+    ],
+    "ZC2": [
+     "COMPARATOR_SAME_ISSUER_CANDIDATE",
+     "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY"
+    ],
+    "ZP1": [
+     "PRIMARY_PROXY_3_02",
+     "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     ""
+    ],
+    "ZP2": [
+     "PRIMARY_PROXY_3_02",
+     "UNRESOLVED_TIMEZONE_READING_DEPENDENT",
+     ""
+    ]
+   }
+  },
+  "event_mapping_and_exclusions": {
+   "co_registrant_events": 1,
+   "comparator_events": 70,
+   "excluded_expected": {
+    "comparator_other_issuer_untimed": 10,
+    "comparator_same_issuer_not_eligible": {},
+    "primary_not_traded_by_availability": {
+     "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 8
+    }
+   },
+   "excluded_unresolved_primaries": 8,
+   "issuers_traded": 7,
+   "pass": true,
+   "primary_events": 32,
+   "problems": []
+  },
+  "expected_outcomes": {
+   "note": "See design.history: the planted 0.020 threshold was set after runs 1-2 of the v1.0 suite; engineering illustration only.",
+   "pass": true,
+   "rule": "null 0/4 supported; planted 0.020 >= 3/4 supported; attention-only, single-issuer, issuer-concentrated and reverse-causality 0/4 supported; planted 0.010 reported only"
+  },
+  "fresh_process_identical": {
+   "pass": true
+  },
+  "gate_btc_pin_mismatch": {
+   "decision": "DATA GATE",
+   "failed": [
+    "A4_btc_capture"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_capture_record_missing": {
+   "decision": "DATA GATE",
+   "failed": [
+    "A2_metadata_008M"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_capture_tool_swapped": {
+   "decision": "DATA GATE",
+   "failed": [
+    "A2_metadata_008M"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_csv_tampered": {
+   "decision": "MEASUREMENT GATE",
+   "failed": [
+    "B0_metadata_reproduced_and_accepted"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_denominators_tampered": {
+   "decision": "MEASUREMENT GATE",
+   "failed": [
+    "B0_metadata_reproduced_and_accepted"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_evidence_pin_mismatch": {
+   "decision": "DATA GATE",
+   "failed": [
+    "A1_evidence"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_inputs_pin_not_listed": {
+   "decision": "DATA GATE",
+   "failed": [
+    "A2_metadata_008M"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_json_status_tampered": {
+   "decision": "MEASUREMENT GATE",
+   "failed": [
+    "B0_metadata_reproduced_and_accepted"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_NO_RESOLVED_PRIMARY",
+   "pass": true
+  },
+  "gate_list_pin_mismatch": {
+   "decision": "DATA GATE",
+   "failed": [
+    "A2_metadata_008M"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_metadata_missing": {
+   "decision": "DATA GATE",
+   "failed": [
+    "A2_metadata_008M"
+   ],
+   "metadata_status": null,
+   "pass": true
+  },
+  "gate_no_resolved_primary": {
+   "decision": "DATA GATE",
+   "failed": [
+    "B0_metadata_reproduced_and_accepted"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_NO_RESOLVED_PRIMARY",
+   "pass": true
+  },
+  "gate_p008m_swapped": {
+   "decision": "DATA GATE",
+   "failed": [
+    "A2_metadata_008M"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_phase1_body_tampered": {
+   "decision": "MEASUREMENT GATE",
+   "failed": [
+    "B0_metadata_reproduced_and_accepted"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_phase2_missing": {
+   "decision": "DATA GATE",
+   "failed": [
+    "A2_metadata_008M"
+   ],
+   "metadata_status": "DATA_GATE_PHASE2_NOT_RETRIEVED",
+   "pass": true
+  },
+  "gate_record_digest_field_edited": {
+   "decision": "MEASUREMENT GATE",
+   "failed": [
+    "B0_metadata_reproduced_and_accepted"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_record_names_another_capture_tool": {
+   "decision": "MEASUREMENT GATE",
+   "failed": [
+    "B0_metadata_reproduced_and_accepted"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_record_names_another_list": {
+   "decision": "MEASUREMENT GATE",
+   "failed": [
+    "B0_metadata_reproduced_and_accepted"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_record_stopped_before_metadata": {
+   "decision": "MEASUREMENT GATE",
+   "failed": [
+    "B0_metadata_reproduced_and_accepted"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_runs_forged_outputs_regenerated": {
+   "decision": "MEASUREMENT GATE",
+   "failed": [
+    "B0_metadata_reproduced_and_accepted"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "gate_sol_pin_mismatch": {
+   "decision": "DATA GATE",
+   "failed": [
+    "A3_sol_capture"
+   ],
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "pass": true
+  },
+  "independent_replay_every_case": {
+   "cases": 33,
+   "full_replays": 32,
+   "mismatches": {},
+   "pass": true,
+   "values_compared": 70518
+  },
+  "issuer_key_cik_components": {
+   "cases_checked": 33,
+   "cases_where_every_cik_rule_differs": 14,
+   "cases_where_smallest_cik_rule_differs": 3,
+   "cases_with_wrong_count": [],
+   "pass": true,
+   "rule": "C1 issuers = distinct CIK components (over the whole accession table) of the scheduled primary filings"
+  },
+  "metadata_accepted_in_every_world": {
+   "pass": true
+  },
+  "metadata_recheck_identical": {
+   "pass": true
+  },
+  "missing_future_exit_cannot_change_schedule": {
+   "decision": "INCOMPLETE (unresolved: C2_incremental_excess, C3_economic_S1, C4_beats_drift, C5_beats_asof_same_issuer_comparator, C6_both_halves, C8_not_top3_driven, C9_not_one_issuer)",
+   "deleted_fix": "2025-03-25T00:00Z (primary exit of 2025-03-11)",
+   "pass": true,
+   "schedule_identical": true
+  },
+  "no_bytecode_in_frozen_dirs": {
+   "pass": true,
+   "pycache_dirs": []
+  },
+  "ols_numpy_crosscheck": {
+   "checked_days": 26,
+   "max_rel_diff": 1.9634160636422886e-12,
+   "numpy": "2.2.6",
+   "pass": true
+  },
+  "ols_rows_strictly_prior_matured": {
+   "pass": true
+  },
+  "signals_exact_with_comparator_clear_window": {
+   "comparator_days_blocked_by_recent_primary": 761,
+   "mismatched_days": {},
+   "pass": true
+  }
+ },
+ "checks_counted": 42,
+ "code_sha256": "e30c1563bfdedfde9939d59bc03876750b0a05e18b1564d565b015176c1cd457",
+ "design": {
+  "attention_only": "the same drift after any filing, 3.02 or not (attention, no capital-specific flow)",
+  "events": "30 clustered Item 3.02 filings (+40% follow-ons, about 20% filed in the morning and therefore reading-dependent) and 80 non-3.02 filings of the same 8 synthetic issuers over 2025-01-01..2026-10-29, plus one co-registrant 3.02 filing; acceptance digits inside the reading-robust window for all others",
+  "few_comparators": "v1.1: planted 0.020, seed 801, 16 instead of 80 non-3.02 filings, so 7 comparator trades. Chosen on fixtures: 14, 16, 18 and 20 filings gave 7-9 trades and C5 unresolved; 22 and 25 gave 10 trades and a resolved C5",
+  "history": "v1.0: seeds 801-804 and the worlds null, planted 0.010, attention-only, single-issuer and reverse causality were fixed before the first run. Run 1 used the draft comparator rule of protocol 008 (comparator days exclude only a same-day primary): planted 0.010 was supported in 1/4 seeds, because comparator trades overlapped the 14 days after primaries. The 14-day clear window for comparator days was adopted before any real data (design change, synthetic evidence only). Run 2: planted 0.010 supported in 2/4 seeds. The planted 0.020 world was added after run 2 as the detection check; planted 0.010 is reported without a pass threshold. On 008-M v1.2 the first freeze attempt found that the mutant ignoring as-of eligibility survived, so a dedicated comparator-eligibility case was added. v1.1 keeps those worlds byte for byte and adds the issuer-concentrated world, the split world and the few-comparator case for the review of v1.0, choosing their parameters on fixtures only. A first issuer-concentrated draft (60% of the v1.0 raise clusters from iss[0], drift 0.030 after its raises) was supported in 3 of 4 seeds, because trades of other issuers held through iss[0] drift; v1.1 therefore keeps other issuers' raises more than 30 days from every iss[0] raise. Case digests compared across interpreters exclude the stored 008-M metadata file's sha256 and the capture record's sha256 and time, which carry the generating interpreter's runtime stamp and the wall clock.",
+  "issuer_concentrated": "v1.1: 18 raises by iss[0] and 14 by the seven other issuers, each more than 30 days from every iss[0] raise (about 10% filed in the morning), 80 non-3.02 filings; the drift, 0.030 per day, follows only iss[0] raises. Expected: C9 fails, so not supported",
+  "noise": "SOL hourly multiplicative noise 0.8165% (about 4% per day); BTC daily = 0.5 x SOL daily + 2% noise (protocol 008 simulator)",
+  "planted": "SOL drift kappa per day on the 14 days after every Item 3.02 file date + 1 (robust or not)",
+  "reverse_causality": "filings follow SOL rallies; SOL drift = 0.04 x own trailing 7-day return; no event effect",
+  "scope_note": "four fixed seeds per world illustrate engineering and rough power only; they do not calibrate a detectable economic effect or bound real effect sizes",
+  "single_issuer": "drift only after one issuer's 3.02 filings",
+  "single_issuer_split": "v1.1 (the reviewer's T2): the single-issuer world with every second iss[0] Item 3.02 filing co-filed with a co-registrant whose CIK is smaller; same prices"
+ },
+ "diagnostics": {
+  "comparator_overlap_with_planted_flow": {
+   "planted_k0.010-s801": {
+    "comparator_trades": 18,
+    "share_from_resolved_primaries": 0.29,
+    "share_from_unresolved_only": 0.056,
+    "share_in_planted_flow": 0.345
+   },
+   "planted_k0.010-s802": {
+    "comparator_trades": 11,
+    "share_from_resolved_primaries": 0.104,
+    "share_from_unresolved_only": 0.013,
+    "share_in_planted_flow": 0.117
+   },
+   "planted_k0.010-s803": {
+    "comparator_trades": 21,
+    "share_from_resolved_primaries": 0.231,
+    "share_from_unresolved_only": 0.116,
+    "share_in_planted_flow": 0.347
+   },
+   "planted_k0.010-s804": {
+    "comparator_trades": 12,
+    "share_from_resolved_primaries": 0.113,
+    "share_from_unresolved_only": 0.155,
+    "share_in_planted_flow": 0.268
+   },
+   "planted_k0.020-s801": {
+    "comparator_trades": 18,
+    "share_from_resolved_primaries": 0.29,
+    "share_from_unresolved_only": 0.056,
+    "share_in_planted_flow": 0.345
+   },
+   "planted_k0.020-s802": {
+    "comparator_trades": 11,
+    "share_from_resolved_primaries": 0.104,
+    "share_from_unresolved_only": 0.013,
+    "share_in_planted_flow": 0.117
+   },
+   "planted_k0.020-s803": {
+    "comparator_trades": 21,
+    "share_from_resolved_primaries": 0.231,
+    "share_from_unresolved_only": 0.116,
+    "share_in_planted_flow": 0.347
+   },
+   "planted_k0.020-s804": {
+    "comparator_trades": 12,
+    "share_from_resolved_primaries": 0.113,
+    "share_from_unresolved_only": 0.155,
+    "share_in_planted_flow": 0.268
+   }
+  }
+ },
+ "inputs_config_sha256": "b0c0e6fe805d6b91a1d0f2e82071aebeca40dbb0a310b4e58acfb4712300079e",
+ "p008m_sha256": "a77716f6ee404eeed70eca7469f2ee83d6be3aca176dbf9074e3ed390440879a",
+ "power_size_tally": {
+  "attention_only": {
+   "decisions": [
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED"
+   ],
+   "failed_criteria": [
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C4_beats_drift",
+     "C5_beats_asof_same_issuer_comparator",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C4_beats_drift",
+     "C5_beats_asof_same_issuer_comparator",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C5_beats_asof_same_issuer_comparator"
+    ],
+    [
+     "C5_beats_asof_same_issuer_comparator",
+     "C9_not_one_issuer"
+    ]
+   ],
+   "incomplete": 0,
+   "mean_e_bps_by_seed": [
+    588.9,
+    1113.9,
+    1598.8,
+    1141.5
+   ],
+   "not_supported": 4,
+   "supported": 0
+  },
+  "issuer_concentrated": {
+   "decisions": [
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED"
+   ],
+   "failed_criteria": [
+    [
+     "C9_not_one_issuer"
+    ],
+    [
+     "C9_not_one_issuer"
+    ],
+    [
+     "C9_not_one_issuer"
+    ],
+    [
+     "C9_not_one_issuer"
+    ]
+   ],
+   "incomplete": 0,
+   "mean_e_bps_by_seed": [
+    3007.0,
+    3403.1,
+    3603.2,
+    3259.0
+   ],
+   "not_supported": 4,
+   "supported": 0
+  },
+  "null": {
+   "decisions": [
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED"
+   ],
+   "failed_criteria": [
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C4_beats_drift",
+     "C5_beats_asof_same_issuer_comparator",
+     "C6_both_halves",
+     "C7_delayed_entry_net_S1",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C4_beats_drift",
+     "C5_beats_asof_same_issuer_comparator",
+     "C6_both_halves",
+     "C7_delayed_entry_net_S1",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C5_beats_asof_same_issuer_comparator",
+     "C6_both_halves",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C4_beats_drift",
+     "C5_beats_asof_same_issuer_comparator",
+     "C6_both_halves",
+     "C7_delayed_entry_net_S1",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ]
+   ],
+   "incomplete": 0,
+   "mean_e_bps_by_seed": [
+    -505.4,
+    79.1,
+    457.2,
+    -49.2
+   ],
+   "not_supported": 4,
+   "supported": 0
+  },
+  "planted_k0.010": {
+   "decisions": [
+    "NOT SUPPORTED",
+    "PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)",
+    "PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)",
+    "NOT SUPPORTED"
+   ],
+   "failed_criteria": [
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C5_beats_asof_same_issuer_comparator",
+     "C9_not_one_issuer"
+    ],
+    [],
+    [],
+    [
+     "C9_not_one_issuer"
+    ]
+   ],
+   "incomplete": 0,
+   "mean_e_bps_by_seed": [
+    730.7,
+    1386.8,
+    1840.8,
+    1273.5
+   ],
+   "not_supported": 2,
+   "supported": 2
+  },
+  "planted_k0.020": {
+   "decisions": [
+    "PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)",
+    "PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)",
+    "PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)",
+    "PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)"
+   ],
+   "failed_criteria": [
+    [],
+    [],
+    [],
+    []
+   ],
+   "incomplete": 0,
+   "mean_e_bps_by_seed": [
+    2141.0,
+    2850.5,
+    3356.6,
+    2774.4
+   ],
+   "not_supported": 0,
+   "supported": 4
+  },
+  "reverse_causality": {
+   "decisions": [
+    "INCOMPLETE (minimum event count not met)",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "INCOMPLETE (minimum event count not met)"
+   ],
+   "failed_criteria": [
+    [
+     "C1_minimum_events",
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C4_beats_drift",
+     "C6_both_halves",
+     "C7_delayed_entry_net_S1",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C5_beats_asof_same_issuer_comparator",
+     "C6_both_halves",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C1_minimum_events",
+     "C7_delayed_entry_net_S1"
+    ]
+   ],
+   "incomplete": 2,
+   "mean_e_bps_by_seed": [
+    -365.9,
+    66.5,
+    385.7,
+    null
+   ],
+   "not_supported": 2,
+   "supported": 0
+  },
+  "single_issuer": {
+   "decisions": [
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED"
+   ],
+   "failed_criteria": [
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C5_beats_asof_same_issuer_comparator",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C5_beats_asof_same_issuer_comparator",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C5_beats_asof_same_issuer_comparator",
+     "C6_both_halves",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C5_beats_asof_same_issuer_comparator",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ]
+   ],
+   "incomplete": 0,
+   "mean_e_bps_by_seed": [
+    580.1,
+    613.0,
+    1143.5,
+    224.6
+   ],
+   "not_supported": 4,
+   "supported": 0
+  }
+ },
+ "reference_case": "planted_k0.020-s801",
+ "runtime": {
+  "executable_flags": "-B -I (fresh subprocess per run)",
+  "implementation": "CPython",
+  "machine": "aarch64",
+  "platform": "Linux-6.8.0-149-generic-aarch64-with-glibc2.35",
+  "python": "3.10.12",
+  "suite_wall_seconds": 36.0
+ },
+ "what": "protocol 008-O v1.2 synthetic fixtures only (no network, no real data)"
+}

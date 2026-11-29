@@ -1,0 +1,43 @@
+{
+ "1_frozen_manifest": {
+  "decision": "NOT SUPPORTED",
+  "gate_A": true,
+  "gate_A_problems": [],
+  "inputs": "sol-staked-carry-20261126/protocol-009-v1.2/protocol-009-v1.2-inputs.json",
+  "inputs_config_sha256": "d85857319a2353fc949e2f04cba2a9c91a875597582138b9cf979bfb6dbbc7a5",
+  "primary_S1_liquidations": 1
+ },
+ "2_frozen_manifest_edited_in_place": {
+  "decision": "INCOMPLETE (data gate: A provenance/custody)",
+  "gate_A": false,
+  "gate_A_problems": [
+   "frozen list: protocol-009-v1.2-inputs.json does not match"
+  ],
+  "inputs": "sol-staked-carry-20261126/protocol-009-v1.2/protocol-009-v1.2-inputs.json",
+  "inputs_config_sha256": "5aa003d727917ee9ca52263bbc8168d3d376eea4646f5e64fd372755b108f6d1",
+  "primary_S1_liquidations": null
+ },
+ "3_second_manifest_in_frozen_folder": {
+  "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, margin and eligibility checks and a later unused window)",
+  "gate_A": true,
+  "gate_A_problems": [],
+  "inputs": "sol-staked-carry-20261126/protocol-009-v1.2/protocol-009-v1.2-inputs-alt.json",
+  "inputs_config_sha256": "5aa003d727917ee9ca52263bbc8168d3d376eea4646f5e64fd372755b108f6d1",
+  "primary_S1_liquidations": 0
+ },
+ "4_second_manifest_in_a_copy": {
+  "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, margin and eligibility checks and a later unused window)",
+  "gate_A": true,
+  "gate_A_problems": [],
+  "inputs": "elsewhere/protocol-009-v1.2/my-inputs.json",
+  "inputs_config_sha256": "5aa003d727917ee9ca52263bbc8168d3d376eea4646f5e64fd372755b108f6d1",
+  "primary_S1_liquidations": 0
+ },
+ "frozen_folder_listing_after": [
+  "capture-plan-009.json",
+  "capture_009.py",
+  "p009.py",
+  "protocol-009-v1.2-inputs.json",
+  "protocol-009-v1.2.sha256"
+ ]
+}

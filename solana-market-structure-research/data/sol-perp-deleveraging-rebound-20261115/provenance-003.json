@@ -1,0 +1,74 @@
+{
+ "study": "sol-perp-deleveraging-rebound-20261115",
+ "protocol": {
+  "file": "protocol-003.md",
+  "sha256": "1e65d32065cd91f368956de4baf24f0f9d029bdb578661f637824631fb9bac32",
+  "frozen_utc": "2026-11-15T02:31:36Z",
+  "freeze_record": "protocol-003.frozen"
+ },
+ "decision": "NOT_SUPPORTED",
+ "criteria_passed": 1,
+ "criteria_total": 6,
+ "passed": [
+  "c6 sample size"
+ ],
+ "test_type": "retrospective mechanism test on 2022-2026 history; not an untouched holdout (Coinbase prices previously loaded for leads 1-2; open interest downloaded only after the freeze)",
+ "route": "built-in browser pane on Thomas's Mac; public endpoints; no account, key or login",
+ "inputs": {
+  "raw/binance-metrics-manifest.json": {
+   "sha256": "b81e64f00633c228d2f9ab2439c7eab4be4d2083a4f5260d4f8632525a5359f8",
+   "source": "https://data.binance.vision/data/futures/um/daily/metrics/SOLUSDT/ (1,796 daily zips 2021-12-01..2026-10-31, each with its .CHECKSUM text, Last-Modified header, fetch time and CSV sha256)",
+   "fetched_utc": "2026-11-15T03:04:29Z..03:07:09Z"
+  },
+  "raw/binance-metrics-zip/": {
+   "files": 1796,
+   "all_match_published_checksum": true,
+   "rows": 517091,
+   "transfer_archive": "raw/transfer/binance-metrics-zip.tar",
+   "transfer_archive_sha256": "f44a64b79fcac7128659ace7816249cd2956ab7754808165506127079ee253eb",
+   "browser_blob_sha256": "02ed2d3cb12546cc523a0be238081ca91b7475ff3d04ededed60aa9c944b4481"
+  },
+  "raw/coinbase-SOL-USD-1m-candles-traded.csv": {
+   "sha256": "426284194153105f662054800c6dafa446a0a2fb7e2999c89b7ec2b3035ed9d8",
+   "source": "api.exchange.coinbase.com SOL-USD granularity 60, entry h+15min and exit h+12h15min for the 157 trades",
+   "fetched_utc_end": "2026-11-15T03:12:47Z"
+  },
+  "raw/coinbase-SOL-USD-1m-requests.csv": {
+   "sha256": "2069d34232ccdbd178f85e41f7265b4b22c30ae708ccea2872ed77b175f25eec"
+  },
+  "../shared-coinbase-SOL-USD-1h/coinbase-SOL-USD-1h-2021-12-01_2026-11-15.csv": {
+   "sha256": "5e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae"
+  }
+ },
+ "data_defects": {
+  "zero_open_interest_rows": 201,
+  "days_affected": 23,
+  "handling": "treated as missing (not specified in the protocol); literal handling gives the same decision (replay-003-literal-zero-stdout.txt)",
+  "days_with_fewer_than_288_rows": 11
+ },
+ "timing_caveat": "create_time is the archive snapshot time, not a proven publication time; 1,448 of 1,796 files were last modified more than 7 days after their date (median 286 days)",
+ "fees_official_source": {
+  "kraken": "https://www.kraken.com/pro/fees read 2026-11-15: spot taker/maker 0.80/0.40% ($0+), 0.60/0.30% ($2.5K+), 0.38/0.22% ($10K+), 0.35/0.20% ($25K+); page not region-labelled",
+  "coinbase": "official Advanced fee table requires sign-in (help.coinbase.com); not used"
+ },
+ "code": {
+  "analysis_003.py": "2e5fcbc1d0021aed131118e23382c7c04240d981b1f3c0ac7ab49d7d2a140a5e",
+  "replay_003.py": "ff9766c42f4112339b7b680be756e1549fe8c8538ab6bf6d944a4b72f956a3f4",
+  "analysis-browser-003.js": "a711dda15f9e0e0545f9459a78f913f524b342882ba822e19b46a14d4fbc6619"
+ },
+ "outputs": {
+  "analysis-003-output.json": "702042dd197a17fb940f4144073480c0057b17c549a3c76f909411970b25c517",
+  "analysis-003-stdout.txt": "c98349ee2d632f8938032ea509681f1d76e8e04c4667253482a96efffa71dbf7",
+  "replay-003-stdout.txt": "5ef98a8eef4ccf9c90e25d2448bc2aba384c680dbdbee85fcaee54a19cd3f939",
+  "replay-003-literal-zero-stdout.txt": "e5f63641118a1e6a94cee0deda38ab9fbea3ad89fd57f0d0378e1f31eeac4617",
+  "results-003.md": "ad4212a41f7050e14fb34be0a7c1f8256dfdb5e0142b0e518c2cea15a26fe452"
+ },
+ "replay": {
+  "python": "3.13.18",
+  "mismatches": 0
+ },
+ "not_done": [
+  "no orders, signatures, transfers, purchases, accounts or new permissions",
+  "Binance data is offshore public data, not US trading eligibility"
+ ]
+}

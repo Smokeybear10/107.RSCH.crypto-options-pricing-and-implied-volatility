@@ -1,0 +1,72 @@
+{
+ "calendar": {
+  "J0_table_first_day": "2022-05-12",
+  "Z_table_last_day": "2026-11-14",
+  "decision_instant": "T 00:00:00 UTC",
+  "delayed_entry": "entry T+1 01:00, exit T+8 01:00",
+  "entry": "close of SOL candle T 00:00 (observed T 01:00)",
+  "eval_decisions": [
+   "2023-05-29",
+   "2026-11-06"
+  ],
+  "eval_half2_first_decision": "2025-02-16",
+  "exit": "close of SOL candle T+7 00:00 (observed T+7 01:00) = label maturity",
+  "features_observed": "SOL close of candle T-1 23:00 and T-8 23:00; BTC daily close of days T-1 and T-8 (observed at T 00:00 and T-7 00:00)",
+  "first_decision": "2022-05-21",
+  "next_trade_after_entry_on_T": "decision T+7 (back-to-back allowed, both fees charged)",
+  "provider_keys": "T-9 .. T-2 (2-day lag ASSUMED, not evidenced)",
+  "purge": [
+   "2023-05-21",
+   "2023-05-28"
+  ],
+  "train_decisions": [
+   "2022-05-21",
+   "2023-05-20"
+  ]
+ },
+ "code_sha256": "1e600436bf9d07fad4743a20b805fa5b486b966c06ac48d84ad8a876bfbce4c1",
+ "decision": "DATA GATE",
+ "gates": {
+  "A": {
+   "A1_source_contract_evidence": {
+    "pass": true,
+    "problems": []
+   },
+   "A2_provider_receipts_bodies": {
+    "pass": true,
+    "problems": []
+   },
+   "A3_sol_capture": {
+    "pass": true,
+    "problems": []
+   },
+   "A4_btc_manifest_retrieval": {
+    "pass": false,
+    "problems": [
+     "BTC retrieval not present (expected sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/receipts.ndjson): root retrieval phase not run"
+    ]
+   },
+   "pass": false
+  }
+ },
+ "inputs_config_sha256": "5fa62c66e7d6cf138b0792acb64f2e0214ea51979e2356e5964cd70d3b233c7e",
+ "inputs_sha256": {
+  "shared-coinbase-SOL-USD-1h/coinbase-SOL-USD-1h-2021-12-01_2026-11-15.csv": "5e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/acceptance.json": "f3c68ee21099621e678e119f616b6360704fafe87f725f9742fa69162c4b3d21",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/probe.frozen.json": "08701e5296409ca6ff598d81ffabb51352828832fd4fb635124fd30ef1ce1318",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/probe.manifest.json": "ef05ca0ab21c6911721858941ad697823fd9ad30abf44a37a43eed0a41bed354",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/STOPPED.json": "8277f34b0e6e5d53061147d588bbe42d3c58a60ec1fa663d7f14896f145cde63",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/raw/00.body": "021e11f8c8b2d0fab6f5be5597b077eac821dce2a037e56bacbb632029c2a83c",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/raw/01.body": "33251f608ba9e1a89d18cc7b704cfa8f03e920891b61211ed75765b9ba50838a",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/receipts.ndjson": "14772be17c64eedc2c4d83deee4452d4a46dabe4fe6a0d1d43cabb2262dc322c",
+  "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/source-contract-review.json": "663b12f38390c5f658de05884c2ac4be62eec19000493c49a460f9d92e722d4b",
+  "sol-usdc-share-capital-allocation-20261115/protocol-007a/btc-request-manifest-007a.json": "1ec5898f333b92d3f54676b968faec4374c0aed267f4104ab3222e4150d45003",
+  "sol-usdc-share-capital-allocation-20261115/source-review-007a-001.json": "663b12f38390c5f658de05884c2ac4be62eec19000493c49a460f9d92e722d4b"
+ },
+ "measure": "q = Solana.totalCirculating.peggedUSD / all.totalCirculating.peggedUSD on exact day keys (provider-attributed circulation capacity share; not Circle issuance, buying or deployed capital)",
+ "outputs_sha256": {},
+ "protocol": "007a",
+ "qualification": "Exploratory test 007a of a provider-defined, current-vintage USDC circulation-capacity share (DefiLlama asset 2); not point-in-time, not Circle issuance, buying or deployed capital; the 2-day availability lag is assumed. SOL outcomes were exposed in protocols 001-006 and this is one of several screened hypotheses, so any positive result is provisional and needs a separately frozen untouched window plus executable fee/fill/size/latency/adverse-selection checks before alpha can be claimed. Closes are proxies, not executable prices.",
+ "results_canonical_sha256": "7d2bde5ccad731394e85a7cc00eb065bfaedb9708f7d82cfcb317a05848a4913",
+ "version": "p007a-1.0"
+}

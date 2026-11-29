@@ -1,0 +1,43 @@
+{
+  "protocol": "008M v1.1",
+  "what": "Frozen input manifest for p008m.py. Paths are relative to --data-root (root native run: /Users/thomasou/sol-research-staging-20261115/data). Stage A checks every pin before any receipt or body is read.",
+  "evidence": [
+    {
+      "path": "sol-treasury-raise-flow-20261115/protocol-008.frozen.json",
+      "sha256": "66db0a4d156d1ef95ccd0dbf0df9c8e43755fc5d5f8e54bc36540828153ab3d6",
+      "role": "original protocol 008 freeze (preserved unchanged; its timing, control and power claims are withdrawn in protocol-008M.md)"
+    },
+    {
+      "path": "sol-treasury-raise-flow-20261115/edgar-request-manifest-008.json",
+      "sha256": "b8399425be3bde6fb6eb0203946aef6ef279eb233523547aff91e72f4424976c",
+      "role": "source of the 20 Phase-1 requests (identical canonical sha256)"
+    },
+    {
+      "path": "sol-treasury-raise-flow-20261115/root-preflight-review-008-001.json",
+      "sha256": "9406ae49c647c0d85956dd5d6a9e4db7e71c0fb009ea4844fe944df9bce37d45",
+      "role": "root review requiring this metadata repair"
+    },
+    {
+      "path": "sol-treasury-raise-flow-20261115/independent-synthetic-native-audit-001.json",
+      "sha256": "4b5dac72c0f2ae23afc1b5edae15afd8fd31815fff31479c9e6aa5ae0671d3e9",
+      "role": "root's native fixture audit of 008"
+    },
+    {
+      "path": "sol-treasury-raise-flow-20261115/root-source-handoff-review-008M-001.json",
+      "sha256": "947d247ed97c56d03c2dfea7399191815c4102c3140893f8311205d49028e00e",
+      "role": "root's handoff review whose four source prerequisites v1.1 answers"
+    },
+    {
+      "path": "sol-treasury-raise-flow-20261115/protocol-008M/protocol-008M.sha256",
+      "sha256": "9b52f73c7e11d21c2c84dfefc3bbf5cddd7e0b0eb2ec0ed6b6e0db4f2644d514",
+      "role": "008-M v1.0 checksum list (v1.0 preserved unchanged)"
+    }
+  ],
+  "plan": {
+    "path": "sol-treasury-raise-flow-20261115/protocol-008M-v1.1/edgar-metadata-plan-008M-v1.1.json",
+    "sha256": "43f5a5dc32e4ec75ba13d4e155c6e8937fb956f45d702938e9b109da123d9622"
+  },
+  "phase1_run_dir": "sol-treasury-raise-flow-20261115/protocol-008M-v1.1/edgar-metadata-008M/phase1-run-001",
+  "phase2_run_dir": "sol-treasury-raise-flow-20261115/protocol-008M-v1.1/edgar-metadata-008M/phase2-run-001",
+  "note": "Not yet retrieved. Until root runs Phase 1 with its own declared SEC User-Agent, p008m.py stops at DATA_GATE_PHASE1_NOT_RETRIEVED."
+}

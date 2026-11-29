@@ -1,0 +1,73 @@
+{
+ "capture_sha256_embedded_in_p009": "7ed90a3fdc21f83d59a5418b8987e9ab02397919e769e281b2d57a72de639da2",
+ "data_requests_by_author": 0,
+ "exposure": [
+  "SOL prices (001-008)",
+  "Binance SOLUSDT funding (002, funding-increment study)",
+  "public knowledge of average SOL funding",
+  "Codex 2026-11-08 staking-carry quote arithmetic (current CDE dated futures only)",
+  "Jito exchange rates possibly seen (Codex Jito redemption study)"
+ ],
+ "files_sha256": {
+  "capture-plan-009.json": "57c35766a12fd552133b04c888e4a5e5156a1939b0baeb04ac54345136033f04",
+  "capture_009.py": "7ed90a3fdc21f83d59a5418b8987e9ab02397919e769e281b2d57a72de639da2",
+  "mutate_p009.py": "6b75fb0ce18ce5851bd0d03400b79ddf64873ec5acc65a563c14279064ce689d",
+  "mutation-sensitivity-009-001.json": "d5b5db4fd260a755b8a3b1680b05c31dcca81e0cb08a4ea461fd490dcec64b24",
+  "p009.py": "74d87724857da173a292950ef0be8296a357fa2e4446372e6325f1afbf053a6a",
+  "protocol-009-inputs.json": "abf43ccadbf47abc9c8d56d437f3fc106c00b0ea803a9b8dc2b6e07152196a86",
+  "protocol-009.md": "08ffaf2ccc15db40a9960bc849e1b9ed10221469e3dc50c8928eb6b786a044b6",
+  "synthetic-tests-009-001.json": "9391f449c750e17cb59b12b1f028576e0de06f7365b73a4e67f4fa39acea26fd",
+  "test_p009.py": "d4ad80a3c9f107927875ca9c019e7bf8b805670618c7c4b8628cc7856d329b60"
+ },
+ "fixtures": {
+  "cases_canonical_sha256": "b4f1fed94a937b7fe1ccb42e7268ecdbdacb37c94be5aa6226eb8e7caadbaa92",
+  "checks": 149,
+  "identical_runtimes": [
+   "CPython 3.13.18",
+   "CPython 3.12.3",
+   "CPython 3.11.18"
+  ],
+  "worlds": [
+   "binance_gap",
+   "cash_stale",
+   "formats",
+   "fred_bad_rows",
+   "fred_blocked",
+   "fred_html",
+   "instrument_ambiguous",
+   "instrument_none",
+   "liquidation",
+   "liquidation_mid",
+   "neg_funding",
+   "no_funding_drift",
+   "pass",
+   "ratio_drop",
+   "ratio_stale",
+   "sol_missing",
+   "tamper_body",
+   "tamper_body_and_record",
+   "tamper_inputs_manifest",
+   "tamper_plan2",
+   "tamper_record_tools",
+   "thin_carry",
+   "us_coverage",
+   "us_instruments_403",
+   "us_negative",
+   "us_short"
+  ]
+ },
+ "frozen_utc": "2026-11-26T04:34:09Z",
+ "mutation_sensitivity": {
+  "caught": 43,
+  "caught_by_failed_checks": 40,
+  "caught_by_harness_error": 3,
+  "mutants": 43
+ },
+ "next_gate": "fresh-agent independent review; then the operator runs capture_009.py natively once; then p009.py analyze twice natively and the quoted record sha256 is compared with the chat pin",
+ "protocol": "009",
+ "question": "Does long JitoSOL + short SOL perp (50% margin, band 0.30-0.80, 15% maintenance on hourly highs) beat 3-month T-bills after retail costs, Dec 2022 - Oct 2026 with Binance funding, and positively on the Coinbase Derivatives US perp?",
+ "reachability_preflight": "TLS-only CONNECT checks 2026-11-26 ~03:50Z: kobe.mainnet.jito.network, futures.kraken.com, api.exchange.fairx.net, bitnomial.com, fred.stlouisfed.org, data.binance.vision, api.exchange.coinbase.com refused by the cloud proxy (403) and the Mac Linux-VM proxy (403 not on the allow list); no HTTP request sent",
+ "real_data_outcomes_computed": false,
+ "study": "sol-staked-carry-20261126",
+ "version": "p009-1.0"
+}

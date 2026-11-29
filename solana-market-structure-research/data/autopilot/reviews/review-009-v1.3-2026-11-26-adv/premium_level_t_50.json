@@ -1,0 +1,1 @@
+{"kind": "p009", "mutant": "premium_level_t_50", "caught": true, "how": "harness error", "error": "TypeError: unsupported operand type(s) for -: 'NoneType' and 'int'", "trace": ["    abs(out['level_ratio'] - 1) < 1e-6 and out['days_used'] == 200", "        ~~~~~~~~~~~~~~~~~~~^~~", "TypeError: unsupported operand type(s) for -: 'NoneType' and 'int'"]}

@@ -1,0 +1,19 @@
+{
+  "recorded_at_utc": "2026-11-15T03:28:37.164462+00:00",
+  "automation_id": "continue-crypto-research-with-claude",
+  "claude_chat": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "status": "PROTOCOL003_IN_PROGRESS",
+  "model": "Opus 5.5",
+  "effort": "Max",
+  "last_completed_review": "Funding-settlement rebound rejected and independently replayed in prior checkpoint.",
+  "last_sent_prompt_label": "Continue your already-frozen crypto protocol003 now under Opus5.5Max in the existing staging folder.",
+  "active_experiment": "SOL perp-deleveraging rebound, frozen protocol003; current visible activity: Comparing encoding densities for the bridge payload.",
+  "ui_evidence": "Claude is responding; Stop response control present; no new completed result or access error.",
+  "conversation_compacted": true,
+  "new_prompt_sent": false,
+  "root_actions": "Read previous checkpoint and current Claude accessibility state only; did not interrupt/duplicate the run.",
+  "workspace_warning": "Original directory remains a previously reported issue; no new information and no restore/recreation attempted.",
+  "verified_alpha": false,
+  "consecutive_external_blocker_checks": 0,
+  "notification_decision": "DONT_NOTIFY"
+}

@@ -1,0 +1,115 @@
+{
+ "cases": {
+  "eff": {
+   "ci_e_bps": [
+    -82.73740617864254,
+    56.95418756599174
+   ],
+   "decision": "NOT SUPPORTED",
+   "gates": {
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "G5": true
+   },
+   "mean_e_bps": -14.15050588436503,
+   "n_trades": 164,
+   "planted_effect_bps_per_spike": 40
+  },
+  "g1_missing_window": {
+   "decision": "DATA GATE",
+   "gates": {
+    "G1": false,
+    "G2": false,
+    "G3": true,
+    "G4": true,
+    "G5": true
+   },
+   "stats_computed": false
+  },
+  "g3": {
+   "ci_e_bps": null,
+   "decision": "DATA GATE",
+   "gates": {
+    "G1": true,
+    "G2": true,
+    "G3": false,
+    "G4": true,
+    "G5": true
+   },
+   "mean_e_bps": null,
+   "n_trades": null,
+   "planted_effect_bps_per_spike": 0
+  },
+  "g4": {
+   "ci_e_bps": null,
+   "decision": "DATA GATE",
+   "gates": {
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": false,
+    "G5": true
+   },
+   "mean_e_bps": null,
+   "n_trades": null,
+   "planted_effect_bps_per_spike": 0
+  },
+  "g5": {
+   "ci_e_bps": null,
+   "decision": "DATA GATE",
+   "gates": {
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "G5": false
+   },
+   "mean_e_bps": null,
+   "n_trades": null,
+   "planted_effect_bps_per_spike": 0
+  },
+  "null": {
+   "ci_e_bps": [
+    -43.58925238340169,
+    83.70659055016814
+   ],
+   "decision": "NOT SUPPORTED",
+   "gates": {
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "G5": true
+   },
+   "mean_e_bps": 21.209962982668376,
+   "n_trades": 178,
+   "planted_effect_bps_per_spike": 0
+  },
+  "strong": {
+   "ci_e_bps": [
+    108.07052104540742,
+    213.75938488871108
+   ],
+   "decision": "SUPPORTED-PROVISIONAL",
+   "gates": {
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "G5": true
+   },
+   "mean_e_bps": 160.4214425517686,
+   "n_trades": 150,
+   "planted_effect_bps_per_spike": 400
+  }
+ },
+ "generator": "tests/make_synthetic.py seeds null=12, eff=11, strong=21, g3=33 (drop 6%), g4=31 (200 out-of-range USDT), g5=32 (120 bad Coinbase prints)",
+ "js_vs_python_mismatches": {
+  "eff": 0,
+  "null": 0,
+  "strong": 0
+ },
+ "what": "protocol-006 offline synthetic tests before the freeze (no network): p006.js (Node 22.23.4) vs independent p006_check.py (Python 3.13.18, numpy)"
+}

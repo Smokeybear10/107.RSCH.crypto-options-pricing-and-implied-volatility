@@ -1,0 +1,59 @@
+{
+ "protocol_id": "007",
+ "study": "sol-usdc-share-capital-allocation-20261115",
+ "decision": "DATA GATE (measurement and durable export); stopped before any data request",
+ "data_gets": 0,
+ "outcomes_computed": false,
+ "frozen_protocol": null,
+ "predictor_required": "trailing 7-day change in point-in-time native Circle-issued USDC on Solana (mint EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v) divided by global native Circle-issued USDC circulating, excluding bridged representations and issuer reserves, available with a fixed 2-day lag",
+ "gates": {
+  "issuer_history": {
+   "pass": false,
+   "source": "Circle GET /v1/stablecoins (developers.circle.com/api-reference/circle-mint/general/list-stablecoins)",
+   "finding": "current per-chain snapshot only (updateDate per chain), no date parameters, 1 call/min per IP; transparency page offers aggregate monthly attestations and weekly reserve disclosures only"
+  },
+  "documented_historical_feed": {
+   "pass": false,
+   "source": "DefiLlama free API docs (api-docs.defillama.com/llms-free.txt), host api.llama.fi, no key",
+   "finding": "stablecoin endpoints return full daily history without date-range parameters; methodology, units, timestamp convention, native/bridged netting, global aggregation, constituent changes and revision/backfill policy undocumented"
+  },
+  "native_vs_bridged_attribution": {
+   "pass": false,
+   "source": "github.com/DefiLlama/peggedassets-server README and usd-coin/index.ts",
+   "finding": "Solana total = native minted + bridged-from ETH/BSC/Polygon/Avalanche/Celo/Fantom categories; unreleased via address list; server-side netting not visible; usd-coin/config.ts unread (GitHub rate limit twice)"
+  },
+  "point_in_time": {
+   "pass": false,
+   "finding": "no vintage history; DefiLlama values are current adapters evaluated at historical blocks, so revisions apply retroactively; 2-day availability lag unverifiable"
+  },
+  "durable_export": {
+   "pass": false,
+   "fixture_test": {
+    "body_bytes": 2066,
+    "body_sha256": "12cabbb9639146c5462d50f952acabd4778dcd0a16389474ebf2f22be66d1add",
+    "mac_readback_equal": true,
+    "table_sha256": "d396723e586554e8c50333c2dbe83011f1709b1ff2b1c4ce8928e72a0f47cc18",
+    "reproduced_on": [
+     "Mac Linux VM Python 3.10.12",
+     "cloud Python 3.13.18"
+    ]
+   },
+   "finding": "route works for small bodies only (006 practical upper range 45,556 bytes); required full-history bodies estimated >= ~150 KB each (documented minimal row shape, ~6 years; not measured) and two are needed"
+  }
+ },
+ "prices": {
+  "sol": "local Coinbase SOL-USD hourly 2021-12..2026-11-15 exists; outcomes exposed in protocols 001-006",
+  "btc": "no local series (old Codex folder absent); not retrieved"
+ },
+ "rivals": [
+  "issuer treasury inventory",
+  "bridge/CCTP burn-and-mint rebalancing",
+  "exchange custody rebalancing",
+  "aggregator accounting/methodology changes with backfill",
+  "price-responsive issuance (reverse causality)",
+  "crypto beta and denominator effects",
+  "yield, payments and RWA uses"
+ ],
+ "financial_actions": 0,
+ "accounts_keys_logins": 0
+}

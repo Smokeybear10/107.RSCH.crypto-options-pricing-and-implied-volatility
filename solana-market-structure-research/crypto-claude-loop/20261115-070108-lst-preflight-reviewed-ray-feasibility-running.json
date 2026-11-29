@@ -1,0 +1,67 @@
+{
+  "observed_at_utc": "2026-11-15T07:01:08.573615+00:00",
+  "status": "005BC_PREFLIGHT_REVIEWED_BOUNDED_RAY_FIELD_FEASIBILITY_RUNNING",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model": "Opus 5.5",
+  "effort": "Max",
+  "model_verified_before_prompt": true,
+  "last_reviewed_result": {
+    "005": "Preserved DATA/IMPLEMENTATION GATE, not economic rejection.",
+    "005b_c": "Final_check read-only independently verifies30hashes/fixedTb05:38:08Z. Timestamp-onlyreplay checks25hashes,27quote-pair observations,0admissibleinputs/labels as no postfreezeDEXpoll inexport. No quoteamountoutcomes computed by root/auditagent.",
+    "coverage": "GT completenessUNKNOWN,5minindexmarginassumed,observed>=1kflowsin5pools only. Supplydelta netmintburn; reserve/NAVnotexecutableredemption.",
+    "005c": "Thinning12cycles genuinely nonoverlaps within eachLST; receipt driftalone notbug. CrossLSTseams remain,bootstrap3retainedhours neednot3clockhourswithgaps. Reportactualcounts; shortsample cannot establish strong dependence robustness.",
+    "guard_gaps": [
+      "final_check exits0evenwhencomparisonmismatchesnonempty; rejectinterpretationifany",
+      "codehashpreflightdoesnotverifyrawsegmenthashes/manifest/contiguity; verifyfinalexportindependently",
+      "earliest--runNov16T05:28:29Z;old05:25taskunchanged/unapprovedandmustnotuse005commands"
+    ],
+    "synthetic_gate_replay": "Claude reports42gatevaluesmatchacross4fixtures; root didnot rerungenerators/perturbationwriters. Readonlycode/staticreview andtimestampreplaydone.",
+    "prior_rejections_preserved": [
+      "001",
+      "002",
+      "003",
+      "004"
+    ]
+  },
+  "active_experiments": {
+    "lst": {
+      "instance": "rec24-20261115T0518Z",
+      "original_end_utc": "2026-11-16T05:18:29Z",
+      "last_claude_reported_health_utc": "2026-11-15T06:39Z",
+      "reported_records": 388,
+      "reported_failures": 0,
+      "reported_rate_limits": 0,
+      "durable_through_utc": "2026-11-15T06:03:02Z",
+      "next_existing_checkpoint_utc": "2026-11-15T08:30:00Z",
+      "no_duplicate_restart_extension": true
+    },
+    "ray": "One bounded5min/20APIrequests/10MB field-feasibility pilot requested; no new background/longcollector authorized yet. Freezepanel/layout/data-semanticgatesbeforeobservations; no prices/PnL/forwardoutcomes."
+  },
+  "new_primary_source_findings": {
+    "ray": "Official APIv3paginateddiscovery exists;10accountGMAcap isdistinct. SDKaccountlayouts exposeuncollectedprotocolfeecounters; APIfeeaggregatesarenotstock; collectionnotconversiondemand. Documentedfeasibility,endpointoperationandtargetmappingnotyetverified.",
+    "ray_links": [
+      "https://github.com/raydium-io/raydium-docs-v1/blob/main/api-reference/api-v3/overview.mdx",
+      "https://github.com/raydium-io/raydium-sdk-V2/blob/master/src/api/api.ts",
+      "https://github.com/raydium-io/raydium-sdk-V2/blob/master/src/raydium/cpmm/layout.ts",
+      "https://github.com/raydium-io/raydium-sdk-V2/blob/master/src/raydium/clmm/layout.ts",
+      "https://github.com/raydium-io/raydium-docs-v1/blob/main/ray/treasury.mdx"
+    ],
+    "gt_terms": "IndependentprimaryreviewfoundscheduledpollingwarningisUsageGuidelines/suitability,notprovenblanketban. Storageclauseconditional; freepermanentarchival/commercialscopeunresolved. Noreasonfornewpurchase/signup/vendorcontact. Do notclaimunrestrictedrights.",
+    "gt_links": [
+      "https://docs.coingecko.com/docs/keyless-public-api",
+      "https://www.coingecko.com/en/api_terms",
+      "https://www.geckoterminal.com/dex-api"
+    ]
+  },
+  "last_prompt": {
+    "sent_this_turn": true,
+    "delivery_verified": "Messagevisible;StopresponseandClaudeisresponding;Opus5.5Max.",
+    "summary": "PreserveLST005b/candoriginalrecorder. Finalacceptance:raw/gziphashes,seqmanifest,exactTb,afterNov16T05:28:29Z,zeromismatches;oldtaskobsolete. RevisitRAYfieldfeasibilityusingofficialpaginateddiscoveryandprotocolfeecounters,distinctfromfailed2-10secondfundinglead. Freeze<=20poolpanelrulefromonecurrentpage,source/layoutpins,semanticgatesbeforecalls. Pilot<=5min,20APIcalls,10MB,5GBfree;publicanonymousREST/RPConly,batch<=10,stopon429/errors. No newlongcollector. Differentiatefees/accrual/collection/conversionandUSDCtreasuryroutes. Savechecksummedrawandproposed30-180minflowtestvsrecentconversionbaselineanddepth/costs,orelseexactDATAGATE. Noalpha/PnL/paid/financial/access/taskactions,othersmessages,commits/pushes,originalfolderrestore."
+  },
+  "approval_pending": false,
+  "consecutive_external_blocker_checks": 0,
+  "verified_alpha": false,
+  "root_actions": "Read-onlyreview,independentsource/codeaudits,oneauthorizedresearchprompt,appendonlycheckpoint. No realoutcomes, newrootcollectors, taskchanges orfinancialactions.",
+  "notification_decision": "DONT_NOTIFY",
+  "next_step": "InspectClaudeRAYpilotandactualLSTstatus,do notduplicatewhileworking. CollectLSTuntiloriginalend; finalguardconstraintsabovebindingbeforeanyinterpretation. No needrepeatoldmissingfolderwarning."
+}

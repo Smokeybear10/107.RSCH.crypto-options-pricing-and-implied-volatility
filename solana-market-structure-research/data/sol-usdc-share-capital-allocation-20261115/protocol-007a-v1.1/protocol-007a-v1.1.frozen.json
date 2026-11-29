@@ -1,0 +1,23 @@
+{
+  "protocol": "007a v1.1",
+  "status": "AUTHOR_FROZEN_FOR_ROOT_INDEPENDENT_REVIEW",
+  "frozen_utc": "2026-11-16T01:28:00Z",
+  "scope": "Pre-outcome implementation/data-contract repair of 007a v1 (Coinbase boundary contract, causal attempted schedule with explicit unresolved trades, benchmark-coverage gate, tightened BTC acceptance, corrected claims). Economic specification unchanged. Frozen before any real-data computation: the author computed no real supply level, share, predictor, threshold, coefficient, return or PnL and made zero data requests.",
+  "retained_unchanged": {
+    "protocol-007a/protocol-007a.frozen.json": "77e47fd6ae949af1fa68182c2263c6d399cc05753973ac9fc0859048c21cf14e",
+    "protocol-007a/p007a.py": "1e600436bf9d07fad4743a20b805fa5b486b966c06ac48d84ad8a876bfbce4c1",
+    "protocol-007a/btc-request-manifest-007a.json": "1ec5898f333b92d3f54676b968faec4374c0aed267f4104ab3222e4150d45003"
+  },
+  "btc_requests_canonical_sha256": "f15a83a6ab1a89a24078ca5b6a4b0878a14e7dc6fb6edfa6d4b7946693194697",
+  "files": {
+    "protocol-007a-v1.1.md": "d8a8e7bc0ce55cec5605a5fc4d2e9dd062db1a3437e07bf4806c5b5dfd6dbd32",
+    "p007a_v1_1.py": "800726787c9c13b54f1349cb03e1aa3d41f976292a4746c331b4de9ea8e86517",
+    "test_p007a_v1_1.py": "72b6a454cfc9e0e926e1d22e5a1817f721d9c307a03ed766727be3905779f371",
+    "protocol-007a-v1.1-inputs.json": "b11ce978b505e3813bc9b9e8cf8ea7bbe318e1d2f663903a832bea40aea045d9",
+    "btc-request-manifest-007a-v1.1.json": "20cf69a66664aa7d9b085c39b1d4700b2c4adef96ad9a2d2bad3553c2b4e1ff4",
+    "synthetic-tests-007a-v1.1-001.json": "bf462d342773aa79674b603515daafa8b701a7daef228f577be414fb2a7bf54b"
+  },
+  "real_data_status": "Not run. BTC not retrieved; until root's separate native retrieval exists, p007a_v1_1.py stops with DATA GATE in stage A (A4) without parsing any input value.",
+  "runtime": "Standard library only. Root native: /Users/thomasou/Github/RSCH/quant-platform/.venv/bin/python -B -I (3.13.5). Fixtures run by the author: Anthropic cloud workspace Linux x86_64 CPython 3.13.18 (synthetic-tests-007a-v1.1-001.json).",
+  "change_rule": "Any edit to a frozen file voids this freeze; no design change after any real-data outcome."
+}

@@ -1,0 +1,34 @@
+{
+  "files_sha256": {
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase1-run-001/STOPPED.json": "02a18dcce848b2bee903db23070ef6c5b17396ad0ad59ed39440140256d384fd",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase1-run-001/raw/00.body": "5458be4b0cda6bece6c37ecf8be330906a3c2f55a219746fe472107591d996bc",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase1-run-001/raw/01.body": "0d00404ddee18edc3c689b29785259dc8203c6fea5bc94b2292c3925cbf4bd2a",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase1-run-001/receipts.ndjson": "a8f32bbbdbe8fb40bb644b456a601dc8efae8938731ad43f021976eec76fbdbc",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/STOPPED.json": "a2a67f081b1b0e62a25e886056c0bff9f12bff38d6d08f1e6e781ce2ac7a1ff6",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/raw/00.body": "69322fb68d1454907ddf581089c3058465f2d6c33aa88bc6eb5e2c0aa6ff1d5b",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/raw/01.body": "6af7fb4c0bba5368d93ce7bf9958cb49a25ae53a58110db2a8efec81f987d8be",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/raw/02.body": "5e92b5600513db8da8c88dfc4791f151d00d8d5df1cacb0a92955d0047f2a5d8",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/raw/03.body": "5a9eccaa740f4ba9bf3a7c433563e49171642dbd27bbe12c76bddd7e1a968789",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/raw/04.body": "33ab06a755a6df545f9d14681b1739a1faf3dc5242490bb5e02b153e48504ff5",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/raw/05.body": "5dcb00dfb8318b6c62ae4f6208a867a6a1fdf1d446a195b0971464aa0f2f465d",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/raw/06.body": "8145f846405e13282e076e1b27319d70b807d0d21d5eaccc0025df2251da57bb",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/receipts.ndjson": "8d7b0d0a966959260bef48d58fbb6a96129e6b73563980d50d4dd49be6e7fe2d",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/metadata-out-001/accessions-008M.csv": "664362b05784b95ac74e83a8bdf1c553ac46adafa2fa5fb40fd055e799ced9e8",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/metadata-out-001/metadata-008M.json": "07c149c80d5f3821f2a6c4078ebc5878ab88ce39c970218a6530280ea5d99c39",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/plan2-out-001/phase2-request-plan-008M.json": "200caefc247edcccc387cf8fa187bc70bc6f62f454bd7db7a7f4c806eab9ea1e",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/plan2-out-001/plan2-status-008M.json": "6450ffa210c67eb0ca0fa682233db5507631cdf4bd61fd4ab81b4ab4dada69cb"
+  },
+  "metadata_results_canonical_sha256": "1cb589bf7b69c1e44156243ad4e79e2f4fcde09f71da48452df375b8a59bfb84",
+  "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+  "protocol": "008M v1.4",
+  "sha256_list": "2f35c2d3ed06f107c2f7015f3a2305982bce1bea0bf2d726e140000d261f9800",
+  "stopped_at": "metadata",
+  "tools_sha256": {
+    "capture_008m.py": "2758a57bbc94d32d0991fa7241b77ceee5568e3ba710ac49a95a5292b74bd23e",
+    "p008m.py": "a77716f6ee404eeed70eca7469f2ee83d6be3aca176dbf9074e3ed390440879a",
+    "run_008m_v14.py": "ee850132e5f437cbdd6f3080cb14a27ea132c3bf8601960dc0ca3207ef18ad4c"
+  },
+  "user_agent_declared": true,
+  "utc": "2026-11-26T03:20:16.486426+00:00",
+  "what": "capture record written once by run_008m_v14.py after the last step that ran"
+}

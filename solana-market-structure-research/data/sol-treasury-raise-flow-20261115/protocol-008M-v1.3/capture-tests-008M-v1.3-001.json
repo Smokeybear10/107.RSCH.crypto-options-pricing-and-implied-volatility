@@ -1,0 +1,32 @@
+{
+  "all_pass": true,
+  "capture_sha256": "9f2f73c6bd2589fb174848a649626d75eaec0cac18271428b69aba962e41b98d",
+  "checks": {
+    "body_over_cap_stops_and_gates": true,
+    "e2e_baseline_two_pages_twelve_ciks_accepted": true,
+    "e2e_three_issuer_world_accepted": true,
+    "malformed_json_stops_and_gates": true,
+    "oversized_total_stops_after_page0": true,
+    "phase2_failure_no_retry_gates": true,
+    "plan2_feasibility_matches_capture_rule": true,
+    "real_byte_cap": true,
+    "real_deadline_enforced_during_a_read": true,
+    "real_echoed_user_agent_never_written": true,
+    "real_redirect_not_followed": true,
+    "real_short_bodies_fail_full_body_passes": true,
+    "real_watchdog_bounds_header_and_chunk_drips": true,
+    "real_watchdog_never_sends_after_deadline": true,
+    "redirect_stops_and_gates": true,
+    "refuses_reused_run_dir_and_invalid_user_agents": true,
+    "scrub_removes_user_agent_and_its_words": true,
+    "server_error_no_retry_gates": true,
+    "user_agent_never_written": true
+  },
+  "p008m_sha256": "312734ee54d37c98ab1ddbedb1a02ce9b37215df8741548fbe02a81b63a2bcbb",
+  "runtime": {
+    "machine": "x86_64",
+    "python": "3.13.18",
+    "system": "Linux"
+  },
+  "what": "capture_008m.py v1.2 offline tests (fake SEC, local real fetch, virtual clock; frozen p008m.py v1.3)"
+}

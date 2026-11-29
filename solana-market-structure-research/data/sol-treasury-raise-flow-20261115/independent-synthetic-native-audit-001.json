@@ -1,0 +1,1127 @@
+{
+ "all_pass": true,
+ "btc_requests_canonical_sha256": "f15a83a6ab1a89a24078ca5b6a4b0878a14e7dc6fb6edfa6d4b7946693194697",
+ "cases": {
+  "attention_only-s401": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 1266.3,
+   "gates_failed": [],
+   "mean_e_bps": 1507.3,
+   "mean_r_bps": 1725.6,
+   "n_companies": 8,
+   "n_entry_months": 13,
+   "n_scheduled": 15,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "4555e12d676614a7dcd53e1c9334ad19f5d32f1a56b5b5e7f8b8f8dc9963939f",
+    "decisions.csv": "c7fa2f9f473674acd10e79f5777aa7ea85476745c7eb8ec967c01bfd40c9ef38",
+    "equity_daily.csv": "cbe67aa87d23876bfa5744dbaf90c4c99565175725c5a87caaeed0e422e8e990",
+    "events.csv": "0966525bb39183e2cc6af9ebb94ae0c0b057f63f432d5c641062f3c274970cbc",
+    "trades.csv": "f26899251e946207323f76a3a063263eb4ca5dadc5f782bab8cad4572537181e"
+   },
+   "placebo_mean_r_bps": 1390.5,
+   "results_canonical_sha256": "5d946c0fb75a33c7703203dd0d3833149f1755175d5d214671453000712e0c8c"
+  },
+  "attention_only-s402": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 851.5,
+   "gates_failed": [],
+   "mean_e_bps": 1071.2,
+   "mean_r_bps": 1092.7,
+   "n_companies": 7,
+   "n_entry_months": 16,
+   "n_scheduled": 19,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "156c1f36c0a77274dc29fe42afbce94b3dfd836245113fdaadc1d2fe9580f781",
+    "decisions.csv": "ec32832625b61e0efe51ea7b477917d9399e87aa9b21ee3a413fc14dfdf78d1f",
+    "equity_daily.csv": "c4dbb29d451c953f2438720f30b69fb18c01de57fc9c62d27a01e42dcc47dab3",
+    "events.csv": "32f43391ec5d1e81fe3010042c2aba6fcebd143879b8e5e757514d41ad1aa775",
+    "trades.csv": "a8dd0b66664bd486e20764f678de380fa3748048588b0500f33428af4d1491a8"
+   },
+   "placebo_mean_r_bps": 824.8,
+   "results_canonical_sha256": "d3cf81a8b1bdeeb05243f8ca752cb83e988807b4645a55eef2fb537fe582a8ea"
+  },
+  "attention_only-s403": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 1341.1,
+   "gates_failed": [],
+   "mean_e_bps": 1810.0,
+   "mean_r_bps": 2118.0,
+   "n_companies": 8,
+   "n_entry_months": 15,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "dfdc51bd901fec1596c0a308966b2f069a8e9ed05871d40d5a02500dd776c1a5",
+    "decisions.csv": "20d6ca8cbbb46ddcc6a5e391d9a4c49d51214ad9f51e49010d099a11bb4e6530",
+    "equity_daily.csv": "9edcfa8441d86398f86c5caf39941d590e2ae6f24555a0cfcea7e0388b865ac6",
+    "events.csv": "7c00a4e9a9cbe1a725c777e639079078b1fe17e157d8e6c3cded2ee4772dc8c5",
+    "trades.csv": "56e353e9ec78a2f270d916f9c7f0c4cc9d633130aad9f255089ffe35deb53972"
+   },
+   "placebo_mean_r_bps": 1703.5,
+   "results_canonical_sha256": "a61c56ed5f9b76110bebf27ba8275f4b6f60518fbe08f09a2748231f2a41d10f"
+  },
+  "attention_only-s404": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 1560.4,
+   "gates_failed": [],
+   "mean_e_bps": 1624.8,
+   "mean_r_bps": 1949.6,
+   "n_companies": 7,
+   "n_entry_months": 15,
+   "n_scheduled": 19,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "861135f6ec8acf16e8b353915471e184c0ed9df5bb702f3c2523e3d4db7704ee",
+    "decisions.csv": "cf70bac8b086cbc2909bbf387dfba78aa344a4929a22a0346e18e142c3c5cacc",
+    "equity_daily.csv": "3e3228aa24ca84e0723177498cfe5a0705b511abdb212b67772f0bec2b6139ba",
+    "events.csv": "c9970e97ca5d7851d70f181219493a67dda6b7df8a08044ef654014f0ab07e1c",
+    "trades.csv": "a6bd06a29f6d83e91f249cfb1ea9eb737c1104ccbdb7a1920b40f5c8356faa75"
+   },
+   "placebo_mean_r_bps": 1843.9,
+   "results_canonical_sha256": "d5836752144a114bb1ff2e86a64e1b14b330aabd3ffbf003513d9fce3595fa70"
+  },
+  "null-s401": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": false,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": -83.5,
+   "gates_failed": [],
+   "mean_e_bps": 252.9,
+   "mean_r_bps": 194.1,
+   "n_companies": 8,
+   "n_entry_months": 13,
+   "n_scheduled": 15,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "9d328678e0019655334ac2a17fadc83f283a03a6b64a7786bcaf30aa18b09796",
+    "decisions.csv": "b6adfe4c9f61f2ee052602ca781090f616a2919eefa77b32aef99578fffc58bd",
+    "equity_daily.csv": "144a9185d3933042b4228893b80df66c8a9e911c7e43e580aadee444f7ad802c",
+    "events.csv": "0966525bb39183e2cc6af9ebb94ae0c0b057f63f432d5c641062f3c274970cbc",
+    "trades.csv": "71b25222cf79c37284e0267d9a438b645f7ba4cb1f852b54118733dc60058ad1"
+   },
+   "placebo_mean_r_bps": -96.9,
+   "results_canonical_sha256": "b4c28aa6fab00409164e17ecfe11d541df1f0270249ffbdb9a006d97a4902372"
+  },
+  "null-s402": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": false,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": false,
+    "C7_delayed_entry_net_S1": false,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": -397.6,
+   "gates_failed": [],
+   "mean_e_bps": -104.5,
+   "mean_r_bps": -356.6,
+   "n_companies": 7,
+   "n_entry_months": 16,
+   "n_scheduled": 19,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "db36f40fce307ab9bf3710cd7c8b6d6444c7fb04943031b612d81332c61589a9",
+    "decisions.csv": "0e50feb104d7b8f832c70cda147a6d36178c3e86c0df7c04cb2de1f68b2a6e96",
+    "equity_daily.csv": "96805dbbb96552ef886134c7b84db20f7e705c1486430212095f9edc2f068095",
+    "events.csv": "32f43391ec5d1e81fe3010042c2aba6fcebd143879b8e5e757514d41ad1aa775",
+    "trades.csv": "9c32d5bc816271e96a07982154c002498ee03f4bff2e3d6fe87f7b8441a9be9d"
+   },
+   "placebo_mean_r_bps": -588.8,
+   "results_canonical_sha256": "8ecf38b038278ca7266601eeb18734ea24d0cf0887546856e629853e6fe45bab"
+  },
+  "null-s403": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 91.0,
+   "gates_failed": [],
+   "mean_e_bps": 494.2,
+   "mean_r_bps": 535.7,
+   "n_companies": 8,
+   "n_entry_months": 15,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "2031fc9ad38a2a3eb67b77cbc298d994b8e5f36481f083eb39fa3ada8e0d7c9f",
+    "decisions.csv": "2a02961d5859351b7105b64c7d07d164a48ad11a4b85f1dc6d34be06261f4672",
+    "equity_daily.csv": "305e6d67b19f4af0a28168eedccec406730c4056c75be66535d728d89f33fccf",
+    "events.csv": "7c00a4e9a9cbe1a725c777e639079078b1fe17e157d8e6c3cded2ee4772dc8c5",
+    "trades.csv": "7c6d223b08064f276b6d3ac0206dc931f98d173ac32b276856196b8e26fa71cd"
+   },
+   "placebo_mean_r_bps": 175.5,
+   "results_canonical_sha256": "43d1db738607ec2950ad8b3f9be0ecf82286f75e633df27f1fdf0e88a4f595af"
+  },
+  "null-s404": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 187.3,
+   "gates_failed": [],
+   "mean_e_bps": 426.8,
+   "mean_r_bps": 389.1,
+   "n_companies": 7,
+   "n_entry_months": 15,
+   "n_scheduled": 19,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "ca4740aeb86f203b39133cd82dfca51e7be9725526f8346ec5845d2a428b731e",
+    "decisions.csv": "372f915a26aa6bf2155324e907768a699ddc2c9869fab98d23b7ef04f4f6eb17",
+    "equity_daily.csv": "132303030148a005c2489a0b1c78b76939ec227d03524c6e16c29159ce3de858",
+    "events.csv": "c9970e97ca5d7851d70f181219493a67dda6b7df8a08044ef654014f0ab07e1c",
+    "trades.csv": "863436d0f0e0e0fe2ebb68beef74e2c8cf51886e24a6daec2f16c0c6985b3fb6"
+   },
+   "placebo_mean_r_bps": 297.4,
+   "results_canonical_sha256": "87c3034f120f97b2f42eb0eebd66f40b3599fa99f23cec04e5602a814324c74a"
+  },
+  "planted_k0.004-s401": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": false,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 147.0,
+   "gates_failed": [],
+   "mean_e_bps": 792.3,
+   "mean_r_bps": 781.1,
+   "n_companies": 8,
+   "n_entry_months": 13,
+   "n_scheduled": 15,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "5ac3a1584b6aa15a56affeb5d27354b70e3531ee12725cbf8f63d3e9374e48ab",
+    "decisions.csv": "4774252a46b491251145c4f941c7a8d664c9df741d482402bf8b9e860a196e15",
+    "equity_daily.csv": "5c39058ac8bc15e4109a73f870d4cc3f5d30b001dda5869d4e4ec09b1846bbbb",
+    "events.csv": "0966525bb39183e2cc6af9ebb94ae0c0b057f63f432d5c641062f3c274970cbc",
+    "trades.csv": "830b71fd5e331a159065090db1c0bb7bdcdb660e73f6721dd665167dba5d5cdb"
+   },
+   "placebo_mean_r_bps": 143.9,
+   "results_canonical_sha256": "bda82537490ff4f059028cc8f26f618cde6db02b3f135644739ccb66f63c2f73"
+  },
+  "planted_k0.004-s402": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": -148.6,
+   "gates_failed": [],
+   "mean_e_bps": 388.9,
+   "mean_r_bps": 198.6,
+   "n_companies": 7,
+   "n_entry_months": 16,
+   "n_scheduled": 19,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "c6ee490621dd6e6eb7a91f0815dd143c684cea88258db6fac48ca987e2550eb6",
+    "decisions.csv": "c0584f8c57f12eb84292d21906ef324348536579fe36fda8199abad7bb002ae5",
+    "equity_daily.csv": "43fd43b081f6803de1c4fb72295d2af4512c25dc16a14088018102a8b2762f5f",
+    "events.csv": "32f43391ec5d1e81fe3010042c2aba6fcebd143879b8e5e757514d41ad1aa775",
+    "trades.csv": "ccd951bef1cad68a65ca5981a045e4425c3c8753b6916de7c3d551b6bc8cff23"
+   },
+   "placebo_mean_r_bps": -357.6,
+   "results_canonical_sha256": "c8f505287b57f843c4fa9977847e430f21caca1babaea47cf909bcd116a7cde4"
+  },
+  "planted_k0.004-s403": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 344.1,
+   "gates_failed": [],
+   "mean_e_bps": 1048.0,
+   "mean_r_bps": 1141.9,
+   "n_companies": 8,
+   "n_entry_months": 15,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "975e7243b37e52bf0b5dc422757e9777281dc0acdc9ece7542d0b1912cacf7f5",
+    "decisions.csv": "2d0f1bbde411e52e320b206cc2b8d7d0ff3a043ac9324e823b0bf99ae00ec6d9",
+    "equity_daily.csv": "43b598f694f06407a21e09fb9f768110a2d8a3365a0ae7e1f904c5ad464969df",
+    "events.csv": "7c00a4e9a9cbe1a725c777e639079078b1fe17e157d8e6c3cded2ee4772dc8c5",
+    "trades.csv": "da5129bbbd03942f9fc1593b58f95850c23ca5b0a36d8491ee198cc6b18a9d5b"
+   },
+   "placebo_mean_r_bps": 416.2,
+   "results_canonical_sha256": "68cd7f589b1d4c04d53438e777bfb71a6334373f5b86817d634fdc6f2f807302"
+  },
+  "planted_k0.004-s404": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 465.4,
+   "gates_failed": [],
+   "mean_e_bps": 964.0,
+   "mean_r_bps": 986.4,
+   "n_companies": 7,
+   "n_entry_months": 15,
+   "n_scheduled": 19,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "551f6e9016cee5f236634a2e485af333c62855f80a9986c30d61b25509001be3",
+    "decisions.csv": "3dc41b69ab59e45e17168c68543f45baea69985ccb0bd661496c7a97ffc04f55",
+    "equity_daily.csv": "84ef1690fc1fedc9e57e843f89408989a933cc58d2a675efd0cc08644b0c012a",
+    "events.csv": "c9970e97ca5d7851d70f181219493a67dda6b7df8a08044ef654014f0ab07e1c",
+    "trades.csv": "5dfca23344a3f1a16d909bed85f376d5139a61b4728a9ecb1484afc78a2c785f"
+   },
+   "placebo_mean_r_bps": 533.2,
+   "results_canonical_sha256": "2b109fa20bb77e4e5e1d2c06c9126b4e0a4786666107f6aed444bc39e329311d"
+  },
+  "planted_k0.010-s401": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "PROVISIONALLY SUPPORTED (EXPLORATORY; not alpha)",
+   "drift_mean_r_bps": 513.1,
+   "gates_failed": [],
+   "mean_e_bps": 1677.4,
+   "mean_r_bps": 1725.2,
+   "n_companies": 8,
+   "n_entry_months": 13,
+   "n_scheduled": 15,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "91e9ce874f02544722fa81205601315b228714d34ebb7bd256c418efa1376b1a",
+    "decisions.csv": "18d5282885d4ce872489799e8fad2259298b14f4cf0478f83e6569d49f9690d7",
+    "equity_daily.csv": "65c7079581dfc63fb645c095adfbdc3f1bec2fe390e05477f4408f0eaec9bf65",
+    "events.csv": "0966525bb39183e2cc6af9ebb94ae0c0b057f63f432d5c641062f3c274970cbc",
+    "trades.csv": "c29a6b72cd8c7d4bb3084ac58282abc0961ff6f47473e557335bbdc603125a27"
+   },
+   "placebo_mean_r_bps": 525.8,
+   "results_canonical_sha256": "89e43a87f3e3fd51acec755204cf274b9f838195a8a7d93c3c3b381691684082"
+  },
+  "planted_k0.010-s402": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "PROVISIONALLY SUPPORTED (EXPLORATORY; not alpha)",
+   "drift_mean_r_bps": 245.8,
+   "gates_failed": [],
+   "mean_e_bps": 1181.2,
+   "mean_r_bps": 1091.0,
+   "n_companies": 7,
+   "n_entry_months": 16,
+   "n_scheduled": 19,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "fc97cf8aae3732321ff8228e15dfd2988ee05fd5a486f4b34d746680c2ea3863",
+    "decisions.csv": "b037da69b1e622084666279c8188f78de2732d62e3a1185d2decc09e97be3cf1",
+    "equity_daily.csv": "3da4bd81e8a72a5202c7c1f3c2b814f2a3c27757133ad54c9481521b7a9f431b",
+    "events.csv": "32f43391ec5d1e81fe3010042c2aba6fcebd143879b8e5e757514d41ad1aa775",
+    "trades.csv": "4271607ddd0563dcb848035eb8e7cc6c3cb920127b09e147ee0c40d44b09dbf6"
+   },
+   "placebo_mean_r_bps": 7.5,
+   "results_canonical_sha256": "028e7401b8d753dd12e216ef03692a0aaa2a99824910b40353db221cf0c6d3a5"
+  },
+  "planted_k0.010-s403": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "PROVISIONALLY SUPPORTED (EXPLORATORY; not alpha)",
+   "drift_mean_r_bps": 745.1,
+   "gates_failed": [],
+   "mean_e_bps": 1941.9,
+   "mean_r_bps": 2117.1,
+   "n_companies": 8,
+   "n_entry_months": 15,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "c9ca0c12d823e6d252efe4ec4ad8149b78b8a6a8691c1abb5de3fd67c6007bbe",
+    "decisions.csv": "2084a91a7a62cb6b7fb937960550c0f8816ac7066ccbbca87d44a8fc8be27992",
+    "equity_daily.csv": "6c349732c03c4a3abf56193f2ff583eadffa83736047e5c753dcfd186fcdd80d",
+    "events.csv": "7c00a4e9a9cbe1a725c777e639079078b1fe17e157d8e6c3cded2ee4772dc8c5",
+    "trades.csv": "23007f7aab1032dee37e47e4bc63d3fd8069eaee34ebc07d413e7b95fc27b12a"
+   },
+   "placebo_mean_r_bps": 797.4,
+   "results_canonical_sha256": "cc0b641464c9182a45a930a303e1be46fb89cbfc6b0a511d5cd5fc7fb524be3a"
+  },
+  "planted_k0.010-s404": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "PROVISIONALLY SUPPORTED (EXPLORATORY; not alpha)",
+   "drift_mean_r_bps": 905.3,
+   "gates_failed": [],
+   "mean_e_bps": 1830.5,
+   "mean_r_bps": 1947.1,
+   "n_companies": 7,
+   "n_entry_months": 15,
+   "n_scheduled": 19,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "b67ba234b8461c9909f9fec23ee1042742f0c7c42fa4435d7f3a617a4fdf4d8b",
+    "decisions.csv": "7ee30f65d5a74843b83cdca3788e49c5584a08c4f70b02c8a7d83eaba68b5ab2",
+    "equity_daily.csv": "4af82dfa78da29e95e41156d85da70fbabc5d177e09bfd5fc654c66944b96bfe",
+    "events.csv": "c9970e97ca5d7851d70f181219493a67dda6b7df8a08044ef654014f0ab07e1c",
+    "trades.csv": "ac36622242fdd6f2f9dee820016154eff9022c12ee410a6ca63b1f18953ca868"
+   },
+   "placebo_mean_r_bps": 904.8,
+   "results_canonical_sha256": "2926bc9d9d9aff7ca2fc3af58351b16d0954127bcc4b25fd98f375bbea239b41"
+  },
+  "reverse_causality-s401": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": false,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": -20.2,
+   "gates_failed": [],
+   "mean_e_bps": 93.7,
+   "mean_r_bps": 603.8,
+   "n_companies": 6,
+   "n_entry_months": 12,
+   "n_scheduled": 18,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "cb784ab86f9fbd362f0055d5e803e02a4713db868dc97a53c08db06d80903d06",
+    "decisions.csv": "0baefb44712ff47b74f8f03473a3ba73bdf920930911a4e3cfebb8321a5cb373",
+    "equity_daily.csv": "f87b23d166706678e46565d5b627dfbadaec63e7af78c2d2d811b1c492f3d238",
+    "events.csv": "ab7322917df476cdb371dc9cb0ca9c7ebe81b1185650e334e0352c7dd55d975b",
+    "trades.csv": "5adedca75d9511a34e7e5d40c1ce6ff675bdaacd7dcd3a4772c04d381080d655"
+   },
+   "placebo_mean_r_bps": -212.3,
+   "results_canonical_sha256": "b922ce4e45cb5614abdaa52516b0a9cdc746c21300d122704d8cc6bf53126425"
+  },
+  "reverse_causality-s402": {
+   "criteria": {
+    "C1_minimum_events": false,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "INCOMPLETE (minimum event count not met)",
+   "drift_mean_r_bps": -492.2,
+   "gates_failed": [],
+   "mean_e_bps": 388.9,
+   "mean_r_bps": 42.4,
+   "n_companies": 6,
+   "n_entry_months": 11,
+   "n_scheduled": 13,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "1b24ba1820c7676e236180d41201b805878d42bb38669ffc09dfe7e8aea80bb2",
+    "decisions.csv": "6cf0d9720ef2871d33e990a445d54c61414163961542302135a96f61996dd8e8",
+    "equity_daily.csv": "0c0dca6d08787dc239094aedb4a65b2772303181f978a347841410edffd78094",
+    "events.csv": "7c079e5b35ccfe87427f8926b01d3b645bfe7b7cfd81390c08567f56906d0e40",
+    "trades.csv": "e0295de366ca7c578b8aaaf473882893b8cdcf75d293940a796977e6a596eaba"
+   },
+   "placebo_mean_r_bps": -560.9,
+   "results_canonical_sha256": "bc21cb3ff8c6ca35587944983720e70e940292e1a60919aab84f4008b487d38f"
+  },
+  "reverse_causality-s403": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": true,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 227.6,
+   "gates_failed": [],
+   "mean_e_bps": 618.9,
+   "mean_r_bps": 795.8,
+   "n_companies": 8,
+   "n_entry_months": 13,
+   "n_scheduled": 19,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "789dc7e8f148e9e6b9a58faf03880940c3012a7a9968559dbfacdf9c410f2058",
+    "decisions.csv": "4209979029417afde3a25649fa7a6a5854d7f50781e37798dbe0fa6750e8e93d",
+    "equity_daily.csv": "08b15643aa2b42dfa5af654e0b27bbf4bd1d11f0dc04147a078555eb279a14ea",
+    "events.csv": "2615fe986c089038a384b42c213ce796395f3c0aa6515b69857f50345bae8814",
+    "trades.csv": "af8e0cc039665a7843eabba624515c04ae445d2e3d707ab5e8a2d74fe12b31ba"
+   },
+   "placebo_mean_r_bps": -274.1,
+   "results_canonical_sha256": "2b1dfa316b0ef986e3edae31a35495c0e2a90ddd138f129721b9d0e9b1019e0e"
+  },
+  "reverse_causality-s404": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": false,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": false,
+    "C7_delayed_entry_net_S1": false,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 314.2,
+   "gates_failed": [],
+   "mean_e_bps": -255.6,
+   "mean_r_bps": 133.9,
+   "n_companies": 8,
+   "n_entry_months": 19,
+   "n_scheduled": 21,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "2d13c8586ea6ffcdb6497e79cff2a55bee479340916cbc40cbe3131e1c415e49",
+    "decisions.csv": "1069abd747b05f3c52cecbd643d901fca1d64f7ee4ad2d632e96a65c279a74b2",
+    "equity_daily.csv": "42584b7b2c0ff2dbeef51d518268cf1f02abd3fc002e97777235d81a576153d9",
+    "events.csv": "0809edd18d80850958d63d33832a2586f351932e4b33920677aabc471d851c7c",
+    "trades.csv": "15e5f7a4c8410c182751dfed29fa732049326d12914d06763bce9bf212da0815"
+   },
+   "placebo_mean_r_bps": 55.6,
+   "results_canonical_sha256": "28a446350416d84f1848361225bf10ec572225d4feb38c35b2265eb10fb24791"
+  },
+  "single_issuer-s401": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 300.9,
+   "gates_failed": [],
+   "mean_e_bps": 1201.5,
+   "mean_r_bps": 1193.1,
+   "n_companies": 8,
+   "n_entry_months": 13,
+   "n_scheduled": 15,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "671ed13e18e70d48ba666a46186a94c525e3f7365ee2f79a4b19687eb0119498",
+    "decisions.csv": "842db7d1fe77a2f80dcc77a1c757388039b6904f7e0bedcece19871b7485ad3e",
+    "equity_daily.csv": "78689de68d86109a81a4a6271e6650b47964099d3c1771ad5262e7752bf716b0",
+    "events.csv": "0966525bb39183e2cc6af9ebb94ae0c0b057f63f432d5c641062f3c274970cbc",
+    "trades.csv": "3f42b875ea81f8dc4026ad3372de851e438ed5a33d0541fa448b61d282c97049"
+   },
+   "placebo_mean_r_bps": 268.5,
+   "results_canonical_sha256": "78cc73816c0b6ed7ef295fb1d4817b693980f82c7bf90f4a42b8c74f5c8b65b9"
+  },
+  "single_issuer-s402": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": false,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": false,
+    "C8_not_top3_driven": false,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": -228.7,
+   "gates_failed": [],
+   "mean_e_bps": 209.3,
+   "mean_r_bps": -25.0,
+   "n_companies": 7,
+   "n_entry_months": 16,
+   "n_scheduled": 19,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "cf37d7da4a3d1194d15c7865eff9d7bf7ccdaf1e8da4f28453d0e63796661113",
+    "decisions.csv": "42c6da2b3cc8d55ae04a72ac69910113a7d481f9509f84517994d3f5418a0403",
+    "equity_daily.csv": "9235f029df39c928931c1762f5d81abb27faefcc94340aefc79df5dde6fca9bb",
+    "events.csv": "32f43391ec5d1e81fe3010042c2aba6fcebd143879b8e5e757514d41ad1aa775",
+    "trades.csv": "4998258e1e55a9626e516d61e5d8f7f3a3901c9749003b83e33c8ab08a00b2a2"
+   },
+   "placebo_mean_r_bps": -475.9,
+   "results_canonical_sha256": "9064c08284335a56bfe528d66738f854709a3c91dfa2d7430c8b54644d129b5a"
+  },
+  "single_issuer-s403": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": false
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 335.7,
+   "gates_failed": [],
+   "mean_e_bps": 1022.5,
+   "mean_r_bps": 1108.2,
+   "n_companies": 8,
+   "n_entry_months": 15,
+   "n_scheduled": 17,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "4c2a228444dae78fbfa5b0a4cc33555888ecc22e3a48c1150f419c232e912813",
+    "decisions.csv": "7890c91f4f1eddaf13641311576b5d57ada26a2d3b979e465cc628d0580b755d",
+    "equity_daily.csv": "65841d8f1fafc42f1c5b0ef4147ec7f6d557ece5d0c24c0e4f1ad3a725c9c45e",
+    "events.csv": "7c00a4e9a9cbe1a725c777e639079078b1fe17e157d8e6c3cded2ee4772dc8c5",
+    "trades.csv": "9eb7df6e25c3b721895edb182942ae8bc1eaa1f348a25d4ee37d54b6f7cd1a74"
+   },
+   "placebo_mean_r_bps": 438.8,
+   "results_canonical_sha256": "6e65da8027a6be43a6a9511c14d0c94a2d8f93cdb4c33eb5b7ecb7610aa692cf"
+  },
+  "single_issuer-s404": {
+   "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": true,
+    "C3_economic_S1": true,
+    "C4_beats_drift": true,
+    "C5_beats_placebo_filings": false,
+    "C6_both_halves": true,
+    "C7_delayed_entry_net_S1": true,
+    "C8_not_top3_driven": true,
+    "C9_not_one_issuer": true
+   },
+   "decision": "NOT SUPPORTED",
+   "drift_mean_r_bps": 504.7,
+   "gates_failed": [],
+   "mean_e_bps": 929.8,
+   "mean_r_bps": 948.8,
+   "n_companies": 7,
+   "n_entry_months": 15,
+   "n_scheduled": 19,
+   "outputs_sha256": {
+    "aligned_daily_table.csv": "4dd4ac10cb4fc56a6e6187dd8462c1b070b535f5d91f38b982538790eaf4cbd8",
+    "decisions.csv": "7d58b11081b0a81f436bc4c75e6675f7c98e4f8e3a6b45b5be3df87a58fe345c",
+    "equity_daily.csv": "966cd18704f47a7ea0f7e2560c4a9c66fc2ff9e026b0b7fd3992329c139e511f",
+    "events.csv": "c9970e97ca5d7851d70f181219493a67dda6b7df8a08044ef654014f0ab07e1c",
+    "trades.csv": "4a81d91e940e5131f93b599b30c66ffe774d1a5cb369ba5c43539b8a3dc99a27"
+   },
+   "placebo_mean_r_bps": 595.5,
+   "results_canonical_sha256": "786d26c8eda68cac218cf47a071eb16f983e4d69349269fd07cb7c5c915ee423"
+  }
+ },
+ "checks": {
+  "bootstrap_replay": {
+   "hi": 0.30062014685194627,
+   "lo": 0.04709446184890631,
+   "pass": true
+  },
+  "btc_requests_rebuilt_exactly": {
+   "pass": true
+  },
+  "calendar_as_frozen": {
+   "pass": true
+  },
+  "cash_and_return_replay": {
+   "cash_series_equal": {
+    "S0.1000": true,
+    "S0.10000": true,
+    "S1.1000": true,
+    "S1.10000": true,
+    "S2_kraken_dynamic.1000": true,
+    "S2_kraken_dynamic.10000": true,
+    "S3.1000": true,
+    "S3.10000": true
+   },
+   "mismatches": [],
+   "pass": true,
+   "trades_checked": 15
+  },
+  "causality": {
+   "decision_rows_changed_after": 333,
+   "decision_rows_changed_on_or_before": 0,
+   "pass": true,
+   "perturbed_from": "2025-12-01"
+  },
+  "event_mapping_and_exclusions": {
+   "counts": {
+    "documents": 211,
+    "filings_in_window": 109,
+    "other_form_documents": 2,
+    "outside_window_documents": 4,
+    "placebo_filings": 70,
+    "primary_filings": 39
+   },
+   "pass": true
+  },
+  "event_timing_after_acceptance": {
+   "min_hours_after_latest_acceptance_dated_D": 1.5,
+   "pass": true
+  },
+  "expected_outcomes": {
+   "note": "Seeds and the two planted strengths were fixed during one calibration pass on these same fixtures; engineering illustration only.",
+   "pass": true,
+   "rule": "null 0/4 supported; strong planted >= 3/4 supported; attention-only, single-issuer and reverse-causality 0/4 supported"
+  },
+  "fresh_process_identical": {
+   "pass": true
+  },
+  "gate_btc_pin_mismatch": {
+   "decision": "DATA GATE",
+   "failed": [
+    "A4_btc_capture"
+   ],
+   "pass": true
+  },
+  "gate_edgar_duplicate_id": {
+   "decision": "DATA GATE",
+   "failed": [
+    "B0_edgar_enumeration_complete"
+   ],
+   "pass": true
+  },
+  "gate_edgar_items_disagree": {
+   "decision": "MEASUREMENT GATE",
+   "failed": [
+    "B1_schema_parse"
+   ],
+   "pass": true
+  },
+  "gate_edgar_malformed_hit": {
+   "decision": "MEASUREMENT GATE",
+   "failed": [
+    "B1_schema_parse"
+   ],
+   "pass": true
+  },
+  "gate_edgar_missing": {
+   "decision": "DATA GATE",
+   "failed": [
+    "A2_edgar_retrieval"
+   ],
+   "pass": true
+  },
+  "gate_edgar_missing_hit": {
+   "decision": "DATA GATE",
+   "failed": [
+    "B0_edgar_enumeration_complete"
+   ],
+   "pass": true
+  },
+  "gate_edgar_no_stopped": {
+   "decision": "DATA GATE",
+   "failed": [
+    "A2_edgar_retrieval"
+   ],
+   "pass": true
+  },
+  "gate_edgar_over_budget": {
+   "decision": "DATA GATE",
+   "failed": [
+    "B0_edgar_enumeration_complete"
+   ],
+   "pass": true
+  },
+  "gate_edgar_short_gap": {
+   "decision": "DATA GATE",
+   "failed": [
+    "A2_edgar_retrieval"
+   ],
+   "pass": true
+  },
+  "gate_edgar_total_changes": {
+   "decision": "DATA GATE",
+   "failed": [
+    "B0_edgar_enumeration_complete"
+   ],
+   "pass": true
+  },
+  "missing_future_exit_cannot_change_schedule": {
+   "decision": "INCOMPLETE (unresolved: C2_incremental_excess, C3_economic_S1, C4_beats_drift, C5_beats_placebo_filings, C6_both_halves, C8_not_top3_driven, C9_not_one_issuer)",
+   "deleted_fix": "2025-02-16T00:00Z (primary exit of 2025-02-02)",
+   "pass": true,
+   "schedule_identical": true
+  },
+  "ols_numpy_crosscheck": {
+   "checked_days": 26,
+   "max_rel_diff": 8.40499766771e-15,
+   "numpy": "2.5.2",
+   "pass": true
+  },
+  "ols_rows_strictly_prior_matured": {
+   "pass": true
+  }
+ },
+ "code_sha256": "5ba3a840bdd555f733ac7b923e829fe2edd1e4f1c4714a830282084055075d64",
+ "design": {
+  "attention_only": "the same drift kappa = 1%/day on the 14 days after any SOL-treasury 8-K, raise or not (news attention, no capital-specific flow)",
+  "events": "26 clustered Item 3.02 raise filings (+40% follow-ons) and 70 other SOL-treasury 8-Ks over 2025-01-01..2026-10-29 from 8 synthetic issuers; one 8-K/A and two out-of-window filings",
+  "noise": "SOL hourly multiplicative noise 0.8165% (about 4% per day); BTC daily = 0.5 x SOL daily + 2% noise",
+  "planted": "SOL drift kappa per day on the 14 days after each primary decision day (decision-time information only)",
+  "reverse_causality": "filings follow SOL rallies; SOL drift = 0.04 x own trailing 7-day return; no event effect",
+  "scope_note": "four fixed seeds per world illustrate engineering and rough power only; they do not calibrate a guaranteed detectable economic effect",
+  "single_issuer": "drift only after one issuer's raises"
+ },
+ "inputs_config_sha256": "6dc432c2db6fdbb91dfc6165dd4d0c0983558a3501d283f3b16a1a1ddfc9410f",
+ "manifest_sha256": "b8399425be3bde6fb6eb0203946aef6ef279eb233523547aff91e72f4424976c",
+ "power_size_tally": {
+  "attention_only": {
+   "decisions": [
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED"
+   ],
+   "failed_criteria": [
+    [
+     "C5_beats_placebo_filings",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C5_beats_placebo_filings",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C5_beats_placebo_filings"
+    ],
+    [
+     "C5_beats_placebo_filings"
+    ]
+   ],
+   "incomplete": 0,
+   "mean_e_bps_by_seed": [
+    1507.3,
+    1071.2,
+    1810.0,
+    1624.8
+   ],
+   "not_supported": 4,
+   "supported": 0
+  },
+  "null": {
+   "decisions": [
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED"
+   ],
+   "failed_criteria": [
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C5_beats_placebo_filings",
+     "C6_both_halves",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C4_beats_drift",
+     "C5_beats_placebo_filings",
+     "C6_both_halves",
+     "C7_delayed_entry_net_S1",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C5_beats_placebo_filings",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C5_beats_placebo_filings",
+     "C9_not_one_issuer"
+    ]
+   ],
+   "incomplete": 0,
+   "mean_e_bps_by_seed": [
+    252.9,
+    -104.5,
+    494.2,
+    426.8
+   ],
+   "not_supported": 4,
+   "supported": 0
+  },
+  "planted_k0.004": {
+   "decisions": [
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED"
+   ],
+   "failed_criteria": [
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C5_beats_placebo_filings",
+     "C6_both_halves",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C5_beats_placebo_filings",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C5_beats_placebo_filings",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C5_beats_placebo_filings"
+    ]
+   ],
+   "incomplete": 0,
+   "mean_e_bps_by_seed": [
+    792.3,
+    388.9,
+    1048.0,
+    964.0
+   ],
+   "not_supported": 4,
+   "supported": 0
+  },
+  "planted_k0.010": {
+   "decisions": [
+    "PROVISIONALLY SUPPORTED (EXPLORATORY; not alpha)",
+    "PROVISIONALLY SUPPORTED (EXPLORATORY; not alpha)",
+    "PROVISIONALLY SUPPORTED (EXPLORATORY; not alpha)",
+    "PROVISIONALLY SUPPORTED (EXPLORATORY; not alpha)"
+   ],
+   "failed_criteria": [
+    [],
+    [],
+    [],
+    []
+   ],
+   "incomplete": 0,
+   "mean_e_bps_by_seed": [
+    1677.4,
+    1181.2,
+    1941.9,
+    1830.5
+   ],
+   "not_supported": 0,
+   "supported": 4
+  },
+  "reverse_causality": {
+   "decisions": [
+    "NOT SUPPORTED",
+    "INCOMPLETE (minimum event count not met)",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED"
+   ],
+   "failed_criteria": [
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C5_beats_placebo_filings",
+     "C6_both_halves",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C1_minimum_events",
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C5_beats_placebo_filings",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C4_beats_drift",
+     "C5_beats_placebo_filings",
+     "C6_both_halves",
+     "C7_delayed_entry_net_S1",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ]
+   ],
+   "incomplete": 1,
+   "mean_e_bps_by_seed": [
+    93.7,
+    388.9,
+    618.9,
+    -255.6
+   ],
+   "not_supported": 3,
+   "supported": 0
+  },
+  "single_issuer": {
+   "decisions": [
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED",
+    "NOT SUPPORTED"
+   ],
+   "failed_criteria": [
+    [
+     "C5_beats_placebo_filings",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C4_beats_drift",
+     "C5_beats_placebo_filings",
+     "C7_delayed_entry_net_S1",
+     "C8_not_top3_driven",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C2_incremental_excess",
+     "C3_economic_S1",
+     "C5_beats_placebo_filings",
+     "C9_not_one_issuer"
+    ],
+    [
+     "C5_beats_placebo_filings"
+    ]
+   ],
+   "incomplete": 0,
+   "mean_e_bps_by_seed": [
+    1201.5,
+    209.3,
+    1022.5,
+    929.8
+   ],
+   "not_supported": 4,
+   "supported": 0
+  }
+ },
+ "runtime": {
+  "executable_flags": "-B -I (fresh subprocess per run)",
+  "implementation": "CPython",
+  "machine": "arm64",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.5",
+  "suite_wall_seconds": 23.1
+ },
+ "what": "protocol-008 synthetic fixtures only (no network, no real data)"
+}

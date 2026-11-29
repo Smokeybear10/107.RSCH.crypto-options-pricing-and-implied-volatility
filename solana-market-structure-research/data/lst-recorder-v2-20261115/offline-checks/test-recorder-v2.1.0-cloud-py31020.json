@@ -1,0 +1,1029 @@
+{
+ "all_pass": true,
+ "passed": 53,
+ "python": "3.10.20",
+ "results": {
+  "boot_mono_divergence_renamed_guard": {
+   "info": {
+    "reason": "GUARD_BOOT_MONO_DIVERGENCE"
+   },
+   "pass": true
+  },
+  "cached_non_rpc_recorded_not_stopped": {
+   "info": {
+    "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected samp"
+   },
+   "pass": true
+  },
+  "cached_rpc_reply_stops": {
+   "info": {
+    "age": "GUARD_CACHED_RPC_REPLY",
+    "hit": "GUARD_CACHED_RPC_REPLY"
+   },
+   "pass": true
+  },
+  "caps_fail_closed": {
+   "info": {
+    "byte_cap": [
+     "BYTE_CAP",
+     26,
+     true,
+     "DATA-QUALITY FAIL (final_audit"
+    ],
+    "disk_guard": [
+     "DISK_GUARD",
+     0,
+     true,
+     "DATA GATE (DISK_GUARD before a"
+    ],
+    "study_size_cap": [
+     "STUDY_SIZE_CAP",
+     0,
+     true,
+     "DATA GATE (STUDY_SIZE_CAP befo"
+    ],
+    "wall_cap": [
+     "WALL_CAP",
+     26,
+     true,
+     "DATA-QUALITY FAIL (final_audit"
+    ]
+   },
+   "pass": true
+  },
+  "collection_errors_stop_without_retry": {
+   "info": {
+    "col_429": [
+     "HTTP_429",
+     7,
+     "DATA-QUALITY FAIL (final_audit_pass, HTT"
+    ],
+    "col_500": [
+     "HTTP_500",
+     9,
+     "DATA-QUALITY FAIL (final_audit_pass, HTT"
+    ],
+    "col_rpc_error": [
+     "RPC_ERROR",
+     6,
+     "DATA-QUALITY FAIL (final_audit_pass, RPC"
+    ],
+    "col_transport": [
+     "FETCH_ERROR",
+     5,
+     "DATA GATE (FETCH_ERROR: public route una"
+    ]
+   },
+   "pass": true
+  },
+  "config_budget_inconsistencies_refused": {
+   "info": {
+    "reads_59": "CONFIG_BUDGET_INCONSISTENT: read budget",
+    "scheduled_mismatch": "CONFIG_BUDGET_INCONSISTENT: scheduled reads 52 != budget 51",
+    "time_700": "CONFIG_BUDGET_INCONSISTENT: time budget",
+    "two_alternatives": "CONFIG_BUDGET_INCONSISTENT: max_alternatives_per_point must be 0 or 1",
+    "worst_case_over_reads": "CONFIG_BUDGET_INCONSISTENT: worst-case preflight reads exceed preflight_max_reads",
+    "wrong_version": "CONFIG_BUDGET_INCONSISTENT: config version 2.0.1 != 2.1.0"
+   },
+   "pass": true
+  },
+  "cumulative_audit_unit": {
+   "info": {
+    "chain_drift_3pct": [
+     "chain_minus_mono",
+     "chain_minus_wall"
+    ],
+    "date_drift_3s": [
+     "server_date_minus_wall"
+    ],
+    "date_span_short_final": [
+     "server_date_span_short"
+    ],
+    "no_date_final": [
+     "server_date_unavailable"
+    ],
+    "one_state_final": {
+     "fails": [
+      "fewer_than_two_state_samples"
+     ],
+     "status": "NOT_EVALUABLE_FEWER_THAN_TWO_STATE_SAMPLES"
+    },
+    "pass": "PASS"
+   },
+   "pass": true
+  },
+  "cumulative_chain_drift_caught_after_intervals_pass": {
+   "info": {
+    "audit": {
+     "chain_minus_mono_s": 7.076,
+     "chain_minus_wall_s": 7.076,
+     "chain_tolerance_s": 5.362,
+     "date_span_s": 240.0,
+     "date_wall_span_s": 240.0,
+     "fails": [
+      "chain_minus_mono",
+      "chain_minus_wall"
+     ],
+     "server_date_minus_wall_s": 0.0,
+     "span_chain_s": 247.076,
+     "span_mono_s": 240.0,
+     "span_wall_s": 240.0,
+     "status": "FAIL",
+     "wall_minus_mono_s": 0.0
+    },
+    "reason": "GUARD_ELAPSED_TIME_DISAGREE"
+   },
+   "pass": true
+  },
+  "duplicate_concurrent_start_refused": {
+   "info": {
+    "flock": "held",
+    "refusal": "DUPLICATE_START: another recorder process holds the study lock"
+   },
+   "pass": true
+  },
+  "every_run_verifier_self_consistent": {
+   "info": {
+    "rows": [
+     {
+      "case": "normal",
+      "reason": "COMPLETED",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected samp"
+     },
+     {
+      "case": "perf_stale_newest",
+      "reason": "DATA_GATE_PREFLIGHT_PERF_STALE",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: PERF_STALE; no scheduled request sent)"
+     },
+     {
+      "case": "perf_oldest_too_old",
+      "reason": "DATA_GATE_PREFLIGHT_PERF_STALE",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: PERF_STALE; no scheduled request sent)"
+     },
+     {
+      "case": "perf_insufficient",
+      "reason": "DATA_GATE_PREFLIGHT_PERF_INSUFFICIENT",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: PERF_INSUFFICIENT; no scheduled reques"
+     },
+     {
+      "case": "perf_period",
+      "reason": "DATA_GATE_PREFLIGHT_PERF_INVALID",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: PERF_INVALID; no scheduled request sen"
+     },
+     {
+      "case": "perf_duplicate_slot",
+      "reason": "DATA_GATE_PREFLIGHT_PERF_INVALID",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: PERF_INVALID; no scheduled request sen"
+     },
+     {
+      "case": "preflight_time_budget",
+      "reason": "DATA_GATE_PREFLIGHT_TIME_BUDGET",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: TIME_BUDGET; no scheduled request sent"
+     },
+     {
+      "case": "preflight_byte_budget",
+      "reason": "DATA_GATE_PREFLIGHT_BYTE_BUDGET",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: BYTE_BUDGET; no scheduled request sent"
+     },
+     {
+      "case": "preflight_read_budget",
+      "reason": "DATA_GATE_PREFLIGHT_READ_BUDGET",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: READ_BUDGET; no scheduled request sent"
+     },
+     {
+      "case": "window_impossible",
+      "reason": "DATA_GATE_PREFLIGHT_WINDOW_IMPOSSIBLE",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: WINDOW_IMPOSSIBLE; no scheduled reques"
+     },
+     {
+      "case": "reserved_reads",
+      "reason": "COMPLETED",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected samp"
+     },
+     {
+      "case": "skipped_b",
+      "reason": "COMPLETED",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected samp"
+     },
+     {
+      "case": "null_a",
+      "reason": "COMPLETED",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected samp"
+     },
+     {
+      "case": "code_32004",
+      "reason": "COMPLETED",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected samp"
+     },
+     {
+      "case": "code_32009",
+      "reason": "COMPLETED",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected samp"
+     },
+     {
+      "case": "alternative_also_skipped",
+      "reason": "DATA_GATE_PREFLIGHT_BLOCKTIME_UNAVAILABLE",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: BLOCKTIME_UNAVAILABLE; no scheduled re"
+     },
+     {
+      "case": "cleaned_up_-32001",
+      "reason": "DATA_GATE_PREFLIGHT_RPC_ERROR",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: RPC_ERROR; no scheduled request sent)"
+     },
+     {
+      "case": "unhealthy_-32005",
+      "reason": "DATA_GATE_PREFLIGHT_RPC_ERROR",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: RPC_ERROR; no scheduled request sent)"
+     },
+     {
+      "case": "pf_429",
+      "reason": "DATA_GATE_PREFLIGHT_HTTP_429",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: HTTP_429; no scheduled request sent)"
+     },
+     {
+      "case": "pf_transport",
+      "reason": "DATA_GATE_PREFLIGHT_FETCH_ERROR",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: FETCH_ERROR; no scheduled request sent"
+     },
+     {
+      "case": "pf_auth_403",
+      "reason": "DATA_GATE_PREFLIGHT_HTTP_403",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: HTTP_403; no scheduled request sent)"
+     },
+     {
+      "case": "pf_rpc_error",
+      "reason": "DATA_GATE_PREFLIGHT_RPC_ERROR",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: RPC_ERROR; no scheduled request sent)"
+     },
+     {
+      "case": "col_429",
+      "reason": "HTTP_429",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, HTTP_429, expected samp"
+     },
+     {
+      "case": "col_transport",
+      "reason": "FETCH_ERROR",
+      "self_consistent": true,
+      "verdict": "DATA GATE (FETCH_ERROR: public route unavailable under exist"
+     },
+     {
+      "case": "col_rpc_error",
+      "reason": "RPC_ERROR",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, RPC_ERROR, expected sam"
+     },
+     {
+      "case": "col_500",
+      "reason": "HTTP_500",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, HTTP_500, expected samp"
+     },
+     {
+      "case": "regime_400ms",
+      "reason": "DATA_GATE_PREFLIGHT_OUTSIDE_ASSUMED_OPERATING_RANGE",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: OUTSIDE_ASSUMED_OPERATING_RANGE; no sc"
+     },
+     {
+      "case": "regime_too_fast",
+      "reason": "DATA_GATE_PREFLIGHT_OUTSIDE_ASSUMED_OPERATING_RANGE",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: OUTSIDE_ASSUMED_OPERATING_RANGE; no sc"
+     },
+     {
+      "case": "cross_checks_disagree",
+      "reason": "DATA_GATE_PREFLIGHT_TIMING_CROSS_CHECKS_DISAGREE",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: TIMING_CROSS_CHECKS_DISAGREE; no sched"
+     },
+     {
+      "case": "epoch_spe",
+      "reason": "DATA_GATE_PREFLIGHT_EPOCH_COUNTER_INCONSISTENT",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: EPOCH_COUNTER_INCONSISTENT; no schedul"
+     },
+     {
+      "case": "epoch_shift",
+      "reason": "DATA_GATE_PREFLIGHT_EPOCH_COUNTER_INCONSISTENT",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: EPOCH_COUNTER_INCONSISTENT; no schedul"
+     },
+     {
+      "case": "chain_span_short",
+      "reason": "DATA_GATE_PREFLIGHT_CHAIN_SPAN_SHORT",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: CHAIN_SPAN_SHORT; no scheduled request"
+     },
+     {
+      "case": "chain_wall_offset",
+      "reason": "DATA_GATE_PREFLIGHT_CHAIN_WALL_OFFSET",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: CHAIN_WALL_OFFSET; no scheduled reques"
+     },
+     {
+      "case": "pf_server_date_skew",
+      "reason": "DATA_GATE_PREFLIGHT_SERVER_DATE",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: SERVER_DATE; no scheduled request sent"
+     },
+     {
+      "case": "pf_date_missing",
+      "reason": "DATA_GATE_PREFLIGHT_SERVER_DATE_MISSING",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: SERVER_DATE_MISSING; no scheduled requ"
+     },
+     {
+      "case": "pf_cached",
+      "reason": "DATA_GATE_PREFLIGHT_CACHED_REPLY",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: CACHED_REPLY; no scheduled request sen"
+     },
+     {
+      "case": "mac_continuous",
+      "reason": "DATA_GATE_PREFLIGHT_NO_DOCUMENTED_SUSPEND_DETECTOR",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: NO_DOCUMENTED_SUSPEND_DETECTOR; no sch"
+     },
+     {
+      "case": "linux_no_boot",
+      "reason": "DATA_GATE_PREFLIGHT_NO_DOCUMENTED_SUSPEND_DETECTOR",
+      "self_consistent": true,
+      "verdict": "DATA GATE (preflight: NO_DOCUMENTED_SUSPEND_DETECTOR; no sch"
+     },
+     {
+      "case": "native_macos",
+      "reason": "COMPLETED",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected samp"
+     },
+     {
+      "case": "mono_base",
+      "reason": "GUARD_SLOT_RATE_ANOMALY",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, GUARD_SLOT_RATE_ANOMALY"
+     },
+     {
+      "case": "wall_base",
+      "reason": "GUARD_SLOT_RATE_ANOMALY",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, GUARD_SLOT_RATE_ANOMALY"
+     },
+     {
+      "case": "suspend_like_native",
+      "reason": "GUARD_WALL_MONO_DIVERGENCE",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, GUARD_WALL_MONO_DIVERGE"
+     },
+     {
+      "case": "boot_divergence_linux",
+      "reason": "GUARD_BOOT_MONO_DIVERGENCE",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, GUARD_BOOT_MONO_DIVERGE"
+     },
+     {
+      "case": "frozen_pause",
+      "reason": "GUARD_SERVER_DATE_WINDOW",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, GUARD_SERVER_DATE_WINDO"
+     },
+     {
+      "case": "short_pause_limit",
+      "reason": "COMPLETED",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected samp"
+     },
+     {
+      "case": "clock_wall_jump",
+      "reason": "GUARD_WALL_MONO_DIVERGENCE",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, GUARD_WALL_MONO_DIVERGE"
+     },
+     {
+      "case": "clock_wall_backward",
+      "reason": "GUARD_WALL_BACKWARD",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, GUARD_WALL_BACKWARD, ex"
+     },
+     {
+      "case": "clock_stall",
+      "reason": "GUARD_STALL",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, GUARD_STALL, expected s"
+     },
+     {
+      "case": "cumulative_chain_drift",
+      "reason": "GUARD_ELAPSED_TIME_DISAGREE",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, GUARD_ELAPSED_TIME_DISA"
+     },
+     {
+      "case": "stale_frozen_slot",
+      "reason": "COVERAGE_UNRECOVERABLE",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, COVERAGE_UNRECOVERABLE,"
+     },
+     {
+      "case": "stale_lagging",
+      "reason": "GUARD_SLOT_RATE_ANOMALY",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, GUARD_SLOT_RATE_ANOMALY"
+     },
+     {
+      "case": "backend_jump",
+      "reason": "GUARD_SLOT_RATE_ANOMALY",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, GUARD_SLOT_RATE_ANOMALY"
+     },
+     {
+      "case": "date_missing_middle",
+      "reason": "COMPLETED",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected samp"
+     },
+     {
+      "case": "date_missing_all_collection",
+      "reason": "COMPLETED",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass)"
+     },
+     {
+      "case": "cached_rpc_hit",
+      "reason": "GUARD_CACHED_RPC_REPLY",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, GUARD_CACHED_RPC_REPLY,"
+     },
+     {
+      "case": "cached_rpc_age",
+      "reason": "GUARD_CACHED_RPC_REPLY",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, GUARD_CACHED_RPC_REPLY,"
+     },
+     {
+      "case": "cached_jupiter",
+      "reason": "COMPLETED",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected samp"
+     },
+     {
+      "case": "collection_date_skew",
+      "reason": "GUARD_SERVER_DATE_WINDOW",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, GUARD_SERVER_DATE_WINDO"
+     },
+     {
+      "case": "one_state_only",
+      "reason": "HTTP_500",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, HTTP_500, expected samp"
+     },
+     {
+      "case": "reuse",
+      "reason": "COMPLETED",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected samp"
+     },
+     {
+      "case": "cap_byte_cap",
+      "reason": "BYTE_CAP",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, BYTE_CAP, expected samp"
+     },
+     {
+      "case": "cap_disk_guard",
+      "reason": "DISK_GUARD",
+      "self_consistent": true,
+      "verdict": "DATA GATE (DISK_GUARD before any request)"
+     },
+     {
+      "case": "cap_study_size_cap",
+      "reason": "STUDY_SIZE_CAP",
+      "self_consistent": true,
+      "verdict": "DATA GATE (STUDY_SIZE_CAP before any request)"
+     },
+     {
+      "case": "cap_wall_cap",
+      "reason": "WALL_CAP",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, WALL_CAP, expected samp"
+     },
+     {
+      "case": "late_checkpoint",
+      "reason": "COVERAGE_UNRECOVERABLE",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, COVERAGE_UNRECOVERABLE,"
+     },
+     {
+      "case": "late_presend",
+      "reason": "COVERAGE_UNRECOVERABLE",
+      "self_consistent": true,
+      "verdict": "DATA-QUALITY FAIL (final_audit_pass, COVERAGE_UNRECOVERABLE,"
+     }
+    ]
+   },
+   "pass": true
+  },
+  "fewer_than_two_state_samples_not_evaluable_and_fail": {
+   "info": {
+    "final_audit": {
+     "fails": [
+      "fewer_than_two_state_samples"
+     ],
+     "status": "NOT_EVALUABLE_FEWER_THAN_TWO_STATE_SAMPLES"
+    }
+   },
+   "pass": true
+  },
+  "finished_run_id_not_restartable": {
+   "info": {
+    "refusal": "DUPLICATE_START: run directory already exists (no restart or resume)"
+   },
+   "pass": true
+  },
+  "frozen_pause_caught_by_server_date_or_slot": {
+   "info": {
+    "reason": "GUARD_SERVER_DATE_WINDOW"
+   },
+   "pass": true
+  },
+  "header_policy_unit": {
+   "info": {
+    "age_cached": "True",
+    "ahead_3s": "False",
+    "cf_hit_cached": "True",
+    "dynamic_not_cached": "False",
+    "in_window": "True",
+    "no_date": "{'cached': False, 'date_ms': None, 'date_window_ok': None}",
+    "unparseable": "{'cached': False, 'date_ms': None, 'date_window_ok': None, 'date_unparseable': T"
+   },
+   "pass": true
+  },
+  "http_redirects_not_followed": {
+   "info": {
+    "301": true,
+    "302": true,
+    "303": true,
+    "307": true,
+    "308": true
+   },
+   "pass": true
+  },
+  "impossible_window_not_started": {
+   "info": {
+    "reason": "DATA_GATE_PREFLIGHT_WINDOW_IMPOSSIBLE"
+   },
+   "pass": true
+  },
+  "inherited_clock_guards": {
+   "info": {
+    "stall": true,
+    "wall_backward": true,
+    "wall_jump": true
+   },
+   "pass": true
+  },
+  "interval_guard_trips_on_monotonic_base": {
+   "info": {
+    "detail": {
+     "dmono_s": 60.02,
+     "dslot": 317,
+     "dwall_s": 68.02,
+     "evaluated": true,
+     "fail_bases": [
+      "mono"
+     ],
+     "mono": {
+      "allowance_slots": 25,
+      "expected_slots": 279.84,
+      "residual_slots": 37.16
+     },
+     "wall": {
+      "allowance_slots": 25,
+      "expected_slots": 317.15,
+      "residual_slots": -0.15
+     }
+    },
+    "reason": "GUARD_SLOT_RATE_ANOMALY"
+   },
+   "pass": true
+  },
+  "interval_guard_trips_on_wall_base": {
+   "info": {
+    "detail": {
+     "dmono_s": 60.02,
+     "dslot": 280,
+     "dwall_s": 68.02,
+     "evaluated": true,
+     "fail_bases": [
+      "wall"
+     ],
+     "mono": {
+      "allowance_slots": 25,
+      "expected_slots": 279.84,
+      "residual_slots": 0.16
+     },
+     "wall": {
+      "allowance_slots": 25,
+      "expected_slots": 317.15,
+      "residual_slots": -37.15
+     }
+    },
+    "reason": "GUARD_SLOT_RATE_ANOMALY"
+   },
+   "pass": true
+  },
+  "interval_guard_unit_both_bases": {
+   "info": {
+    "healthy": [],
+    "mono_freeze_8s": [
+     "mono"
+    ],
+    "short_pause_1_5s": [],
+    "under_30s_not_evaluated": false,
+    "wall_jump_8s": [
+     "wall"
+    ]
+   },
+   "pass": true
+  },
+  "late_checkpoint_missed_before_send": {
+   "info": {
+    "reason": "COVERAGE_UNRECOVERABLE"
+   },
+   "pass": true
+  },
+  "listed_unavailable_codes_one_alternative": {
+   "info": {
+    "-32009": [
+     "COMPLETED",
+     1
+    ],
+    "-32004": [
+     "COMPLETED",
+     1
+    ]
+   },
+   "pass": true
+  },
+  "missing_date_on_all_collection_rpc_fails_audit": {
+   "info": {
+    "final_audit": {
+     "chain_minus_mono_s": -0.164,
+     "chain_minus_wall_s": -0.164,
+     "chain_tolerance_s": 10.8,
+     "fails": [
+      "server_date_unavailable"
+     ],
+     "span_chain_s": 539.836,
+     "span_mono_s": 540.0,
+     "span_wall_s": 540.0,
+     "status": "FAIL",
+     "wall_minus_mono_s": 0.0
+    },
+    "verdict": "DATA-QUALITY FAIL (final_audit_pass)"
+   },
+   "pass": true
+  },
+  "missing_date_on_middle_state_replies_passes": {
+   "info": {
+    "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected sample valid; no guard o"
+   },
+   "pass": true
+  },
+  "native_macos_route_without_boot_clock": {
+   "info": {
+    "detector": "wall-versus-monotonic divergence only (no boot clock; mach_absolute_time is documented not to advance during sleep; not observed on this route)"
+   },
+   "pass": true
+  },
+  "no_documented_suspend_detector_gates_without_reads": {
+   "info": {
+    "linux_no_boot": [
+     "DATA_GATE_PREFLIGHT_NO_DOCUMENTED_SUSPEND_DETECTOR",
+     0
+    ],
+    "mac_continuous": [
+     "DATA_GATE_PREFLIGHT_NO_DOCUMENTED_SUSPEND_DETECTOR",
+     0
+    ]
+   },
+   "pass": true
+  },
+  "normal_calibration_recorded_and_recomputed": {
+   "info": {
+    "chain_lag_s": 0.9786,
+    "chain_span_s": 1127,
+    "r_chain": 4.6584,
+    "r_perf": 4.6667,
+    "r_ref": 4.6625,
+    "ratio_to_target": 0.9325
+   },
+   "pass": true
+  },
+  "normal_completed_pass": {
+   "info": {
+    "failed_checks": [],
+    "reason": "COMPLETED",
+    "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected sample valid; no guard or miss; both clock bases, cumulative audit, budgets and full window held)"
+   },
+   "pass": true
+  },
+  "normal_full_window_and_complete_budget": {
+   "info": {
+    "elapsed_s": 600.0,
+    "preflight_s": 3.18,
+    "reads": 56,
+    "total_s": 603.18
+   },
+   "pass": true
+  },
+  "normal_spacing_and_provenance": {
+   "info": {
+    "min_gap_global_ms": 1010
+   },
+   "pass": true
+  },
+  "null_blocktime_one_alternative": {
+   "info": {
+    "resolved_a": -5404
+   },
+   "pass": true
+  },
+  "partial_write_torn_tail_refusal_and_closure": {
+   "info": {
+    "records_before_tear": 11,
+    "torn_tail": {
+     "bytes": 612,
+     "file": "journal-000.ndjson",
+     "offset": 24904
+    }
+   },
+   "pass": true
+  },
+  "preflight_byte_budget_gate": {
+   "info": {
+    "pf_bytes": 100000,
+    "reason": "DATA_GATE_PREFLIGHT_BYTE_BUDGET"
+   },
+   "pass": true
+  },
+  "preflight_general_errors_fail_closed": {
+   "info": {
+    "pf_429": true,
+    "pf_auth_403": true,
+    "pf_rpc_error": true,
+    "pf_transport": true
+   },
+   "pass": true
+  },
+  "preflight_mismatches_gate_before_collection": {
+   "info": {
+    "chain_span_short": [
+     true,
+     "DATA_GATE_PREFLIGHT_CHAIN_SPAN_SHORT"
+    ],
+    "chain_wall_offset": [
+     true,
+     "DATA_GATE_PREFLIGHT_CHAIN_WALL_OFFSET"
+    ],
+    "cross_checks_disagree": [
+     true,
+     "DATA_GATE_PREFLIGHT_TIMING_CROSS_CHECKS_DISAGREE"
+    ],
+    "epoch_shift": [
+     true,
+     "DATA_GATE_PREFLIGHT_EPOCH_COUNTER_INCONSISTENT"
+    ],
+    "epoch_spe": [
+     true,
+     "DATA_GATE_PREFLIGHT_EPOCH_COUNTER_INCONSISTENT"
+    ],
+    "pf_cached": [
+     true,
+     "DATA_GATE_PREFLIGHT_CACHED_REPLY"
+    ],
+    "pf_date_missing": [
+     true,
+     "DATA_GATE_PREFLIGHT_SERVER_DATE_MISSING"
+    ],
+    "pf_server_date_skew": [
+     true,
+     "DATA_GATE_PREFLIGHT_SERVER_DATE"
+    ],
+    "regime_400ms": [
+     true,
+     "DATA_GATE_PREFLIGHT_OUTSIDE_ASSUMED_OPERATING_RANGE"
+    ],
+    "regime_too_fast": [
+     true,
+     "DATA_GATE_PREFLIGHT_OUTSIDE_ASSUMED_OPERATING_RANGE"
+    ]
+   },
+   "pass": true
+  },
+  "preflight_perf_insufficient_gate": {
+   "info": {
+    "reason": "DATA_GATE_PREFLIGHT_PERF_INSUFFICIENT"
+   },
+   "pass": true
+  },
+  "preflight_perf_invalid_gate": {
+   "info": {
+    "reason": [
+     "DATA_GATE_PREFLIGHT_PERF_INVALID",
+     "DATA_GATE_PREFLIGHT_PERF_INVALID"
+    ]
+   },
+   "pass": true
+  },
+  "preflight_perf_newest_stale_gate": {
+   "info": {
+    "reason": "DATA_GATE_PREFLIGHT_PERF_STALE",
+    "verdict": "DATA GATE (preflight: PERF_STALE; no scheduled request sent)"
+   },
+   "pass": true
+  },
+  "preflight_perf_oldest_stale_gate": {
+   "info": {
+    "reason": "DATA_GATE_PREFLIGHT_PERF_STALE"
+   },
+   "pass": true
+  },
+  "preflight_read_budget_stops_before_exceeding": {
+   "info": {
+    "reason": "DATA_GATE_PREFLIGHT_READ_BUDGET",
+    "requests": 5
+   },
+   "pass": true
+  },
+  "preflight_time_budget_stops_before_send": {
+   "info": {
+    "detail": {
+     "elapsed_s": 105.0,
+     "label": "pf_bt_a",
+     "max_s": 120,
+     "timeout_s": 40
+    },
+    "reason": "DATA_GATE_PREFLIGHT_TIME_BUDGET",
+    "requests": 3
+   },
+   "pass": true
+  },
+  "presend_deadline_missed_without_call": {
+   "info": {
+    "reason": "COVERAGE_UNRECOVERABLE"
+   },
+   "pass": true
+  },
+  "proposed_config_matches_rule_v2_and_unchanged_dq002_schedule": {
+   "info": {
+    "scheduled_reads": 52,
+    "unchanged_from_dq002": true
+   },
+   "pass": true
+  },
+  "redirect_stops_preflight_after_one_call": {
+   "info": {
+    "reason": "DATA_GATE_PREFLIGHT_HTTP_302",
+    "requests": [
+     [
+      "POST",
+      "/redirect/302"
+     ]
+    ]
+   },
+   "pass": true
+  },
+  "rpc_server_date_window_stops": {
+   "info": {
+    "reason": "GUARD_SERVER_DATE_WINDOW"
+   },
+   "pass": true
+  },
+  "scheduled_reads_reserved_after_alternatives": {
+   "info": {
+    "reads": 58,
+    "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected sample valid; no guard o"
+   },
+   "pass": true
+  },
+  "second_failure_gates_without_further_retry": {
+   "info": {
+    "calls": [
+     [
+      "rpc",
+      "getEpochInfo"
+     ],
+     [
+      "rpc",
+      "getRecentPerformanceSamples"
+     ],
+     [
+      "rpc",
+      "getBlockTime"
+     ],
+     [
+      "rpc",
+      "getBlockTime"
+     ]
+    ],
+    "reason": "DATA_GATE_PREFLIGHT_BLOCKTIME_UNAVAILABLE",
+    "requests": 4
+   },
+   "pass": true
+  },
+  "short_pause_below_both_detectors_documented_limit": {
+   "info": {
+    "reason": "COMPLETED",
+    "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected samp"
+   },
+   "pass": true
+  },
+  "skipped_slot_one_alternative_resolved_slot_stored": {
+   "info": {
+    "resolved_b": {
+     "alternatives_used": 1,
+     "block_time": 1794761966,
+     "label": "pf_bt_b_alt1",
+     "requested_slot": 469899848,
+     "slot": 469899844,
+     "tried": [
+      {
+       "code": -32007,
+       "message": "Slot 469899848 was skipped, or missing due to ledger jump to recent snapshot",
+       "outcome": "rpc_error",
+       "slot": 469899848
+      }
+     ]
+    },
+    "verdict": "DATA-QUALITY PASS (preflight recomputed; every expected samp"
+   },
+   "pass": true
+  },
+  "stale_or_jumping_provider_caught_by_interval_guard": {
+   "info": {
+    "jump": "GUARD_SLOT_RATE_ANOMALY",
+    "lagging": "GUARD_SLOT_RATE_ANOMALY"
+   },
+   "pass": true
+  },
+  "stale_provider_frozen_slot_fail_closed": {
+   "info": {
+    "reason": "COVERAGE_UNRECOVERABLE"
+   },
+   "pass": true
+  },
+  "suspend_like_pause_native_wall_mono_divergence": {
+   "info": {
+    "detail": {
+     "dm_s": 0.5,
+     "during": "sleep",
+     "dw_s": 30.5,
+     "label": "clock-divergence episode, not confirmed OS sleep"
+    },
+    "reason": "GUARD_WALL_MONO_DIVERGENCE"
+   },
+   "pass": true
+  },
+  "unlisted_rpc_errors_fail_closed_no_alternative": {
+   "info": {
+    "cleaned_up_-32001": [
+     "DATA_GATE_PREFLIGHT_RPC_ERROR",
+     4,
+     true
+    ],
+    "unhealthy_-32005": [
+     "DATA_GATE_PREFLIGHT_RPC_ERROR",
+     3,
+     true
+    ]
+   },
+   "pass": true
+  }
+ },
+ "runs": 66,
+ "total": 53,
+ "what": "offline mocked tests of lst_recorder_v2_1_0.py and verify_run_v2_1_0.py (no public request; loopback only for redirects)"
+}

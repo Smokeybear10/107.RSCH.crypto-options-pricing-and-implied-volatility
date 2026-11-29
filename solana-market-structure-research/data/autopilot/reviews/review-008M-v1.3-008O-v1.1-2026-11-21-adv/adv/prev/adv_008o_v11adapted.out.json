@@ -1,0 +1,175 @@
+{
+ "T1_tampered_denominators": {
+  "B0_pass": false,
+  "B0_problems": [
+   "stored metadata does not match its own canonical digest: a field was edited after it was written"
+  ],
+  "decision": "MEASUREMENT GATE",
+  "event_counts_reported": false,
+  "outcome_keys": []
+ },
+ "T2_issuer_split": {
+  "W": "0001900299",
+  "X": "0001900300",
+  "seeds": {
+   "801": {
+    "as_shipped": {
+     "C1": true,
+     "C9": false,
+     "decision": "NOT SUPPORTED",
+     "failed": [
+      "C2_incremental_excess",
+      "C3_economic_S1",
+      "C5_beats_asof_same_issuer_comparator",
+      "C9_not_one_issuer"
+     ],
+     "n_companies": 7,
+     "n_scheduled": 18,
+     "top_issuer_cik": "0001900300",
+     "top_issuer_trades": 4
+    },
+    "split": {
+     "C1": true,
+     "C9": false,
+     "decision": "NOT SUPPORTED",
+     "failed": [
+      "C2_incremental_excess",
+      "C3_economic_S1",
+      "C5_beats_asof_same_issuer_comparator",
+      "C9_not_one_issuer"
+     ],
+     "n_companies": 7,
+     "n_scheduled": 18,
+     "top_issuer_cik": "0001900299",
+     "top_issuer_trades": 4
+    }
+   },
+   "802": {
+    "as_shipped": {
+     "C1": true,
+     "C9": false,
+     "decision": "NOT SUPPORTED",
+     "failed": [
+      "C2_incremental_excess",
+      "C3_economic_S1",
+      "C5_beats_asof_same_issuer_comparator",
+      "C9_not_one_issuer"
+     ],
+     "n_companies": 7,
+     "n_scheduled": 17,
+     "top_issuer_cik": "0001900300",
+     "top_issuer_trades": 2
+    },
+    "split": {
+     "C1": true,
+     "C9": false,
+     "decision": "NOT SUPPORTED",
+     "failed": [
+      "C2_incremental_excess",
+      "C3_economic_S1",
+      "C5_beats_asof_same_issuer_comparator",
+      "C9_not_one_issuer"
+     ],
+     "n_companies": 7,
+     "n_scheduled": 17,
+     "top_issuer_cik": "0001900299",
+     "top_issuer_trades": 2
+    }
+   },
+   "803": {
+    "as_shipped": {
+     "C1": true,
+     "C9": false,
+     "decision": "NOT SUPPORTED",
+     "failed": [
+      "C2_incremental_excess",
+      "C5_beats_asof_same_issuer_comparator",
+      "C6_both_halves",
+      "C9_not_one_issuer"
+     ],
+     "n_companies": 8,
+     "n_scheduled": 17,
+     "top_issuer_cik": "0001900300",
+     "top_issuer_trades": 3
+    },
+    "split": {
+     "C1": true,
+     "C9": false,
+     "decision": "NOT SUPPORTED",
+     "failed": [
+      "C2_incremental_excess",
+      "C5_beats_asof_same_issuer_comparator",
+      "C6_both_halves",
+      "C9_not_one_issuer"
+     ],
+     "n_companies": 8,
+     "n_scheduled": 17,
+     "top_issuer_cik": "0001900299",
+     "top_issuer_trades": 3
+    }
+   },
+   "804": {
+    "as_shipped": {
+     "C1": true,
+     "C9": false,
+     "decision": "NOT SUPPORTED",
+     "failed": [
+      "C2_incremental_excess",
+      "C3_economic_S1",
+      "C5_beats_asof_same_issuer_comparator",
+      "C8_not_top3_driven",
+      "C9_not_one_issuer"
+     ],
+     "n_companies": 7,
+     "n_scheduled": 21,
+     "top_issuer_cik": "0001900342",
+     "top_issuer_trades": 4
+    },
+    "split": {
+     "C1": true,
+     "C9": false,
+     "decision": "NOT SUPPORTED",
+     "failed": [
+      "C2_incremental_excess",
+      "C3_economic_S1",
+      "C5_beats_asof_same_issuer_comparator",
+      "C8_not_top3_driven",
+      "C9_not_one_issuer"
+     ],
+     "n_companies": 7,
+     "n_scheduled": 21,
+     "top_issuer_cik": "0001900342",
+     "top_issuer_trades": 4
+    }
+   }
+  }
+ },
+ "T3_adjusted_primary_end_to_end": {
+  "with_P": {
+   "CB_in_events": false,
+   "CB_row": {
+    "asof_comparator": "UNRESOLVED_AVAILABILITY",
+    "availability": "UNRESOLVED_NOT_FETCHED",
+    "decision_utc": "",
+    "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+   },
+   "comparator_n_scheduled": 17,
+   "comparator_trades_on_2025-06-04": [],
+   "decision": "NOT SUPPORTED",
+   "sig_comparator_2025-06-04": "0"
+  },
+  "without_P": {
+   "CB_in_events": false,
+   "CB_row": {
+    "asof_comparator": "UNRESOLVED_AVAILABILITY",
+    "availability": "UNRESOLVED_NOT_FETCHED",
+    "decision_utc": "",
+    "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+   },
+   "comparator_n_scheduled": 17,
+   "comparator_trades_on_2025-06-04": [],
+   "decision": "NOT SUPPORTED",
+   "sig_comparator_2025-06-04": "0"
+  }
+ }
+}

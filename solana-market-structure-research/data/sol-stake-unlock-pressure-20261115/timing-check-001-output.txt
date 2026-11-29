@@ -1,0 +1,6 @@
+timing: 511 boundary events; entry at h0: 511/511; exit at h0+12h: 511/511; events needing a fallback hour: 0
+candle integrity: rows differing from the complete hourly file: 0
+recomputation: 141 signals, 1 dropped (no boundary time yet), 140 trades
+mean net, log-return version (results-001): -23.1167 bps
+mean net, exact arithmetic (addendum-001): -26.8694 bps
+TIMING CHECK PASSED

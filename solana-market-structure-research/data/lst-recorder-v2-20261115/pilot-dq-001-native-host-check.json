@@ -1,0 +1,14 @@
+{
+ "what": "native-host process-lifetime check before the dq-001 pilot (no network request made)",
+ "host": "this session's shell on the Mac: the Claude desktop Linux VM reached through device_bash (Python 3.10.12)",
+ "test": "a detached python process (setsid nohup, stdin/stdout closed) appending one heartbeat line per second to a file in the VM home for 40 s",
+ "observed": {
+  "lines_at_end_of_starting_call": 2,
+  "lines_15_s_later_during_a_new_call": 2,
+  "lines_after_a_further_call": 2,
+  "process_after_call": "gone; the only pgrep match was the checking shell itself",
+  "cgroup_of_each_call": "0::/coworkd/oneshot-<uuid> (a fresh one-shot cgroup per call)"
+ },
+ "conclusion": "every process is ended when its command call ends (at most 180 s per call), so a 10-minute file-backed run cannot be hosted natively from this session without a chain of linked-session calls",
+ "filesystem_probe": "fs-probe-001/fs-probe-results.json: O_EXCL create and refusal, append + fsync, directory fsync and flock mutual exclusion all work on the staging mount; about 25 GB free"
+}

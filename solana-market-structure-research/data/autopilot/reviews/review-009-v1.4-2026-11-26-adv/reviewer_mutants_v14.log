@@ -1,0 +1,5 @@
+{"kind": "p009", "mutant": "beta_plain_ols", "caught": true, "how": "failed checks", "where": "unit", "failed": ["unit: correct unit passes on the regression alone under noise"]}
+{"kind": "p009", "mutant": "level_t_min_2", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "quantile_index_truncated", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "interval_rule_removed", "caught": true, "how": "failed checks", "where": ["interval_480"], "failed": ["interval_480: US gate names the cause", "interval_480: decision INCOMPLETE (US venue unverified"]}
+exit 0

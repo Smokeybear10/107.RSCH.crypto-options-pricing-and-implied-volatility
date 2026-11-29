@@ -1,0 +1,1123 @@
+{
+ "code_sha256": "a77716f6ee404eeed70eca7469f2ee83d6be3aca176dbf9074e3ed390440879a",
+ "examples": {
+  "EXEMPTION_OPENED_ROWS": [],
+  "FAIL_OPEN_BLOCKER": [
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950022": "2026-03-02"
+    },
+    "cik": "0001950023",
+    "ciks": [
+     "0001950022",
+     "0001950023"
+    ],
+    "cut": "2025-12-30",
+    "fetch_cik_A": "0001950022",
+    "own_body_holds_A": false,
+    "row": "0001950022-26-000001",
+    "world": 2
+   },
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950022": "2026-03-02"
+    },
+    "cik": "0001950023",
+    "ciks": [
+     "0001950022",
+     "0001950023"
+    ],
+    "cut": "2026-01-15",
+    "fetch_cik_A": "0001950022",
+    "own_body_holds_A": false,
+    "row": "0001950022-26-000001",
+    "world": 2
+   },
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950022": "2026-03-02"
+    },
+    "cik": "0001950023",
+    "ciks": [
+     "0001950022",
+     "0001950023"
+    ],
+    "cut": "2026-01-30",
+    "fetch_cik_A": "0001950022",
+    "own_body_holds_A": false,
+    "row": "0001950022-26-000001",
+    "world": 2
+   },
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950022": "2026-03-02"
+    },
+    "cik": "0001950023",
+    "ciks": [
+     "0001950022",
+     "0001950023"
+    ],
+    "cut": "2026-02-03",
+    "fetch_cik_A": "0001950022",
+    "own_body_holds_A": false,
+    "row": "0001950022-26-000001",
+    "world": 2
+   },
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950022": "2026-03-02"
+    },
+    "cik": "0001950023",
+    "ciks": [
+     "0001950022",
+     "0001950023"
+    ],
+    "cut": "2026-02-07",
+    "fetch_cik_A": "0001950022",
+    "own_body_holds_A": false,
+    "row": "0001950022-26-000001",
+    "world": 2
+   },
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950022": "2026-03-02"
+    },
+    "cik": "0001950023",
+    "ciks": [
+     "0001950022",
+     "0001950023"
+    ],
+    "cut": "2026-02-11",
+    "fetch_cik_A": "0001950022",
+    "own_body_holds_A": false,
+    "row": "0001950022-26-000001",
+    "world": 2
+   },
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950270": "2025-05-29",
+     "0001950271": "2025-06-17"
+    },
+    "cik": "0001950272",
+    "ciks": [
+     "0001950271",
+     "0001950272"
+    ],
+    "cut": "2025-04-15",
+    "fetch_cik_A": "0001950271",
+    "own_body_holds_A": false,
+    "row": "0001950271-25-000003",
+    "world": 27
+   },
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950270": "2025-05-29",
+     "0001950271": "2025-06-17"
+    },
+    "cik": "0001950272",
+    "ciks": [
+     "0001950271",
+     "0001950272"
+    ],
+    "cut": "2025-06-03",
+    "fetch_cik_A": "0001950271",
+    "own_body_holds_A": false,
+    "row": "0001950271-25-000003",
+    "world": 27
+   }
+  ],
+  "FAIL_OPEN_TRADE": [
+   {
+    "A": [
+     "UNRESOLVED_SOURCE_CONFLICT",
+     "UNRESOLVED_AVAILABILITY"
+    ],
+    "B": [
+     "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "ELIGIBLE_ASOF"
+    ],
+    "base_cuts": {},
+    "bodies_holding_A": [
+     "0001950090",
+     "0001950091",
+     "0001950093"
+    ],
+    "bodies_holding_B": [
+     "0001950090",
+     "0001950091"
+    ],
+    "cik": "0001950093",
+    "ciks": [
+     "0001950090",
+     "0001950091",
+     "0001950093"
+    ],
+    "cut": "2026-04-18",
+    "primary": false,
+    "row": "0001950090-26-000004",
+    "world": 9
+   },
+   {
+    "A": [
+     "UNRESOLVED_SOURCE_CONFLICT",
+     "UNRESOLVED_AVAILABILITY"
+    ],
+    "B": [
+     "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "ELIGIBLE_ASOF"
+    ],
+    "base_cuts": {},
+    "bodies_holding_A": [
+     "0001950090",
+     "0001950091",
+     "0001950093"
+    ],
+    "bodies_holding_B": [
+     "0001950090",
+     "0001950091"
+    ],
+    "cik": "0001950093",
+    "ciks": [
+     "0001950090",
+     "0001950091",
+     "0001950093"
+    ],
+    "cut": "2026-05-14",
+    "primary": false,
+    "row": "0001950090-26-000004",
+    "world": 9
+   },
+   {
+    "A": [
+     "UNRESOLVED_SOURCE_CONFLICT",
+     "UNRESOLVED_AVAILABILITY"
+    ],
+    "B": [
+     "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "ELIGIBLE_ASOF"
+    ],
+    "base_cuts": {},
+    "bodies_holding_A": [
+     "0001950090",
+     "0001950091",
+     "0001950093"
+    ],
+    "bodies_holding_B": [
+     "0001950090",
+     "0001950091"
+    ],
+    "cik": "0001950093",
+    "ciks": [
+     "0001950090",
+     "0001950091",
+     "0001950093"
+    ],
+    "cut": "2026-05-21",
+    "primary": false,
+    "row": "0001950090-26-000004",
+    "world": 9
+   },
+   {
+    "A": [
+     "UNRESOLVED_SOURCE_CONFLICT",
+     "UNRESOLVED_AVAILABILITY"
+    ],
+    "B": [
+     "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "ELIGIBLE_ASOF"
+    ],
+    "base_cuts": {
+     "0001950201": "2025-04-22"
+    },
+    "bodies_holding_A": [
+     "0001950200",
+     "0001950203"
+    ],
+    "bodies_holding_B": [
+     "0001950203"
+    ],
+    "cik": "0001950200",
+    "ciks": [
+     "0001950200",
+     "0001950203"
+    ],
+    "cut": "2025-05-28",
+    "primary": false,
+    "row": "0001950200-25-000005",
+    "world": 20
+   },
+   {
+    "A": [
+     "UNRESOLVED_SOURCE_CONFLICT",
+     "UNRESOLVED_AVAILABILITY"
+    ],
+    "B": [
+     "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "ELIGIBLE_ASOF"
+    ],
+    "base_cuts": {
+     "0001950201": "2025-04-22"
+    },
+    "bodies_holding_A": [
+     "0001950200",
+     "0001950203"
+    ],
+    "bodies_holding_B": [
+     "0001950203"
+    ],
+    "cik": "0001950200",
+    "ciks": [
+     "0001950200",
+     "0001950203"
+    ],
+    "cut": "2025-06-17",
+    "primary": false,
+    "row": "0001950200-25-000005",
+    "world": 20
+   },
+   {
+    "A": [
+     "UNRESOLVED_SOURCE_CONFLICT",
+     "UNRESOLVED_AVAILABILITY"
+    ],
+    "B": [
+     "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "ELIGIBLE_ASOF"
+    ],
+    "base_cuts": {
+     "0001950201": "2025-04-22"
+    },
+    "bodies_holding_A": [
+     "0001950200",
+     "0001950203"
+    ],
+    "bodies_holding_B": [
+     "0001950203"
+    ],
+    "cik": "0001950200",
+    "ciks": [
+     "0001950200",
+     "0001950203"
+    ],
+    "cut": "2025-07-03",
+    "primary": false,
+    "row": "0001950200-25-000005",
+    "world": 20
+   },
+   {
+    "A": [
+     "UNRESOLVED_SOURCE_CONFLICT",
+     "UNRESOLVED_AVAILABILITY"
+    ],
+    "B": [
+     "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "ELIGIBLE_ASOF"
+    ],
+    "base_cuts": {
+     "0001950201": "2025-04-22"
+    },
+    "bodies_holding_A": [
+     "0001950200",
+     "0001950203"
+    ],
+    "bodies_holding_B": [
+     "0001950203"
+    ],
+    "cik": "0001950200",
+    "ciks": [
+     "0001950200",
+     "0001950203"
+    ],
+    "cut": "2025-07-10",
+    "primary": false,
+    "row": "0001950200-25-000005",
+    "world": 20
+   },
+   {
+    "A": [
+     "UNRESOLVED_SOURCE_CONFLICT",
+     "UNRESOLVED_AVAILABILITY"
+    ],
+    "B": [
+     "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "ELIGIBLE_ASOF"
+    ],
+    "base_cuts": {
+     "0001950201": "2025-04-22"
+    },
+    "bodies_holding_A": [
+     "0001950200",
+     "0001950203"
+    ],
+    "bodies_holding_B": [
+     "0001950203"
+    ],
+    "cik": "0001950200",
+    "ciks": [
+     "0001950200",
+     "0001950203"
+    ],
+    "cut": "2025-07-16",
+    "primary": false,
+    "row": "0001950200-25-000005",
+    "world": 20
+   }
+  ],
+  "FAIL_OPEN_TRADE_bodies_unchanged": [
+   {
+    "base_cuts": {},
+    "changed_rows": {
+     "0001951240-25-000001": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951243"
+      ],
+      "2025-05-19",
+      true
+     ],
+     "0001951240-25-000002": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951243"
+      ],
+      "2025-05-22",
+      true
+     ],
+     "0001951240-25-000006": [
+      [
+       "UNRESOLVED_SOURCE_CONFLICT",
+       ""
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951241"
+      ],
+      "2025-06-23",
+      true
+     ],
+     "0001951241-25-000002": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY"
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "ELIGIBLE_ASOF"
+      ],
+      [
+       "0001951241",
+       "0001951242"
+      ],
+      "2025-07-15",
+      false
+     ],
+     "0001951241-25-000003": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY"
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "ELIGIBLE_ASOF"
+      ],
+      [
+       "0001951241"
+      ],
+      "2025-07-03",
+      false
+     ]
+    },
+    "cik": "0001951240",
+    "ciks": [
+     "0001951241",
+     "0001951242"
+    ],
+    "cut": "2025-06-24",
+    "fd": "2025-07-15",
+    "row": "0001951241-25-000002",
+    "world": 124
+   },
+   {
+    "base_cuts": {},
+    "changed_rows": {
+     "0001951240-25-000001": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951243"
+      ],
+      "2025-05-19",
+      true
+     ],
+     "0001951240-25-000002": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951243"
+      ],
+      "2025-05-22",
+      true
+     ],
+     "0001951240-25-000006": [
+      [
+       "UNRESOLVED_SOURCE_CONFLICT",
+       ""
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951241"
+      ],
+      "2025-06-23",
+      true
+     ],
+     "0001951241-25-000002": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY"
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "ELIGIBLE_ASOF"
+      ],
+      [
+       "0001951241",
+       "0001951242"
+      ],
+      "2025-07-15",
+      false
+     ],
+     "0001951241-25-000003": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY"
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "ELIGIBLE_ASOF"
+      ],
+      [
+       "0001951241"
+      ],
+      "2025-07-03",
+      false
+     ]
+    },
+    "cik": "0001951240",
+    "ciks": [
+     "0001951241"
+    ],
+    "cut": "2025-06-24",
+    "fd": "2025-07-03",
+    "row": "0001951241-25-000003",
+    "world": 124
+   },
+   {
+    "base_cuts": {},
+    "changed_rows": {
+     "0001951240-25-000001": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951243"
+      ],
+      "2025-05-19",
+      true
+     ],
+     "0001951240-25-000002": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951243"
+      ],
+      "2025-05-22",
+      true
+     ],
+     "0001951240-25-000003": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240"
+      ],
+      "2025-06-30",
+      true
+     ],
+     "0001951240-25-000004": [
+      [
+       "UNRESOLVED_TIMEZONE_READING_DEPENDENT",
+       "UNRESOLVED_AVAILABILITY"
+      ],
+      [
+       "NOT_TIMED_OUT_OF_PHASE2_SCOPE",
+       ""
+      ],
+      [
+       "0001951240"
+      ],
+      "2025-07-08",
+      false
+     ],
+     "0001951240-25-000006": [
+      [
+       "UNRESOLVED_SOURCE_CONFLICT",
+       ""
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951241"
+      ],
+      "2025-06-23",
+      true
+     ],
+     "0001951241-25-000002": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY"
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "ELIGIBLE_ASOF"
+      ],
+      [
+       "0001951241",
+       "0001951242"
+      ],
+      "2025-07-15",
+      false
+     ],
+     "0001951241-25-000003": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY"
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "ELIGIBLE_ASOF"
+      ],
+      [
+       "0001951241"
+      ],
+      "2025-07-03",
+      false
+     ]
+    },
+    "cik": "0001951240",
+    "ciks": [
+     "0001951241",
+     "0001951242"
+    ],
+    "cut": "2025-07-01",
+    "fd": "2025-07-15",
+    "row": "0001951241-25-000002",
+    "world": 124
+   },
+   {
+    "base_cuts": {},
+    "changed_rows": {
+     "0001951240-25-000001": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951243"
+      ],
+      "2025-05-19",
+      true
+     ],
+     "0001951240-25-000002": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951243"
+      ],
+      "2025-05-22",
+      true
+     ],
+     "0001951240-25-000003": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240"
+      ],
+      "2025-06-30",
+      true
+     ],
+     "0001951240-25-000004": [
+      [
+       "UNRESOLVED_TIMEZONE_READING_DEPENDENT",
+       "UNRESOLVED_AVAILABILITY"
+      ],
+      [
+       "NOT_TIMED_OUT_OF_PHASE2_SCOPE",
+       ""
+      ],
+      [
+       "0001951240"
+      ],
+      "2025-07-08",
+      false
+     ],
+     "0001951240-25-000006": [
+      [
+       "UNRESOLVED_SOURCE_CONFLICT",
+       ""
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951241"
+      ],
+      "2025-06-23",
+      true
+     ],
+     "0001951241-25-000002": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY"
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "ELIGIBLE_ASOF"
+      ],
+      [
+       "0001951241",
+       "0001951242"
+      ],
+      "2025-07-15",
+      false
+     ],
+     "0001951241-25-000003": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY"
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "ELIGIBLE_ASOF"
+      ],
+      [
+       "0001951241"
+      ],
+      "2025-07-03",
+      false
+     ]
+    },
+    "cik": "0001951240",
+    "ciks": [
+     "0001951241"
+    ],
+    "cut": "2025-07-01",
+    "fd": "2025-07-03",
+    "row": "0001951241-25-000003",
+    "world": 124
+   },
+   {
+    "base_cuts": {},
+    "changed_rows": {
+     "0001951240-25-000001": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951243"
+      ],
+      "2025-05-19",
+      true
+     ],
+     "0001951240-25-000002": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951243"
+      ],
+      "2025-05-22",
+      true
+     ],
+     "0001951240-25-000003": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240"
+      ],
+      "2025-06-30",
+      true
+     ],
+     "0001951240-25-000004": [
+      [
+       "UNRESOLVED_TIMEZONE_READING_DEPENDENT",
+       "UNRESOLVED_AVAILABILITY"
+      ],
+      [
+       "NOT_TIMED_OUT_OF_PHASE2_SCOPE",
+       ""
+      ],
+      [
+       "0001951240"
+      ],
+      "2025-07-08",
+      false
+     ],
+     "0001951240-25-000006": [
+      [
+       "UNRESOLVED_SOURCE_CONFLICT",
+       ""
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951241"
+      ],
+      "2025-06-23",
+      true
+     ],
+     "0001951241-25-000002": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY"
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "ELIGIBLE_ASOF"
+      ],
+      [
+       "0001951241",
+       "0001951242"
+      ],
+      "2025-07-15",
+      false
+     ],
+     "0001951241-25-000003": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY"
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "ELIGIBLE_ASOF"
+      ],
+      [
+       "0001951241"
+      ],
+      "2025-07-03",
+      false
+     ]
+    },
+    "cik": "0001951240",
+    "ciks": [
+     "0001951241",
+     "0001951242"
+    ],
+    "cut": "2025-07-09",
+    "fd": "2025-07-15",
+    "row": "0001951241-25-000002",
+    "world": 124
+   },
+   {
+    "base_cuts": {},
+    "changed_rows": {
+     "0001951240-25-000001": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951243"
+      ],
+      "2025-05-19",
+      true
+     ],
+     "0001951240-25-000002": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951243"
+      ],
+      "2025-05-22",
+      true
+     ],
+     "0001951240-25-000003": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+       ""
+      ],
+      [
+       "0001951240"
+      ],
+      "2025-06-30",
+      true
+     ],
+     "0001951240-25-000004": [
+      [
+       "UNRESOLVED_TIMEZONE_READING_DEPENDENT",
+       "UNRESOLVED_AVAILABILITY"
+      ],
+      [
+       "NOT_TIMED_OUT_OF_PHASE2_SCOPE",
+       ""
+      ],
+      [
+       "0001951240"
+      ],
+      "2025-07-08",
+      false
+     ],
+     "0001951240-25-000006": [
+      [
+       "UNRESOLVED_SOURCE_CONFLICT",
+       ""
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       ""
+      ],
+      [
+       "0001951240",
+       "0001951241"
+      ],
+      "2025-06-23",
+      true
+     ],
+     "0001951241-25-000002": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY"
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "ELIGIBLE_ASOF"
+      ],
+      [
+       "0001951241",
+       "0001951242"
+      ],
+      "2025-07-15",
+      false
+     ],
+     "0001951241-25-000003": [
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY"
+      ],
+      [
+       "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+       "ELIGIBLE_ASOF"
+      ],
+      [
+       "0001951241"
+      ],
+      "2025-07-03",
+      false
+     ]
+    },
+    "cik": "0001951240",
+    "ciks": [
+     "0001951241"
+    ],
+    "cut": "2025-07-09",
+    "fd": "2025-07-03",
+    "row": "0001951241-25-000003",
+    "world": 124
+   }
+  ],
+  "GATE_LIFTED": [
+   {
+    "base_cuts": {},
+    "cik": "0001950093",
+    "cut": "2026-04-18",
+    "world": 9
+   },
+   {
+    "base_cuts": {
+     "0001950201": "2025-04-22"
+    },
+    "cik": "0001950200",
+    "cut": "2025-05-28",
+    "world": 20
+   },
+   {
+    "base_cuts": {
+     "0001950201": "2025-04-22"
+    },
+    "cik": "0001950203",
+    "cut": "2025-05-28",
+    "world": 20
+   },
+   {
+    "base_cuts": {
+     "0001950400": "2025-11-04",
+     "0001950401": "2025-10-28",
+     "0001950402": "2025-09-09"
+    },
+    "cik": "0001950403",
+    "cut": "2025-11-06",
+    "world": 40
+   },
+   {
+    "base_cuts": {
+     "0001950481": "2025-02-11"
+    },
+    "cik": "0001950483",
+    "cut": "2025-03-22",
+    "world": 48
+   }
+  ]
+ },
+ "p_conflict": 0.22,
+ "p_lacking": 0.06,
+ "repair": false,
+ "seed": 4101,
+ "single_cik": false,
+ "totals": {
+  "B_gated_while_A_accepted": 111,
+  "B_variants": 2431,
+  "EXEMPTION_OPENED_ROWS": 0,
+  "FAIL_OPEN_BLOCKER": 29,
+  "FAIL_OPEN_TRADE": 82,
+  "FAIL_OPEN_TRADE_bodies_unchanged": 6,
+  "FAIL_OPEN_TRADE_row_left_a_body": 76,
+  "GATE_LIFTED": 56,
+  "disclosed_own": 1577,
+  "exemption_worlds": 15,
+  "fail_closed": 2409,
+  "row_comparisons": 29376,
+  "worlds": 300,
+  "worlds_A_accepted": 195
+ }
+}

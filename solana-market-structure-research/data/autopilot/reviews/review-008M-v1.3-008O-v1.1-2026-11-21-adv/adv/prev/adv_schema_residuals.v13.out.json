@@ -1,0 +1,104 @@
+{
+ "acc_year_0001": {
+  "A2_row": {
+   "asof_comparator": null,
+   "availability": null,
+   "items": null,
+   "role": null
+  },
+  "metadata": "DATA_GATE_SUBMISSIONS_SCHEMA",
+  "plan2": "PHASE2_PLAN_READY",
+  "problems": {
+   "D1_submissions_schema": [
+    "PHASE2 sec-submissions-CIK0001900001: acceptanceDateTime '0001-01-01T00:00:00.000Z' malformed"
+   ]
+  },
+  "resolved_primary_accessions": null
+ },
+ "acc_year_0001_t1": {
+  "A2_row": {
+   "asof_comparator": null,
+   "availability": null,
+   "items": null,
+   "role": null
+  },
+  "metadata": "DATA_GATE_SUBMISSIONS_SCHEMA",
+  "plan2": "PHASE2_PLAN_READY",
+  "problems": {
+   "D1_submissions_schema": [
+    "PHASE2 sec-submissions-CIK0001900001: acceptanceDateTime '0001-01-01T00:00:01.000Z' malformed"
+   ]
+  },
+  "resolved_primary_accessions": null
+ },
+ "acc_year_9999": {
+  "A2_row": {
+   "asof_comparator": null,
+   "availability": null,
+   "items": null,
+   "role": null
+  },
+  "metadata": "DATA_GATE_SUBMISSIONS_SCHEMA",
+  "plan2": "PHASE2_PLAN_READY",
+  "problems": {
+   "D1_submissions_schema": [
+    "PHASE2 sec-submissions-CIK0001900001: acceptanceDateTime '9999-12-31T23:59:59.000Z' malformed"
+   ]
+  },
+  "resolved_primary_accessions": null
+ },
+ "items_two_digit": {
+  "A2_row": {
+   "asof_comparator": null,
+   "availability": null,
+   "items": null,
+   "role": null
+  },
+  "metadata": "DATA_GATE_ENUMERATION_SCHEMA",
+  "plan2": "DATA_GATE_ENUMERATION_SCHEMA",
+  "problems": {
+   "B1_schema": [
+    "efts accession 0001900001-25-000002: 8-K item tokens ['1.01', '13.02', '9.01'] empty or not N.NN",
+    "efts accession 0001900001-25-000002: 8-K item tokens ['1.01', '13.02', '9.01'] empty or not N.NN",
+    "efts accession 0001900001-25-000002: 8-K item tokens ['1.01', '13.02', '9.01'] empty or not N.NN"
+   ]
+  },
+  "resolved_primary_accessions": null
+ },
+ "items_unicode_digit": {
+  "A2_row": {
+   "asof_comparator": null,
+   "availability": null,
+   "items": null,
+   "role": null
+  },
+  "metadata": "DATA_GATE_ENUMERATION_SCHEMA",
+  "plan2": "DATA_GATE_ENUMERATION_SCHEMA",
+  "problems": {
+   "B1_schema": [
+    "efts accession 0001900001-25-000002: 8-K item tokens ['1.01', '9.01', '\u0663.\u0660\u0662'] empty or not N.NN",
+    "efts accession 0001900001-25-000002: 8-K item tokens ['1.01', '9.01', '\u0663.\u0660\u0662'] empty or not N.NN",
+    "efts accession 0001900001-25-000002: 8-K item tokens ['1.01', '9.01', '\u0663.\u0660\u0662'] empty or not N.NN"
+   ]
+  },
+  "resolved_primary_accessions": null
+ },
+ "items_zero_padded": {
+  "A2_row": {
+   "asof_comparator": null,
+   "availability": null,
+   "items": null,
+   "role": null
+  },
+  "metadata": "DATA_GATE_ENUMERATION_SCHEMA",
+  "plan2": "DATA_GATE_ENUMERATION_SCHEMA",
+  "problems": {
+   "B1_schema": [
+    "efts accession 0001900001-25-000002: 8-K item tokens ['03.02', '1.01', '9.01'] empty or not N.NN",
+    "efts accession 0001900001-25-000002: 8-K item tokens ['03.02', '1.01', '9.01'] empty or not N.NN",
+    "efts accession 0001900001-25-000002: 8-K item tokens ['03.02', '1.01', '9.01'] empty or not N.NN"
+   ]
+  },
+  "resolved_primary_accessions": null
+ }
+}

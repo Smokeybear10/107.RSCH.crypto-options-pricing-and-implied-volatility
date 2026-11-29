@@ -1,0 +1,12 @@
+{
+  "allowed_origin": "https://data.sec.gov (path ^/submissions/CIK[0-9]{10}\\.json$)",
+  "derived_from": {},
+  "execute": "Root executes these requests only if status is PHASE2_PLAN_READY and after its own review: all of them, sequentially in this order, with its declared SEC User-Agent, no retries/redirects, within limits.",
+  "limits": null,
+  "protocol": "008M",
+  "receipt_contract": "identical to Phase 1 (edgar-metadata-plan-008M-v1.3.json receipt_contract, method required), index restarting at 0",
+  "requests": [],
+  "requests_canonical_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "run_dir": "sol-treasury-raise-flow-20261115/protocol-008M-v1.3/edgar-metadata-008M/phase2-run-001",
+  "status": "DATA_GATE_PHASE1_NOT_RETRIEVED"
+}

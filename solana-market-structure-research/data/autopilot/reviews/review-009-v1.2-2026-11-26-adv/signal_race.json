@@ -1,0 +1,85 @@
+{
+ "A_deterministic": {
+  "SIGHUP, second inside the handler window": {
+   "decision": "NOT SUPPORTED",
+   "exit": -2,
+   "gate_A_problems": [],
+   "partial_files": [],
+   "phase2_STOPPED": true,
+   "record_readable": true,
+   "us_problems": [
+    "Phase 2 did not complete (STOPPED reason 'INTERRUPTED')",
+    "Phase 2 has 199 receipts for 441 planned requests"
+   ]
+  },
+  "SIGINT, second inside the handler window": {
+   "decision": "NOT SUPPORTED",
+   "exit": -2,
+   "gate_A_problems": [],
+   "partial_files": [],
+   "phase2_STOPPED": true,
+   "record_readable": true,
+   "us_problems": [
+    "Phase 2 did not complete (STOPPED reason 'INTERRUPTED')",
+    "Phase 2 has 199 receipts for 441 planned requests"
+   ]
+  },
+  "single SIGHUP (control)": {
+   "decision": "NOT SUPPORTED",
+   "exit": -2,
+   "gate_A_problems": [],
+   "partial_files": [],
+   "phase2_STOPPED": true,
+   "record_readable": true,
+   "us_problems": [
+    "Phase 2 did not complete (STOPPED reason 'INTERRUPTED')",
+    "Phase 2 has 199 receipts for 441 planned requests"
+   ]
+  }
+ },
+ "B_empirical": {
+  "two SIGHUP 0 us apart": {
+   "partial_left": 0,
+   "phase2_STOPPED_missing": 0,
+   "record_missing": 0,
+   "trials": 10
+  },
+  "two SIGHUP 10 us apart": {
+   "partial_left": 0,
+   "phase2_STOPPED_missing": 0,
+   "record_missing": 0,
+   "trials": 10
+  },
+  "two SIGHUP 160 us apart": {
+   "partial_left": 0,
+   "phase2_STOPPED_missing": 0,
+   "record_missing": 0,
+   "trials": 10
+  },
+  "two SIGHUP 20 us apart": {
+   "partial_left": 0,
+   "phase2_STOPPED_missing": 0,
+   "record_missing": 0,
+   "trials": 10
+  },
+  "two SIGHUP 40 us apart": {
+   "partial_left": 0,
+   "phase2_STOPPED_missing": 0,
+   "record_missing": 0,
+   "trials": 10
+  },
+  "two SIGHUP 5 us apart": {
+   "partial_left": 0,
+   "phase2_STOPPED_missing": 0,
+   "record_missing": 0,
+   "trials": 10
+  },
+  "two SIGHUP 80 us apart": {
+   "partial_left": 0,
+   "phase2_STOPPED_missing": 0,
+   "record_missing": 0,
+   "trials": 10
+  }
+ },
+ "B_example_of_a_lost_STOPPED": null
+}

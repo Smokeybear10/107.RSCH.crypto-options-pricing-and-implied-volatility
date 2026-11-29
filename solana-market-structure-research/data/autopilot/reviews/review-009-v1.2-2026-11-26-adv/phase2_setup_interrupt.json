@@ -1,0 +1,20 @@
+{
+ "ctrl_c_at_first_phase2_get": {
+  "capture_exception": "KeyboardInterrupt",
+  "decision": "NOT SUPPORTED",
+  "gate_A_problems": [],
+  "phase2_STOPPED": true,
+  "record_written": true
+ },
+ "stop_before_run_phase_try": {
+  "capture_exception": "KeyboardInterrupt",
+  "decision": "INCOMPLETE (data gate: A provenance/custody)",
+  "gate_A_problems": [
+   "phase2: receipts.ndjson missing",
+   "phase2 STOPPED.json: unreadable JSON (FileNotFoundError)",
+   "phase2: STOPPED reads do not equal 0 receipts"
+  ],
+  "phase2_STOPPED": false,
+  "record_written": true
+ }
+}

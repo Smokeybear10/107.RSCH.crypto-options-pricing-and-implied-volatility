@@ -1,0 +1,167 @@
+{
+ "budget": {
+  "bounds_ok": true,
+  "gates": {
+   "R1_identity": true,
+   "R2_coverage": true,
+   "R3_availability": false,
+   "R4_reconciliation": true,
+   "R5_window_reconciliation": null
+  },
+  "labels": {
+   "collection_link": "ESTABLISHED",
+   "target_measurement": "PARTIAL (selected sample: R3a availability,R3b availability; no window totals)"
+  },
+  "raw_json_sha256": "2791753573933b0b49bd95b5b003ed5173a7e554d1bb4a8e1c57e7d14f062a30",
+  "reads": 250,
+  "reads_by_stage": {
+   "S1": 1,
+   "S3": 1,
+   "S4": 3,
+   "S5": 1,
+   "S6": 2,
+   "S7": 9,
+   "S8": 229,
+   "S9": 4
+  },
+  "stopped": null,
+  "tx_stage": {
+   "fetched": 229,
+   "nulls": 0,
+   "stop": "TX_READ_RESERVE"
+  }
+ },
+ "expected": {
+  "budget": "4x swap rate -> TX_READ_RESERVE at 250 reads -> PARTIAL, no totals",
+  "http429": "429 on discovery -> stop -> INCOMPLETE",
+  "missing": "one in-window swap hidden from every list -> R5 FAILED",
+  "normal": "MEASURED + ESTABLISHED",
+  "rpcerror": "JSON-RPC error on 3rd signature call -> stop -> PARTIAL"
+ },
+ "http429": {
+  "bounds_ok": true,
+  "gates": {
+   "R1_identity": false,
+   "R2_coverage": false,
+   "R3_availability": false,
+   "R4_reconciliation": true,
+   "R5_window_reconciliation": null
+  },
+  "labels": {
+   "collection_link": "UNKNOWN (no collect observed; not an economic rejection)",
+   "target_measurement": "INCOMPLETE (run stopped before balances B: HTTP_429)"
+  },
+  "raw_json_sha256": "b039a0c8c7bd8b827f8960f9b48ad2137df4708d665c5144ebb9e107ce915901",
+  "reads": 1,
+  "reads_by_stage": {
+   "S1": 1
+  },
+  "stopped": "HTTP_429",
+  "tx_stage": {
+   "fetched": 0,
+   "nulls": 0,
+   "stop": null
+  }
+ },
+ "missing": {
+  "bounds_ok": true,
+  "gates": {
+   "R1_identity": true,
+   "R2_coverage": true,
+   "R3_availability": true,
+   "R4_reconciliation": true,
+   "R5_window_reconciliation": false
+  },
+  "labels": {
+   "collection_link": "ESTABLISHED",
+   "target_measurement": "FAILED (explicit R5 failure)"
+  },
+  "raw_json_sha256": "f4f5f5878ecca8df630c03fb0cd9537de78a654b678c1b3264cdfcf0ce4fb8ae",
+  "reads": 114,
+  "reads_by_stage": {
+   "S1": 1,
+   "S3": 1,
+   "S4": 3,
+   "S5": 1,
+   "S6": 2,
+   "S7": 9,
+   "S8": 93,
+   "S9": 4
+  },
+  "stopped": null,
+  "tx_stage": {
+   "fetched": 93,
+   "nulls": 0,
+   "stop": "ALL_CANDIDATES_FETCHED"
+  }
+ },
+ "normal": {
+  "bounds_ok": true,
+  "gates": {
+   "R1_identity": true,
+   "R2_coverage": true,
+   "R3_availability": true,
+   "R4_reconciliation": true,
+   "R5_window_reconciliation": true
+  },
+  "labels": {
+   "collection_link": "ESTABLISHED",
+   "target_measurement": "MEASURED"
+  },
+  "raw_json_sha256": "4c73cff03463f9a63d36a04428cf7bf15dddc570b8597787463580c56a0dc325",
+  "reads": 115,
+  "reads_by_stage": {
+   "S1": 1,
+   "S3": 1,
+   "S4": 3,
+   "S5": 1,
+   "S6": 2,
+   "S7": 9,
+   "S8": 94,
+   "S9": 4
+  },
+  "stopped": null,
+  "tx_stage": {
+   "fetched": 94,
+   "nulls": 0,
+   "stop": "ALL_CANDIDATES_FETCHED"
+  }
+ },
+ "note": "Synthetic data only (virtual clock; mocked chain built from pilot 001 response shapes). No network calls. Not evidence about Raydium.",
+ "rpcerror": {
+  "bounds_ok": true,
+  "gates": {
+   "R1_identity": true,
+   "R2_coverage": false,
+   "R3_availability": false,
+   "R4_reconciliation": true,
+   "R5_window_reconciliation": null
+  },
+  "labels": {
+   "collection_link": "UNKNOWN (no collect observed; not an economic rejection)",
+   "target_measurement": "PARTIAL (selected sample: R2 coverage,R3a availability,R3b availability; no window totals)"
+  },
+  "raw_json_sha256": "67fa0605dbfc6f4ecc9c89e593725de8f863267fcda065b0a382ee1ecc5e3f87",
+  "reads": 11,
+  "reads_by_stage": {
+   "S1": 1,
+   "S3": 1,
+   "S4": 3,
+   "S5": 1,
+   "S6": 2,
+   "S7": 3
+  },
+  "stopped": "RPC_ERROR",
+  "tx_stage": {
+   "fetched": 0,
+   "nulls": 0,
+   "stop": null
+  }
+ },
+ "unit_cases": {
+  "balance_flow_mismatch": "ray_usdc_reconciled false, R4 fails",
+  "direct_ray_collector_to_holding": "BUYBACK_HOLDING_TRANSFER, R4 ok",
+  "ray_transfer_under_unknown_program": "UNCLASSIFIED, R4 fails",
+  "router_multihop_wsol_to_holding": "one SWAP_ACQUISITION, payer clmm_collector, RAY to holding, R4 ok"
+ }
+}

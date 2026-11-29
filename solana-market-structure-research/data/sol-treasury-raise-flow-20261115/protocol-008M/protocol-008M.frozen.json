@@ -1,0 +1,106 @@
+{
+  "protocol": "008M",
+  "frozen_utc": "2026-11-16T03:55:00Z",
+  "status": "PROTOCOL_008M_METADATA_STAGE_FROZEN_FOR_ROOT_REVIEW_NO_TARGET_GETS_NO_OUTCOMES",
+  "target_dir": "/Users/thomasou/sol-research-staging-20261115/data/sol-treasury-raise-flow-20261115/protocol-008M",
+  "files_sha256": {
+    "protocol-008M.md": "7b16494cd62c7fc0d901fbd08cd132cd3239041261d956ce7ddc7d73081463c4",
+    "p008m.py": "f101593dc6a615f596a1d74a29ba983b6360d0e814662f02f7ddc267a87449a8",
+    "test_p008m.py": "af24dbbb44ac2b8ba1d84fba525757e50f3ca3be15a36eeaf0d127f8d860558a",
+    "mutate_p008m.py": "7180fc3421ac58192bb98d3e565c2af614c2763283707e823029c18195c9aa2c",
+    "protocol-008M-inputs.json": "b0b56b68f24ce5bbe14883bc20d1239e2262daaac455c3f7a317f308fbe1d91b",
+    "edgar-metadata-plan-008M.json": "301480837263176f5804c163725ac30a12f76aaa3ebe6667fe8dd0f5f5c5b732",
+    "source-contract-008M.json": "45f8d016ae3db9369ffe5b068d7b531d897b5f45f5e937fbb1b8598cf7b535e6",
+    "synthetic-tests-008M-001.json": "31a883f46ab287e5254a02ac4719333eecddb6ed5f80691433e7c3635b79177f",
+    "mutation-sensitivity-008M-001.json": "e99bf0b1402f6bd8c63b1497cdedaded45d2162766bcbf11d94b30b04f5dbe29"
+  },
+  "pins": {
+    "phase1_requests_canonical_sha256": "93175148d9231b8bdd1e19e9a98d2d67df6ca59b50529f38036509235df036ed",
+    "plan_sha256": "301480837263176f5804c163725ac30a12f76aaa3ebe6667fe8dd0f5f5c5b732",
+    "inputs_sha256": "b0b56b68f24ce5bbe14883bc20d1239e2262daaac455c3f7a317f308fbe1d91b",
+    "code_sha256": "f101593dc6a615f596a1d74a29ba983b6360d0e814662f02f7ddc267a87449a8"
+  },
+  "preserved_unchanged_008": {
+    "protocol-008.frozen.json": "66db0a4d156d1ef95ccd0dbf0df9c8e43755fc5d5f8e54bc36540828153ab3d6",
+    "protocol-008.sha256": "6fb0afa9c83846805af9dda0247ad24e6dae7e3638d132c76423692cce38add0",
+    "protocol-008.md": "021ed6eceb0146f9d11ea093ddf7ce1aa24bfd4a2acad03e29a8902f9e339e6f",
+    "p008.py": "5ba3a840bdd555f733ac7b923e829fe2edd1e4f1c4714a830282084055075d64",
+    "test_p008.py": "c8ffcbba2bc6ba060a4a1c4b2b7abfbf8e4f4da409fc4cff25072098461df114",
+    "protocol-008-inputs.json": "6dc432c2db6fdbb91dfc6165dd4d0c0983558a3501d283f3b16a1a1ddfc9410f",
+    "edgar-request-manifest-008.json": "b8399425be3bde6fb6eb0203946aef6ef279eb233523547aff91e72f4424976c",
+    "source-contract-008.json": "eacdfa8d92d32576178d0ae9a6c0ec6dfbcb1cd5452e02ca9c1914b80e7a4409",
+    "synthetic-tests-008-001.json": "e4cac02db9d1753e6542e0b789f2bb253c64e16c86b66cf6ec96424e158e63f5",
+    "root-preflight-review-008-001.json": "9406ae49c647c0d85956dd5d6a9e4db7e71c0fb009ea4844fe944df9bce37d45",
+    "independent-synthetic-native-audit-001.json": "4b5dac72c0f2ae23afc1b5edae15afd8fd31815fff31479c9e6aa5ae0671d3e9"
+  },
+  "fixtures": {
+    "checks": 47,
+    "cases": 34,
+    "all_pass": true,
+    "cases_canonical_sha256": "1b9a54d55a2361bc9a4e8401857d7dc664f4be779bebd9c8fa0ad8f420b2cf92",
+    "runtimes": [
+      {
+        "implementation": "CPython",
+        "libc": "glibc-2.39",
+        "machine": "x86_64",
+        "python": "3.13.18",
+        "system": "Linux",
+        "all_pass": true,
+        "cases_canonical_sha256": "1b9a54d55a2361bc9a4e8401857d7dc664f4be779bebd9c8fa0ad8f420b2cf92"
+      },
+      {
+        "implementation": "CPython",
+        "libc": "glibc-2.39",
+        "machine": "x86_64",
+        "python": "3.12.3",
+        "system": "Linux",
+        "all_pass": true,
+        "cases_canonical_sha256": "1b9a54d55a2361bc9a4e8401857d7dc664f4be779bebd9c8fa0ad8f420b2cf92"
+      },
+      {
+        "implementation": "CPython",
+        "libc": "glibc-2.39",
+        "machine": "x86_64",
+        "python": "3.11.18",
+        "system": "Linux",
+        "all_pass": true,
+        "cases_canonical_sha256": "1b9a54d55a2361bc9a4e8401857d7dc664f4be779bebd9c8fa0ad8f420b2cf92"
+      }
+    ],
+    "identical_case_summaries_across_runtimes": true,
+    "note": "Anthropic cloud workspace container, Linux x86_64 glibc 2.39, CPython 3.13.18 / 3.12.3 / 3.11.18 (standard library only). Not native macOS CPython 3.13.5: root replay decides. Fixture success is not evidence about real data or power."
+  },
+  "mutation_sensitivity": {
+    "mutants": 8,
+    "every_mutant_caught": true,
+    "failed_checks_per_mutant": {
+      "asof_uses_any_primary_of_issuer": 3,
+      "cutoff_treated_as_22h": 9,
+      "filing_date_consistency_ignored": 3,
+      "phase2_fetches_every_issuer": 7,
+      "shard_health_ignored": 4,
+      "timed_out_ignored": 2,
+      "timezone_always_et_digits": 1,
+      "ua_attestation_ignored": 2,
+      "unmutated": 0
+    }
+  },
+  "author_requests": {
+    "target_filing_or_search_gets": 0,
+    "documentation_fetch_attempts": 8,
+    "documentation_reads_successful": 7,
+    "web_searches": 2
+  },
+  "real_outcomes_computed": false,
+  "prices_read": false,
+  "withdrawn_008_claims": [
+    ">= 1.5 h decision margin from file date and the 17:30 ET rule",
+    "filings immutable with official dates",
+    "same-issuer placebo (code used all matching non-3.02 filings)",
+    "mandate-driven buying event label (relabelled proxy)",
+    "fixture power: NOT SUPPORTED rejects large effects",
+    "decision instant conflated with the 01:00 UTC entry proxy",
+    "root has an existing declared SEC User-Agent"
+  ],
+  "next": "Root review; P0: root decides its own declared SEC User-Agent (unverified; none assumed); then root Phase 1 -> p008m plan2 -> Phase 2 only if PHASE2_PLAN_READY -> p008m metadata. Any DATA GATE stops the stage; no longer collector."
+}

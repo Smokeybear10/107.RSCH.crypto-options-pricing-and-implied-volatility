@@ -1,0 +1,766 @@
+{
+ "W1": {
+  "A": {
+   "coverage": {
+    "0001900610": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-05"
+    },
+    "0001900611": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-08"
+    },
+    "0001900612": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-12"
+    }
+   },
+   "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "problems": {},
+   "rows": {
+    "P": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-03-04T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900611",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "X": {
+     "asof_comparator": "",
+     "availability": "UNRESOLVED_SOURCE_CONFLICT",
+     "decision_utc": "",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900610",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "SOURCE_CONFLICT"
+    },
+    "Z": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-11T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900612",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    }
+   }
+  },
+  "B": {
+   "coverage": {
+    "0001900610": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-05"
+    },
+    "0001900611": {
+     "complete_per_api": false,
+     "recent_min_filing_date": "2025-04-01"
+    },
+    "0001900612": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-12"
+    }
+   },
+   "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "problems": {},
+   "rows": {
+    "P": {
+     "asof_comparator": "",
+     "availability": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+     "decision_utc": "",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900611",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "OUTSIDE_RECENT_COVERAGE"
+    },
+    "X": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-06-03T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900610",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Z": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-11T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900612",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    }
+   }
+  },
+  "B2": {
+   "coverage": {
+    "0001900610": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-05"
+    },
+    "0001900611": {
+     "complete_per_api": false,
+     "recent_min_filing_date": "2025-07-01"
+    },
+    "0001900612": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-12"
+    }
+   },
+   "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "problems": {},
+   "rows": {
+    "P": {
+     "asof_comparator": "",
+     "availability": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+     "decision_utc": "",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900611",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "OUTSIDE_RECENT_COVERAGE"
+    },
+    "X": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-06-03T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900610",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Z": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-11T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900612",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    }
+   }
+  }
+ },
+ "W2": {
+  "A": {
+   "coverage": {
+    "0001900610": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-05"
+    },
+    "0001900611": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-08"
+    },
+    "0001900612": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-12"
+    }
+   },
+   "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "problems": {},
+   "rows": {
+    "Cx": {
+     "asof_comparator": "UNRESOLVED_AVAILABILITY",
+     "availability": "UNRESOLVED_SOURCE_CONFLICT",
+     "decision_utc": "",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900610",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE",
+     "submissions": "SOURCE_CONFLICT"
+    },
+    "P": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-03-04T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900611",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "P1": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-04T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900610",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Z": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-11T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900612",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    }
+   }
+  },
+  "B": {
+   "coverage": {
+    "0001900610": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-05"
+    },
+    "0001900611": {
+     "complete_per_api": false,
+     "recent_min_filing_date": "2025-04-01"
+    },
+    "0001900612": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-12"
+    }
+   },
+   "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "problems": {},
+   "rows": {
+    "Cx": {
+     "asof_comparator": "ELIGIBLE_ASOF",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-06-04T00:00:00Z",
+     "earlier_resolved_primaries": "1",
+     "fetch_cik": "0001900610",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE",
+     "submissions": "FOUND"
+    },
+    "P": {
+     "asof_comparator": "",
+     "availability": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+     "decision_utc": "",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900611",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "OUTSIDE_RECENT_COVERAGE"
+    },
+    "P1": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-04T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900610",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Z": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-11T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900612",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    }
+   }
+  },
+  "B2": {
+   "coverage": {
+    "0001900610": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-05"
+    },
+    "0001900611": {
+     "complete_per_api": false,
+     "recent_min_filing_date": "2025-07-01"
+    },
+    "0001900612": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-12"
+    }
+   },
+   "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "problems": {},
+   "rows": {
+    "Cx": {
+     "asof_comparator": "ELIGIBLE_ASOF",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-06-04T00:00:00Z",
+     "earlier_resolved_primaries": "1",
+     "fetch_cik": "0001900610",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE",
+     "submissions": "FOUND"
+    },
+    "P": {
+     "asof_comparator": "",
+     "availability": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+     "decision_utc": "",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900611",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "OUTSIDE_RECENT_COVERAGE"
+    },
+    "P1": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-04T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900610",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Z": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-11T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900612",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    }
+   }
+  }
+ },
+ "W3": {
+  "A": {
+   "coverage": {
+    "0001900610": {
+     "complete_per_api": false,
+     "recent_min_filing_date": "2025-07-01"
+    },
+    "0001900611": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-08"
+    },
+    "0001900612": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-12"
+    },
+    "0001900613": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-14"
+    }
+   },
+   "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "problems": {},
+   "rows": {
+    "Ce": {
+     "asof_comparator": "ELIGIBLE_ASOF",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-06-05T00:00:00Z",
+     "earlier_resolved_primaries": "1",
+     "fetch_cik": "0001900613",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE",
+     "submissions": "FOUND"
+    },
+    "P": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-03-04T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900611",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Pe": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-05T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900613",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Q": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-06-03T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900610",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Z": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-11T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900612",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    }
+   }
+  },
+  "B": {
+   "coverage": {
+    "0001900610": {
+     "complete_per_api": false,
+     "recent_min_filing_date": "2025-07-01"
+    },
+    "0001900611": {
+     "complete_per_api": false,
+     "recent_min_filing_date": "2025-04-01"
+    },
+    "0001900612": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-12"
+    },
+    "0001900613": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-14"
+    }
+   },
+   "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "problems": {},
+   "rows": {
+    "Ce": {
+     "asof_comparator": "ELIGIBLE_ASOF",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-06-05T00:00:00Z",
+     "earlier_resolved_primaries": "1",
+     "fetch_cik": "0001900613",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE",
+     "submissions": "FOUND"
+    },
+    "P": {
+     "asof_comparator": "",
+     "availability": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+     "decision_utc": "",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900611",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "OUTSIDE_RECENT_COVERAGE"
+    },
+    "Pe": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-05T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900613",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Q": {
+     "asof_comparator": "",
+     "availability": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+     "decision_utc": "",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900610",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "OUTSIDE_RECENT_COVERAGE"
+    },
+    "Z": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-11T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900612",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    }
+   }
+  }
+ },
+ "W4": {
+  "with_X": {
+   "coverage": {
+    "0001900612": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-05"
+    },
+    "0001900620": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-08"
+    },
+    "0001900621": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-12"
+    },
+    "0001900622": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-14"
+    }
+   },
+   "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "problems": {},
+   "rows": {
+    "P0": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-03-04T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900620",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Pb": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-04-02T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900622",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "R": {
+     "asof_comparator": "ELIGIBLE_ASOF",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-06-05T00:00:00Z",
+     "earlier_resolved_primaries": "1",
+     "fetch_cik": "0001900621",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE",
+     "submissions": "FOUND"
+    },
+    "X": {
+     "asof_comparator": "",
+     "availability": "UNRESOLVED_SOURCE_CONFLICT",
+     "decision_utc": "",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900621",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "SOURCE_CONFLICT"
+    },
+    "Z": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-11T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900612",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    }
+   }
+  },
+  "with_X_swapped": {
+   "coverage": {
+    "0001900612": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-05"
+    },
+    "0001900620": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-08"
+    },
+    "0001900621": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-12"
+    },
+    "0001900622": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-14"
+    }
+   },
+   "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "problems": {},
+   "rows": {
+    "P0": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-03-04T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900620",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Pb": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-04-02T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900622",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "R": {
+     "asof_comparator": "UNRESOLVED_AVAILABILITY",
+     "availability": "UNRESOLVED_NOT_FETCHED",
+     "decision_utc": "",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE",
+     "submissions": "NOT_FETCHED"
+    },
+    "X": {
+     "asof_comparator": "",
+     "availability": "UNRESOLVED_SOURCE_CONFLICT",
+     "decision_utc": "",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900621",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "SOURCE_CONFLICT"
+    },
+    "Z": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-11T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900612",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    }
+   }
+  },
+  "without_X": {
+   "coverage": {
+    "0001900612": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-05"
+    },
+    "0001900620": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-08"
+    },
+    "0001900622": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-12"
+    }
+   },
+   "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "problems": {},
+   "rows": {
+    "P0": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-03-04T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900620",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Pb": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-04-02T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900622",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "R": {
+     "asof_comparator": "UNRESOLVED_AVAILABILITY",
+     "availability": "UNRESOLVED_NOT_FETCHED",
+     "decision_utc": "",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE",
+     "submissions": "NOT_FETCHED"
+    },
+    "Z": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-11T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900612",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    }
+   }
+  }
+ },
+ "W5": {
+  "backdated_row_in_c_recent": {
+   "coverage": {
+    "0001900610": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-05"
+    },
+    "0001900611": {
+     "complete_per_api": false,
+     "recent_min_filing_date": "2025-06-20"
+    },
+    "0001900612": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-12"
+    }
+   },
+   "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "problems": {},
+   "rows": {
+    "Pa": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-03-04T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900610",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Pc": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-08-05T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900611",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Y": {
+     "asof_comparator": "ELIGIBLE_ASOF",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-06-26T00:00:00Z",
+     "earlier_resolved_primaries": "1",
+     "fetch_cik": "0001900610",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE",
+     "submissions": "FOUND"
+    },
+    "Z": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-11T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900612",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    }
+   }
+  },
+  "plain": {
+   "coverage": {
+    "0001900610": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-05"
+    },
+    "0001900611": {
+     "complete_per_api": false,
+     "recent_min_filing_date": "2025-07-01"
+    },
+    "0001900612": {
+     "complete_per_api": true,
+     "recent_min_filing_date": "2024-02-12"
+    }
+   },
+   "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "problems": {},
+   "rows": {
+    "Pa": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-03-04T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900610",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Pc": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-08-05T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900611",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    },
+    "Y": {
+     "asof_comparator": "ELIGIBLE_ASOF",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-06-26T00:00:00Z",
+     "earlier_resolved_primaries": "1",
+     "fetch_cik": "0001900610",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE",
+     "submissions": "FOUND"
+    },
+    "Z": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-02-11T00:00:00Z",
+     "earlier_resolved_primaries": "",
+     "fetch_cik": "0001900612",
+     "role": "PRIMARY_PROXY_3_02",
+     "submissions": "FOUND"
+    }
+   }
+  }
+ },
+ "code_sha256": "312734ee54d37c98ab1ddbedb1a02ce9b37215df8741548fbe02a81b63a2bcbb"
+}

@@ -1,0 +1,8 @@
+{
+  "external_timeout_s": 300,
+  "free_bytes_at_start": 23565254656,
+  "start_mono": 302877.704734583,
+  "start_utc": "2026-11-15T23:38:42.811286+00:00",
+  "start_wall": 1794785922.81163,
+  "supervisor_pid": 78681
+}

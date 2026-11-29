@@ -1,0 +1,54 @@
+{
+ "cors": {
+  "ACCESS": {
+   "api_anonymous": "ACCESS GATE",
+   "base_rpc": "NOT REACHED",
+   "liquidator_gate_in_sample": "NO SAMPLE",
+   "us_trading_eligibility": "UNVERIFIED (API access and an ungated contract are not eligibility; no legal conclusion)"
+  },
+  "COMPLETENESS": "INCOMPLETE (FETCH_ERROR)",
+  "PRESENCE": "NOT DETERMINED",
+  "SCHEMA": "DATA GATE (discovery; chain id; token decimals; no market in the frozen sample (market fields unverifiable in this sample))"
+ },
+ "expected": {
+  "cors": "fetch error on discovery -> stop, ACCESS GATE",
+  "mismatch": "API vs on-chain debt differ -> note",
+  "normal": "SCHEMA PASS, PRESENCE 2 positions, COMPLETE",
+  "trunc": "positions cursor non-null -> INCOMPLETE"
+ },
+ "mismatch": {
+  "ACCESS": {
+   "api_anonymous": "ACCESSIBLE",
+   "base_rpc": "ACCESSIBLE",
+   "liquidator_gate_in_sample": "ZERO (contract-level ungated)",
+   "us_trading_eligibility": "UNVERIFIED (API access and an ungated contract are not eligibility; no legal conclusion)"
+  },
+  "API_ONCHAIN_NOTE": "focus debt differs between API (indexed to 38000000) and chain at block 38000003",
+  "COMPLETENESS": "COMPLETE for the frozen sample",
+  "PRESENCE": "CURRENT EVENTS PRESENT (2 matured positions with debt >= 1 unit in 1 markets at census)",
+  "SCHEMA": "PASS"
+ },
+ "normal": {
+  "ACCESS": {
+   "api_anonymous": "ACCESSIBLE",
+   "base_rpc": "ACCESSIBLE",
+   "liquidator_gate_in_sample": "ZERO (contract-level ungated)",
+   "us_trading_eligibility": "UNVERIFIED (API access and an ungated contract are not eligibility; no legal conclusion)"
+  },
+  "COMPLETENESS": "COMPLETE for the frozen sample",
+  "PRESENCE": "CURRENT EVENTS PRESENT (2 matured positions with debt >= 1 unit in 1 markets at census)",
+  "SCHEMA": "PASS"
+ },
+ "note": "Synthetic fixture (selftest-001/fixture.json, market codes built with keccak_abi.encode_market); virtual clock; no network. Not evidence about Morpho.",
+ "trunc": {
+  "ACCESS": {
+   "api_anonymous": "ACCESSIBLE",
+   "base_rpc": "ACCESSIBLE",
+   "liquidator_gate_in_sample": "ZERO (contract-level ungated)",
+   "us_trading_eligibility": "UNVERIFIED (API access and an ungated contract are not eligibility; no legal conclusion)"
+  },
+  "COMPLETENESS": "INCOMPLETE (truncated positions in 2 markets)",
+  "PRESENCE": "CURRENT EVENTS PRESENT (2 matured positions with debt >= 1 unit in 1 markets at census)",
+  "SCHEMA": "PASS"
+ }
+}

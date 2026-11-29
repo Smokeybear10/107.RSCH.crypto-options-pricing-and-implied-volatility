@@ -1,0 +1,142 @@
+{
+  "all_pass": true,
+  "btc_boundary": [
+    {
+      "body": 0,
+      "pre_start_excluded": 0,
+      "rows": 300
+    },
+    {
+      "body": 1,
+      "pre_start_excluded": 0,
+      "rows": 300
+    },
+    {
+      "body": 2,
+      "pre_start_excluded": 0,
+      "rows": 300
+    },
+    {
+      "body": 3,
+      "pre_start_excluded": 0,
+      "rows": 300
+    },
+    {
+      "body": 4,
+      "pre_start_excluded": 0,
+      "rows": 300
+    },
+    {
+      "body": 5,
+      "pre_start_excluded": 0,
+      "rows": 159
+    }
+  ],
+  "comparison_counts": {
+    "baseline": 7,
+    "bootstrap": 6,
+    "btc_receipt_pins": 12,
+    "decision_keys": 1631,
+    "delayed_labels": 1631,
+    "denominators": 1,
+    "features": 8155,
+    "frozen_pins": 6,
+    "input_pins": 19,
+    "labels": 1631,
+    "ols_counts": 1258,
+    "ols_yhat": 1258,
+    "output_pins": 4,
+    "retained_pins": 3,
+    "schedules": 4893,
+    "signals": 4893,
+    "source_pins": 2,
+    "summary": 10,
+    "trade_denominators": 3,
+    "trade_fields": 1872,
+    "training": 4
+  },
+  "denominators": {
+    "aligned_calendar_days": 1648,
+    "bootstrap_months": 43,
+    "bootstrap_reps": 10000,
+    "bootstrap_zero_trade_draws": 0,
+    "btcmom_trades": 31,
+    "defined_ols": 1242,
+    "evaluation_calendar_days": 1258,
+    "evaluation_feature_valid": 1242,
+    "primary_trades": 78,
+    "solmom_trades": 35,
+    "training_days": 365,
+    "training_valid": 364
+  },
+  "frozen_engine_sha256": "800726787c9c13b54f1349cb03e1aa3d41f976292a4746c331b4de9ea8e86517",
+  "max_relative_to_max_1_abs_reference_error": {
+    "baseline": 6.938893903907228e-18,
+    "bootstrap": 1.734723475976807e-17,
+    "delayed_labels": 0.0,
+    "denominators": 0.0,
+    "features": 0.0,
+    "labels": 0.0,
+    "ols_counts": 0.0,
+    "ols_yhat": 9.71445146547012e-17,
+    "schedules": 0.0,
+    "signals": 0.0,
+    "summary": 6.938893903907228e-18,
+    "trade_denominators": 0.0,
+    "trade_fields": 8.326672684688674e-17,
+    "training": 0.0
+  },
+  "mismatch_count": 0,
+  "mismatches": [],
+  "qualification": "NOT SUPPORTED remains the frozen decision. Current-vintage provider history and assumed 2-day lag are not point-in-time evidence; close proxies and scenario costs do not establish execution. Negative result applies to this frozen rule, not every possible signal.",
+  "raw_input_hashes": {
+    "shared-coinbase-SOL-USD-1h/coinbase-SOL-USD-1h-2021-12-01_2026-11-15.csv": "5e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae",
+    "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/STOPPED.json": "422a9024a4130ec6fad26fe189146533c85eb501185103d7b4aaa1e3849503bc",
+    "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/00.body": "1b252672cc098d9989f7389be202c42bb5685543019f9397b54611eea32e3986",
+    "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/01.body": "4239475cabf6995e45c3ca6546dad609c7a701be95cad9b353ea067644bf1ee3",
+    "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/02.body": "531a8352cc0374cdbf4425eeb79ca8169f261fc8c8b0ebc70b0df276ae5e8013",
+    "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/03.body": "45b0a1b175b4fbea56e60648f43e4c8d2698a24e9e605202cffcbc8115823f37",
+    "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/04.body": "df676ce981f587a386cd9e30db0177b3045969f55dd24035150cded7b3fdcb74",
+    "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/05.body": "10a250349b7caf4028cee323808d27be4ba9ddd8458f790c5ed5220dba6a3674",
+    "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/receipts.ndjson": "d3a2e222476a7f24b57fbfcc2f478649e76082b8bd892b350c2acdf9fb62b0ce",
+    "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/acceptance.json": "f3c68ee21099621e678e119f616b6360704fafe87f725f9742fa69162c4b3d21",
+    "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/probe.frozen.json": "08701e5296409ca6ff598d81ffabb51352828832fd4fb635124fd30ef1ce1318",
+    "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/probe.manifest.json": "ef05ca0ab21c6911721858941ad697823fd9ad30abf44a37a43eed0a41bed354",
+    "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/STOPPED.json": "8277f34b0e6e5d53061147d588bbe42d3c58a60ec1fa663d7f14896f145cde63",
+    "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/raw/00.body": "021e11f8c8b2d0fab6f5be5597b077eac821dce2a037e56bacbb632029c2a83c",
+    "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/raw/01.body": "33251f608ba9e1a89d18cc7b704cfa8f03e920891b61211ed75765b9ba50838a",
+    "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/receipts.ndjson": "14772be17c64eedc2c4d83deee4452d4a46dabe4fe6a0d1d43cabb2262dc322c",
+    "sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/source-contract-review.json": "663b12f38390c5f658de05884c2ac4be62eec19000493c49a460f9d92e722d4b",
+    "sol-usdc-share-capital-allocation-20261115/protocol-007a-v1.1/btc-request-manifest-007a-v1.1.json": "20cf69a66664aa7d9b085c39b1d4700b2c4adef96ad9a2d2bad3553c2b4e1ff4",
+    "sol-usdc-share-capital-allocation-20261115/source-review-007a-001.json": "663b12f38390c5f658de05884c2ac4be62eec19000493c49a460f9d92e722d4b"
+  },
+  "reconstructed_intervals": {
+    "ci_e": {
+      "hi95": 0.03200004195709418,
+      "lo95": -0.02323661913994094
+    },
+    "ci_net_S1": {
+      "hi95": 0.048693034973610785,
+      "lo95": -0.00863202213613505
+    },
+    "ci_r": {
+      "hi95": 0.05079357132268479,
+      "lo95": -0.006646308106039056
+    }
+  },
+  "reconstructed_summary": {
+    "delay_mean_net_S1": 0.023150461568139925,
+    "delay_mean_r": 0.025199836040384626,
+    "mean_e": 0.004073760342082833,
+    "mean_e_half1": 0.02738988458706262,
+    "mean_e_half2": -0.027720954537435064,
+    "mean_e_without_top3": -0.012106196501417752,
+    "mean_net_S1": 0.020027408064286795,
+    "mean_r": 0.022070527047855427,
+    "n_entry_months": 38,
+    "n_scheduled": 78
+  },
+  "scope": "Independent offline implementation from saved raw input bytes. Does not import or execute the frozen engine. Outcomes are exposed, not untouched.",
+  "source_sha256": "693b2a70112de807b029f6e8ff1fea12121aa63c4c5d9f59baa96daad229dfe6",
+  "tolerance": 1e-09
+}

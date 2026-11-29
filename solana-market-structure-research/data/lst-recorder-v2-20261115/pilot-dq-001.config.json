@@ -1,0 +1,47 @@
+{
+ "version": "2.0.0",
+ "run_label": "pilot-dq-001",
+ "purpose": "10-minute DATA-QUALITY pilot of the file-backed recorder; not an alpha or signal test; cannot rescue the failed 005b window",
+ "endpoints": {
+  "rpc": "https://solana-rpc.publicnode.com",
+  "jup": "https://lite-api.jup.ag/swap/v1/quote",
+  "cb": "https://api.exchange.coinbase.com/products/SOL-USD/ticker",
+  "gt": "https://api.geckoterminal.com/api/v2"
+ },
+ "universe": [
+  {"sym": "JitoSOL", "pool": "Jito4APyf642JPZPx3hGc6WWJ8zPKtRbRs4P815Awbb", "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn", "reserve": "BgKUXdS29YcHCFrPm5M8oLHiTzZaMDjsebggjoaQ6KFL"},
+  {"sym": "JupSOL", "pool": "8VpRhuxa7sUUepdY3kQiTmX9rS5vx4WgaXiAnXq4KCtr", "mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v", "reserve": "FMAWbzuxsgbgndArunedwxXPA6sweaVUGGgadCpSxau2"},
+  {"sym": "bbSOL", "pool": "2aMLkB5p5gVvCwKkdSo5eZAL1WwhZbxezQr1wxiynRhq", "mint": "Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B", "reserve": "7huMsYqSXb1m4okiAJgQLPTamgHD2GvWhAou7vhzF51r"}
+ ],
+ "sizes": {
+  "note": "fixed request sizes copied from the rec24 configuration record (about $1k and $10k at its 05:18Z setup); no price is read or used during the pilot",
+  "S1": 14080540693, "S10": 140805406930,
+  "L1": {"JitoSOL": 10734815862, "JupSOL": 11544378423, "bbSOL": 11937838628},
+  "L10": {"JitoSOL": 107348158620, "JupSOL": 115443784230, "bbSOL": 119378386280}
+ },
+ "dex_pools": [
+  {"lst": "JitoSOL", "dex": "orca", "id": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp"},
+  {"lst": "JitoSOL", "dex": "meteora", "id": "BoeMUkCLHchTD31HdXsbDExuZZfcUppSLpYtV3LZTH6U"},
+  {"lst": "JupSOL", "dex": "orca", "id": "DtYKbQELgMZ3ihFUrCcCs9gy4djcUuhwgR7UpxVpP2Tg"},
+  {"lst": "JupSOL", "dex": "meteora", "id": "bNcdL9Hy85c9qb4hRavAUFtJUiyRPh3u96jerFqZQq6"},
+  {"lst": "bbSOL", "dex": "byreal", "id": "87pbGHxigtjdMovzkAAFEe8XFVTETjDomoEFfpSFd2yD"}
+ ],
+ "wall_cap_s": 600,
+ "timeout_s": 20,
+ "checkpoint_every_s": 30,
+ "caps": {"reads": 60, "bytes_rx": 5000000, "max_response_bytes": 2000000, "min_free_bytes": 5000000000, "study_max_bytes": 100000000, "journal_file_bytes": 16000000},
+ "spacing_ms": {"global": 1010, "rpc": 1010, "cb": 1010, "jup": 3010, "gt": 4010},
+ "series": [
+  {"name": "state", "offset_s": 5, "period_s": 60, "count": 10, "tolerance_s": 15, "leg_deadline_s": 20, "requests": ["state_gma", "state_epoch"]},
+  {"name": "quotes", "offset_s": 20, "period_s": 300, "count": 2, "tolerance_s": 30, "leg_deadline_s": 90,
+   "requests": ["cb_ticker", "jup:JitoSOL:buy:1", "jup:JitoSOL:sell:1", "jup:JitoSOL:buy:10", "jup:JitoSOL:sell:10",
+                "jup:JupSOL:buy:1", "jup:JupSOL:sell:1", "jup:JupSOL:buy:10", "jup:JupSOL:sell:10",
+                "jup:bbSOL:buy:1", "jup:bbSOL:sell:1", "jup:bbSOL:buy:10", "jup:bbSOL:sell:10"]},
+  {"name": "dex", "offset_s": 60, "period_s": 600, "count": 1, "tolerance_s": 60, "leg_deadline_s": 60, "requests": ["gt:0", "gt:1", "gt:2", "gt:3", "gt:4"]},
+  {"name": "clock", "offset_s": 450, "period_s": 600, "count": 1, "tolerance_s": 60, "requests": ["clock_blocktime"]}
+ ],
+ "required": {"state": 0.95, "cb": 1.0, "dex": 1.0, "clock": 1.0, "pair_1k": 0.90, "pair_10k": 0.90},
+ "max_gap_units": {"pair_1k": 5},
+ "guards": {"action": "stop", "tick_s": 0.5, "stall_s": 5, "wall_mono_divergence_s": 2, "boot_mono_divergence_s": 2, "server_time_jump_s": 5,
+            "slot_rate_min": 1.5, "slot_rate_max": 4.0, "slot_rate_min_interval_s": 30}
+}

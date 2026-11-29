@@ -1,0 +1,178 @@
+{
+ "scenarios": [
+  {
+   "model": "ideal: 1-h TWAP, no mark noise",
+   "rho": 0.99,
+   "smooth_h": 1,
+   "noise_bps": 0.0,
+   "x1": {
+    "slope": 1.0,
+    "pass": true,
+    "annualized": 0.004
+   },
+   "x8": {
+    "slope": 8.0,
+    "pass": false,
+    "annualized": 0.035
+   },
+   "x12": {
+    "slope": 12.0,
+    "pass": false,
+    "annualized": 0.053
+   },
+   "x24": {
+    "slope": 24.0,
+    "pass": false,
+    "annualized": 0.106
+   }
+  },
+  {
+   "model": "8-h smoothing, persistent premium",
+   "rho": 0.95,
+   "smooth_h": 8,
+   "noise_bps": 0.0,
+   "x1": {
+    "slope": 0.842,
+    "pass": true,
+    "annualized": 0.026
+   },
+   "x8": {
+    "slope": 6.733,
+    "pass": false,
+    "annualized": 0.21
+   },
+   "x12": {
+    "slope": 10.099,
+    "pass": false,
+    "annualized": 0.315
+   },
+   "x24": {
+    "slope": 20.198,
+    "pass": false,
+    "annualized": 0.631
+   }
+  },
+  {
+   "model": "24-h smoothing",
+   "rho": 0.9,
+   "smooth_h": 24,
+   "noise_bps": 0.0,
+   "x1": {
+    "slope": 0.391,
+    "pass": true,
+    "annualized": 0.03
+   },
+   "x8": {
+    "slope": 3.131,
+    "pass": true,
+    "annualized": 0.243
+   },
+   "x12": {
+    "slope": 4.697,
+    "pass": false,
+    "annualized": 0.365
+   },
+   "x24": {
+    "slope": 9.394,
+    "pass": false,
+    "annualized": 0.729
+   }
+  },
+  {
+   "model": "1-h TWAP, 4 bps snapshot noise",
+   "rho": 0.95,
+   "smooth_h": 1,
+   "noise_bps": 4.0,
+   "x1": {
+    "slope": 0.375,
+    "pass": true,
+    "annualized": 0.024
+   },
+   "x8": {
+    "slope": 2.996,
+    "pass": true,
+    "annualized": 0.195
+   },
+   "x12": {
+    "slope": 4.494,
+    "pass": false,
+    "annualized": 0.293
+   },
+   "x24": {
+    "slope": 8.988,
+    "pass": false,
+    "annualized": 0.586
+   }
+  },
+  {
+   "model": "8-h smoothing, 3 bps noise",
+   "rho": 0.9,
+   "smooth_h": 8,
+   "noise_bps": 3.0,
+   "x1": {
+    "slope": 0.356,
+    "pass": true,
+    "annualized": 0.03
+   },
+   "x8": {
+    "slope": 2.846,
+    "pass": true,
+    "annualized": 0.242
+   },
+   "x12": {
+    "slope": 4.269,
+    "pass": false,
+    "annualized": 0.364
+   },
+   "x24": {
+    "slope": 8.538,
+    "pass": false,
+    "annualized": 0.727
+   }
+  },
+  {
+   "model": "24-h smoothing, 2 bps noise",
+   "rho": 0.8,
+   "smooth_h": 24,
+   "noise_bps": 2.0,
+   "x1": {
+    "slope": 0.143,
+    "pass": false,
+    "annualized": 0.033
+   },
+   "x8": {
+    "slope": 1.141,
+    "pass": true,
+    "annualized": 0.267
+   },
+   "x12": {
+    "slope": 1.712,
+    "pass": true,
+    "annualized": 0.4
+   },
+   "x24": {
+    "slope": 3.424,
+    "pass": true,
+    "annualized": 0.8
+   }
+  },
+  {
+   "model": "tick-rounded marks; rate unrelated to the premium",
+   "frozen_check": {
+    "slope": 0.4417383401625461,
+    "pass": true
+   },
+   "same_data_ties_by_time_slope": 0.106341764290749,
+   "distinct_premium_values": 5
+  },
+  {
+   "model": "tick-rounded marks; rate OPPOSITE in sign to the premium (flipped)",
+   "frozen_check": {
+    "slope": 0.14173834016270012,
+    "pass": false
+   },
+   "same_data_ties_by_time_slope": -0.19365823570909677,
+   "distinct_premium_values": 5
+  }
+ ]
+}

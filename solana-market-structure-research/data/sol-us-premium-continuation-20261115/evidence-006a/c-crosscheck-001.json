@@ -1,0 +1,28 @@
+{
+ "byte_reconstruction": {
+  "bytes_and_sha256_match": 43,
+  "receipt_hash_equals_local_list": 43,
+  "unmatched_i": [],
+  "windows": 43
+ },
+ "cannot_recover": "Binance spot SOLUSDT and BTCUSDT zips (34) and Coinbase USDT-USD responses (42): no local copy; the browser page that held them was closed",
+ "coverage": {
+  "grid_hours": 12432,
+  "grid_hours_with_C_in_capture": 12422,
+  "run_reported_C_rows_parsed": 12890,
+  "run_reported_grid_hours_with_C": 12422,
+  "window_hours_with_C_in_capture": 12890
+ },
+ "inputs_sha256": {
+  "coinbase-SOL-USD-1h-2021-12-01_2026-11-15.csv": "5e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae",
+  "p006-export-001.json": "19d59536a9a9cb6b5e09297318b998c1b05b426418ab9f31502252d72e16904b",
+  "receipts-001.txt": "dcc19c4d4463d579073d999b111b2ee81604b52052f5aabda6d71b35cfe5eee4"
+ },
+ "rule": "R1 (declared in this script before running; not varied)",
+ "trade_hour_closes": {
+  "compared": 576,
+  "equal": 576,
+  "missing_in_capture": 0
+ },
+ "what": "addendum 006a offline check of the C series against the pre-existing local Coinbase SOL-USD capture (no network)"
+}

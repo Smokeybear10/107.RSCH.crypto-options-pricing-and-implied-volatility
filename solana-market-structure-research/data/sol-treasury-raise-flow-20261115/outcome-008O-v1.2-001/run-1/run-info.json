@@ -1,0 +1,18 @@
+{
+ "started_utc": "2026-11-26T03:24:02.040846+00:00",
+ "finished_utc": "2026-11-26T03:24:02.511092+00:00",
+ "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+ "platform": "Linux-6.8.0-149-generic-aarch64-with-glibc2.35",
+ "machine": "aarch64",
+ "implementation": "CPython",
+ "argv": [
+  "p008o.py",
+  "--data-root",
+  "data",
+  "--inputs",
+  "protocol-008O-v1.2-inputs.json",
+  "--out",
+  "run-1"
+ ],
+ "excluded_from_digests": true
+}

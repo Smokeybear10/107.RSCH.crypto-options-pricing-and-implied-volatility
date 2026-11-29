@@ -1,0 +1,94 @@
+{
+  "rule": "clock-coverage-calibration-rule-v2",
+  "status": "PROPOSED",
+  "proposed_utc": "2026-11-15",
+  "supersedes_proposal": "clock-coverage-calibration-rule-v1 (preserved unchanged; never implemented or frozen)",
+  "scope": "Future recorder runs only, starting with a separately frozen pilot after root review. Never applied retroactively: pilot-dq-002-native stays DATA-QUALITY FAIL. This file launches and authorizes no run, preflight or request.",
+  "implemented_by": {
+    "recorder": "lst_recorder_v2_1_0.py",
+    "verifier": "verify_run_v2_1_0.py",
+    "tests": "test_recorder_v2_1_0.py"
+  },
+  "pinned_official_target": {
+    "slot_ms": 200,
+    "nominal_slots_per_s": 5.0,
+    "source_url": "https://solana.com/upgrades/reduced-slot-times",
+    "source_read": "2026-11-15 by Claude; re-verified 2026-11-15 by root",
+    "source_statement": "mainnet target slot time 200 ms (SIMD-0525), final stage active from epoch 1053 (slot 454,896,000), 2026-10-09 at about 14:35 UTC; 432,000 slots per epoch",
+    "page_version": "the page shows no version number; this pin is its content on the read date",
+    "role": "operating assumption pinned before the run; no preflight read attests it, and a nominal target is not a proven physical limit"
+  },
+  "constants": {
+    "rule_version": "clock-coverage-calibration-rule-v2",
+    "target": {"slot_ms": 200, "nominal_slots_per_s": 5.0},
+    "operating_range_over_target": [0.80, 1.01],
+    "epoch_counter": {"slots_per_epoch": 432000},
+    "perf": {"limit": 60, "required_samples": 60, "sample_period_s": 60, "newest_age_slots_window": [-150, 900], "max_oldest_age_slots": 25000},
+    "blocktime": {
+      "points_back_from_s_now": {"b": 150, "a": 5400},
+      "alternative_step_back_slots": 4,
+      "max_alternatives_per_point": 1,
+      "alternative_allowed": {"null_result": true, "rpc_error_codes": [-32004, -32007, -32009]},
+      "min_chain_span_s": 1000
+    },
+    "agreement_max_rel": 0.02,
+    "chain_lag_window_s": [-2.0, 4.0],
+    "server_date": {"tolerance_ms": 1000, "cached_cf_cache_status": ["HIT", "STALE", "UPDATING", "REVALIDATED"], "audit_min_span_s": 300, "audit_tolerance_s": 2.0},
+    "interval_guard": {"min_interval_s": 30, "allowance_slots_abs": 25, "allowance_rel": 0.05},
+    "cumulative": {"chain_tolerance_slots_abs": 25, "chain_tolerance_rel": 0.02, "wall_mono_tolerance_s": 2.0},
+    "suspend_detector": {"accept_boot_clock": true, "accept_macos_monotonic_implementations": ["mach_absolute_time()"]}
+  },
+  "budget": {
+    "preflight_max_reads": 8,
+    "scheduled_reads": 52,
+    "total_reads": 60,
+    "preflight_max_s": 120,
+    "collection_s": 600,
+    "total_max_s": 720,
+    "preflight_max_bytes": 100000,
+    "total_bytes": 5000000,
+    "min_free_bytes": 5000000000,
+    "study_max_bytes": 100000000,
+    "planned_preflight_reads": 4,
+    "worst_case_preflight_reads": 6
+  },
+  "origins": {
+    "target": "official documentation (pinned above)",
+    "epoch_counter.slots_per_epoch": "official documentation ('An epoch is a fixed 432,000 slots')",
+    "operating_range_over_target": "operating assumption (design choice); rec24 measured 0.93 of target on exposed data",
+    "perf.limit / required_samples / sample_period_s": "official documentation (60-second samples, at most 720) and design choice (60 recent samples, about one hour)",
+    "perf.newest_age_slots_window / max_oldest_age_slots": "design choice",
+    "blocktime.points_back_from_s_now": "design choice: historical points about 30 s and 18-19 min old, so no 1,000-s wait",
+    "blocktime.alternative_step_back_slots / max_alternatives_per_point": "design choice (one earlier slot, 4 back; consecutive skipped slots are common within one leader's window, but no stepping guarantees a produced block)",
+    "blocktime.alternative_allowed.rpc_error_codes": "Agave JSON-RPC custom error codes as known to the implementer (-32004 block not available, -32007 slot skipped or missing after a snapshot jump, -32009 slot skipped or missing in long-term storage); NOT re-verified against a primary source in this offline job; root must verify before any freeze",
+    "blocktime.alternative_allowed.null_result": "official getBlockTime page lists unknown or unavailable times without the reply format; null is the conventional reply (not verified offline)",
+    "blocktime.min_chain_span_s": "design choice (1-s block-time resolution adds at most 0.2% over 1,000 s)",
+    "agreement_max_rel": "design fit on exposed rec24 data (cross-check spread 0.3%), in-sample, not holdout",
+    "chain_lag_window_s": "design fit on exposed rec24 data (receipt minus block time 0.23-1.44 s) plus first principles (1-s truncation), in-sample, not holdout",
+    "server_date.tolerance_ms": "first principles (HTTP Date is truncated to the second) plus design choice (1-s server clock allowance)",
+    "server_date.cached_cf_cache_status": "Cloudflare cf-cache-status semantics as known to the implementer (not re-verified offline); DYNAMIC or MISS rules out only the Cloudflare edge cache, not upstream caches",
+    "server_date.audit_min_span_s / audit_tolerance_s": "design choice (two 1-s truncations)",
+    "interval_guard.allowance_slots_abs / allowance_rel": "design fit on exposed rec24 data (healthy one-minute residuals -22.2 to +20.6 slots), in-sample, not holdout",
+    "interval_guard.min_interval_s": "inherited from recorder 2.0.1 (design choice)",
+    "cumulative": "design choice (2% catches a steady bias that each 5% interval check passes; rec24 long runs were stable within 0.13% on exposed data)",
+    "suspend_detector": "documentation: Python documents macOS time.monotonic as mach_absolute_time; Apple documents that clock as not incrementing while the system is asleep; NOT empirically observed on the native route",
+    "budget": "root review 2026-11-15 (8 preflight + 52 unchanged scheduled = 60 reads; 120 + 600 = 720 s; 5 MB; 5 GB free; 100 MB study); preflight_max_bytes is a design choice"
+  },
+  "limitations": [
+    "Epoch-counter consistency checks only absoluteSlot - slotIndex == 432,000 x epoch; it cannot attest that 200 ms slots are active.",
+    "The timing observations are cross-checks, not independent sources: most share PublicNode or chain history.",
+    "Thresholds marked design fit were set on exposed rec24 data; that fit is not holdout validation and not proof of native Python suspend behavior.",
+    "Wall-versus-monotonic or boot-versus-monotonic divergence marks a clock-divergence episode; it is not confirmed OS sleep, which no recorder input attests.",
+    "With no boot clock (native macOS), a pause shorter than 2 s that leaves the slot count within the interval allowance is undetectable; the documented limit is about 5.4 s at 4.66 slots/s for the slot check.",
+    "A pause that freezes every local clock is caught only by server Date, chain cross-checks or the slot guard, not by local clock divergence.",
+    "Calibration values are the provider's view at preflight time and are used for at most about 720 s."
+  ],
+  "corrections_to_v1_and_timing_diagnostic_001_wording": [
+    "v1 P0 reduced to absoluteSlot - slotIndex == 432,000 x epoch; renamed epoch-counter consistency; it does not attest the 200 ms activation.",
+    "'Four independent references' should read 'four cross-checks', most sharing PublicNode or chain history.",
+    "0/325 and 41/42 are design fit on exposed rec24 data, not validation.",
+    "'Suspended intervals' should read 'clock-divergence intervals'; OS sleep was not confirmed by any recorded input.",
+    "cf-cache-status DYNAMIC rules out the Cloudflare edge cache only.",
+    "v1 allowed up to 20 step-downs per block-time point (worst case 44 preflight reads plus 52 scheduled, above 60); v2 allows one bounded alternative per point (worst case 6)."
+  ]
+}

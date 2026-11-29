@@ -1,0 +1,9 @@
+{
+  "authorization": "Root delegated one new bounded recovery only; first failure preserved, no resume/retry/replacement",
+  "files": {
+    "manifest.json": "379a9a1285019a387f4a4693b66c006d5e9ac3750e422c9841c0a6317707dfa9",
+    "recover.py": "84e7b6a88643aa38765d91b48769e53c9f55eb0739dac7a382f33359a5e07739"
+  },
+  "first_disk_guard_free_bytes": 23612080128,
+  "frozen_utc": "2026-11-15T23:36:40.955776+00:00"
+}

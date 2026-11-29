@@ -1,0 +1,16 @@
+# Probe 002 self-test (synthetic, no network)
+- `make_fixture.py` builds `fixture.json`:
+  - five synthetic upcoming markets and ten extra ones, with real CREATE2-style ids and market codes made by `keccak_abi.py`;
+  - the three listed markets, whose ids re-derive from the frozen parameters;
+  - Uniswap pool addresses recomputed by CREATE2;
+  - the `Liquidate` topic.
+- `run_selftest.js <variant> <outdir>` runs the frozen worker in a Node vm with a virtual clock against mocked API and RPC responses, then writes MORP2 parts.
+- **Variants:**
+  - `normal`;
+  - `http429` (stop at the first upcoming positions read);
+  - `rpcerror` (QuoterV2 reverts, so the run stops);
+  - `nosizable` (no position ≥ 100 USDC, so no pool or quote reads);
+  - `mismatch` (on-chain debt differs for one position);
+  - `budget` (10 markets with endless sizable cursors exercise the read gates; total reads must stay at 40).
+- `selftest-results.json` holds the decoded labels per variant and the expectation checks.
+- Mock values are synthetic: prices, pools, quotes and receipt fields are not market data.

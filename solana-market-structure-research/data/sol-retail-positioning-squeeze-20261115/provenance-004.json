@@ -1,0 +1,50 @@
+{
+ "study": "sol-retail-positioning-squeeze-20261115",
+ "protocol": {
+  "file": "protocol-004.md",
+  "sha256": "f7fb0658b10dbcfbc8652021efbfa4ec501c91d9f3fe65a7e588f80c2935a344",
+  "frozen_utc": "2026-11-15T04:15:16Z",
+  "freeze_record": "protocol-004.frozen"
+ },
+ "decision": "NOT_SUPPORTED",
+ "criteria_passed": [
+  "c3 beats low-funding baseline",
+  "c6 one-hour delay",
+  "c8 sample size"
+ ],
+ "criteria_total": 8,
+ "test_type": "retrospective mechanism test, not a holdout (ratio column from files downloaded for lead 3; only presence/emptiness checked before freezing; Coinbase prices and funding used in leads 1-3)",
+ "inputs": {
+  "../sol-perp-deleveraging-rebound-20261115/raw/binance-metrics-manifest.json": "b81e64f00633c228d2f9ab2439c7eab4be4d2083a4f5260d4f8632525a5359f8",
+  "../sol-perp-deleveraging-rebound-20261115/raw/binance-metrics-zip/": "1,796 published zips, verified against .CHECKSUM (see lead-3 provenance)",
+  "../shared-coinbase-SOL-USD-1h/coinbase-SOL-USD-1h-2021-12-01_2026-11-15.csv": "5e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae",
+  "../sol-funding-settlement-rebound-20261115/raw/binance-SOLUSDT-fundingRate-2021-11_2026-10.encoded.txt": "f4455b9baf5a612bcef4c25da0d1490982e023f892fc54bd090d2b2a7f8675b2",
+  "raw/coinbase-SOL-USD-1m-candles-traded.csv": "6b796f21d54040fd87ff497ba2be1f512bfdb6941412e4fb1c44d5f2fcc2cbf6",
+  "raw/coinbase-SOL-USD-1m-requests.csv": "467b43fc82f2648d41299456f442c46486e54122b2cdbd44ef525120865dc930"
+ },
+ "cost_sources": {
+  "base_10bps_per_side": "Binance.US official fee page (VIP1 taker 0.019-0.02%) + 8 bps allowance (1.5x worst measured $10k book walk)",
+  "stress_62bps_per_side": "Kraken official schedule $2.5K+ taker 0.60% + 2 bps",
+  "route_map": "../sol-execution-routes-20261115/execution-routes-001.md"
+ },
+ "code": {
+  "analysis_004.py": "e13413a6c40f09fb12f0394e36510ee8216ece54ad2fe895414f285c73942797",
+  "replay_004.py": "a47c39735ef970b7f3be92aea2c75c9c2ea007ff76a7fd8c0edf7699a70bf9bf",
+  "analysis-browser-004.js": "7c929c4de7553a9f41f0fc1a1ea4feee916dba018d1a6af99d287d13b344c978"
+ },
+ "outputs": {
+  "analysis-004-output.json": "4100f2ba690ee921c431bc829a126e48c97b2da734e67a3c4def624e1ff592f9",
+  "analysis-004-stdout.txt": "6ff230bc7b9eacb433f3ce37ee9d34e1f1b5813fe2a2023287c9395723bea296",
+  "replay-004-stdout.txt": "3be171259dab40da08e60b1505e7c3af6183c3f2007972c47d3856a60b0e9a8d",
+  "results-004.md": "47da83eb5d3541708001fca523f17b677a073d1b96f568af2f0d49344a820a6d",
+  "lead-ranking-003.md": "535c5ba31880856ee8738386e4f60fb70c19ab3eb96bfd3be8ed89540e184e82"
+ },
+ "replay": {
+  "python": "3.13.18",
+  "mismatches": 0
+ },
+ "not_done": [
+  "no orders, signatures, transfers, purchases, accounts or new permissions",
+  "Binance is offshore public data used as a signal only"
+ ]
+}

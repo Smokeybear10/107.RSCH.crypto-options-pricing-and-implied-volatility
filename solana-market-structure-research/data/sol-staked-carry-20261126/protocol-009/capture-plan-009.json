@@ -1,0 +1,1135 @@
+{
+ "phase1": {
+  "limits": {
+   "body_bytes": 20000000,
+   "consecutive_failures_stop": 10,
+   "retries_total": 10,
+   "retry_wait_s": 5,
+   "seconds": 420,
+   "spacing_s": 1.1,
+   "timeout_s": 60,
+   "total_bytes": 40000000
+  },
+  "requests": [
+   {
+    "body": {
+     "range_filter": {
+      "end": "2022-11-01T00:00:00Z",
+      "start": "2022-10-17T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-000",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2022-11-16T00:00:00Z",
+      "start": "2022-11-01T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-001",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2022-12-01T00:00:00Z",
+      "start": "2022-11-16T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-002",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2022-12-16T00:00:00Z",
+      "start": "2022-12-01T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-003",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2022-12-31T00:00:00Z",
+      "start": "2022-12-16T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-004",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-01-15T00:00:00Z",
+      "start": "2022-12-31T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-005",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-01-30T00:00:00Z",
+      "start": "2023-01-15T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-006",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-02-14T00:00:00Z",
+      "start": "2023-01-30T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-007",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-03-01T00:00:00Z",
+      "start": "2023-02-14T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-008",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-03-16T00:00:00Z",
+      "start": "2023-03-01T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-009",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-03-31T00:00:00Z",
+      "start": "2023-03-16T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-010",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-04-15T00:00:00Z",
+      "start": "2023-03-31T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-011",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-04-30T00:00:00Z",
+      "start": "2023-04-15T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-012",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-05-15T00:00:00Z",
+      "start": "2023-04-30T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-013",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-05-30T00:00:00Z",
+      "start": "2023-05-15T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-014",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-06-14T00:00:00Z",
+      "start": "2023-05-30T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-015",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-06-29T00:00:00Z",
+      "start": "2023-06-14T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-016",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-07-14T00:00:00Z",
+      "start": "2023-06-29T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-017",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-07-29T00:00:00Z",
+      "start": "2023-07-14T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-018",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-08-13T00:00:00Z",
+      "start": "2023-07-29T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-019",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-08-28T00:00:00Z",
+      "start": "2023-08-13T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-020",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-09-12T00:00:00Z",
+      "start": "2023-08-28T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-021",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-09-27T00:00:00Z",
+      "start": "2023-09-12T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-022",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-10-12T00:00:00Z",
+      "start": "2023-09-27T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-023",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-10-27T00:00:00Z",
+      "start": "2023-10-12T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-024",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-11-11T00:00:00Z",
+      "start": "2023-10-27T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-025",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-11-26T00:00:00Z",
+      "start": "2023-11-11T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-026",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-12-11T00:00:00Z",
+      "start": "2023-11-26T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-027",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2023-12-26T00:00:00Z",
+      "start": "2023-12-11T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-028",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-01-10T00:00:00Z",
+      "start": "2023-12-26T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-029",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-01-25T00:00:00Z",
+      "start": "2024-01-10T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-030",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-02-09T00:00:00Z",
+      "start": "2024-01-25T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-031",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-02-24T00:00:00Z",
+      "start": "2024-02-09T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-032",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-03-10T00:00:00Z",
+      "start": "2024-02-24T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-033",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-03-25T00:00:00Z",
+      "start": "2024-03-10T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-034",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-04-09T00:00:00Z",
+      "start": "2024-03-25T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-035",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-04-24T00:00:00Z",
+      "start": "2024-04-09T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-036",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-05-09T00:00:00Z",
+      "start": "2024-04-24T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-037",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-05-24T00:00:00Z",
+      "start": "2024-05-09T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-038",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-06-08T00:00:00Z",
+      "start": "2024-05-24T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-039",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-06-23T00:00:00Z",
+      "start": "2024-06-08T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-040",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-07-08T00:00:00Z",
+      "start": "2024-06-23T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-041",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-07-23T00:00:00Z",
+      "start": "2024-07-08T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-042",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-08-07T00:00:00Z",
+      "start": "2024-07-23T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-043",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-08-22T00:00:00Z",
+      "start": "2024-08-07T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-044",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-09-06T00:00:00Z",
+      "start": "2024-08-22T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-045",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-09-21T00:00:00Z",
+      "start": "2024-09-06T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-046",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-10-06T00:00:00Z",
+      "start": "2024-09-21T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-047",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-10-21T00:00:00Z",
+      "start": "2024-10-06T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-048",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-11-05T00:00:00Z",
+      "start": "2024-10-21T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-049",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-11-20T00:00:00Z",
+      "start": "2024-11-05T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-050",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-12-05T00:00:00Z",
+      "start": "2024-11-20T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-051",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2024-12-20T00:00:00Z",
+      "start": "2024-12-05T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-052",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-01-04T00:00:00Z",
+      "start": "2024-12-20T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-053",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-01-19T00:00:00Z",
+      "start": "2025-01-04T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-054",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-02-03T00:00:00Z",
+      "start": "2025-01-19T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-055",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-02-18T00:00:00Z",
+      "start": "2025-02-03T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-056",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-03-05T00:00:00Z",
+      "start": "2025-02-18T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-057",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-03-20T00:00:00Z",
+      "start": "2025-03-05T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-058",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-04-04T00:00:00Z",
+      "start": "2025-03-20T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-059",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-04-19T00:00:00Z",
+      "start": "2025-04-04T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-060",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-05-04T00:00:00Z",
+      "start": "2025-04-19T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-061",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-05-19T00:00:00Z",
+      "start": "2025-05-04T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-062",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-06-03T00:00:00Z",
+      "start": "2025-05-19T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-063",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-06-18T00:00:00Z",
+      "start": "2025-06-03T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-064",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-07-03T00:00:00Z",
+      "start": "2025-06-18T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-065",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-07-18T00:00:00Z",
+      "start": "2025-07-03T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-066",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-08-02T00:00:00Z",
+      "start": "2025-07-18T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-067",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-08-17T00:00:00Z",
+      "start": "2025-08-02T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-068",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-09-01T00:00:00Z",
+      "start": "2025-08-17T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-069",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-09-16T00:00:00Z",
+      "start": "2025-09-01T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-070",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-10-01T00:00:00Z",
+      "start": "2025-09-16T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-071",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-10-16T00:00:00Z",
+      "start": "2025-10-01T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-072",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-10-31T00:00:00Z",
+      "start": "2025-10-16T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-073",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-11-15T00:00:00Z",
+      "start": "2025-10-31T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-074",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-11-30T00:00:00Z",
+      "start": "2025-11-15T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-075",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-12-15T00:00:00Z",
+      "start": "2025-11-30T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-076",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2025-12-30T00:00:00Z",
+      "start": "2025-12-15T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-077",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-01-14T00:00:00Z",
+      "start": "2025-12-30T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-078",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-01-29T00:00:00Z",
+      "start": "2026-01-14T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-079",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-02-13T00:00:00Z",
+      "start": "2026-01-29T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-080",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-02-28T00:00:00Z",
+      "start": "2026-02-13T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-081",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-03-15T00:00:00Z",
+      "start": "2026-02-28T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-082",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-03-30T00:00:00Z",
+      "start": "2026-03-15T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-083",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-04-14T00:00:00Z",
+      "start": "2026-03-30T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-084",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-04-29T00:00:00Z",
+      "start": "2026-04-14T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-085",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-05-14T00:00:00Z",
+      "start": "2026-04-29T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-086",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-05-29T00:00:00Z",
+      "start": "2026-05-14T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-087",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-06-13T00:00:00Z",
+      "start": "2026-05-29T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-088",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-06-28T00:00:00Z",
+      "start": "2026-06-13T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-089",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-07-13T00:00:00Z",
+      "start": "2026-06-28T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-090",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-07-28T00:00:00Z",
+      "start": "2026-07-13T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-091",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-08-12T00:00:00Z",
+      "start": "2026-07-28T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-092",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-08-27T00:00:00Z",
+      "start": "2026-08-12T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-093",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-09-11T00:00:00Z",
+      "start": "2026-08-27T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-094",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-09-26T00:00:00Z",
+      "start": "2026-09-11T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-095",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-10-11T00:00:00Z",
+      "start": "2026-09-26T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-096",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-10-26T00:00:00Z",
+      "start": "2026-10-11T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-097",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": {
+     "range_filter": {
+      "end": "2026-11-02T00:00:00Z",
+      "start": "2026-10-26T00:00:00Z"
+     }
+    },
+    "id": "kobe-ratio-098",
+    "method": "POST",
+    "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+   },
+   {
+    "body": null,
+    "id": "fred-dtb3",
+    "method": "GET",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3&cosd=2022-09-01&coed=2026-11-01"
+   },
+   {
+    "body": {},
+    "id": "cde-instruments",
+    "method": "POST",
+    "url": "https://api.exchange.fairx.net/rest/instruments"
+   }
+  ]
+ },
+ "phase2": {
+  "limits": {
+   "body_bytes": 2000000,
+   "consecutive_failures_stop": 20,
+   "retries_total": 40,
+   "retry_wait_s": 5,
+   "seconds": 1500,
+   "spacing_s": 0.6,
+   "timeout_s": 30,
+   "total_bytes": 60000000
+  },
+  "max_requests": 500,
+  "session_date_first_min": "2025-08-01",
+  "session_date_last": "2026-11-01",
+  "url": "https://api.exchange.fairx.net/rest/funding-rate"
+ },
+ "protocol": "009",
+ "what": "frozen capture plan for protocol 009 (public, keyless endpoints; no account or personal data)"
+}

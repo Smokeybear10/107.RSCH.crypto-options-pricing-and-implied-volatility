@@ -1,0 +1,77 @@
+{
+ "zero_cost_mean_bps": 35.95,
+ "zero_cost_ci_bps": [
+  -29.97,
+  100.08
+ ],
+ "zero_cost_without5best_bps": -3.96,
+ "oi_increment_vs_price_only_gross_bps": 18.8,
+ "cash_accounts": [
+  {
+   "start": 1000,
+   "notional": 1000,
+   "cost_per_side": 0.004,
+   "entries_taken": 0,
+   "entries_blocked_by_cash": 157,
+   "end_cash": 1000.0,
+   "return_pct": 0.0,
+   "max_drawdown": 0.0
+  },
+  {
+   "start": 10000,
+   "notional": 10000,
+   "cost_per_side": 0.004,
+   "entries_taken": 0,
+   "entries_blocked_by_cash": 157,
+   "end_cash": 10000.0,
+   "return_pct": 0.0,
+   "max_drawdown": 0.0
+  },
+  {
+   "start": 10000,
+   "notional": 1000,
+   "cost_per_side": 0.004,
+   "entries_taken": 157,
+   "entries_blocked_by_cash": 0,
+   "end_cash": 9306.23,
+   "return_pct": -6.94,
+   "max_drawdown": -867.73
+  },
+  {
+   "start": 1000,
+   "notional": 1000,
+   "cost_per_side": 0.009,
+   "entries_taken": 0,
+   "entries_blocked_by_cash": 157,
+   "end_cash": 1000.0,
+   "return_pct": 0.0,
+   "max_drawdown": 0.0
+  },
+  {
+   "start": 10000,
+   "notional": 10000,
+   "cost_per_side": 0.009,
+   "entries_taken": 0,
+   "entries_blocked_by_cash": 157,
+   "end_cash": 10000.0,
+   "return_pct": 0.0,
+   "max_drawdown": 0.0
+  }
+ ],
+ "all_in_accounts": [
+  {
+   "start": 1000,
+   "sizing": "all available cash each trade",
+   "cost_per_side": 0.004,
+   "end_cash": 409.66,
+   "return_pct": -59.03
+  },
+  {
+   "start": 1000,
+   "sizing": "all available cash each trade",
+   "cost_per_side": 0.0,
+   "end_cash": 1438.47,
+   "return_pct": 43.85
+  }
+ ]
+}

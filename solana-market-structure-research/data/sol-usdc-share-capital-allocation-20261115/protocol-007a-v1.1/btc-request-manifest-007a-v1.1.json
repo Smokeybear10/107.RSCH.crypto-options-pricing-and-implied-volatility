@@ -1,0 +1,106 @@
+{
+  "status": "PROPOSED_FOR_SEPARATE_ROOT_NATIVE_RETRIEVAL; requests and limits identical to btc-request-manifest-007a.json (v1); not executed; zero requests made by the 007a author",
+  "protocol": "007a v1.1",
+  "supersedes_text_of": "protocol-007a/btc-request-manifest-007a.json (sha256 1ec5898f333b92d3f54676b968faec4374c0aed267f4104ab3222e4150d45003), whose docs_basis overstated inclusive endpoints and newest-first order as guarantees",
+  "purpose": "Coinbase BTC-USD UTC daily closes for the BTC momentum baseline and the expanding OLS benchmark only (never a signal or an execution venue)",
+  "allowed_origins": [
+    "https://api.exchange.coinbase.com"
+  ],
+  "anonymous": "No credentials, cookies, API key, account, login, agreement or paid plan. Public market-data endpoint GET /products/{product_id}/candles.",
+  "docs_basis": "Coinbase Exchange 'Get product candles' (https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles, read 2026-11-16): granularity 86400 = one day; at most 300 candles per request and larger selections are rejected; a response may contain candles that precede the declared start; no data is published for intervals without ticks; each bucket is [time, low, high, open, close, volume] with time = bucket start. The page states no ordering and no inclusive/exclusive endpoint semantics, and says nothing about candles after the declared end.",
+  "boundary_contract_p007a_v1_1": [
+    "Every response body is kept whole; nothing is rewritten.",
+    "Every row must be six numbers with an integer time on a UTC day (multiple of 86400), finite values, 0 < low <= open, close <= high and volume >= 0; any other row is malformed.",
+    "Rows with time < window_start_unix are documented pre-start extras: excluded from that request's included series before cross-request uniqueness and joins; their count, date range and sha256 are recorded, with how many equal or differ from a row included by another request.",
+    "Rows with time > window_end_unix, malformed rows, and two rows for one bucket in one body stop the run (MEASUREMENT GATE); they are never silently clipped.",
+    "Requested buckets without a row stay missing (no fill); their count and days are recorded.",
+    "Included rows are ordered by time explicitly; the raw order is recorded, not assumed."
+  ],
+  "coverage": {
+    "first_bucket_utc": "2022-05-01T00:00:00Z",
+    "last_bucket_utc": "2026-11-14T00:00:00Z",
+    "daily_buckets_max": 1659,
+    "needed_by_p007a": "2022-05-12 .. 2026-11-14 (the frozen analysis table J0 .. Z); 2022-05-01 .. 2022-05-11 is margin and is read but not used"
+  },
+  "limits": {
+    "reads": 6,
+    "total_bytes": 2000000,
+    "body_bytes": 400000,
+    "seconds": 120,
+    "spacing_s": 1.1,
+    "retries": 0,
+    "redirects": "not followed; a redirect is a failure"
+  },
+  "stop_rule": "Sequential, one request at a time, >= 1.1 s between request starts. The first non-200, transport error, redirect, byte or time cap, or JSON parse failure stops all retrieval: no retry, resume or replacement. Partial evidence is preserved and p007a.py then stops with DATA GATE.",
+  "save_rule": "Every response body is written whole to disk and fsynced, and its receipt appended, before the next request; hashes are computed from the saved bytes (same durability rules as native-schema-probe-001).",
+  "expected_layout": {
+    "run_dir": "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001 (relative to the data root)",
+    "bodies": "raw/00.body .. raw/05.body, index = position in requests[]",
+    "receipts": "receipts.ndjson, one JSON object per request in order, with the native-schema-probe-001 receipt fields: index, id, url, method, status, response_url, eof, error, json_parse_success, body_file, bytes, saved_bytes, raw_response_sha256, send_utc, recv_utc, send_mono, recv_mono, gap_start_s (null for the first request)",
+    "required_terminal_status": "STOPPED.json with reason COMPLETED, reads 6, no_retry true, bytes equal to the receipts' total and elapsed_s <= 120",
+    "time_consistency_checked": "send <= receive; each request starts after the previous response was received (monotonic clock); gap_start_s equals the monotonic send difference, is >= 1.1 s and agrees with the wall-clock gap within 1 s; first send to last receive <= 120 s"
+  },
+  "estimated_bytes": "about 20-25 KB per full 300-bucket body (estimate from row shape, not measured)",
+  "requests": [
+    {
+      "id": "cb-BTC-USD-1d-w0",
+      "method": "GET",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2022-05-01T00:00:00Z&end=2023-02-24T00:00:00Z",
+      "window_start_utc": "2022-05-01T00:00:00Z",
+      "window_end_utc": "2023-02-24T00:00:00Z",
+      "window_start_unix": 1651363200,
+      "window_end_unix": 1677196800,
+      "max_daily_buckets": 300
+    },
+    {
+      "id": "cb-BTC-USD-1d-w1",
+      "method": "GET",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2023-02-25T00:00:00Z&end=2023-12-21T00:00:00Z",
+      "window_start_utc": "2023-02-25T00:00:00Z",
+      "window_end_utc": "2023-12-21T00:00:00Z",
+      "window_start_unix": 1677283200,
+      "window_end_unix": 1703116800,
+      "max_daily_buckets": 300
+    },
+    {
+      "id": "cb-BTC-USD-1d-w2",
+      "method": "GET",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2023-12-22T00:00:00Z&end=2024-10-16T00:00:00Z",
+      "window_start_utc": "2023-12-22T00:00:00Z",
+      "window_end_utc": "2024-10-16T00:00:00Z",
+      "window_start_unix": 1703203200,
+      "window_end_unix": 1729036800,
+      "max_daily_buckets": 300
+    },
+    {
+      "id": "cb-BTC-USD-1d-w3",
+      "method": "GET",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2024-10-17T00:00:00Z&end=2025-08-12T00:00:00Z",
+      "window_start_utc": "2024-10-17T00:00:00Z",
+      "window_end_utc": "2025-08-12T00:00:00Z",
+      "window_start_unix": 1729123200,
+      "window_end_unix": 1754956800,
+      "max_daily_buckets": 300
+    },
+    {
+      "id": "cb-BTC-USD-1d-w4",
+      "method": "GET",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2025-08-13T00:00:00Z&end=2026-06-08T00:00:00Z",
+      "window_start_utc": "2025-08-13T00:00:00Z",
+      "window_end_utc": "2026-06-08T00:00:00Z",
+      "window_start_unix": 1755043200,
+      "window_end_unix": 1780876800,
+      "max_daily_buckets": 300
+    },
+    {
+      "id": "cb-BTC-USD-1d-w5",
+      "method": "GET",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-06-09T00:00:00Z&end=2026-11-14T00:00:00Z",
+      "window_start_utc": "2026-06-09T00:00:00Z",
+      "window_end_utc": "2026-11-14T00:00:00Z",
+      "window_start_unix": 1780963200,
+      "window_end_unix": 1794614400,
+      "max_daily_buckets": 159
+    }
+  ]
+}

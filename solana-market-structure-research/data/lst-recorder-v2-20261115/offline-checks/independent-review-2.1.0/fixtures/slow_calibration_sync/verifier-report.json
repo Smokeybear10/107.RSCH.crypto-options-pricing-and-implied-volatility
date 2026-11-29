@@ -1,0 +1,205 @@
+{
+  "checks": {
+    "budget_bytes": true,
+    "budget_reads": true,
+    "bytes_match_stopped": true,
+    "calibration_matches_recompute": true,
+    "every_rule_violation_stopped_the_run": true,
+    "final_audit_matches_recorder": true,
+    "final_audit_pass": true,
+    "fresh_send_deadlines_held": true,
+    "full_window_held": true,
+    "global_spacing_ok": true,
+    "interval_decisions_match_recorder": true,
+    "journal_integrity": true,
+    "metrics_match_stopped": true,
+    "no_collection_send_at_or_after_window": true,
+    "no_redirect_followed": true,
+    "no_torn_tail": true,
+    "preflight_elapsed_within_budget": false,
+    "preflight_passed_recomputed": true,
+    "preflight_sends_inside_budget": true,
+    "preflight_start_first": true,
+    "reads_match_stopped": true,
+    "run_lock_present": true,
+    "stop_record_present": true,
+    "stopped_file_hashes_match": true,
+    "stopped_marker_present": true,
+    "stopped_seq_and_head_match": true,
+    "stream_spacing_ok": true,
+    "total_time_within_budget": false
+  },
+  "collection": {
+    "date_bearing_state_samples": 10,
+    "final_audit_recomputed": {
+      "fails": [],
+      "status": "PASS"
+    },
+    "final_audit_recorded": {
+      "chain_minus_mono_s": -0.378,
+      "chain_minus_wall_s": -0.378,
+      "chain_tolerance_s": 10.8,
+      "date_span_s": 540.0,
+      "date_wall_span_s": 540.0,
+      "fails": [],
+      "server_date_minus_wall_s": 0.0,
+      "span_chain_s": 539.622,
+      "span_mono_s": 540.0,
+      "span_wall_s": 540.0,
+      "status": "PASS",
+      "wall_minus_mono_s": 0.0
+    },
+    "rule_violations": [],
+    "valid_state_samples": 10
+  },
+  "data_quality": {
+    "metrics": {
+      "cb": {
+        "expected": 2,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 0,
+        "valid": 2
+      },
+      "clock": {
+        "expected": 1,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 0,
+        "valid": 1
+      },
+      "dex": {
+        "expected": 5,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 0,
+        "valid": 5
+      },
+      "pair_JitoSOL_10k": {
+        "expected": 2,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 0,
+        "valid": 2
+      },
+      "pair_JitoSOL_1k": {
+        "expected": 2,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 0,
+        "valid": 2
+      },
+      "pair_JupSOL_10k": {
+        "expected": 2,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 0,
+        "valid": 2
+      },
+      "pair_JupSOL_1k": {
+        "expected": 2,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 0,
+        "valid": 2
+      },
+      "pair_bbSOL_10k": {
+        "expected": 2,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 0,
+        "valid": 2
+      },
+      "pair_bbSOL_1k": {
+        "expected": 2,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 0,
+        "valid": 2
+      },
+      "state": {
+        "expected": 10,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 0,
+        "valid": 10
+      }
+    },
+    "missed_tasks": []
+  },
+  "files_present": [
+    "RUN.lock",
+    "STOPPED.json",
+    "checkpoints.ndjson",
+    "journal-000.ndjson"
+  ],
+  "journal": {
+    "files": [
+      "journal-000.ndjson"
+    ],
+    "head_sha256": "88de33c5cbc4635038b9b635596e69cd152bf7a35869a3cf4e36f160353e1d24",
+    "last_seq": 81,
+    "records": 81,
+    "torn_tail": null
+  },
+  "preflight": {
+    "clock_provenance": {
+      "boot_clock_available": true,
+      "monotonic": {
+        "adjustable": false,
+        "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+        "monotonic": true,
+        "resolution": 1e-09
+      },
+      "python": "test",
+      "source": "fake clock (test)",
+      "sys_platform": "linux",
+      "time": {
+        "adjustable": true,
+        "implementation": "clock_gettime(CLOCK_REALTIME)",
+        "monotonic": false,
+        "resolution": 1e-09
+      }
+    },
+    "recomputed": {
+      "alternatives_a": 0,
+      "alternatives_b": 0,
+      "chain_lag_s": 0.9785969257354736,
+      "chain_span_s": 1127,
+      "r_chain": 4.658385093167702,
+      "r_perf": 4.666666666666667,
+      "r_ref": 4.662525879917185,
+      "s_now": 469899998,
+      "slot_a": 469894598,
+      "slot_b": 469899848
+    },
+    "recomputed_gate": null,
+    "resolved_slots": {
+      "a": 469894598,
+      "b": 469899848
+    }
+  },
+  "problems": [],
+  "run": {
+    "bytes_rx": 15951,
+    "collection_reads": 52,
+    "guards": [],
+    "min_gap_by_stream_ms": {
+      "cb": 300000,
+      "gt": 4010,
+      "jup": 3010,
+      "rpc": 1010
+    },
+    "min_gap_global_ms": 1010,
+    "preflight_bytes": 7069,
+    "preflight_reads": 4,
+    "reads": 56,
+    "status_counts": {
+      "200": 56
+    },
+    "stop_reason": "COMPLETED"
+  },
+  "run_dir": "r1",
+  "verdict": "DATA-QUALITY FAIL (total_time_within_budget, preflight_elapsed_within_budget)",
+  "verifier": "verify_run_v2_1_0"
+}

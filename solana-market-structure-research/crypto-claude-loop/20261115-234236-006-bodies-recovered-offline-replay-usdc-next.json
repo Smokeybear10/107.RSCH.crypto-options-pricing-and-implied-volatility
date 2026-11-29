@@ -1,0 +1,45 @@
+{
+  "observed_at_utc": "2026-11-15T23:42:36.378948+00:00",
+  "previous_checkpoint": "20261115-230628-006-negative-qualified-input-recovery-requested.json",
+  "status": "006_INPUT_IDENTITIES_RECOVERED_FULL_OFFLINE_REPLAY_PENDING_CLAUDE_NEXT_USDC_MECHANISM_RUNNING",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model_visible": "Opus 5.5",
+  "effort_visible": "Max",
+  "ui_evidence": [
+    "Claude idle after006a;Opus5.5Max verified before one next-mechanism prompt.",
+    "Prompt sent successfully;Claude responding on USDC-capital-allocation hypothesis."
+  ],
+  "last_reviewed_result": {
+    "006a": "Independent audit verifies43CoinbaseSOL bodies byte-identical,8originalpins andpriorartifactsintact;originalper-requesttimingirrecoverable.",
+    "006b": "One separatelyfrozen76URLpublicGETrecovery completed76/76 originalbyte-length+SHAidentities;2048171B;82.9644s;minstartgap1.100745s;allHTTP200,no retry/redirect.",
+    "recovery_freeze_v2_sha256": "ff01cae201fa34ade98692570f07f29dd89d653cd4d6b258636f59b5c54f5d45",
+    "recovery_audit": "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b/recovery-audit.json",
+    "recovery_audit_sha256": "823d4d3494ca66b79a039b0bd2e8eda3bbcff80216dc31fd8b5484d6002ba233",
+    "root_identity_check": "Root independentlyrehashedall119bodies/2741031bytes againstoriginalreceipts:0mismatch.",
+    "financial_result": "Original006NOTSUPPORTED preserved;fullrawpipeline notyetreplayed. No retune/newstatisticaltest.",
+    "still_missing": "Original22:35per-requesttimesandhistoricaldecision-timeavailability;newretrievaltimesdonotrestorethem."
+  },
+  "last_prompt": {
+    "sent_this_check": true,
+    "scope": "ONE newdistinctmechanism: whether trailing7daygrowthinSolanashareofglobalUSDCsupply withfixed2daylag predicts7daySOLappreciation beyondmarket/momentum;long/cashonly.",
+    "measurement_gate": "VerifyUSDCnative/bridged/wrappedcounts,doublecounting,units,time/chainattribution,globaldenominator,revisions/backfill;no claimissuanceequalscustomerbuying/deployedcapital.",
+    "freeze": "UnusedprotocolID;exactsource/date/availability/exposuremanifest,oneprimarytrainingonlytrigger,prior-maturedlabelbenchmarks,purging,nonoverlap,delaystress,eventcount/uncertainty/cash/cost/rejectioncriteriabeforeoutcomes.",
+    "durability": "Everyrawbody/fullreceiptmustbesaved+hashedbeforeanotherrequestoroutcomes;fullalignedinputs/digest,parsers,allcandidate/tradedecisionsreplayablefreshprocess;testactualexport/replayonsmallfixturefirst. No browser-memory-only evidence.",
+    "budget": "<=16anonymousdataGET,10MB,5min,>=1.1sstartspacing,oneatime,stopfirsterror/no retry;5GBfree,study<=30MB;exactsmallerper-sourcemanifestfrozenbeforedatareads.",
+    "limits": "Reusedprices/revisedaggregatesexploratorynotcleanholdout;positivecostdiagnosticnotvalidatedalphauntiluntouched/execution/size/capital/latency/adverseselectionchecks.1000/10000USDtotal,no leverage/doubleallocation.",
+    "restrictions": "Do notduplicate006brecovery/touchitsdirectory;no forwardcollector,financialactions,paid/keyedunverifiedAPI,account/access/billing/power/security/taskchanges,othermessages,commits/pushes,READMEchurn,oldgoalrestart,folderrestoration.",
+    "runtime_info": "ExistingnativePython3.13.5+NumPy2.5.2 atquant-platform/.venv;Node24.6.0;no environmentchanges."
+  },
+  "active_experiments": {
+    "collectors": "NONE;historical006brecoveryterminal;dq003acceptednarrowly,dq002FAIL,rec24STOP-DATA.",
+    "root_agent_work": "handoff_state_audit owns offline119rawbody->canonicalgrid->unchangedJS+nativePythonHOURLYfullreplay;no network.",
+    "claude_work": "NewUSDCsharecapital-allocationmeasurement/design/frozenfalsification;no outcome reviewed.",
+    "old_goal": "Paused untouched."
+  },
+  "verified_alpha": false,
+  "new_prompt_sent": true,
+  "new_completed_trading_result": false,
+  "consecutive_external_blocker_checks": 0,
+  "notification_decision": "DONT_NOTIFY",
+  "next_step": "Finishoffline006replayandconfirmdigest/selection/stat/cashmatches;retainoriginaltiming/PIT/exposure/benchmark/fillqualifications. LetClaudefinishnewUSDCjobwithoutduplication."
+}

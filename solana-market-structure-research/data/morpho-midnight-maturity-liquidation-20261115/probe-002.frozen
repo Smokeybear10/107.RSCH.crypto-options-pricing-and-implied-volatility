@@ -1,0 +1,20 @@
+Morpho Midnight probe 002 freeze (DEVELOPMENT sample; never untouched confirmation)
+frozen_utc: 2026-11-15T16:59:12Z
+statement: written before any market, position, quote, receipt or GasPriceOracle read of probe 002; only official docs (Uniswap Base deployments and quoting guide, Base network-fees, Morpho API reference), pinned GitHub sources and probe-001 raw (offline) were read. T_SAMPLE = 1794762000 (2026-11-15T17:00:00Z).
+pinned_repos: Uniswap/v3-periphery@24ccf014fe7f81d74a14c1689d6fdf123f280e45 Uniswap/v3-core@5ea68a77cb541c6b3812df783be71ba8c081e25f ethereum-optimism/optimism@8c35adb181f5192cb5db19499ee2f7ea2731fcce morpho-org/midnight@1abf68fcd9e9cb6ae6131f32f1bc7b8850dbbdca
+sha256:
+  77eb74567f21c4cb41ce9193594b2a4c4328dd57275e89ed27ab7f720bef6c89  probe-002.md
+  9a6df35708f180918190bef965bbc001dbe0385550acb5490857f8bd32c74385  morpho_probe_002_worker.js
+  78920e6a326b93ba598000a0a5900f78e619c7e9912892d26d5055afc7f26323  morpho_probe_002_launcher.js
+  da79f4869df9b059a56110a3942f4ad47ac254063ce9936605867e812cd2165c  decode_probe_002.py
+  fb3236f2a2d783e75e5a49c287e2d9ffc41bb56c872c51cd66d69283b27c56a6  keccak_abi.py
+  6a030ef2001d1af5612dadf84f9a9cb38ef823f63a9363b1e65d936e530df28f  sources002-SHA256SUMS.txt
+  2c45e22e82a35169a3b09d2679cbef076920bc64cac93b7d6e28f42c9ce0ff9d  selftest-002/make_fixture.py
+  cfa284cb97bc23ee946497bdea6c6b3f3f0c760ee7a295ff17231783ce0d3fd3  selftest-002/fixture.json
+  dbae065ef9a857df27befd7009eb3785eda9353056eb5752144d0e0caeec3648  selftest-002/run_selftest.js
+  b714f48f057459701a741462539777980a078c827c16448a1cbdfaada224998f  selftest-002/selftest-results.json
+  ad68bad10bb98b9c524e637472f6fe308b7b64df664f52f171899a129c3d5158  selftest-002/README.md
+worker_function_sha256 (expW): 9a6df35708f180918190bef965bbc001dbe0385550acb5490857f8bd32c74385
+launcher_function_sha256 (expL): 78920e6a326b93ba598000a0a5900f78e619c7e9912892d26d5055afc7f26323
+launch call: "(async () => {\n" + <worker file> + "\n" + <launcher file> + "\nreturn await MORPL2(<expW>, <expL>, MORPW2);\n})()"
+export call per part k: "(async () => await window.__morpho002.exportPart(k))()"

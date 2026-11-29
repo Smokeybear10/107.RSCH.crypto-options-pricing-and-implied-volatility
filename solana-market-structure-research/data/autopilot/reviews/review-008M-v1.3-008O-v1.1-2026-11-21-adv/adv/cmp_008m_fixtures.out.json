@@ -1,0 +1,77 @@
+{
+ "frozen_cases_sha256": "4a46284dc061f91d35d7c49593a5171ce4bf3472c8d7220dad843d73cdca18cd",
+ "runs": {
+  "311": {
+   "all_pass": true,
+   "cases": 87,
+   "cases_equal_stored": true,
+   "cases_sha256": "4a46284dc061f91d35d7c49593a5171ce4bf3472c8d7220dad843d73cdca18cd",
+   "checks": 76,
+   "checks_equal_stored": true,
+   "diagnostics_equal_stored": true,
+   "runtime": "3.11.18",
+   "shas_equal_stored": true,
+   "tz_points": 3920
+  },
+  "312": {
+   "all_pass": true,
+   "cases": 87,
+   "cases_equal_stored": true,
+   "cases_sha256": "4a46284dc061f91d35d7c49593a5171ce4bf3472c8d7220dad843d73cdca18cd",
+   "checks": 76,
+   "checks_equal_stored": true,
+   "diagnostics_equal_stored": true,
+   "runtime": "3.12.3",
+   "shas_equal_stored": true,
+   "tz_points": 3920
+  },
+  "313": {
+   "all_pass": true,
+   "cases": 87,
+   "cases_equal_stored": true,
+   "cases_sha256": "4a46284dc061f91d35d7c49593a5171ce4bf3472c8d7220dad843d73cdca18cd",
+   "checks": 76,
+   "checks_equal_stored": true,
+   "diagnostics_equal_stored": true,
+   "runtime": "3.13.18",
+   "shas_equal_stored": true,
+   "tz_points": 3920
+  }
+ },
+ "stored": {
+  "all_pass": true,
+  "calendar": "8f913cee7922ee540cc41688ac5ef5950e6baffb876ffca8695f4ac9529d1c10",
+  "cases": 87,
+  "cases_sha256": "4a46284dc061f91d35d7c49593a5171ce4bf3472c8d7220dad843d73cdca18cd",
+  "checks": 76,
+  "code": "312734ee54d37c98ab1ddbedb1a02ce9b37215df8741548fbe02a81b63a2bcbb",
+  "inputs": "c3df5986bc28075e6817640d0c28130900ffed5839c14d0dc85bf42e932c9159",
+  "plan": "8d84b4448bd94a735bc32e02cf3f50473b73de1fc706656ef1b502bdbdb67812",
+  "runtime": {
+   "implementation": "CPython",
+   "libc": "glibc-2.39",
+   "machine": "x86_64",
+   "python": "3.13.18",
+   "system": "Linux"
+  }
+ },
+ "vm": {
+  "all_pass": true,
+  "calendar": "8f913cee7922ee540cc41688ac5ef5950e6baffb876ffca8695f4ac9529d1c10",
+  "cases": 87,
+  "cases_sha256": "4a46284dc061f91d35d7c49593a5171ce4bf3472c8d7220dad843d73cdca18cd",
+  "checks": 76,
+  "code": "312734ee54d37c98ab1ddbedb1a02ce9b37215df8741548fbe02a81b63a2bcbb",
+  "inputs": "c3df5986bc28075e6817640d0c28130900ffed5839c14d0dc85bf42e932c9159",
+  "plan": "8d84b4448bd94a735bc32e02cf3f50473b73de1fc706656ef1b502bdbdb67812",
+  "runtime": {
+   "implementation": "CPython",
+   "libc": "glibc-2.35",
+   "machine": "aarch64",
+   "python": "3.10.12",
+   "system": "Linux"
+  }
+ },
+ "vm_cases_equal_stored": true,
+ "vm_checks_equal_stored": true
+}

@@ -1,0 +1,42 @@
+{
+ "frozen_L-3e-06": {
+  "C8": false,
+  "corr": -0.057535976501669354,
+  "decision": "NOT SUPPORTED",
+  "level_ratio": 0.9883926711324897,
+  "level_t": -20.41015390795415,
+  "readings_C8_true": [],
+  "verdict": "verified"
+ },
+ "frozen_L-6e-06": {
+  "C8": false,
+  "corr": -0.05753597132583634,
+  "decision": "NOT SUPPORTED",
+  "level_ratio": 0.9941624438120649,
+  "level_t": -40.58328586005223,
+  "readings_C8_true": [],
+  "verdict": "verified"
+ },
+ "mutant_L-3e-06": {
+  "C8": false,
+  "corr": -0.057535976501669354,
+  "decision": "NOT SUPPORTED",
+  "level_ratio": null,
+  "level_t": -20.41015390795415,
+  "readings_C8_true": [],
+  "verdict": "unverifiable"
+ },
+ "mutant_L-6e-06": {
+  "C8": null,
+  "corr": -0.05753597132583634,
+  "decision": "INCOMPLETE (US funding sign and unit unverifiable (daily |corr| below 0.5 and the mean premium/24 within 5.0 standard errors of 0): the reading of the",
+  "level_ratio": null,
+  "level_t": -40.58328586005223,
+  "readings_C8_true": [
+   "x-1",
+   "x-1_fill_high",
+   "x-1_fill_low"
+  ],
+  "verdict": "unverifiable"
+ }
+}

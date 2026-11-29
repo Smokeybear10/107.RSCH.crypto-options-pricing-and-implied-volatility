@@ -1,0 +1,5 @@
+{"kind": "p009", "mutant": "fill_skips_integer_replay_C9", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "fill_bound_upper_tail_only", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "failed_dates_buffer_zero", "caught": true, "how": "failed checks", "where": ["us_object_body"], "failed": ["us_object_body: US gate names the cause"]}
+{"kind": "p009", "mutant": "fill_quantile_25pct", "caught": false, "how": "failed checks", "where": null, "failed": []}
+done

@@ -1,0 +1,319 @@
+--- test_p008o.py (008-O v1.1, frozen)
++++ test_p008o.py (008-O v1.2)
+@@ -1,10 +1,10 @@
+ #!/usr/bin/env python3
+-"""Protocol 008-O v1.1 synthetic, adversarial, causality and replay checks (fixtures only; no network; no real data).
++"""Protocol 008-O v1.2 synthetic, adversarial, causality and replay checks (fixtures only; no network; no real data).
+ 
+ Builds complete synthetic native inputs in the frozen layout, then runs the frozen p008o.py in fresh processes. The inputs are:
+-  - an 008-M v1.3 data root: synthetic EDGAR full-text-search pages and data.sec.gov submissions bodies, with receipts and
+-    STOPPED.json, run through the frozen p008m.py exactly as the runner would (plan2, then metadata), plus the capture record
+-    written by run_008m_v13.write_record;
++  - an 008-M v1.4 data root: synthetic EDGAR full-text-search pages and data.sec.gov submissions bodies, with receipts and
++    STOPPED.json, run through the frozen p008m.py exactly as the runner would (plan2, then metadata), with copies of the frozen
++    capture tool and runner listed in a fixture sha256 list, plus the capture record written by run_008m_v14.write_record;
+   - the SOL hourly CSV;
+   - the six BTC daily bodies, with receipts and STOPPED.json.
+ It checks:
+@@ -26,12 +26,23 @@
+   - decision-time causality under perturbation of later prices and later filings; deleting a future exit fix cannot change the
+     attempted schedule; fresh-process digest identity; no bytecode written into the frozen 008-M directory;
+   - the protocol 008 cash, bootstrap and NumPy OLS replays (reused; the NumPy cross-check is skipped where NumPy is absent).
++New in v1.2 (review F4, F6):
++  - the replay recomputes the one-position schedule of both strategies from the decision table's signal columns, and the
++    forecast yhat of every evaluation day with exact rational arithmetic (fractions) from its feature and label columns, so it
++    needs no NumPy; every excess return e used by the replay comes from that forecast, not from the outputs;
++  - all three exclusion maps are compared with the accession table;
++  - a non-3.02 filing co-filed by two traded issuers must join them into one issuer (the whole-table component rule; a
++    primaries-only rule would not);
++  - the 008-M v1.4 capture record must name the pinned list and the frozen p008m.py, capture tool and runner, and must have
++    stopped at the metadata step; a swapped capture tool, a record that names another capture tool or list, a record that
++    stopped early and an edited record digest all gate before any outcome.
+ Fixture generation uses only mulberry32 and + - * / so fixture bytes are identical on every platform.
+ 
+-usage: python -B -I test_p008o.py --protocol-dir DIR --m-dir V13_DIR --p008-dir P008_DIR --work NEW_DIR --out RESULT.json
++usage: python -B -I test_p008o.py --protocol-dir DIR --m-dir V14_DIR --p008-dir P008_DIR --work NEW_DIR --out RESULT.json
+ """
+ import copy
+ import datetime
++import fractions
+ import hashlib
+ import importlib.util
+ import json
+@@ -46,8 +57,8 @@
+ DAY, HOUR = 86400, 3600
+ UTC = datetime.timezone.utc
+ S8 = 'sol-treasury-raise-flow-20261115'
+-VDIR = S8 + '/protocol-008M-v1.3'
+-CODE, INPUTS = 'p008o.py', 'protocol-008O-v1.1-inputs.json'
++VDIR = S8 + '/protocol-008M-v1.4'
++CODE, INPUTS = 'p008o.py', 'protocol-008O-v1.2-inputs.json'
+ SUP = 'PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)'
+ ROBUST = ['11:05:00', '11:40:30', '12:30:00', '13:00:00', '13:47:12', '14:15:00', '15:02:09', '15:45:00', '16:20:00']   # robust in EST and EDT
+ MORNING = ['07:10:00', '08:30:00', '09:15:00']                    # reading-dependent: true-UTC reading falls before 06:00 ET
+@@ -86,13 +97,13 @@
+ 
+ 
+ class Fx:
+-    """Fixture builders on top of the protocol 008 and 008-M v1.3 fixture modules."""
++    """Fixture builders on top of the protocol 008 and 008-M v1.4 fixture modules."""
+ 
+     def __init__(self, pdir, mdir, p8dir, work):
+         self.pdir, self.mdir, self.work = pdir, mdir, work
+         self.t8 = load('fixtures_p008', os.path.join(p8dir, 'test_p008.py'))
+-        self.tp = load('fixtures_p008m_v13', os.path.join(mdir, 'test_p008m.py'))
+-        self.runner = load('runner_008m_v13', os.path.join(mdir, 'run_008m_v13.py'))
++        self.tp = load('fixtures_p008m_v14', os.path.join(mdir, 'test_p008m.py'))
++        self.runner = load('runner_008m_v14', os.path.join(mdir, 'run_008m_v14.py'))
+         self.code = os.path.join(pdir, CODE)
+         self.frozen = json.load(open(os.path.join(pdir, INPUTS)))
+         self.frozen_m = json.load(open(os.path.join(mdir, self.tp.INPUTS)))
+@@ -223,7 +234,7 @@
+             open(os.path.join(brun, 'raw', '00.body'), 'ab').write(b' ')
+ 
+     def case(self, name, w, sim, mods=None):
+-        """The 008-M v1.3 metadata stage as the runner would run it, then the 008-O inputs. Tampering that the capture record
++        """The 008-M v1.4 metadata stage as the runner would run it, then the 008-O inputs. Tampering that the capture record
+         should not see (a later editor who also rewrites the record) is applied before the record is written; forged runs with
+         regenerated outputs are applied after it. Returns (root, cpath, stored metadata, table)."""
+         mods, tp = mods or {}, self.tp
+@@ -233,10 +244,15 @@
+         shutil.copyfile(os.path.join(self.mdir, 'p008m.py'), code_m)
+         if mods.get('p008m_swapped'):
+             open(code_m, 'a').write('# locally modified copy\n')
++        for t in ('capture_008m.py', 'run_008m_v14.py'):              # the frozen capture tool and runner, listed as in the freeze
++            shutil.copyfile(os.path.join(self.mdir, t), os.path.join(vd, t))
++        if mods.get('capture_tool_swapped'):
++            open(os.path.join(vd, 'capture_008m.py'), 'a').write('# locally modified copy\n')
+         mi = os.path.join(vd, tp.INPUTS)
+         open(mi, 'w').write(json.dumps(cfg_m, indent=2) + '\n')
+-        lp = os.path.join(vd, 'protocol-008M-v1.3.sha256')
+-        open(lp, 'w').write(''.join('%s  %s\n' % (sha_file(os.path.join(vd, nm)), nm) for nm in ('p008m.py', tp.PLAN, tp.INPUTS)))
++        lp = os.path.join(vd, 'protocol-008M-v1.4.sha256')
++        open(lp, 'w').write(''.join('%s  %s\n' % (sha_file(os.path.join(vd, nm)), nm)
++                                    for nm in ('p008m.py', tp.PLAN, tp.INPUTS, 'capture_008m.py', 'run_008m_v14.py')))
+         o1 = os.path.join(vd, 'plan2-out-001')
+         r1 = tp.run(code_m, 'plan2', root, mi, o1)
+         if r1['status'] == 'PHASE2_PLAN_READY':
+@@ -273,7 +289,12 @@
+         if mods.get('phase1_body_tampered'):
+             open(os.path.join(root, cfg_m['phase1_run_dir'], 'raw', '00.body'), 'ab').write(b' ')
+         if stored is not None and not mods.get('capture_record_missing'):
+-            self.runner.write_record(root, vd, cfg_m, mdir, o1)
++            self.runner.write_record(root, vd, cfg_m, mdir, o1, mods.get('record_stopped_at', 'metadata'))
++            if mods.get('record_edit'):                # an editor changes one field of the record and leaves the files alone
++                rp = os.path.join(vd, self.runner.RECORD)
++                rj = json.load(open(rp))
++                mods['record_edit'](rj)
++                open(rp, 'w').write(json.dumps(rj, indent=2, sort_keys=True) + '\n')
+         if mods.get('runs_forged'):                  # note C: runs edited consistently, outputs regenerated, record left alone
+             prim = sorted(r['adsh'] for r in table if r['role'] == 'PRIMARY_PROXY_3_02' and r['availability'] == REG)
+             wf = copy.deepcopy(w)
+@@ -402,12 +423,17 @@
+             if not any(p['class'] == 'primary' and set(p['ciks'].split('|')) & mine and p['decision_day'] < t['decision_day'] for p in ev):
+                 bad.append('comparator %s traded without a strictly earlier resolved primary of a shared CIK' % a)
+     ec = res['gates']['B']['event_counts']
+-    want_ex = {}
+-    for r in table:
++    want_ex = {'primary_not_traded_by_availability': {}, 'comparator_same_issuer_not_eligible': {}, 'comparator_other_issuer_untimed': 0}
++    for r in table:                                    # v1.2 (F4): all three exclusion maps
+         if r['role'] == 'PRIMARY_PROXY_3_02' and r['availability'] != REG:
+-            want_ex[r['availability']] = want_ex.get(r['availability'], 0) + 1
+-    if ec['excluded']['primary_not_traded_by_availability'] != want_ex or ec['metadata_denominators'] != stored['denominators'] \
+-            or ec['metadata_counts'] != stored['counts']:
++            m_ = want_ex['primary_not_traded_by_availability']
++            m_[r['availability']] = m_.get(r['availability'], 0) + 1
++        elif r['role'] == 'COMPARATOR_SAME_ISSUER_CANDIDATE' and r['asof_comparator'] != 'ELIGIBLE_ASOF':
++            m_, k_ = want_ex['comparator_same_issuer_not_eligible'], r['asof_comparator'] or r['availability']
++            m_[k_] = m_.get(k_, 0) + 1
++        elif r['role'] == 'COMPARATOR_NO_EARLIER_PRIMARY_UNTIMED':
++            want_ex['comparator_other_issuer_untimed'] += 1
++    if ec['excluded'] != want_ex or ec['metadata_denominators'] != stored['denominators'] or ec['metadata_counts'] != stored['counts']:
+         bad.append('exclusion counts or reported denominators / counts differ from the 008-M metadata')
+     P = [t for t in tr if t['strategy'] == 'primary']
+     keys = {key[c] for t in P for a in t['trigger_adsh'].split('|') for c in by[a]['ciks'].split('|')}
+@@ -415,6 +441,7 @@
+         bad.append('issuer count is not the number of distinct CIK components')
+     joint = [r for r in ev if '|' in r['ciks']]
+     return {'pass': not bad and bool(unres) and bool(joint) and bool(comp), 'problems': bad[:10], 'primary_events': len(prim),
++            'excluded_expected': want_ex,
+             'comparator_events': len(comp), 'excluded_unresolved_primaries': len(unres), 'co_registrant_events': len(joint),
+             'issuers_traded': len(keys)}
+ 
+@@ -539,10 +566,64 @@
+     return (1.0 - c) * (1.0 - c) * (1.0 + r) - 1.0
+ 
+ 
++def det3(A):
++    return (A[0][0] * (A[1][1] * A[2][2] - A[1][2] * A[2][1]) - A[0][1] * (A[1][0] * A[2][2] - A[1][2] * A[2][0])
++            + A[0][2] * (A[1][0] * A[2][1] - A[1][1] * A[2][0]))
++
++
++def replay_forecast(dec):
++    """v1.2 (F4): the forecast of every evaluation day from the decision table alone. yhat_T is the OLS fit of r14 on
++    [1, sol_mom7, btc_mom7] over the rows j <= T - 15 that are feature- and label-valid (labels matured before T), solved exactly
++    in rational arithmetic by Cramer's rule, then rounded once to a float. Returns {day: (status, yhat or None, rows)}."""
++    F = fractions.Fraction
++    s, out, k_add = [F(0)] * 9, {}, 0                 # n, m, b, mm, mb, bb, y, my, by
++    for k, r in enumerate(dec):
++        if r['phase'] != 'eval':
++            continue
++        while k_add <= k - 15:
++            q = dec[k_add]
++            if q['feature_valid'] == '1' and q['r14'] != '':
++                m, b, y = F(float(q['sol_mom7'])), F(float(q['btc_mom7'])), F(float(q['r14']))
++                for ix, v in enumerate((1, m, b, m * m, m * b, b * b, y, m * y, b * y)):
++                    s[ix] += v
++            k_add += 1
++        nr = int(s[0])
++        if r['feature_valid'] != '1':
++            out[r['day']] = ('not_feature_valid', None, nr)
++            continue
++        if nr < 300:
++            out[r['day']] = ('insufficient_history', None, nr)
++            continue
++        A, c = [[s[0], s[1], s[2]], [s[1], s[3], s[4]], [s[2], s[4], s[5]]], [s[6], s[7], s[8]]
++        d = det3(A)
++        if d == 0:
++            out[r['day']] = ('singular', None, nr)
++            continue
++        beta = [det3([[c[i] if j == col else A[i][j] for j in range(3)] for i in range(3)]) / d for col in range(3)]
++        out[r['day']] = ('defined', float(beta[0] + beta[1] * F(float(r['sol_mom7'])) + beta[2] * F(float(r['btc_mom7']))), nr)
++    return out
++
++
++def replay_schedule(dec, col):
++    """v1.2 (F4): the one-position schedule from a signal column: when flat and the signal is on, trade; next decision T+14."""
++    rows, nxt, want = [r for r in dec if r['phase'] == 'eval'], 0, []
++    for k, r in enumerate(rows):
++        if r[col] == '1' and k >= nxt:
++            want.append(r['day'])
++            nxt = k + 14
++    return want
++
++
++def close(a, b, rel=1e-9, floor=1e-3):
++    """Agreement of a float output with the exact replay: the outputs carry the rounding of float OLS (about 1e-14 here)."""
++    return a is not None and b is not None and abs(a - b) <= rel * max(abs(b), floor)
++
++
+ def replay_case(out, table):
+     """Every statistic, interval, criterion, the decision and every cash leg of one output, recomputed from its CSVs and the
+     008-M accession table. Returns (number of values compared, mismatches, full) where full is False when an unresolved trade
+-    stops the claims that need it (then only the decision's consistency with that is checked)."""
++    stops the claims that need it (then only the decision's consistency with that is checked). v1.2: the schedule of both
++    strategies and the forecast behind every excess return are recomputed here as well (F4)."""
+     res = json.load(open(os.path.join(out, 'results.json')))
+     tab = read_csv(os.path.join(out, 'aligned_daily_table.csv'))
+     day_ix = {r['day']: n for n, r in enumerate(tab)}
+@@ -556,6 +637,27 @@
+     rnd = mulberry32(res['bootstrap']['seed'])
+     draws = [int(rnd() * len(months)) for _ in range(reps_n * len(months))]
+     S, crit, bad, n = res['stats'], res['criteria'], [], [0]
++    for strat, col, scol in (('primary', 'sig_primary', 'sched_primary'), ('comparator', 'sig_comparator', 'sched_comparator')):
++        want_s = replay_schedule(dec, col)
++        n[0] += 2
++        if [r['day'] for r in dec if r['phase'] == 'eval' and r[scol] == '1'] != want_s:
++            bad.append(('schedule column %s differs from the replayed schedule' % scol, len(want_s)))
++        if [t['decision_day'] for t in tr if t['strategy'] == strat] != want_s:
++            bad.append(('%s trades differ from the replayed schedule' % strat, len(want_s)))
++    yh = replay_forecast(dec)
++    for r in dec:
++        if r['phase'] != 'eval':
++            continue
++        st_, y_, nr_ = yh[r['day']]
++        n[0] += 3
++        if r['yhat_status'] != st_ or int(r['ols_rows']) != nr_:
++            bad.append(('forecast status / rows on %s' % r['day'], (r['yhat_status'], r['ols_rows']), (st_, nr_)))
++        elif st_ == 'defined' and not close(fl(r['yhat']), y_):
++            bad.append(('yhat on %s' % r['day'], r['yhat'], y_))
++        elif st_ != 'defined' and r['yhat'] != '':
++            bad.append(('yhat on %s should be empty' % r['day'], r['yhat']))
++        if st_ == 'defined' and r['r14'] != '' and not close(fl(r['e']), fl(r['r14']) - y_):
++            bad.append(('e on %s' % r['day'], r['e'], fl(r['r14']) - y_))
+ 
+     def chk(name, got, want, tol=1e-12):
+         n[0] += 1
+@@ -574,7 +676,16 @@
+     key = components(table)
+     pr = [E[day_ix[t['decision_day']] + 14] / E[day_ix[t['decision_day']]] - 1.0 for t in P]
+     pm = [t['month'] for t in P]
+-    e = [fl(t['e']) for t in P]
++    n[0] += 1
++    no_fc = [t['decision_day'] for t in P if yh[t['decision_day']][0] != 'defined']
++    if no_fc:                                          # every trade here has an e in trades.csv, so the replay must define yhat
++        bad.append(('primary trades with an e but no replayed forecast', no_fc[:5]))
++        return n[0], bad, False
++    e = [v - yh[t['decision_day']][1] for t, v in zip(P, pr)]          # v1.2: from the replayed forecast, not from trades.csv
++    for t, v in zip(P, e):
++        n[0] += 1
++        if not close(fl(t['e']), v):
++            bad.append(('trades.csv e of %s' % t['decision_day'], t['e'], v))
+     for t, v in zip(P, pr):
+         chk('r14 of %s' % t['decision_day'], fl(t['r14']), v)
+     chk('mean_r', S['mean_r'], avg(pr))
+@@ -727,7 +838,7 @@
+     os.makedirs(work, exist_ok=False)
+     fx = Fx(pdir, a['--m-dir'], a['--p008-dir'], work)
+     t8 = fx.t8
+-    rep = {'what': 'protocol 008-O v1.1 synthetic fixtures only (no network, no real data)',
++    rep = {'what': 'protocol 008-O v1.2 synthetic fixtures only (no network, no real data)',
+            'runtime': {'python': sys.version.split()[0], 'implementation': platform.python_implementation(), 'platform': platform.platform(),
+                        'machine': platform.machine(), 'executable_flags': '-B -I (fresh subprocess per run)'},
+            'code_sha256': sha_file(fx.code), 'inputs_config_sha256': sha_file(os.path.join(pdir, INPUTS)),
+@@ -855,6 +966,8 @@
+         'pass': all(stored[n]['status'] == 'METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY' for n in stored)
+                 and all(results[n]['gates']['B']['B0_metadata_reproduced_and_accepted']['pass'] for n in results)}
+     rep['checks']['event_mapping_and_exclusions'] = mapping_check(fx, results[P], outs[P], tabs[P], stored[P])
++    em = rep['checks']['event_mapping_and_exclusions']
++    em['pass'] = em['pass'] and em['excluded_expected']['comparator_other_issuer_untimed'] > 0     # v1.2: the untimed count is exercised
+     rec_ok = []
+     for n in results:
+         cr = results[n]['gates']['B']['event_counts'].get('capture_record') or {}
+@@ -944,6 +1057,11 @@
+         'phase2_missing': ('DATA GATE', {'phase2_missing': True}, None),
+         'no_resolved_primary': ('DATA GATE', {}, 'all_unresolved'),
+         'csv_tampered': ('MEASUREMENT GATE', {'csv_tampered': True}, None),
++        'capture_tool_swapped': ('DATA GATE', {'capture_tool_swapped': True}, None),
++        'record_names_another_capture_tool': ('MEASUREMENT GATE', {'record_edit': lambda r: r['tools_sha256'].update({'capture_008m.py': '0' * 64})}, None),
++        'record_names_another_list': ('MEASUREMENT GATE', {'record_edit': lambda r: r.update({'sha256_list': '0' * 64})}, None),
++        'record_stopped_before_metadata': ('MEASUREMENT GATE', {'record_stopped_at': 'phase2 refused (exit 3)'}, None),
++        'record_digest_field_edited': ('MEASUREMENT GATE', {'record_edit': lambda r: r.update({'metadata_results_canonical_sha256': '0' * 64})}, None),
+         'json_status_tampered': ('MEASUREMENT GATE', {'json_status_tampered': True}, 'all_unresolved'),
+         'denominators_tampered': ('MEASUREMENT GATE', {'denominators_tampered': True}, None),
+         'phase1_body_tampered': ('MEASUREMENT GATE', {'phase1_body_tampered': True}, None),
+@@ -982,9 +1100,33 @@
+     mz = mapping_check(fx, rz, oz, tab_z, st_z)
+     evz = {r['adsh'] for r in read_csv(os.path.join(oz, 'events.csv'))}
+     rep['checks']['comparator_eligibility_enforced'] = {
+-        'pass': mz['pass'] and tz[adz['ZC1']]['asof_comparator'] == 'UNRESOLVED_AVAILABILITY' and tz[adz['ZC2']]['asof_comparator'] == 'INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY'
++        'pass': mz['pass'] and bool(mz['excluded_expected']['comparator_same_issuer_not_eligible'])
++                and tz[adz['ZC1']]['asof_comparator'] == 'UNRESOLVED_AVAILABILITY' and tz[adz['ZC2']]['asof_comparator'] == 'INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY'
+                 and tz[adz['ZP1']]['availability'] == REG and adz['ZP1'] in evz and adz['ZC1'] not in evz and adz['ZC2'] not in evz and adz['ZP2'] not in evz,
+         'mapping': mz, 'planted': {k: (tz[v]['role'], tz[v]['availability'], tz[v]['asof_comparator']) for k, v in adz.items() if k.startswith('Z')}}
++    # v1.2 (F4): a non-3.02 filing co-filed by the two smallest traded issuers of the reference case joins them into one issuer
++    trP = [t for t in read_csv(os.path.join(outs[P], 'trades.csv')) if t['strategy'] == 'primary']
++    evP = {r['adsh']: r for r in read_csv(os.path.join(outs[P], 'events.csv'))}
++    keyP = components(tabs[P])
++    traded = sorted({keyP[c] for t in trP for a in t['trigger_adsh'].split('|') for c in evP[a]['ciks'].split('|')})
++    spk = [dict(x) for x in ws[P]['specs']]
++    for x in spk:
++        x.pop('adsh', None)
++    spk.append(fx.tp.spec('K000', traded[:2], fx.bd[200].isoformat(), C2, fx.bd[200].isoformat() + ' 13:00:00', docs=1))
++    wk = fx.world('cofiled-comparator', spk)
++    root_k, cpath_k, st_k, tab_k = fx.case('cofiled-comparator', wk, sims[P])
++    ok_dir = os.path.join(work, 'cofiled-comparator', 'out')
++    rk = fx.run(root_k, cpath_k, ok_dir)
++    whole, prim_only = components(tab_k), components([r for r in tab_k if r['role'] == 'PRIMARY_PROXY_3_02'])
++    trk = [t for t in read_csv(os.path.join(ok_dir, 'trades.csv')) if t['strategy'] == 'primary'] if 'stats' in rk else []
++    evk = {r['adsh']: r for r in read_csv(os.path.join(ok_dir, 'events.csv'))} if 'stats' in rk else {}
++    cs_k = [c for t in trk for a in t['trigger_adsh'].split('|') for c in evk[a]['ciks'].split('|')]
++    n_whole, n_prim = len({whole[c] for c in cs_k}), len({prim_only[c] for c in cs_k})
++    rep['checks']['cofiled_comparator_joins_two_issuers'] = {
++        'pass': len(traded) >= 2 and 'stats' in rk and [t['decision_day'] for t in trk] == [t['decision_day'] for t in trP]
++                and rk['stats']['n_companies'] == n_whole == len(traded) - 1 and n_prim == len(traded),
++        'issuers_traded_without_it': len(traded), 'n_companies': (rk.get('stats') or {}).get('n_companies'),
++        'components_whole_table': n_whole, 'components_primaries_only': n_prim, 'co_filers': traded[:2]}
+     rep['checks']['cash_and_return_replay'] = t8.cash_replay(outs[P], results[P])
+     rep['checks']['bootstrap_replay'] = t8.boot_replay(outs[P], results[P])
+     rep['checks']['ols_numpy_crosscheck'] = t8.ols_crosscheck(outs[P])

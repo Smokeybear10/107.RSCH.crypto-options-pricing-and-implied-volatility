@@ -1,0 +1,27 @@
+{
+  "observed_at_utc": "2026-11-15T20:02:35.748761+00:00",
+  "status": "CLAUDE_CALIBRATION_V2_OFFLINE_IMPLEMENTATION_STILL_RUNNING",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "previous_checkpoint": "20261115-194027-timing-root-cause-verified-calibration-v2-requested.json",
+  "model_visible": "Opus 5.5",
+  "effort_visible": "Max",
+  "ui_evidence": [
+    "Claude is responding;about22m30s elapsed",
+    "Checking date-span/final-state cases and budgets/spacing",
+    "Calibrationrulev2 inprogress;recorder/verifier2.1.0,mocks andproposed003notyetcompleted."
+  ],
+  "last_reviewed_result": "Timingdiagnosticindependentlyreproduced;official200msslotregimeverified;old4.0ceilingmiscalibrated. Native002remainsFAIL,oldrec24STOP-DATA. Noalpha.",
+  "last_prompt": "19:40oneofflinejob:correctcalibrationv2andminimalversionedrecorder/verifier+mocks,proposefuturepilotonly;resolvebudget/freshness/epochidentity/independence/designfit/READMEprovenanceissues. No APIpreflight/live run,financial/access/power/taskchanges orcommits/pushes.",
+  "active_experiments": {
+    "collectors": "NONE;allactualruns terminal.",
+    "current_work": "Offline design/implementation,notvalidatedcodeorpilot.",
+    "future_bounds_proposed": "8preflight+52scheduled=60totalreads;120spreflight+600scollection<=720stotal;5MB,5GBfree,study100MB. Notreviewed/frozenforliveyet."
+  },
+  "new_completed_result": false,
+  "new_prompt_sent": false,
+  "verified_alpha": false,
+  "consecutive_external_blocker_checks": 0,
+  "root_actions": "Readcheckpoint/currentUI,wroteappend-onlycheckpoint. No interruption,duplicatework,newnetworkdataorcollector.",
+  "notification_decision": "DONT_NOTIFY",
+  "next_step": "LetClaude finish. Thenreviewactualv2rule/2.1.0code/verifier/tests,exactbudgets/freshness andprovenancequalificationbeforeanyseparatelyfrozenlivepilot. No Gitcommit/pushor taskchanges authorized."
+}

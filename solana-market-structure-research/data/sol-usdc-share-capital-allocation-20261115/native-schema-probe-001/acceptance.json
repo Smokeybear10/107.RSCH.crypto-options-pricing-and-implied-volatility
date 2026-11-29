@@ -1,0 +1,61 @@
+{
+  "verified_at_utc": "2026-11-16T00:16:34.600390+00:00",
+  "scope": "Schema and receipt validation only; no supply levels, ratios, predictors, prices or outcomes summarized.",
+  "transport_json_complete": true,
+  "reads": 2,
+  "response_bytes": 793263,
+  "elapsed_s": 1.3865762500208803,
+  "start_gap_s": 1.1036978329648264,
+  "frozen_pins_match": 5,
+  "pin_mismatches": [],
+  "raw_body_hashes_match": true,
+  "new_receipts": true,
+  "original_historical_availability_attested": false,
+  "schema": [
+    {
+      "id": "usdc-solana-chart",
+      "rows": 1649,
+      "keys_seen": [
+        "date",
+        "totalBridgedToUSD",
+        "totalCirculating",
+        "totalCirculatingUSD",
+        "totalMintedUSD",
+        "totalUnreleased"
+      ],
+      "date_field_types": [
+        "str"
+      ],
+      "unique_dates": 1649,
+      "strictly_increasing_dates": true,
+      "daily_date_steps": true,
+      "first_utc": "2022-05-12T00:00:00+00:00",
+      "last_utc": "2026-11-15T00:00:00+00:00",
+      "required_supply_bucket_shape": true
+    },
+    {
+      "id": "usdc-global-chart",
+      "rows": 2988,
+      "keys_seen": [
+        "date",
+        "totalBridgedToUSD",
+        "totalCirculating",
+        "totalCirculatingUSD",
+        "totalMintedUSD",
+        "totalUnreleased"
+      ],
+      "date_field_types": [
+        "str"
+      ],
+      "unique_dates": 2988,
+      "strictly_increasing_dates": true,
+      "daily_date_steps": true,
+      "first_utc": "2018-09-11T00:00:00+00:00",
+      "last_utc": "2026-11-15T00:00:00+00:00",
+      "required_supply_bucket_shape": true
+    }
+  ],
+  "current_free_bytes": 23773437952,
+  "study_bytes_at_acceptance": 844971,
+  "next_gate": "A separate frozen exploratory financial protocol must check finite nonnegative supply, positive denominator, share bounds and all data rules before fitting. Provider imputation/revisions and historical release timing remain unresolved."
+}

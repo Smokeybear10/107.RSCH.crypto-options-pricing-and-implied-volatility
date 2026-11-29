@@ -1,0 +1,25 @@
+{
+ "filing_kinds": {
+  "adj_back": 196,
+  "adj_fwd": 52,
+  "hours": 64,
+  "late_prev": 101,
+  "late_same": 31,
+  "missing": 58,
+  "morning": 147,
+  "robust": 471
+ },
+ "metadata_statuses_full": {
+  "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY": 72,
+  "METADATA_ACCEPTED_NO_RESOLVED_PRIMARY": 8
+ },
+ "r1_configurations_primary_known_after_file_date_with_cik_sharing_row_in_between": 44,
+ "regular_primaries_absent_from_own_body": 2,
+ "row_comparisons": 2240,
+ "skipped_run_statuses": {},
+ "skipped_runs": 0,
+ "tradable_row_comparisons": 490,
+ "violations": [],
+ "worlds": 80,
+ "worlds_with_table": 80
+}

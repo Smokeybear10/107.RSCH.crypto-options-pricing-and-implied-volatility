@@ -1,0 +1,60 @@
+{
+ "window_hours_missing_L": 457,
+ "window_hours_missing_price": 15,
+ "signals": 4121,
+ "trades": 177,
+ "trade_months": 51,
+ "meanNet_bps": 20.1,
+ "ci1_bps": [
+  -95.15,
+  135.97
+ ],
+ "diffVsB2_bps": 10.68,
+ "ci2_bps": [
+  -130.65,
+  155.22
+ ],
+ "diffVsB3_bps": 76.93,
+ "halves_bps": [
+  86.91,
+  -45.95
+ ],
+ "without5best_bps": -33.03,
+ "meanNetStress_bps": -83.57,
+ "delay1h_meanNet_bps": 12.38,
+ "cash_final": [
+  853.53,
+  8535.32,
+  135.44
+ ],
+ "pass": {
+  "c1": false,
+  "c2": false,
+  "c3": true,
+  "c4": false,
+  "c5": false,
+  "c6": true,
+  "c7": false,
+  "c8": true
+ },
+ "decision": "NOT SUPPORTED"
+}
+OK   window_hours_missing_L 
+OK   window_hours_missing_price 
+OK   signals 
+OK   trades 
+OK   trade_months 
+OK   meanNet_bps 
+OK   ci1_bps 
+OK   diffVsB2_bps 
+OK   ci2_bps 
+OK   diffVsB3_bps 
+OK   halves_bps 
+OK   without5best_bps 
+OK   meanNetStress_bps 
+OK   pass 
+OK   decision 
+OK   delay1h 
+OK   cash_final 
+OK   trade list 
+MISMATCHES 0

@@ -1,0 +1,28 @@
+{
+  "reported_at_utc": "2026-11-15T22:05:21.892822+00:00",
+  "verdict": "DATA-QUALITY PASS FOR ONE FROZEN SHORT NATIVE RUN",
+  "scope": "Transport, timing, durable receipts and schema/availability checks only. No alpha, income, executable-fill or long-duration reliability conclusion.",
+  "run_id": "pilot-dq-003-native",
+  "start_utc": "2026-11-15T21:37:21.221167+00:00",
+  "controller_end_utc": "2026-11-15T21:47:24.505261+00:00",
+  "controller_elapsed_s": 603.274,
+  "window_wall_s": 600.003,
+  "stopped_elapsed_monotonic_s": 599.996,
+  "frozen_window_rule": "max(wall,monotonic)>=600; full600monotonic is not claimed.",
+  "reads": 56,
+  "preflight_reads": 4,
+  "collection_reads": 52,
+  "bytes_rx": 586482,
+  "total_over_budget_s": 0.0,
+  "freeze_pins_matching": 16,
+  "standalone_verifier_qualification": "Recorded-stream dispatch gap; frozen combined auditor rejects mismatch with label-derived stream.",
+  "evidence": {
+    "pilot-dq-003-native.frozen": "9120aaa27a5d74c06aed0f427435f553d4011ed71c43c184de4fbd40166a8401",
+    "pilot-dq-003-native-combined-acceptance.json": "806e51777e3163f1551724f3b0038788929e4ce55addb06976bf2b123ba1aa65",
+    "pilot-dq-003-native-independent-metadata-acceptance.json": "7c4784e9db59a1b0d6b7a0ba1fcfe518599b20f738e9ef33b292e9f3d9aa934a",
+    "runs/pilot-dq-003-native/STOPPED.json": "9d767d54eb731382351cd2288ce14ad31e3735d1bffe157f976712672e548f13",
+    "controller-pilot-dq-003-native.ndjson": "0f7b59a8574667131147e3b2f04309547b1732d4e0be1257237a5d6223f58680"
+  },
+  "preserved": "dq002 remains FAIL;rec24 remains STOP-DATA;005b scientific result remains unavailable. No retry or current collector.",
+  "next_step": "Return to a distinct crypto economic hypothesis; independent collection quality does not revive old incomplete inference."
+}

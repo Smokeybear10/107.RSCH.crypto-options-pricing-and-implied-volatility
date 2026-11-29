@@ -1,0 +1,123 @@
+{
+ "cash": {
+  "usd_1000": {
+   "S0": {
+    "final": 626.670472455371,
+    "max_drawdown": -0.5235755320963524,
+    "mean_cost_per_side_bps": 0.0,
+    "notional": 251149.77097521588,
+    "total_return": -0.3733295275446289,
+    "trades": 192
+   },
+   "S1": {
+    "final": 426.76295224421807,
+    "max_drawdown": -0.6417198795147193,
+    "mean_cost_per_side_bps": 10.000000000000007,
+    "notional": 212428.1487753239,
+    "total_return": -0.573237047755782,
+    "trades": 192
+   },
+   "S2_kraken": {
+    "final": 83.85449233609847,
+    "max_drawdown": -0.9161455076639016,
+    "mean_cost_per_side_bps": 52.23281250000016,
+    "notional": 129511.51750936761,
+    "total_return": -0.9161455076639016,
+    "trades": 192
+   },
+   "S3": {
+    "final": 57.524429109720764,
+    "max_drawdown": -0.9424755708902792,
+    "mean_cost_per_side_bps": 62.00000000000021,
+    "notional": 107347.64057640641,
+    "total_return": -0.9424755708902792,
+    "trades": 192
+   }
+  },
+  "usd_10000": {
+   "S0": {
+    "final": 6266.704724553708,
+    "max_drawdown": -0.523575532096353,
+    "mean_cost_per_side_bps": 0.0,
+    "notional": 2511497.7097521573,
+    "total_return": -0.3733295275446292,
+    "trades": 192
+   },
+   "S1": {
+    "final": 4267.629522442181,
+    "max_drawdown": -0.6417198795147194,
+    "mean_cost_per_side_bps": 10.000000000000007,
+    "notional": 2124281.487753238,
+    "total_return": -0.5732370477557819,
+    "trades": 192
+   },
+   "S2_kraken": {
+    "final": 2076.931155749374,
+    "max_drawdown": -0.7982505011282948,
+    "mean_cost_per_side_bps": 28.717187500000037,
+    "notional": 1621270.9971088667,
+    "total_return": -0.7923068844250626,
+    "trades": 192
+   },
+   "S3": {
+    "final": 575.2442910972056,
+    "max_drawdown": -0.9424755708902794,
+    "mean_cost_per_side_bps": 62.00000000000021,
+    "notional": 1073476.4057640631,
+    "total_return": -0.9424755708902794,
+    "trades": 192
+   }
+  }
+ },
+ "criteria": {
+  "C1_sample": true,
+  "C2_incremental": false,
+  "C3_economic_S1": false,
+  "C4_beats_naive": false,
+  "C5_both_halves": false,
+  "C6_delay": false,
+  "C7_not_outlier": false
+ },
+ "decision": "NOT SUPPORTED",
+ "problems": [],
+ "stats": {
+  "B1_mean_rc_bps": 12.196544158235303,
+  "B1_n": 34,
+  "B2_mean_rc_bps": -38.65999544762712,
+  "B2_n": 59,
+  "boot_dropped": 0,
+  "breakeven_cost_per_side_bps": -12.170167676500327,
+  "ci_e_bps": [
+   -48.899529961747405,
+   39.99236075842142
+  ],
+  "ci_netS1_bps": [
+   -87.24560098310143,
+   -0.0170790806495
+  ],
+  "ci_rc_bps": [
+   -66.93947791394693,
+   20.21959917915443
+  ],
+  "ci_rk_bps": [
+   -67.23559431143072,
+   19.992927591021186
+  ],
+  "delay_mean_netS1_bps": -49.424636692312404,
+  "delay_n": 187,
+  "mean_b3_bps": -18.534993937083332,
+  "mean_e_bps": -5.171734315827162,
+  "mean_e_half1_bps": -34.12264477052788,
+  "mean_e_half2_bps": 25.011129775243795,
+  "mean_e_without_top5_bps": -25.834070045677294,
+  "mean_netS1_bps": -44.35034202467134,
+  "mean_netS3_bps": -148.72633163133733,
+  "mean_rc_bps": -24.170382921822885,
+  "mean_rk_bps": -24.340335353000654,
+  "n_e": 192,
+  "n_half1": 98,
+  "n_half2": 94,
+  "n_trades": 192,
+  "trades_per_month": 16.0
+ }
+}

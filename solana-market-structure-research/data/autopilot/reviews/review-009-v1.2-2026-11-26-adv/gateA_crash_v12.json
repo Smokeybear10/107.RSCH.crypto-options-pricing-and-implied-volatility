@@ -1,0 +1,36 @@
+{
+ "phase-2 STOPPED.json is a list": {
+  "gate_A_problems": [
+   "capture record: phase2-run-001/STOPPED.json does not match",
+   "phase2: STOPPED reads do not equal 441 receipts"
+  ],
+  "result": "INCOMPLETE (data gate: A provenance/custody)"
+ },
+ "phase-2 STOPPED.json reads is a string": {
+  "gate_A_problems": [
+   "capture record: phase2-run-001/STOPPED.json does not match",
+   "phase2: STOPPED reads do not equal 441 receipts"
+  ],
+  "result": "INCOMPLETE (data gate: A provenance/custody)"
+ },
+ "record files_sha256 = \"x\"": {
+  "gate_A_problems": [
+   "capture record sha256 differs from the pin given to analyze",
+   "capture record: listed files differ from the files on disk"
+  ],
+  "result": "INCOMPLETE (data gate: A provenance/custody)"
+ },
+ "record files_sha256 = 5": {
+  "result": "CRASH TypeError: object of type 'int' has no len()"
+ },
+ "record files_sha256 = []": {
+  "gate_A_problems": [
+   "capture record sha256 differs from the pin given to analyze",
+   "capture record: listed files differ from the files on disk"
+  ],
+  "result": "INCOMPLETE (data gate: A provenance/custody)"
+ },
+ "record files_sha256 = true": {
+  "result": "CRASH TypeError: object of type 'bool' has no len()"
+ }
+}

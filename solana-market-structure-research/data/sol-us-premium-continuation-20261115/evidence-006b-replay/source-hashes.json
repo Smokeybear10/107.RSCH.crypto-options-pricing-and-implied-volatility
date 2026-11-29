@@ -1,0 +1,99 @@
+{
+  "created_before_replay_utc": "2026-11-15T23:45:35.525758+00:00",
+  "files": {
+    "addendum-006a-provenance-replay.md": {
+      "bytes": 5211,
+      "sha256": "947d173a10e99eab547b878b771900e7ec00e6b25eb4f64e6ecf71abab25716e"
+    },
+    "evidence-006a/coinbase-sol-usd-bodies/bodies-manifest.json": {
+      "bytes": 15209,
+      "sha256": "c68e047de59a404d7d3d76f508d6db152e4730dc2a4f18f152c85c17aee0d258"
+    },
+    "evidence-006b-replay/replay-plan.json": {
+      "bytes": 4278,
+      "sha256": "1c31e18b2137de765d2e0b348258ad95ca3791b29515f1915879ec70eac17e7a"
+    },
+    "evidence-006b-replay/replay_frozen_006.cjs": {
+      "bytes": 8850,
+      "sha256": "20a6f447eaee9e8744bb549074a0530c5caf0ea39f21aa1c581390c01fbac4a1"
+    },
+    "evidence-006b/STOPPED.json": {
+      "bytes": 314,
+      "sha256": "71483fd03eb150a5dafca32a532ec70e4d1f074a9d89dfc2b8ec19fb5fe5cc6e"
+    },
+    "evidence-006b/manifest.json": {
+      "bytes": 29500,
+      "sha256": "379a9a1285019a387f4a4693b66c006d5e9ac3750e422c9841c0a6317707dfa9"
+    },
+    "evidence-006b/new-receipts.ndjson": {
+      "bytes": 141388,
+      "sha256": "1755bda97b43151ef1c625d3a759ccb4cc8c00156bba2426c07c9203e5c62570"
+    },
+    "evidence-006b/recovery-audit.json": {
+      "bytes": 22471,
+      "sha256": "823d4d3494ca66b79a039b0bd2e8eda3bbcff80216dc31fd8b5484d6002ba233"
+    },
+    "offline-checks/synthetic-tests-001.json": {
+      "bytes": 2269,
+      "sha256": "679895227155bc292e6f4e008d2d68362d18e2f3c49888d4305ba53b59e5cb09"
+    },
+    "p006.js": {
+      "bytes": 30223,
+      "sha256": "ff5e9aae9e061d10fb156be77bb6f9125f8d6e33f709f52918222edfa97a201c"
+    },
+    "p006_check.py": {
+      "bytes": 12965,
+      "sha256": "161387361129ab4bfb6ec85c7c42db739a6e492a876d789f2480c471499982b9"
+    },
+    "protocol-006-manifest.json": {
+      "bytes": 26375,
+      "sha256": "b57b36175da3e930af174384597bf8f8d2ca5848e0e98dab460666fda4e8037e"
+    },
+    "protocol-006.frozen": {
+      "bytes": 980,
+      "sha256": "827092d18dc0607ba13b1b03a1e127e30e692dfd71f133b009c1885fde57bcab"
+    },
+    "protocol-006.md": {
+      "bytes": 14825,
+      "sha256": "13e924978cbcd22ebbf5e41c0e7d18fbb252035154f00bfb7522c04d368796ae"
+    },
+    "results-006.json": {
+      "bytes": 6797,
+      "sha256": "21658a668c6ef073bee93fb214c20a289b400bc78355393fefa72b6bbddb5290"
+    },
+    "results-006.md": {
+      "bytes": 5893,
+      "sha256": "8a7cd2ef5955add9c2d18774c4420f1e82cf4e9d6c498bb4a2e999c676a20f74"
+    },
+    "run/js-stats-001.json": {
+      "bytes": 2746,
+      "sha256": "045739d30c8cdf5ca3b22b4ebd36bdbcc8e3a1e30481b3b70125717b863d7131"
+    },
+    "run/p006-export-001.json": {
+      "bytes": 45556,
+      "sha256": "19d59536a9a9cb6b5e09297318b998c1b05b426418ab9f31502252d72e16904b"
+    },
+    "run/py-recheck-001.json": {
+      "bytes": 3148,
+      "sha256": "43a7b4f73766957b80d6c7aee205d8b168839a3e285f81ba2784a8b864d24258"
+    },
+    "run/receipts-001.txt": {
+      "bytes": 10273,
+      "sha256": "dcc19c4d4463d579073d999b111b2ee81604b52052f5aabda6d71b35cfe5eee4"
+    },
+    "tests/compare.py": {
+      "bytes": 2225,
+      "sha256": "af8687c59fdec365c54787ebf84391d04c68701f562bc26d10551cf9cbcbcb84"
+    },
+    "tests/make_synthetic.py": {
+      "bytes": 4070,
+      "sha256": "1870466fbbaf971d90b5faa9aba8bf7e0783d0ac0d0c309e62aea2876b8f2745"
+    },
+    "tests/run_js_on_synthetic.js": {
+      "bytes": 1517,
+      "sha256": "f769580fc178852d11d2bbc3d09a08121c34517990442f7683c149e273670b21"
+    }
+  },
+  "note": "119 individual raw body fingerprints are checked again by the adapter and recorded in input-audit.json. The strict comparator is also hashed in the final artifact manifest.",
+  "original_eight_pins_match": true
+}

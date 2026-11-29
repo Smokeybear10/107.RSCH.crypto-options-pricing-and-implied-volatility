@@ -1,0 +1,262 @@
+{
+ "feature_rows": 58896,
+ "max_rel_diff_yhat": 1.2635439356110855e-12,
+ "mismatches": 0,
+ "outputs": 36,
+ "per_output": {
+  "attention_only-s801": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 36,
+   "yhat_days": 667
+  },
+  "attention_only-s802": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 28,
+   "yhat_days": 667
+  },
+  "attention_only-s803": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 38,
+   "yhat_days": 665
+  },
+  "attention_only-s804": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 33,
+   "yhat_days": 667
+  },
+  "causality": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 18,
+   "yhat_days": 667
+  },
+  "comparator-eligibility": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 37,
+   "yhat_days": 667
+  },
+  "issuer_concentrated-s801": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 24,
+   "yhat_days": 667
+  },
+  "issuer_concentrated-s802": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 33,
+   "yhat_days": 667
+  },
+  "issuer_concentrated-s803": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 31,
+   "yhat_days": 665
+  },
+  "issuer_concentrated-s804": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 35,
+   "yhat_days": 667
+  },
+  "missing-future-exit": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 36,
+   "yhat_days": 667
+  },
+  "null-s801": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 36,
+   "yhat_days": 667
+  },
+  "null-s802": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 28,
+   "yhat_days": 667
+  },
+  "null-s803": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 38,
+   "yhat_days": 665
+  },
+  "null-s804": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 33,
+   "yhat_days": 667
+  },
+  "planted_k0.010-s801": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 36,
+   "yhat_days": 667
+  },
+  "planted_k0.010-s802": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 28,
+   "yhat_days": 667
+  },
+  "planted_k0.010-s803": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 38,
+   "yhat_days": 665
+  },
+  "planted_k0.010-s804": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 33,
+   "yhat_days": 667
+  },
+  "planted_k0.020-s801": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 36,
+   "yhat_days": 667
+  },
+  "planted_k0.020-s802": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 28,
+   "yhat_days": 667
+  },
+  "planted_k0.020-s803": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 38,
+   "yhat_days": 665
+  },
+  "planted_k0.020-s804": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 33,
+   "yhat_days": 667
+  },
+  "planted_k0.020_few_comparators-s801": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 25,
+   "yhat_days": 667
+  },
+  "reverse_causality-s801": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 22,
+   "yhat_days": 667
+  },
+  "reverse_causality-s802": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 29,
+   "yhat_days": 667
+  },
+  "reverse_causality-s803": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 29,
+   "yhat_days": 665
+  },
+  "reverse_causality-s804": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 19,
+   "yhat_days": 667
+  },
+  "single_issuer-s801": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 36,
+   "yhat_days": 667
+  },
+  "single_issuer-s802": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 28,
+   "yhat_days": 667
+  },
+  "single_issuer-s803": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 38,
+   "yhat_days": 665
+  },
+  "single_issuer-s804": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 33,
+   "yhat_days": 667
+  },
+  "single_issuer_split-s801": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 36,
+   "yhat_days": 667
+  },
+  "single_issuer_split-s802": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 28,
+   "yhat_days": 667
+  },
+  "single_issuer_split-s803": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 38,
+   "yhat_days": 665
+  },
+  "single_issuer_split-s804": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 33,
+   "yhat_days": 667
+  }
+ },
+ "trades": 1148,
+ "yhat_days": 23996
+}

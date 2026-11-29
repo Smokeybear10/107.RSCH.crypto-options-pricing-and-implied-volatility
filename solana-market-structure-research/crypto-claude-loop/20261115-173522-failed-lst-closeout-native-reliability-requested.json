@@ -1,0 +1,60 @@
+{
+  "observed_at_utc": "2026-11-15T17:35:22.906455+00:00",
+  "status": "LST_FAILED_RUN_CLOSEOUT_AND_FILE_BACKED_RELIABILITY_PILOT_REQUESTED",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model": "Opus 5.5",
+  "effort": "Max",
+  "model_verified_before_prompt": true,
+  "last_reviewed_results": {
+    "lst_data_failure": "Independent timestamp-only audit170529checkpoint proves irrecoverable005bSTOP-DATA (maxquotes~78%,STATE~75%vs90/95%). Usernotifiedonce. Noeconomicrejection oralphaoutcomes.",
+    "lst1730_checkpoint": "Claude completed existingcheckpoint withoutrestart/extension;reported23segments1775records contiguous through17:10Z;latesthour61validSTATE,zeroadditionalerrors. Prior21segments1540records independentlyhashed;new2segmentsnotyetindependentlyauditedbyroot.",
+    "midnight002": {
+      "independent_integrity": "11/11freeze,6/6newsource,46/46artifacthashespass;puredecodereproducesallfields.",
+      "reads": 34,
+      "bytes": 52039,
+      "duration_seconds": 33.523,
+      "errors": 0,
+      "sample_result": "Listedmaturedmarketsdust;selectedupcomingWETH/USDCuniverse2borrowers1542.118571USDCdueNov27,notcurrentlyliquidatableandmayrepay.",
+      "quote_receipt_checks": "Quoter/pool/pinnedblockoutputsreproduce;historicalLiquidate12fieldsandtimestampmatch.",
+      "scope_caveats": [
+        "4WETH+othercollateralmarkets excluded;sampledeficitnotwholeprotocol.",
+        "Historicalfee~0.003USDsumL2+L1conditionalonoperatorzero;currentzerodoesnotprovehistoricalzero.",
+        "Take reconstructionrequireswholeblock/transactionorder,notbefore/aftereachoperationcontainingblock.",
+        "eth_gasPrice isnodegassuggestion;avoidcategoricalpriorityfeeexclusion/doublecount."
+      ],
+      "no_candidate": true,
+      "no_maturity_schedule_started": true
+    }
+  },
+  "active_experiments": {
+    "old_lst": {
+      "instance": "rec24-20261115T0518Z",
+      "status": "Prompted to independentlyconfirmbound, gracefullystop,terminalflush/export/verify/ack. ActualstopNOTYETverified.",
+      "original_end_utc": "2026-11-16T05:18:29Z",
+      "must_preserve": "Originalconfig/end/frozen005-005b-005cfiles,gaps,fullraw;no restart/extension/backfill/denominatorshrink."
+    },
+    "collector_hardening": {
+      "status": "Requested,notyetbuilt/verified.",
+      "scope": "Versionedfile-backedrecorderinexistingstagingroot;durablelocaljournalingindependentofbrowsermemory/linkedClaudesession;expected-samplecoverageguards,longclock/slotgapdetection,globalspacing,byte/disk/wallcaps,failclosedwhencoverageirrecoverable.",
+      "offline_tests": "Mockclockjumps/suspension,partialwrites,duplicates/caps;noactualMacsleeporpower/securitychanges."
+    },
+    "reliability_pilot": {
+      "status": "Conditionalauthorizationonlyafteroldworkerverifiedstoppedandofflineguardspass;notyetstarted.",
+      "bounds": "ONE10minDATAQUALITYpilot,<=60publicreads,5MB,>=5GBfree,study<100MB,<=1req/sec,Jupiter>=3.01sec,stop429/error/cap,no retries/restarts/backgroundcontinuation.",
+      "sources": "Existingdocumentedpublicno-keyroutesonly;unavailable native route->DATAGATE,nopaid/newaccountfallback.",
+      "interpretation": "Not new24halphatest,notrescue005b,nomaturityscheduleorlongrecorder."
+    }
+  },
+  "last_prompt": {
+    "sent_this_turn": true,
+    "delivery_verified": "Submittedmessagevisible;StopresponseandClaudeisrespondingunderOpus5.5Max.",
+    "summary": "Confirmtimestamp-onlyirrecoverableLSTcoverageboundfrom170529checkpoint,thenstoponlyexactoldinstancegracefully;export/verify/ackallfinaldataandrecordscopedSTOP-DATA/sourcefactwithoutprices/alpha. No routinegoaheadneeded;no restart/extension/fill/shrink. Preserveoldfrozenfiles/config. Nextbuildversionednativefile-backedguardedrecorderinofflinemocks;onlyafteroldterminalandguardsvalidrunonebounded10min/60reads/5MBdataqualitypilot. Nopowerchanges,accounts/keys/paidquota,financialactions,taskchanges,othermessages,commits/pushesormissingfolderrestoration. PreserveMidnightscoping/historicalfee/Takequalifications."
+  },
+  "consecutive_external_blocker_checks": 0,
+  "approval_pending": false,
+  "verified_alpha": false,
+  "root_actions": "Readlatestresults/sourceinventory;delegatedreadonlyMidnightaudit;waitedforexisting1730checkpointtofinish;verifiedOpus5.5Maxidle;sentoneauthorizedresearchfollowupandwrotethisappendonlycheckpoint. No collectorstopornewpilotexecutedbyroot.",
+  "failure_notification_already_sent": "LSTdatafailure17:05heartbeat;do not repeat absentnewaction/materialevidence.",
+  "notification_decision": "DONT_NOTIFY",
+  "next_step": "LetClaudefinishwithoutinterruption. Verifyactualoldworkerterminal/exporthashesandscopedSTOP-DATArecordfirst;theninspectnativecollector/offlinemocks/pilotlimitsandactualphase. Do notclaimstoporpilotsuccessfromrequestalone. Oldscheduledmessagesmustrespectterminalstateandneverrunoriginal005fordecisions;nosettingschanges."
+}

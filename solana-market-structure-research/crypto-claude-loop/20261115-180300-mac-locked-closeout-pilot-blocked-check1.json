@@ -1,0 +1,41 @@
+{
+  "observed_at_utc": "2026-11-15T18:03:00.792040+00:00",
+  "status": "MAC_LOCKED_NATIVE_ACCESS_BLOCKS_STOP_EXPORT_AND_PILOT",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model_visible": "Opus 5.5",
+  "effort_visible": "Max",
+  "last_reviewed_result": "LST005b irrecoverable STOP-DATA already independently proven and notified. Midnight002 scoped no sizable current events; no profitable candidate.",
+  "last_prompt": "17:35 focused closeout: confirm metadata coverage failure, gracefully stop/export exact old rec24 instance, preserve files/gaps, then file-backed recorder and offline guards; one10min/60reads/5MB data-quality pilot only after oldterminal+guardspass. No long collection/trades/settingschanges.",
+  "active_experiments": {
+    "old_lst": {
+      "instance": "rec24-20261115T0518Z",
+      "actual_stop": "UNKNOWN. Claude reports one stop call reachedpage but replylost; inspect status before any repeat. Do not assume executed or failed.",
+      "last_reported_durable_archive": "23segments1775records through17:10Z;prior21independentlyhashed.",
+      "original_end_utc": "2026-11-16T05:18:29Z",
+      "no_restart_extension_duplicate": true
+    },
+    "native_recorder_v2": "Claude reports22/22offline mocked tests acrossPython3.10/3.11/3.13 andlocalHTTPmock clean38reads/429stopafter6. These are reported, not independently audited byroot; files may still be cloudworkingcopy andnotdurablyonMac.",
+    "dataquality_pilot": "Not independently verified started. Must not start until exactoldworkerterminal andofflineguardspass; bound10min/60reads/5MB/5GBfree/<100MB/<=1reqsec/Jupiter>=3.01sec."
+  },
+  "ui_evidence": [
+    "Claude is responding;running commandonyourcomputer",
+    "Claude bridge repeatedlydisconnects;latestreportedfailurearound18:05Z",
+    "Root attempted ordinaryread-only cua.getApp(Claude) to reconnect existingdesktop session."
+  ],
+  "confirmed_external_blocker": {
+    "identity": "MAC_LOCKED_NATIVE_ACCESS_REQUIRES_MANUAL_UNLOCK",
+    "tool_result": "The Mac is locked and automatic unlock could not unlock it. Ask the user to unlock the Mac manually before continuing.",
+    "meaning": "Native UI reconnection blocked. Do not infer sleep/offline as established cause, do not bypass lock or change security/power settings.",
+    "user_action": "Manually unlock Mac; keep it awake/online with Claude desktop app open onthisexactresearchchat forabout25minutes so currentstop/export andboundedpilotcanfinish.",
+    "consecutive_heartbeat_checks": 1,
+    "notification_sent_this_check": true,
+    "pause_rule": "If sameexternalblocker remains for3heartbeatchecks, reportonceandpauseautomation. Notpausedatfirstcheck. Do not repeatedlynotifyunchangedfirstnotification."
+  },
+  "new_prompt_sent": false,
+  "verified_alpha": false,
+  "consecutive_external_blocker_checks": 1,
+  "root_actions": "Readcheckpoint/currentClaudeUI;attemptedauthorizednativeappinspection,receivedlockedMacblocker;stoppednativeactions. No interruption/newprompt/collectorcontrol/securitychange orfinancialaction. Wroteappend-onlycheckpoint.",
+  "notification_decision": "NOTIFY",
+  "notification_reason": "Required manual user action: Mac unlock. Thisblocks authorizedcloseout/pilot;previousdatafailure alertneednotberepeated.",
+  "next_step": "Afteruserunlock ornextcheck,verifyexactClaudeapp/chatlink and currentworkerstate first; do notduplicateuncertainstop orstartpilotbeforeconfirmedterminal. LetcurrentClaude workfinish,thenindependentlyauditcode/data/pilot evidence. Pauseautomationonlyifthissameexternalblocker persists3checks."
+}

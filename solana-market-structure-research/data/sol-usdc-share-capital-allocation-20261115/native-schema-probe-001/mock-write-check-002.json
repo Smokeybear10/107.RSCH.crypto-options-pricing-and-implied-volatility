@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "exact_worker_argv_reaches_preflight_not_usage": true,
+    "invalid_json_distinct_from_raw_capture": true,
+    "local_bytes_only": true,
+    "non_timestamp_value_not_in_schema": true,
+    "raw_readback_hash": true,
+    "two_durable_receipts": true,
+    "valid_json_parse": true
+  },
+  "network_GETs": 0,
+  "passed": true,
+  "scratch_dir": "/var/folders/7m/h1nq0h550zz0syygmyfq4xh40000gn/T/native-schema-probe-mock-9pknexw_",
+  "source_schema_only": true,
+  "worker_cli_check": {
+    "argv": [
+      "/Users/thomasou/Github/RSCH/quant-platform/.venv/bin/python",
+      "-B",
+      "-I",
+      "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/probe_schema.py",
+      "--worker",
+      "/var/folders/7m/h1nq0h550zz0syygmyfq4xh40000gn/T/native-schema-probe-mock-9pknexw_/mock-config.json",
+      "/var/folders/7m/h1nq0h550zz0syygmyfq4xh40000gn/T/native-schema-probe-mock-9pknexw_/unapproved-freeze.json",
+      "/var/folders/7m/h1nq0h550zz0syygmyfq4xh40000gn/T/native-schema-probe-mock-9pknexw_"
+    ],
+    "network_GETs": 0,
+    "returncode": 1,
+    "script_argv_length": 5,
+    "stderr_last_line": "RuntimeError: ROOT_REVIEWED_FREEZE_REQUIRED"
+  }
+}

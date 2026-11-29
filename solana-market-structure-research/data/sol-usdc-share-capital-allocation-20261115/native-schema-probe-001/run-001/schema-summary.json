@@ -1,0 +1,162 @@
+{
+  "financial_values_summarized": false,
+  "responses": [
+    {
+      "id": "usdc-solana-chart",
+      "schema": {
+        "array_row_counts": {
+          "$": {
+            "arrays": 1,
+            "max_rows": 1649,
+            "min_rows": 1649
+          }
+        },
+        "shape": {
+          "first_item_shape": {
+            "key_count": 6,
+            "keys": {
+              "date": {
+                "type": "string"
+              },
+              "totalBridgedToUSD": {
+                "key_count": 1,
+                "keys": {
+                  "peggedUSD": {
+                    "type": "number"
+                  }
+                },
+                "omitted_keys": 0,
+                "type": "object"
+              },
+              "totalCirculating": {
+                "key_count": 1,
+                "keys": {
+                  "peggedUSD": {
+                    "type": "number"
+                  }
+                },
+                "omitted_keys": 0,
+                "type": "object"
+              },
+              "totalCirculatingUSD": {
+                "key_count": 1,
+                "keys": {
+                  "peggedUSD": {
+                    "type": "number"
+                  }
+                },
+                "omitted_keys": 0,
+                "type": "object"
+              },
+              "totalMintedUSD": {
+                "key_count": 1,
+                "keys": {
+                  "peggedUSD": {
+                    "type": "number"
+                  }
+                },
+                "omitted_keys": 0,
+                "type": "object"
+              },
+              "totalUnreleased": {
+                "key_count": 1,
+                "keys": {
+                  "peggedUSD": {
+                    "type": "number"
+                  }
+                },
+                "omitted_keys": 0,
+                "type": "object"
+              }
+            },
+            "omitted_keys": 0,
+            "type": "object"
+          },
+          "item_types": [
+            "object"
+          ],
+          "rows": 1649,
+          "type": "array"
+        },
+        "timestamp_coverage": {
+          "$[].date": {
+            "max_epoch_s": 1794700800.0,
+            "max_utc": "2026-11-15T00:00:00+00:00",
+            "min_epoch_s": 1652313600.0,
+            "min_utc": "2022-05-12T00:00:00+00:00",
+            "observations": 1649,
+            "units": [
+              "seconds"
+            ],
+            "unparsed": 0
+          }
+        },
+        "timestamp_qualification": "Syntactic field-name/unit interpretation only; not source semantics or historical release-time evidence"
+      }
+    },
+    {
+      "id": "usdc-global-chart",
+      "schema": {
+        "array_row_counts": {
+          "$": {
+            "arrays": 1,
+            "max_rows": 2988,
+            "min_rows": 2988
+          }
+        },
+        "shape": {
+          "first_item_shape": {
+            "key_count": 3,
+            "keys": {
+              "date": {
+                "type": "string"
+              },
+              "totalCirculating": {
+                "key_count": 1,
+                "keys": {
+                  "peggedUSD": {
+                    "type": "number"
+                  }
+                },
+                "omitted_keys": 0,
+                "type": "object"
+              },
+              "totalCirculatingUSD": {
+                "key_count": 1,
+                "keys": {
+                  "peggedUSD": {
+                    "type": "number"
+                  }
+                },
+                "omitted_keys": 0,
+                "type": "object"
+              }
+            },
+            "omitted_keys": 0,
+            "type": "object"
+          },
+          "item_types": [
+            "object"
+          ],
+          "rows": 2988,
+          "type": "array"
+        },
+        "timestamp_coverage": {
+          "$[].date": {
+            "max_epoch_s": 1794700800.0,
+            "max_utc": "2026-11-15T00:00:00+00:00",
+            "min_epoch_s": 1536624000.0,
+            "min_utc": "2018-09-11T00:00:00+00:00",
+            "observations": 2988,
+            "units": [
+              "seconds"
+            ],
+            "unparsed": 0
+          }
+        },
+        "timestamp_qualification": "Syntactic field-name/unit interpretation only; not source semantics or historical release-time evidence"
+      }
+    }
+  ],
+  "source_schema_only": true
+}

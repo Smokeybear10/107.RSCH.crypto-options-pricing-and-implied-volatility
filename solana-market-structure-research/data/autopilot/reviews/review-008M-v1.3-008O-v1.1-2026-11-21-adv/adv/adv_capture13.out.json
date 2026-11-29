@@ -1,0 +1,90 @@
+{
+ "P1_status_line_echo_upper_case": {
+  "on_disk_case_insensitive": [
+   [
+    "STOPPED.json",
+    "Probe Person"
+   ],
+   [
+    "STOPPED.json",
+    "Probe Person probe.person@example.invalid"
+   ],
+   [
+    "STOPPED.json",
+    "probe.person@example.invalid"
+   ],
+   [
+    "receipts.ndjson",
+    "Probe Person"
+   ],
+   [
+    "receipts.ndjson",
+    "Probe Person probe.person@example.invalid"
+   ],
+   [
+    "receipts.ndjson",
+    "probe.person@example.invalid"
+   ]
+  ],
+  "privacy_stop": false,
+  "stopped": "FAILED: BadStatusLine: HTTX/1.1 200 PROBE PERSON PROBE.PERSON@EXAMPLE.INVALID\r\n",
+  "ua_ok": true
+ },
+ "P2_status_line_echo_same_case": {
+  "on_disk_case_insensitive": [],
+  "privacy_stop": false,
+  "stopped": "FAILED: BadStatusLine: HTTX/1.1 200 <declared-user-agent>\r\n",
+  "ua_ok": true
+ },
+ "P3_bracketed_email_403_html_escaped": {
+  "on_disk_case_insensitive": [
+   [
+    "raw/00.body",
+    "Probe Person"
+   ],
+   [
+    "raw/00.body",
+    "probe.person@example.invalid"
+   ]
+  ],
+  "privacy_stop": false,
+  "stopped": "FAILED: HTTP 403",
+  "ua_ok": true
+ },
+ "P4_bracketed_email_bare_in_header": {
+  "on_disk_case_insensitive": [
+   [
+    "receipts.ndjson",
+    "probe.person@example.invalid"
+   ]
+  ],
+  "privacy_stop": false,
+  "stopped": "COMPLETED",
+  "ua_ok": true
+ },
+ "P5_echo_across_byte_cap": {
+  "full_email_on_disk": false,
+  "name_on_disk": true,
+  "saved_bytes": 989,
+  "saved_tail": "ppppppppp\",\"seen\":\"Probe Person probe.pe",
+  "stopped": "FAILED: body over cap"
+ },
+ "P6_bad_content_length": {
+  "exit_code": 1,
+  "receipts_lines": 0,
+  "requests_seen_by_server": 1,
+  "stderr_last_lines": [
+   "           ~~~^^^^^",
+   "KeyError: 'r'"
+  ],
+  "stopped_json_written": false,
+  "ua_in_stderr": false
+ },
+ "P7_no_late_send_with_late_watchdog": {
+  "fetch_error": "TimeoutError: request deadline reached before the response",
+  "received_seconds_after_deadline": [
+   0.058
+  ],
+  "request_received_by_server": true
+ }
+}

@@ -1,0 +1,129 @@
+{
+  "command": "plan2",
+  "digests": {
+    "sol-treasury-raise-flow-20261115/edgar-request-manifest-008.json": "b8399425be3bde6fb6eb0203946aef6ef279eb233523547aff91e72f4424976c",
+    "sol-treasury-raise-flow-20261115/independent-synthetic-native-audit-001.json": "4b5dac72c0f2ae23afc1b5edae15afd8fd31815fff31479c9e6aa5ae0671d3e9",
+    "sol-treasury-raise-flow-20261115/protocol-008.frozen.json": "66db0a4d156d1ef95ccd0dbf0df9c8e43755fc5d5f8e54bc36540828153ab3d6",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.1/edgar-metadata-plan-008M-v1.1.json": "43f5a5dc32e4ec75ba13d4e155c6e8937fb956f45d702938e9b109da123d9622",
+    "sol-treasury-raise-flow-20261115/protocol-008M/protocol-008M.sha256": "9b52f73c7e11d21c2c84dfefc3bbf5cddd7e0b0eb2ec0ed6b6e0db4f2644d514",
+    "sol-treasury-raise-flow-20261115/root-preflight-review-008-001.json": "9406ae49c647c0d85956dd5d6a9e4db7e71c0fb009ea4844fe944df9bce37d45",
+    "sol-treasury-raise-flow-20261115/root-source-handoff-review-008M-001.json": "947d247ed97c56d03c2dfea7399191815c4102c3140893f8311205d49028e00e"
+  },
+  "event_class_gate": {
+    "documents_needed": null,
+    "reason": "Phase 1 not accepted; documents_needed unknown",
+    "status": "DATA_GATED",
+    "url_rule": "https://www.sec.gov/Archives/edgar/data/{int(cik)}/{adsh without dashes}/{document name after the colon in the EFTS _id}"
+  },
+  "frozen": {
+    "acceptance_readings": [
+      "ET_WALL_DST",
+      "EST_FIXED_UTC_MINUS_5",
+      "TRUE_UTC"
+    ],
+    "assumed_lag_s": 5400,
+    "budget": {
+      "body_bytes": 600000,
+      "reads": 20,
+      "seconds": 120.0,
+      "spacing_s": 1.1,
+      "total_bytes": 5000000
+    },
+    "cutoff_et": "17:30:00",
+    "edgar_hours_et": [
+      "06:00:00",
+      "22:00:59"
+    ],
+    "entry_proxy_s": 3600,
+    "file_window": [
+      "2025-01-01",
+      "2026-10-29"
+    ],
+    "non_business_days": [
+      "2024-01-01",
+      "2024-01-15",
+      "2024-02-19",
+      "2024-05-27",
+      "2024-06-19",
+      "2024-07-04",
+      "2024-09-02",
+      "2024-10-14",
+      "2024-11-11",
+      "2024-11-28",
+      "2024-12-25",
+      "2025-01-01",
+      "2025-01-09",
+      "2025-01-20",
+      "2025-02-17",
+      "2025-05-26",
+      "2025-06-19",
+      "2025-07-04",
+      "2025-09-01",
+      "2025-10-13",
+      "2025-11-11",
+      "2025-11-27",
+      "2025-12-24",
+      "2025-12-25",
+      "2025-12-26",
+      "2026-01-01",
+      "2026-01-19",
+      "2026-02-16",
+      "2026-05-25",
+      "2026-06-19",
+      "2026-07-03",
+      "2026-09-07",
+      "2026-10-12",
+      "2026-11-11",
+      "2026-11-26",
+      "2026-12-25"
+    ],
+    "phase1_stop_total": 1900,
+    "query": "\"Solana treasury\" OR \"SOL treasury\"",
+    "reading_diagnostic": {
+      "inside_min_pct": 99,
+      "min_rows": 50,
+      "since": "2024-01-01",
+      "until": "2026-12-31"
+    }
+  },
+  "inputs_sha256": "25be34646f4d2a62c043f5829f47de03b10ce725ee9994686c33591f23094380",
+  "outputs_sha256": {
+    "phase2-request-plan-008M.json": "522deab44152403d9dba4608bc0211d88b6c9d7ea27f76a0198ed882cb08d432"
+  },
+  "permanent_gates": {
+    "tradable_mechanism": {
+      "reason": "Mandate-driven open-market SOL buying is not observable from filing metadata: closing, cash proceeds, SOL allocation, venue, size and the absence of a speed race are hypotheses.",
+      "status": "DATA_GATED"
+    },
+    "verified_pit_public_availability": {
+      "reason": "No source in this plan gives a per-accession public-dissemination time: EFTS has none; the submissions API gives acceptanceDateTime and filingDate only. Acceptance, dissemination, EFTS indexing and current-vintage corrections/removals stay distinct; acceptance is not treated as dissemination.",
+      "status": "DATA_GATED"
+    }
+  },
+  "prices_read": false,
+  "problems": {
+    "A2_phase1": [
+      "sol-treasury-raise-flow-20261115/protocol-008M-v1.1/edgar-metadata-008M/phase1-run-001/receipts.ndjson absent: root Phase-1 retrieval not run (prerequisite: root-supplied declared SEC User-Agent)"
+    ]
+  },
+  "protocol": "008M",
+  "real_outcomes_computed": false,
+  "results_canonical_sha256": "c7631e346ec77c9883a461b5c99325b21c4eb972b5c90acf607d1744a0d314df",
+  "runtime": {
+    "implementation": "CPython",
+    "machine": "aarch64",
+    "python": "3.10.12",
+    "system": "Linux"
+  },
+  "scope": {
+    "acceptance_time_semantics": "UNVERIFIED: the SEC documents neither the zone of the JSON acceptanceDateTime nor EST/EDT handling (the PDS spec and webmaster FAQ say \"EST\"). The reading diagnostic is descriptive inference and is never used to classify; it gates only if no candidate reading is plausible.",
+    "comparator": "Same-issuer as-of comparator: later non-3.02 phrase-matched 8-Ks of an issuer that already had a reading-robust REGULAR primary with a strictly earlier decision (prior metadata only). Comparators of other issuers are counted, not timed. Neither separates attention from capital causally.",
+    "coverage": "One recent-submissions response per CIK covers at least one year or 1,000 filings. When filings.files lists older pages, an accession dated on or before the earliest filing date in filings.recent is UNKNOWN_OUTSIDE_RECENT_COVERAGE (older pages named, not fetched); no replacement request is made.",
+    "efts": "Observed public-search backend of the EDGAR full-text search page; not a guaranteed or documented schema.",
+    "enumeration": "Completeness of the frozen literal query in the EFTS index on the capture date only: not all SOL-treasury financings, not historical searchability, not filings later removed or corrected (current vintage).",
+    "events": "PHRASE_MATCHED_ITEM_3_02_8K: form 8-K listing Item 3.02 with a document matching the phrase anywhere (8-K body or any exhibit). Item 3.02 can report a conditional enforceable agreement, not only a closing; the phrase may be unrelated to that issuance. Not verified closed cash, SOL allocation or market purchases.",
+    "timing": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG rows only: under every candidate reading of acceptanceDateTime (Eastern wall clock with DST, fixed EST = UTC-5, true UTC) the acceptance is 06:00:00-17:30:00 Eastern wall clock on an EDGAR business day, the filing date equals that date and the decision is the same. No reading is chosen or inferred. ASSUMED public availability = latest candidate acceptance + 90 min (unverified: the SEC says filings are often on sec.gov within 1-3 minutes, does not guarantee or predict the lag and keeps no first-availability timestamp); decision = next 00:00 UTC at or after it; entry proxy = close of the 00:00-01:00 UTC candle (1 h later)."
+  },
+  "status": "DATA_GATE_PHASE1_NOT_RETRIEVED",
+  "version": "p008m-1.1"
+}

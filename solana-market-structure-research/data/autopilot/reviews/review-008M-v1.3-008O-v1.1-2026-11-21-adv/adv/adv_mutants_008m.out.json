@@ -1,0 +1,48 @@
+{
+ "known_date_earliest_candidate": {
+  "failed_checks": [],
+  "mutant_sha256": "c417dd39a6950f0238babb552ddaec1700323cfa56db587e7c2c3bf6762e6af2",
+  "random_search": {
+   "error": null,
+   "row_comparisons": 700,
+   "violations": 2,
+   "worlds": 25
+  },
+  "survives_frozen_suite": true
+ },
+ "known_date_falls_back_to_file_date": {
+  "failed_checks": [],
+  "mutant_sha256": "9767e325c6ec919324cfb9193f65dd38211ef86d590719961b1df6067c65071e",
+  "random_search": {
+   "error": null,
+   "row_comparisons": 700,
+   "violations": 56,
+   "worlds": 25
+  },
+  "survives_frozen_suite": true
+ },
+ "known_date_from_any_body": {
+  "failed_checks": [
+   "r1_known_date_invariance_generated_worlds"
+  ],
+  "mutant_sha256": "60ed0cf54618a4dc41ac07d5e7b7a1626aa968412fbaecd0148a858badb821da",
+  "random_search": {
+   "error": null,
+   "row_comparisons": 700,
+   "violations": 26,
+   "worlds": 25
+  },
+  "survives_frozen_suite": false
+ },
+ "known_date_ignores_file_date": {
+  "failed_checks": [],
+  "mutant_sha256": "8a6e0d2a4f6e4650fe0fec713de348b180ff556f567ab59f1cd02b897305fb33",
+  "random_search": {
+   "error": null,
+   "row_comparisons": 700,
+   "violations": 2,
+   "worlds": 25
+  },
+  "survives_frozen_suite": true
+ }
+}

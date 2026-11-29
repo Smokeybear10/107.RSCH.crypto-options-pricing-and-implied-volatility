@@ -1,0 +1,72 @@
+{
+ "all_pass": true,
+ "python": "3.10.12",
+ "results": {
+  "clean": {
+   "checks": {
+    "bytes_match_stopped": true,
+    "bytes_within_cap": true,
+    "global_spacing_ok": true,
+    "journal_integrity": true,
+    "metrics_match_stopped": true,
+    "no_torn_tail": true,
+    "reads_match_stopped": true,
+    "reads_within_cap": true,
+    "run_lock_present": true,
+    "start_record_first": true,
+    "stop_record_present": true,
+    "stopped_file_hashes_match": true,
+    "stopped_marker_present": true,
+    "stopped_seq_and_head_match": true,
+    "stream_spacing_ok": true,
+    "wall_within_cap": true
+   },
+   "elapsed_s": 25.0,
+   "min_gap_by_stream_ms": {
+    "cb": 15003,
+    "gt": 404,
+    "jup": 302,
+    "rpc": 106
+   },
+   "min_gap_global_ms": 106,
+   "pass": true,
+   "reads": 38,
+   "reason": "COMPLETED",
+   "server_requests": 38,
+   "verdict": "DATA-QUALITY PASS (every expected sample observed valid; no guard; caps and spacing held; journal intact)"
+  },
+  "http429": {
+   "checks": {
+    "bytes_match_stopped": true,
+    "bytes_within_cap": true,
+    "global_spacing_ok": true,
+    "journal_integrity": true,
+    "metrics_match_stopped": true,
+    "no_torn_tail": true,
+    "reads_match_stopped": true,
+    "reads_within_cap": true,
+    "run_lock_present": true,
+    "start_record_first": true,
+    "stop_record_present": true,
+    "stopped_file_hashes_match": true,
+    "stopped_marker_present": true,
+    "stopped_seq_and_head_match": true,
+    "stream_spacing_ok": true,
+    "wall_within_cap": true
+   },
+   "elapsed_s": 2.8,
+   "min_gap_by_stream_ms": {
+    "cb": null,
+    "jup": 310,
+    "rpc": 111
+   },
+   "min_gap_global_ms": 110,
+   "pass": true,
+   "reads": 6,
+   "reason": "HTTP_429",
+   "server_requests": 6,
+   "verdict": "DATA-QUALITY FAIL (HTTP_429, expected samples missing or invalid)"
+  }
+ },
+ "what": "real-clock, real-urllib integration check against a 127.0.0.1 mock server (no external network)"
+}

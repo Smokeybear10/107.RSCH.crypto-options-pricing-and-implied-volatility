@@ -1,0 +1,6 @@
+amendment-005a-availability.md sha256 3325e29ebe6b9c9706fe674b2cd0300405d7338c5ba2a2d7f2a99f4274eb9d09
+protocol-005b-lagged-flow.md sha256 7615d16e34efdfd3dfd87e20fc199f540758fd195af246e085dd8abd35f06754
+availability_audit_005a.py sha256 b05d7e4f84052b6de7c67dfd1e2c2ee2f3e8b8b46992b7af9ee9763c86f374e7
+availability-audit-005a.json sha256 7c59ec095e4c43cddfe1bae618a9bf098ef0a5cf7bc7de196447bdfcb5c4b3de
+T_b 2026-11-15T05:38:08Z
+frozen before any 005 or 005b outcome (discount, move, flow target) was computed; rec24 data received at or before T_b are development-only

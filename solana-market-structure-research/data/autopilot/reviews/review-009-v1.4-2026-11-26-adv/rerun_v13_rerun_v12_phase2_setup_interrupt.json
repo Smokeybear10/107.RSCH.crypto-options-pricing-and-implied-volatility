@@ -1,0 +1,16 @@
+{
+ "ctrl_c_at_first_phase2_get": {
+  "capture_exception": "KeyboardInterrupt",
+  "decision": "NOT SUPPORTED",
+  "gate_A_problems": [],
+  "phase2_STOPPED": true,
+  "record_written": true
+ },
+ "stop_before_run_phase_try": {
+  "capture_exception": "KeyboardInterrupt",
+  "decision": "NOT SUPPORTED",
+  "gate_A_problems": [],
+  "phase2_STOPPED": true,
+  "record_written": true
+ }
+}

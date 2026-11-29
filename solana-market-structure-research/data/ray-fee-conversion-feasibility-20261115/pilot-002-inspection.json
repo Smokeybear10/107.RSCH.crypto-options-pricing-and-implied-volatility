@@ -1,0 +1,269 @@
+{
+ "acquisitions": 9,
+ "amount_match_counts": {
+  "exact": 6,
+  "paid_less_than_last_collect": 1,
+  "paid_more_than_last_collect": 2
+ },
+ "collect_to_swap_delay_s_blocktime": {
+  "caveat": "integer blockTime, not our receipt clock",
+  "max": 5,
+  "median": 3,
+  "min": 2,
+  "n": 9
+ },
+ "collected_legs_not_converted_in_window": [
+  {
+   "amount_raw": 197715502787,
+   "collect_signature": "2kKB3AV8wyXHss8JvWiLDHF9QKJb5LjFRhSkDkCqwtBzzAyvvZUk9VK2ftNZgcSV9EXa5nD72aJEwZxa7jG18svA",
+   "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+   "note": "no conversion of this mint by the same collector later in the window",
+   "panel": false,
+   "pool": "6hYFMyE2BYYScTErqUeCKhihQ5X9j2WD2z9waTdwy38N",
+   "reconciled": true
+  },
+  {
+   "amount_raw": 17479,
+   "collect_signature": "5qtPyHLYrg7NHFkvvA6vUpf4c4aFv8y5c2S6VtEwkdQbNyY6QC9U5XEQitnJoYJBrWrYJc4gLtWY7dVbhaCoQ2QU",
+   "mint": "B2GESkSErPjuCq6n4LcaJP5v2z1kJnw3xHVZnop2sZx",
+   "note": "no conversion of this mint by the same collector later in the window",
+   "panel": false,
+   "pool": "CnHqem7jPbjA5p2xHBGPHQG7E9NkZWcQr9q6R9YWb7zf",
+   "reconciled": false
+  },
+  {
+   "amount_raw": 15204338,
+   "collect_signature": "4ijN8C6GpgAnyw6Nkx8SMTkc8Ss5GNFjH6evrqusZ24UciL8CEjt7F9gg4GEFpdDcoyYukQA5tGiDV3QNhDn59im",
+   "mint": "9F4UatNR9XnvQVffUu6MojWEywTqwAwD1CtNL7Lht3pT",
+   "note": "no conversion of this mint by the same collector later in the window",
+   "panel": false,
+   "pool": "6twoGe7EQh15eQgpE3gjuNyfJQBdoye7DkCdvyUiQ1Ko",
+   "reconciled": true
+  },
+  {
+   "amount_raw": 1354683,
+   "collect_signature": "4ZwP391P7BJFk3F3vDEZNobs5Qdgy5jmVcKcVfvHk4fNHPSyq3TriDMTcsG3EUWa78MuCiG9hsm8YCVy4Hwc6fc",
+   "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+   "note": "no conversion of this mint by the same collector later in the window",
+   "panel": true,
+   "pool": "BTccxxTFi7a9xJTE1exKn38Jgie35s6gNeRxd8DM61Rc",
+   "reconciled": true
+  },
+  {
+   "amount_raw": 7147366,
+   "collect_signature": "2B82UH9ooTYwYcHF3uwu2yEAFK41P1SCtzSfnDYpZ7b4qWe59Trd9VKmSrSexrPUsJusgf7B8QawVC1sJ66aB6NG",
+   "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+   "note": "no conversion of this mint by the same collector later in the window",
+   "panel": false,
+   "pool": "HPeXruE5Msv7paz5WPViwScLeSYWgZr8vhDakuiEp5ku",
+   "reconciled": true
+  }
+ ],
+ "labels": {
+  "collection_link": "ESTABLISHED",
+  "target_measurement": "MEASURED"
+ },
+ "note": "descriptive only; written after the frozen decoder; not a gate",
+ "paid_legs": 9,
+ "paid_legs_with_prior_collect_of_same_mint": 9,
+ "pairs": [
+  {
+   "paid_mint": "5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8",
+   "paid_raw": 1150319726,
+   "paid_usdc": null,
+   "payer": [
+    "cpmm_collector"
+   ],
+   "prior_collect": {
+    "amount_match": "exact",
+    "collect_amount_raw": 1150319726,
+    "collect_leg_reconciled": true,
+    "collect_signature": "2kKB3AV8wyXHss8JvWiLDHF9QKJb5LjFRhSkDkCqwtBzzAyvvZUk9VK2ftNZgcSV9EXa5nD72aJEwZxa7jG18svA",
+    "collect_slot": 469658705,
+    "delay_s_blocktime": 3,
+    "delay_slots": 11,
+    "panel": false,
+    "pool": "6hYFMyE2BYYScTErqUeCKhihQ5X9j2WD2z9waTdwy38N"
+   },
+   "ray_raw": 1387339,
+   "swap_signature": "8NuFkjpbbGq4He3FhC3L8aRAraD9fYCXhSFnJZxzpYsK855cXfbkY7QCGFSJfXrM8ov5XJ6QCP92qF3EkpxSmNQ",
+   "swap_slot": 469658716
+  },
+  {
+   "paid_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "paid_raw": 10105713,
+   "paid_usdc": 10.105713,
+   "payer": [
+    "clmm_collector"
+   ],
+   "prior_collect": {
+    "amount_match": "exact",
+    "collect_amount_raw": 10105713,
+    "collect_leg_reconciled": true,
+    "collect_signature": "4ijN8C6GpgAnyw6Nkx8SMTkc8Ss5GNFjH6evrqusZ24UciL8CEjt7F9gg4GEFpdDcoyYukQA5tGiDV3QNhDn59im",
+    "collect_slot": 469658982,
+    "delay_s_blocktime": 3,
+    "delay_slots": 14,
+    "panel": false,
+    "pool": "6twoGe7EQh15eQgpE3gjuNyfJQBdoye7DkCdvyUiQ1Ko"
+   },
+   "ray_raw": 7409367,
+   "swap_signature": "4WeXvuUhhV6cL21HSzfXkPJePBPtbzWr1nJ4bbohob7PkBnv591uJcbYFAbW2Cbp9FC6kZNpu6Hy2ceBm5iE39KG",
+   "swap_slot": 469658996
+  },
+  {
+   "paid_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "paid_raw": 4457037,
+   "paid_usdc": 4.457037,
+   "payer": [
+    "clmm_collector"
+   ],
+   "prior_collect": {
+    "amount_match": "exact",
+    "collect_amount_raw": 4457037,
+    "collect_leg_reconciled": true,
+    "collect_signature": "2TrTWk2v2HLYmUrAhtSFQKwaBAFUUUyskFjVzBbYV8f1msxL7ByUw7izVhTAVyeKzHZTiuZXfymbkZPU8ygMjkna",
+    "collect_slot": 469659505,
+    "delay_s_blocktime": 2,
+    "delay_slots": 9,
+    "panel": false,
+    "pool": "EQp1nZgMJPkbvoYeCkrFpAUdhfzM65TvxtXdBc2BjGN5"
+   },
+   "ray_raw": 3269927,
+   "swap_signature": "3uKCmoJtoWn99yPXuhp8f7RMRK4bzMB956bNyfFgL7FvAcV77ZBLHhcGWKnCsPcFX7HmFzQaBaRcNLaCGHBiEaY1",
+   "swap_slot": 469659514
+  },
+  {
+   "paid_mint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+   "paid_raw": 148676120,
+   "paid_usdc": null,
+   "payer": [
+    "clmm_collector"
+   ],
+   "prior_collect": {
+    "amount_match": "exact",
+    "collect_amount_raw": 148676120,
+    "collect_leg_reconciled": true,
+    "collect_signature": "2TrTWk2v2HLYmUrAhtSFQKwaBAFUUUyskFjVzBbYV8f1msxL7ByUw7izVhTAVyeKzHZTiuZXfymbkZPU8ygMjkna",
+    "collect_slot": 469659505,
+    "delay_s_blocktime": 2,
+    "delay_slots": 9,
+    "panel": false,
+    "pool": "EQp1nZgMJPkbvoYeCkrFpAUdhfzM65TvxtXdBc2BjGN5"
+   },
+   "ray_raw": 4133213,
+   "swap_signature": "4PqgDNwebgtb1QDFhm99XAsjYctnWXS5N7qUVrPXCbotMqPH5GzPjJ1pP87eVKiFb2GJ8m3oZ8xi8CgaoFcoPGUV",
+   "swap_slot": 469659514
+  },
+  {
+   "paid_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "paid_raw": 55743084,
+   "paid_usdc": 55.743084,
+   "payer": [
+    "clmm_collector"
+   ],
+   "prior_collect": {
+    "amount_match": "exact",
+    "collect_amount_raw": 55743084,
+    "collect_leg_reconciled": true,
+    "collect_signature": "4VXNL2s8nbxJiS5GmfZ2fRGmoUTaFYzsXop1wbtdAoqSo1QTWGMbpyUvVAHyDBSyCTbNuMR27LqB3HyuuRBPbzA3",
+    "collect_slot": 469659569,
+    "delay_s_blocktime": 3,
+    "delay_slots": 15,
+    "panel": true,
+    "pool": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza"
+   },
+   "ray_raw": 40883129,
+   "swap_signature": "jdgwkNEzTnkyEM6hvGFb4Vowhx237fGuSqzm3BKchrZYd6iVAGzEGQzDREtcB3AKEQTjtFJ2cPtbc65RHj5fxg2",
+   "swap_slot": 469659584
+  },
+  {
+   "paid_mint": "9ZhBWrsVTgdWsM31EP9nBEvw3KXEE4qL4Aq2FFZrhLxX",
+   "paid_raw": 4598900395,
+   "paid_usdc": null,
+   "payer": [
+    "cpmm_collector"
+   ],
+   "prior_collect": {
+    "amount_match": "paid_more_than_last_collect",
+    "collect_amount_raw": 1455000105,
+    "collect_leg_reconciled": false,
+    "collect_signature": "3s7BGYmeBMgGY1j9SxWqZwCBpY2aHvuAT3hfmJb4iSxMgWRwMxJEw4H1kfVDra4wzrEMdvfeGVBws2ddgQaGb1ki",
+    "collect_slot": 469660291,
+    "delay_s_blocktime": 5,
+    "delay_slots": 20,
+    "panel": false,
+    "pool": "DAt17ezUMUsXomrQaGMAjyw1i8u8rgJvY7ywLYTCo1Yg"
+   },
+   "ray_raw": 2797,
+   "swap_signature": "5bKpfivgSnXmjjgpViTe8pcLRtyvwGcuZctB3cr1V1Yp31WDSTbcgUkvB8LMNfAyBcaefn4H1TpDR5rWpzeEzbtZ",
+   "swap_slot": 469660311
+  },
+  {
+   "paid_mint": "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4",
+   "paid_raw": 59501,
+   "paid_usdc": null,
+   "payer": [
+    "cpmm_collector"
+   ],
+   "prior_collect": {
+    "amount_match": "exact",
+    "collect_amount_raw": 59501,
+    "collect_leg_reconciled": true,
+    "collect_signature": "2mEPgJunAUY2XN3Gg8YhKpkSkDeu8YHoDnCoCcEst5pxpueQDq8gGTroudAfrkE8r3zYDvMFEMBeXC4ZrEb69uAb",
+    "collect_slot": 469660310,
+    "delay_s_blocktime": 4,
+    "delay_slots": 18,
+    "panel": false,
+    "pool": "FtdLoN4KDtZ8yLLexwupsRWQ8E4r6xsZhGAn3hwNX2x8"
+   },
+   "ray_raw": 70477,
+   "swap_signature": "4RCiEodhoWZaBpKNDX1CXoFT6M4k7SptoUMxrrGaGhQodQ8PYzTKCV3tahzouad8VFF7aWUeyjnnAMbBTpwnmkHm",
+   "swap_slot": 469660328
+  },
+  {
+   "paid_mint": "52jE5rFRmQYTwQJk9TNZc1c6S1EU6refuNyLNhXEqUeW",
+   "paid_raw": 450121002,
+   "paid_usdc": null,
+   "payer": [
+    "cpmm_collector"
+   ],
+   "prior_collect": {
+    "amount_match": "paid_less_than_last_collect",
+    "collect_amount_raw": 454615476,
+    "collect_leg_reconciled": false,
+    "collect_signature": "2mEPgJunAUY2XN3Gg8YhKpkSkDeu8YHoDnCoCcEst5pxpueQDq8gGTroudAfrkE8r3zYDvMFEMBeXC4ZrEb69uAb",
+    "collect_slot": 469660310,
+    "delay_s_blocktime": 4,
+    "delay_slots": 18,
+    "panel": false,
+    "pool": "FtdLoN4KDtZ8yLLexwupsRWQ8E4r6xsZhGAn3hwNX2x8"
+   },
+   "ray_raw": 895,
+   "swap_signature": "4Wuapu3RPdQTrE1gajeXdEFM2kMh5XvFHW8xow6XLB5GEGCHLaRCHeathfVerv8h5WPphdiYeoVocjRaP9bFaNWs",
+   "swap_slot": 469660328
+  },
+  {
+   "paid_mint": "SCGBBnSwnekytGFHgyeHHxPMiN7xDxsWFGg9JgFSTNK",
+   "paid_raw": 45570144,
+   "paid_usdc": null,
+   "payer": [
+    "cpmm_collector"
+   ],
+   "prior_collect": {
+    "amount_match": "paid_more_than_last_collect",
+    "collect_amount_raw": 45570123,
+    "collect_leg_reconciled": true,
+    "collect_signature": "2B82UH9ooTYwYcHF3uwu2yEAFK41P1SCtzSfnDYpZ7b4qWe59Trd9VKmSrSexrPUsJusgf7B8QawVC1sJ66aB6NG",
+    "collect_slot": 469660329,
+    "delay_s_blocktime": 4,
+    "delay_slots": 16,
+    "panel": false,
+    "pool": "HPeXruE5Msv7paz5WPViwScLeSYWgZr8vhDakuiEp5ku"
+   },
+   "ray_raw": 5006,
+   "swap_signature": "rrxgCvC39FSrmXDuddMvkrpkfgv88c5nxf6erfNDHLQve9DwjjwUqzQjoLZp5LYgDFG2i4doPcD29bGxxjAGcD1",
+   "swap_slot": 469660345
+  }
+ ]
+}

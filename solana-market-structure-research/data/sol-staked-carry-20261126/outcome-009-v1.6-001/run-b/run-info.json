@@ -1,0 +1,7 @@
+{
+ "started_utc": "2026-11-27T00:53:40.957876+00:00",
+ "finished_utc": "2026-11-27T00:53:49.061455+00:00",
+ "python": "3.13.5 (main, Jul 23 2025, 00:18:28) [Clang 20.1.4 ]",
+ "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+ "excluded_from_digests": true
+}

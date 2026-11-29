@@ -1,0 +1,122 @@
+[
+ {
+  "hourly_premium_sd_bps": 1.0,
+  "three_min_noise_bps": 0.0,
+  "x1": "PASS slope nan ann 0.04",
+  "x8": "fail slope nan ann 0.31",
+  "x12": "fail slope nan ann 0.47",
+  "x24": "fail slope nan ann 0.93"
+ },
+ {
+  "hourly_premium_sd_bps": 1.0,
+  "three_min_noise_bps": 1.0,
+  "x1": "PASS slope nan ann 0.04",
+  "x8": "fail slope nan ann 0.30",
+  "x12": "fail slope nan ann 0.45",
+  "x24": "fail slope nan ann 0.90"
+ },
+ {
+  "hourly_premium_sd_bps": 1.0,
+  "three_min_noise_bps": 2.0,
+  "x1": "PASS slope nan ann 0.04",
+  "x8": "fail slope nan ann 0.34",
+  "x12": "fail slope nan ann 0.51",
+  "x24": "fail slope nan ann 1.02"
+ },
+ {
+  "hourly_premium_sd_bps": 1.0,
+  "three_min_noise_bps": 4.0,
+  "x1": "PASS slope nan ann 0.04",
+  "x8": "fail slope nan ann 0.31",
+  "x12": "fail slope nan ann 0.46",
+  "x24": "fail slope nan ann 0.92"
+ },
+ {
+  "hourly_premium_sd_bps": 1.0,
+  "three_min_noise_bps": 8.0,
+  "x1": "PASS slope nan ann 0.04",
+  "x8": "fail slope nan ann 0.34",
+  "x12": "fail slope nan ann 0.51",
+  "x24": "fail slope nan ann 1.02"
+ },
+ {
+  "hourly_premium_sd_bps": 2.0,
+  "three_min_noise_bps": 0.0,
+  "x1": "PASS slope nan ann 0.04",
+  "x8": "fail slope nan ann 0.31",
+  "x12": "fail slope nan ann 0.47",
+  "x24": "fail slope nan ann 0.94"
+ },
+ {
+  "hourly_premium_sd_bps": 2.0,
+  "three_min_noise_bps": 1.0,
+  "x1": "PASS slope nan ann 0.04",
+  "x8": "fail slope nan ann 0.36",
+  "x12": "fail slope nan ann 0.54",
+  "x24": "fail slope nan ann 1.07"
+ },
+ {
+  "hourly_premium_sd_bps": 2.0,
+  "three_min_noise_bps": 2.0,
+  "x1": "PASS slope nan ann 0.04",
+  "x8": "fail slope nan ann 0.36",
+  "x12": "fail slope nan ann 0.54",
+  "x24": "fail slope nan ann 1.08"
+ },
+ {
+  "hourly_premium_sd_bps": 2.0,
+  "three_min_noise_bps": 4.0,
+  "x1": "PASS slope nan ann 0.03",
+  "x8": "fail slope nan ann 0.28",
+  "x12": "fail slope nan ann 0.42",
+  "x24": "fail slope nan ann 0.83"
+ },
+ {
+  "hourly_premium_sd_bps": 2.0,
+  "three_min_noise_bps": 8.0,
+  "x1": "PASS slope nan ann 0.04",
+  "x8": "fail slope nan ann 0.32",
+  "x12": "fail slope nan ann 0.49",
+  "x24": "fail slope nan ann 0.97"
+ },
+ {
+  "hourly_premium_sd_bps": 4.0,
+  "three_min_noise_bps": 0.0,
+  "x1": "PASS slope nan ann 0.04",
+  "x8": "fail slope nan ann 0.29",
+  "x12": "fail slope nan ann 0.43",
+  "x24": "fail slope nan ann 0.86"
+ },
+ {
+  "hourly_premium_sd_bps": 4.0,
+  "three_min_noise_bps": 1.0,
+  "x1": "PASS slope nan ann 0.04",
+  "x8": "fail slope nan ann 0.34",
+  "x12": "fail slope nan ann 0.51",
+  "x24": "fail slope nan ann 1.03"
+ },
+ {
+  "hourly_premium_sd_bps": 4.0,
+  "three_min_noise_bps": 2.0,
+  "x1": "PASS slope nan ann 0.05",
+  "x8": "fail slope nan ann 0.40",
+  "x12": "fail slope nan ann 0.59",
+  "x24": "fail slope nan ann 1.19"
+ },
+ {
+  "hourly_premium_sd_bps": 4.0,
+  "three_min_noise_bps": 4.0,
+  "x1": "PASS slope nan ann 0.04",
+  "x8": "fail slope nan ann 0.28",
+  "x12": "fail slope nan ann 0.43",
+  "x24": "fail slope nan ann 0.85"
+ },
+ {
+  "hourly_premium_sd_bps": 4.0,
+  "three_min_noise_bps": 8.0,
+  "x1": "PASS slope nan ann 0.04",
+  "x8": "fail slope nan ann 0.31",
+  "x12": "fail slope nan ann 0.46",
+  "x24": "fail slope nan ann 0.93"
+ }
+]

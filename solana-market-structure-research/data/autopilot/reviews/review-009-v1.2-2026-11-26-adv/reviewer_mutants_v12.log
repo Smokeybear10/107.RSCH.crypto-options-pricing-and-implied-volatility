@@ -1,0 +1,10 @@
+{"kind": "p009", "mutant": "us_trailing_gap_ignored", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "us_leading_gap_ignored", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "premium_level_t_50", "caught": true, "how": "harness error", "where": null, "failed": null}
+{"kind": "p009", "mutant": "cde_object_body_not_bad", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "fred_DATE_header_rejected", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "capture", "mutant": "preflight_proxy_port_443", "caught": false, "how": "failed checks", "where": "capture tests", "failed": []}
+
+real	7m5.452s
+user	12m15.851s
+sys	0m29.314s

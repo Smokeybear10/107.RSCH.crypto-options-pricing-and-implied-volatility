@@ -1,0 +1,30 @@
+{
+ "T3_adjusted_primary_end_to_end": {
+  "with_P": {
+   "CB_in_events": false,
+   "CB_row": {
+    "asof_comparator": "UNRESOLVED_AVAILABILITY",
+    "availability": "UNRESOLVED_NOT_FETCHED",
+    "decision_utc": "",
+    "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+   },
+   "comparator_n_scheduled": 17,
+   "comparator_trades_on_2025-07-02": [],
+   "decision": "NOT SUPPORTED",
+   "sig_comparator_2025-07-02": "0"
+  },
+  "without_P": {
+   "CB_in_events": false,
+   "CB_row": {
+    "asof_comparator": "UNRESOLVED_AVAILABILITY",
+    "availability": "UNRESOLVED_NOT_FETCHED",
+    "decision_utc": "",
+    "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+   },
+   "comparator_n_scheduled": 17,
+   "comparator_trades_on_2025-07-02": [],
+   "decision": "NOT SUPPORTED",
+   "sig_comparator_2025-07-02": "0"
+  }
+ }
+}

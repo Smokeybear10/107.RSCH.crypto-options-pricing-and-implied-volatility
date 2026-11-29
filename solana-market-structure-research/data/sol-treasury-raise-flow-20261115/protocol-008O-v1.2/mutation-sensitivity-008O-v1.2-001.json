@@ -1,0 +1,448 @@
+{
+ "all_killed": true,
+ "applied": 32,
+ "code_sha256": "e30c1563bfdedfde9939d59bc03876750b0a05e18b1564d565b015176c1cd457",
+ "control_passes": true,
+ "killed": 32,
+ "mutants": [
+  {
+   "applied": true,
+   "failed_checks": [],
+   "how": "failed checks",
+   "killed": false,
+   "mutant_sha256": "e30c1563bfdedfde9939d59bc03876750b0a05e18b1564d565b015176c1cd457",
+   "name": "unmutated",
+   "what": "control: the frozen code, which must pass every check"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "comparator_eligibility_enforced",
+    "event_mapping_and_exclusions"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "5abde2c9698926fe70635f7b6265e3861fe5994847c17b297d1b0dbe0f6d7fb4",
+   "name": "trade_reading_dependent_primaries",
+   "what": "reading-dependent / unresolved primaries traded at file date + 1"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "comparator_eligibility_enforced"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "b18a7c947501d01d6b11989cca917bcc307db5069dd9c709b1bd44c8a240d267",
+   "name": "comparators_ignore_asof",
+   "what": "every same-issuer comparator used, eligible as of its decision or not"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "gate_csv_tampered",
+    "gate_json_status_tampered",
+    "gate_phase1_body_tampered"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "3059ac5ec9e481f7aefa95bb22cbbe328f12205a54cd39d4a96d6c6bc9a01135",
+   "name": "skip_metadata_reproduction",
+   "what": "stored 008-M outputs trusted without the frozen-validator re-run comparison"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "gate_capture_tool_swapped",
+    "gate_p008m_swapped"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "e7c8272cef0004626761b2910d4c5eabc1d89653bd564d5f48b4c996b061d9b6",
+   "name": "no_hardcoded_validator_pin",
+   "what": "p008m.py accepted when it matches the pinned list but not the frozen v1.4 sha256"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "gate_no_resolved_primary"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "bac2e26de0942227c0061837773f26f598e42ff52db34b6a74a1e8b83bac8d72",
+   "name": "accept_any_metadata_status",
+   "what": "a non-accepted 008-M status is not a DATA GATE"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "gate_inputs_pin_not_listed"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "ad305dfbcf4dfdff0119f47a3f1894355ec82399b08d8cc516fb3bf0e48bc66e",
+   "name": "inputs_pin_unchecked",
+   "what": "the 008-M inputs pin is checked neither against the list nor against the stored metadata"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "c5_unresolved_below_ten_comparators",
+    "signals_exact_with_comparator_clear_window"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "51143d6c4911e12ab574dda9db5f51ab11cbba1a28aa8f70cb9c2dd03932206f",
+   "name": "comparator_same_day_exclusion_only",
+   "what": "comparator days exclude only a same-day primary (the protocol 008 rule)"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "co_registrant_with_smaller_cik_joins_its_issuer",
+    "cofiled_comparator_joins_two_issuers",
+    "independent_replay_every_case",
+    "issuer_key_cik_components"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "5dda77d338ab0068e2ea81289c1f98a74cdded2a331790d9c19aedda94d59b92",
+   "name": "issuer_key_all_ciks",
+   "what": "every filer CIK counted as an issuer (co-registrants double counted)"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "causality",
+    "comparator_eligibility_enforced",
+    "event_mapping_and_exclusions",
+    "signals_exact_with_comparator_clear_window"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "dc36971cf82384d331c1a55d636563ccf4efa87805ea7d0291a501d3367a7671",
+   "name": "decision_on_file_date",
+   "what": "events decided on the file date instead of decision_utc (one day of look-ahead)"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "causality",
+    "independent_replay_every_case",
+    "ols_numpy_crosscheck",
+    "ols_rows_strictly_prior_matured"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "7ed3e01b11e7d94813fa228f5562fdbb5d34d4c0671f2c7f7d2972237fe691cb",
+   "name": "benchmark_immature_labels",
+   "what": "OLS rows include labels that mature after the decision (j <= T-14)"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "cash_and_return_replay",
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "8e50c882f3002ec8d49c4af48721e9e86828e6473929b74f18f0e6a024089a4a",
+   "name": "s1_cost_dropped",
+   "what": "scenario S1 charged at 0 bps instead of 10 bps per side"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "c5_unresolved_below_ten_comparators",
+    "signals_exact_with_comparator_clear_window"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "1e0bd92725800b4b5e2830015af3fd3a15d864def02d0f8d2bc6257a14e535f5",
+   "name": "comparator_window_dropped",
+   "what": "comparator days ignore the 14-day clear window and the same-day rule (v1.0 name: comparator_from_reading_dependent_days)"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "c9_bites_when_flow_is_one_issuer",
+    "expected_outcomes",
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "1b415bf05311c71f52cedc80cbf6bb9e1d4bc59a2ccb11ed043ddd48ce0fc90c",
+   "name": "c9_always_passes",
+   "what": "C9 'not one issuer' always true"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "c9_bites_when_flow_is_one_issuer",
+    "expected_outcomes",
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "e715e3464cc6c23b3904e036e08daad3b0ef68e5b5eab8de3c3c646eb6b433c3",
+   "name": "c9_interval_on_all_trades",
+   "what": "C9's interval computed on all trades, not those without the top issuer"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "db44a2becdcd88ce372b2646887b3bb4bd35e2eef6530031970b508db1d300a4",
+   "name": "c3_interval_on_gross_returns",
+   "what": "C3's bootstrap interval computed on gross r instead of net S1"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "de7225ce856a954649c9e31dd2714aca137ba919e0c2674670a800d8cb2a7e74",
+   "name": "c5_comparator_side_not_resampled",
+   "what": "C5 interval: comparator mean held at its sample value in every replicate"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "c5_unresolved_below_ten_comparators",
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "6da43a14ea13fb4dccd3fcf81022ac14e5f33a9a13ff98c5db148f4bfe78d087",
+   "name": "comparator_minimum_5",
+   "what": "C5 needs 5 resolved comparator trades instead of 10"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "4b50a5032163db8d024068094d4f2f5e4f7bab8d2f01a52ba0489275a66319e7",
+   "name": "comparator_cash_legs_one_day_long",
+   "what": "comparator cash replay holds 15 days instead of 14"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "gate_denominators_tampered"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "abcf652610dc9a4b1d155622840787b69bb9d0562d76f32f7ad82dfcfe20b301",
+   "name": "denominators_from_stored_unverified",
+   "what": "R2 reverted: no self-digest check, and denominators and counts copied from the stored file"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "gate_capture_record_missing"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "e11a703afa58c41ecaa97421cbb9627907074e9c5f006c71b41495ee861e3bb7",
+   "name": "capture_record_not_required",
+   "what": "note C reverted at stage A: a missing capture record is not a DATA GATE"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "gate_record_digest_field_edited",
+    "gate_runs_forged_outputs_regenerated"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "9380f30adc57f227c2b73a0c3c9f377e97b698119cbfdcf66650af797d23903a",
+   "name": "capture_record_contents_unchecked",
+   "what": "note C reverted at stage B: the capture record is read but its hashes are not compared"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "co_registrant_with_smaller_cik_joins_its_issuer",
+    "cofiled_comparator_joins_two_issuers",
+    "independent_replay_every_case",
+    "issuer_key_cik_components"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "370b457f327abecd9ca92906838eeef917f57fdf6e3de19ffbef4df2b0dea21a",
+   "name": "issuer_min_cik",
+   "what": "R7 reverted: the issuer is the smallest filer CIK of each filing (008-O v1.0)"
+  },
+  {
+   "applied": true,
+   "caught_by_intended_check": true,
+   "failed_checks": [
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "intended": [
+    "independent_replay_every_case"
+   ],
+   "killed": true,
+   "mutant_sha256": "a62262dce12f479f1d1e878a778a3e7b102ee541a4f5047cfadb6edaf9e27807",
+   "name": "schedule_next_decision_T15",
+   "what": "one-position schedule: next decision T+15 instead of T+14"
+  },
+  {
+   "applied": true,
+   "caught_by_intended_check": true,
+   "failed_checks": [
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "intended": [
+    "independent_replay_every_case"
+   ],
+   "killed": true,
+   "mutant_sha256": "f88a370b82915c395c70b7e4cda9ab001ff092553b88f5a84bf2138922da5ab5",
+   "name": "schedule_overlap_one_day",
+   "what": "next decision T+13 (overlapping legs)"
+  },
+  {
+   "applied": true,
+   "caught_by_intended_check": true,
+   "failed_checks": [
+    "cofiled_comparator_joins_two_issuers"
+   ],
+   "how": "failed checks",
+   "intended": [
+    "cofiled_comparator_joins_two_issuers"
+   ],
+   "killed": true,
+   "mutant_sha256": "bb2a888f30c4111c827d48e522287b94d4284660f230049907fc5a0d07350892",
+   "name": "issuer_components_primaries_only",
+   "what": "CIK components built from primary rows only, not the whole accession table"
+  },
+  {
+   "applied": true,
+   "caught_by_intended_check": true,
+   "failed_checks": [
+    "comparator_eligibility_enforced",
+    "event_mapping_and_exclusions"
+   ],
+   "how": "failed checks",
+   "intended": [
+    "event_mapping_and_exclusions"
+   ],
+   "killed": true,
+   "mutant_sha256": "6dcc17cd37028441882841922ed7f2f5b25f295fbded30e517d8e95a403140b9",
+   "name": "comparator_exclusions_misreported",
+   "what": "untimed comparators counted twice in the reported exclusions"
+  },
+  {
+   "applied": true,
+   "caught_by_intended_check": true,
+   "failed_checks": [
+    "gate_record_digest_field_edited"
+   ],
+   "how": "failed checks",
+   "intended": [
+    "gate_record_digest_field_edited"
+   ],
+   "killed": true,
+   "mutant_sha256": "29363dcc485df4f11190c08bf7e0cb483e1df487ed3ffde2fa1f355a87416f89",
+   "name": "capture_record_digest_field_unchecked",
+   "what": "the record's metadata digest field is not compared (the file hashes still are)"
+  },
+  {
+   "applied": true,
+   "caught_by_intended_check": true,
+   "failed_checks": [
+    "independent_replay_every_case",
+    "ols_numpy_crosscheck"
+   ],
+   "how": "failed checks",
+   "intended": [
+    "independent_replay_every_case"
+   ],
+   "killed": true,
+   "mutant_sha256": "5e52447098b70563abc2d488566df15600f3cb46d1987a1fbdf5dab0161c2741",
+   "name": "yhat_without_btc_term",
+   "what": "the OLS forecast drops the BTC momentum term"
+  },
+  {
+   "applied": true,
+   "caught_by_intended_check": true,
+   "failed_checks": [
+    "gate_record_names_another_capture_tool"
+   ],
+   "how": "failed checks",
+   "intended": [
+    "gate_record_names_another_capture_tool"
+   ],
+   "killed": true,
+   "mutant_sha256": "4d410211fb85657bd45cfbec39aac490c3044a44f2c12f9a922d7ad87aa96a64",
+   "name": "record_tool_hashes_unchecked",
+   "what": "F6 reverted: the record's tool hashes are not compared with the frozen tools"
+  },
+  {
+   "applied": true,
+   "caught_by_intended_check": true,
+   "failed_checks": [
+    "gate_record_names_another_list"
+   ],
+   "how": "failed checks",
+   "intended": [
+    "gate_record_names_another_list"
+   ],
+   "killed": true,
+   "mutant_sha256": "2a1c84b4f05882b67a6af18736ff398da9cd439b04f308022fac7693a4434367",
+   "name": "record_list_hash_unchecked",
+   "what": "F6 reverted: the record's list hash is not compared with the pinned list"
+  },
+  {
+   "applied": true,
+   "caught_by_intended_check": true,
+   "failed_checks": [
+    "gate_record_stopped_before_metadata"
+   ],
+   "how": "failed checks",
+   "intended": [
+    "gate_record_stopped_before_metadata"
+   ],
+   "killed": true,
+   "mutant_sha256": "391874dbe8a66b76c7970afe29a01dd2b428b608cfe3bd3027e51b07a6e270c9",
+   "name": "record_stop_step_unchecked",
+   "what": "F6 reverted: a record that stopped before the metadata step is accepted"
+  },
+  {
+   "applied": true,
+   "caught_by_intended_check": true,
+   "failed_checks": [
+    "gate_capture_tool_swapped"
+   ],
+   "how": "failed checks",
+   "intended": [
+    "gate_capture_tool_swapped"
+   ],
+   "killed": true,
+   "mutant_sha256": "cc77a3cfe4775e9b302f5e4d26f0528864db6a79c1d8cc47603b8442d1b776bc",
+   "name": "capture_tool_pin_unchecked",
+   "what": "F6 reverted at stage A: the list need not pin the frozen capture tool and runner"
+  }
+ ],
+ "runtime": {
+  "machine": "x86_64",
+  "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "wall_seconds": 1020.0
+ },
+ "subset": null,
+ "test_sha256": "394e06d00965d41cfca4308d51bce4c6bbd51cc3767627af4e4cfa6d2fc778f1",
+ "v1_2_mutants": 10,
+ "v1_2_mutants_caught_by_an_intended_check": 10,
+ "what": "mutation sensitivity of test_p008o.py v1.2 against deliberate defects in p008o.py v1.2 (fixtures only)"
+}

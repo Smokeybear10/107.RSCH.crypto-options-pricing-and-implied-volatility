@@ -1,0 +1,14 @@
+{
+  "status": "PROPOSED_SOURCE_SCHEMA_ONLY_AWAITING_ROOT_FREEZE",
+  "purpose": "Source schema only; no supplies, ratios, predictors, prices or outcomes",
+  "manifest_file": "probe.PROPOSED.manifest.json",
+  "limits": {
+    "reads": 2,
+    "total_bytes": 5000000,
+    "body_bytes": 3000000,
+    "seconds": 120,
+    "spacing_s": 1.1,
+    "min_free_bytes": 5000000000,
+    "study_bytes": 15000000
+  }
+}

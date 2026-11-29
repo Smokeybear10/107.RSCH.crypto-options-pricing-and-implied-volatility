@@ -1,0 +1,54 @@
+{
+  "observed_at_utc": "2026-11-15T22:06:33.472275+00:00",
+  "previous_checkpoint": "20261115-213749-native-dq003-frozen-one-pilot-running.json",
+  "status": "DQ003_SHORT_NATIVE_RUN_INDEPENDENTLY_ACCEPTED_NEXT_DISTINCT_SOL_PREMIUM_TEST_RUNNING",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model_visible": "Opus 5.5",
+  "effort_visible": "Max",
+  "ui_evidence": [
+    "Claude idle after2.1.1;Opus5.5Max verified before one new prompt.",
+    "New economic-test prompt submitted;Claude is responding."
+  ],
+  "last_reviewed_result": {
+    "verdict": "DATA-QUALITY PASS FOR ONE FROZEN SHORT NATIVE RUN",
+    "evidence_path": "/Users/thomasou/sol-research-staging-20261115/data/lst-recorder-v2-20261115/pilot-dq-003-native-result.json",
+    "evidence_sha256": "c1abce376d727a2d9aefbae343f6d3e5b255badfeaa2481740fb4a6d5abff6d5",
+    "reads": 56,
+    "preflight_reads": 4,
+    "collection_reads": 52,
+    "response_bytes": 586482,
+    "http_200": 56,
+    "guards_misses_problems": 0,
+    "window_wall_s": 600.003,
+    "stopped_monotonic_s": 599.996,
+    "controller_elapsed_s": 603.274,
+    "window_qualification": "Frozen max(wall,monotonic)>=600 rule; no claim of600monotonicseconds.",
+    "frozen_pins_matching": 16,
+    "combined_audit_accepted": true,
+    "independent_metadata_accepted": true,
+    "alpha_or_execution_fill_conclusion": false,
+    "known_qualification": "Standalone verifier stream gap mitigated prospectively by pinned label-derived root auditor; normal mock passes, wrong-stream fixture fails."
+  },
+  "last_prompt": {
+    "sent_this_check": true,
+    "scope": "One distinct SOL economic mechanism: common-currency Coinbase spot premium predicts subsequent SOL appreciation beyond recent SOL/BTC returns/time-of-day, continuation direction fixed before outcomes.",
+    "required_freeze": "New unused protocol before outcomes: sources/types/coverage,bar timing/availability lag,stablecoin/USD normalization,one horizon/rule,baselines,train-only scaling,chronology/dependence,cost/cash rules,rejection criteria and exposure manifest.",
+    "data": "Prefer existingoffline and matched CoinbaseSOLUSD/BinanceSPOTSOLUSDT; do not substitute perps or assumeUSDTpeg. Missingalignment=>DATA GATE. Reusedoutcomes not untouchedholdout.",
+    "retrieval_cap": "Only ifneeded: <=120 dataHTTPreads,25MB,15min;smaller per-source budget frozen before reads;publishedrate limits;stop on transport/auth/rateerrors. No keyed/paidapi without verified includedquota.",
+    "financial_scope": "1000/10000USD long/cash,no leverage,doubleallocation or favorablecandlefills. Missing historicalexecutablequotes/depth/availability=>conditional signal/cost diagnostic,notvalidatedprofit. Positivecandidate needsuntouched/execution/cost/latency/adverseselectionchecks.",
+    "preservation": "Keepdataqualityrecorderfrozen;no rerun/extension/newforwardcollector. LSTscientificlead remainsunresolved,005b unavailable;alloriginalfails retained.",
+    "restrictions": "No financialactions,account/access/task/powersettings,othermessages,commits/pushes,READMEchurn,broadchecksumregeneration,pausedgoalrestart orfolderrestoration. Narrowverifiedinventoryupdatesonly."
+  },
+  "active_experiments": {
+    "collectors": "NONE;nativepilotfinished21:47:24.505261Z and no recorder process remains.",
+    "current_work": "Claude designing/freezing and testing distinct SOLspot-premium mechanism; no outcome reviewed yet.",
+    "old_runs": "dq002FAIL;rec24STOP-DATA;005bscientificresult unavailable."
+  },
+  "new_prompt_sent": true,
+  "verified_alpha": false,
+  "new_completed_trading_result": false,
+  "consecutive_external_blocker_checks": 0,
+  "notification_decision": "NOTIFY",
+  "notification_reason": "First independently accepted bounded native live recording run;material data-quality milestone only,not alpha.",
+  "next_step": "Let Claude finish without duplication. Inspect frozen protocol/data manifests and result; independently replay any claimed positive and audit execution/capital/untouched-data claims. Preserve rejects;no auto-funding/deployment."
+}

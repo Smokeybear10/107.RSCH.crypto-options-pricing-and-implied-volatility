@@ -1,0 +1,120 @@
+{
+  "every_mutant_caught": true,
+  "protocol_code_sha256": "f101593dc6a615f596a1d74a29ba983b6360d0e814662f02f7ddc267a87449a8",
+  "results": {
+    "asof_uses_any_primary_of_issuer": {
+      "code_sha256": "02f7154cc4b1d7be01c6583e66c19cf938db23e42c7a40f8f0a70de4b548ae97",
+      "failed_checks": [
+        "baseline_every_accession_class_and_asof_as_planted",
+        "counts_as_planted",
+        "utc_encoding_detected_and_table_identical"
+      ],
+      "mutation": {
+        "new": "earlier = [p for p in prim if set(p['ciks'].split(';')) & mine]",
+        "old": "earlier = [p for p in prim if set(p['ciks'].split(';')) & mine and p['_dec'] < r['_dec']]"
+      }
+    },
+    "cutoff_treated_as_22h": {
+      "code_sha256": "091c68444e43090e6506ea95c4489fee107b46b433d3c2118456772e6a146a12",
+      "failed_checks": [
+        "baseline_every_accession_class_and_asof_as_planted",
+        "baseline_status_accepted",
+        "baseline_timezone_reading_ET",
+        "budget_edge_1_page_plus_19_ciks_ok",
+        "calendar_decision_margin_at_least_90_min",
+        "conditional_and_in_kind_filings_keep_proxy_label",
+        "counts_as_planted",
+        "decision_mapping_edges",
+        "utc_encoding_detected_and_table_identical"
+      ],
+      "mutation": {
+        "new": "CUTOFF = datetime.time(22, 0, 59)",
+        "old": "CUTOFF = datetime.time(17, 30, 0)"
+      }
+    },
+    "filing_date_consistency_ignored": {
+      "code_sha256": "88a2edd7e95c387b045a679b5e4274465e3449455e7ad64f432ba6718ec6df7d",
+      "failed_checks": [
+        "baseline_every_accession_class_and_asof_as_planted",
+        "counts_as_planted",
+        "utc_encoding_detected_and_table_identical"
+      ],
+      "mutation": {
+        "new": "        if False:\n            out['availability'] = A_ADJ",
+        "old": "        if fd != d_a:\n            out['availability'] = A_ADJ"
+      }
+    },
+    "phase2_fetches_every_issuer": {
+      "code_sha256": "ffb5fe81a8d52f829530c41763a082d4d9dd2ef8d3710ef1db92f4dd6def2f03",
+      "failed_checks": [
+        "baseline_every_accession_class_and_asof_as_planted",
+        "counts_as_planted",
+        "event_class_gate_counts_primary_documents",
+        "no_primary_universe_valid",
+        "phase2_plan_exact_allowlisted_min_cik_per_primary",
+        "unplanned_phase2_retrieval_gates",
+        "utc_encoding_detected_and_table_identical"
+      ],
+      "mutation": {
+        "new": "    fetch = sorted(set(a['ciks'][0] for a in acc.values()))",
+        "old": "    fetch = sorted(set(a['ciks'][0] for a in acc.values() if a['primary']))"
+      }
+    },
+    "shard_health_ignored": {
+      "code_sha256": "99205b3fe248b25a1269ecf3d82b9f6b0827e3a9ba8a8499906347432dd75730",
+      "failed_checks": [
+        "gate_shard_failed",
+        "gate_shard_failures_listed",
+        "gate_shard_sum",
+        "gate_shards_missing"
+      ],
+      "mutation": {
+        "new": "        sp = None\n",
+        "old": "        sp = shards_problem(data.get('_shards'))\n"
+      }
+    },
+    "timed_out_ignored": {
+      "code_sha256": "d4de1176fc906d53a7c19aea868aa818a28d72c12fb935be8664d94bc8c1dd13",
+      "failed_checks": [
+        "gate_timed_out",
+        "gate_timed_out_missing"
+      ],
+      "mutation": {
+        "new": "        if False:\n",
+        "old": "        if to is not False:\n"
+      }
+    },
+    "timezone_always_et_digits": {
+      "code_sha256": "29ee5df7cbd8e0378532aa6fe7f2072cafc76d4aa019c689c0a88204e4a0ce5d",
+      "failed_checks": [
+        "utc_encoding_detected_and_table_identical"
+      ],
+      "mutation": {
+        "new": "    out['chosen'] = H_ET\n    return out",
+        "old": "    out['chosen'] = best\n    return out"
+      }
+    },
+    "ua_attestation_ignored": {
+      "code_sha256": "e7d9e5cca3d4971b00d30977180c06a52b23b545a5e6e37ed410b63e007a2b42",
+      "failed_checks": [
+        "gate_phase1_ua_missing",
+        "gate_phase2_ua_missing"
+      ],
+      "mutation": {
+        "new": "    if False:",
+        "old": "    if rec.get('user_agent_declared') is not True:"
+      }
+    },
+    "unmutated": {
+      "code_sha256": "f101593dc6a615f596a1d74a29ba983b6360d0e814662f02f7ddc267a87449a8",
+      "failed_checks": [],
+      "mutation": null
+    }
+  },
+  "runtime": {
+    "machine": "x86_64",
+    "python": "3.13.18",
+    "system": "Linux"
+  },
+  "what": "Protocol 008-M fixture sensitivity: seeded mutants of p008m.py against test_p008m.py"
+}

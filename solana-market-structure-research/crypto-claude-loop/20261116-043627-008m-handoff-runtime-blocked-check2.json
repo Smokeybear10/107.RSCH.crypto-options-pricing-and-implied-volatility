@@ -1,0 +1,47 @@
+{
+  "automation_id": "continue-crypto-research-with-claude",
+  "checked_utc": "2026-11-16T04:36:27.988791+00:00",
+  "prior_checkpoint": "/Users/thomasou/sol-research-staging-20261115/crypto-claude-loop/20261116-040935-008m-cloud-freeze-handoff-runtime-blocked-check1.json",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "access_check": {
+    "attempts_this_check": 1,
+    "result": "failed to start Node runtime: No such file or directory (os error 2)",
+    "current_chat_running_or_idle": "Unable to inspect; last successful observation was completed008M response under Opus5.5 Max.",
+    "model_currently_verified": false
+  },
+  "external_access_blocker_consecutive_checks": 2,
+  "blocker_fingerprint": "CUA Node runtime cannot start: ENOENT",
+  "last_reviewed_result": {
+    "protocol": "008-M metadata-only preparation",
+    "status": "CLOUD_REPORTED_FREEZE_LOCAL_HANDOFF_UNVERIFIED",
+    "source_review_path": "/Users/thomasou/sol-research-staging-20261115/data/sol-treasury-raise-flow-20261115/root-source-handoff-review-008M-001.json",
+    "source_review_sha256": "947d247ed97c56d03c2dfea7399191815c4102c3140893f8311205d49028e00e",
+    "financial_outcomes": false,
+    "local_protocol_folder_or_archive_found": false
+  },
+  "prompt": {
+    "new_prompt_sent_this_check": false,
+    "last_completed_prompt": "008-M source/metadata repair request, exact text remains latest user message in authorized Claude chat.",
+    "pending_followup": "Finish durable handoff of the already-frozen archive/checksum after access recovers; verify model first. Do not duplicate preparation or message elsewhere."
+  },
+  "active_experiment": "008-M cloud-reported preparation complete; archive transfer/local code review pending external UI-runtime recovery. Original008 remains untested,007a rejection preserved.",
+  "source_inventory": {
+    "path": "/Users/thomasou/.codex/context/research-sources.json",
+    "sha256": "5d107a2dc952f05ca170d4be7734c73cf36796564ff6850023574819d3259b74",
+    "updated_this_check": false,
+    "note": "Latest checkpoint is authoritative for consecutive blocker counter; inventory pending-handoff record still reflects first blocked check."
+  },
+  "automation_paused": false,
+  "target_EDGAR_requests_this_check": 0,
+  "market_data_GETs_this_check": 0,
+  "real_financial_outcomes_this_check": 0,
+  "new_collectors_started": false,
+  "actual_trades_or_money_movement": 0,
+  "paused_old_goal_resumed": false,
+  "missing_original_folder_restored": false,
+  "notification": {
+    "decision": "DONT_NOTIFY",
+    "reason": "Second consecutive check of the same external-access blocker; user requested notification/pause only after three. No new economic result or newly identified immediate action."
+  },
+  "next_check": "Read newest checkpoint/inventory. Try existing CUA access once. If identical startupENOENT persists, this is check3: notify Thomas once and pause ONLY continue-crypto-research-with-claude via discovered automation_update API, preserving its prompt/notification intent. Read applicable openai-docs skill if changing Codex automation. Do not resume paused old goal or recreate originalcwd. If access recovers, clear blocker count, verify exact chat/model and acquire full-hash archive safely before extraction/review; no target retrieval or financial run is approved."
+}

@@ -1,0 +1,2 @@
+ctrl_c_at_first_phase2_get {"capture_exception": "KeyboardInterrupt", "record_written": true, "phase2_STOPPED": true, "gate_A_problems": [], "decision": "NOT SUPPORTED"}
+stop_before_run_phase_try {"capture_exception": "KeyboardInterrupt", "record_written": true, "phase2_STOPPED": true, "gate_A_problems": [], "decision": "NOT SUPPORTED"}

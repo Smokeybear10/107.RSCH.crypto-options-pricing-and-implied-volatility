@@ -1,0 +1,26 @@
+{
+  "completed_before_any_public_pilot_request": true,
+  "python": "native CPython3.10.21",
+  "reported_by": "independent code agent and focused reviewer",
+  "tests_passed": 34,
+  "tests_total": 34,
+  "includes": [
+    "original22mock checks",
+    "latefsync/presend deadline and cap cases withzero calls",
+    "301/302/303/307/308 local redirect nofollow",
+    "302recorded once thenstop",
+    "full600second fakeclock52reads"
+  ],
+  "code_hashes": {
+    "lst_recorder_v2_0_1.py": "e636a97d3b0639f08a552e68c6be17764c59d92b508641866784daa7a86719b2",
+    "test_recorder_v2_0_1.py": "84be8b4b535096d2df7c5b3e9597c2a525ad1343c7dfe6fdebe6160135592d35"
+  },
+  "original_frozen001_hashes_unchanged": 9,
+  "critical_review_blockers": 0,
+  "acceptance_limits": [
+    "Independent deadline audit stillrequired",
+    "Inspect stoppedreasonandverifierfields,notexitcode",
+    "Elapsedmonotonic>=600 required",
+    "Sockettimeoutisnotexternalprocessdeadline"
+  ]
+}

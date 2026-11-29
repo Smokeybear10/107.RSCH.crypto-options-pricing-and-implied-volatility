@@ -1,0 +1,277 @@
+{
+ "what": "protocol-006 addendum 006a evidence manifest (append-only; no network; no change to frozen or original files)",
+ "created_utc": "2026-11-15T23:10:23.990217+00:00",
+ "evidence_files": [
+  {
+   "path": "evidence-006a/c-crosscheck-001.json",
+   "bytes": 1118,
+   "sha256": "bd3dcffd717d21508beba803b814598fed5d9966958cbeb36156ca964b8b60dc"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/bodies-manifest.json",
+   "bytes": 15209,
+   "sha256": "c68e047de59a404d7d3d76f508d6db152e4730dc2a4f18f152c85c17aee0d258"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k38.json",
+   "bytes": 16610,
+   "sha256": "be191eb2dee325a0a57297b65f1e36a3941f01052a5f7f59f17db1072ed9469f"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k39.json",
+   "bytes": 16580,
+   "sha256": "aefb7cfbf924b49fa387037cc4bef884b88d673bbff235eae3f29d497bb49271"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k40.json",
+   "bytes": 16580,
+   "sha256": "f110a50c6d0eca0be8ba81500d46bce242652bb279a23c622f50d134c5ac6cfc"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k41.json",
+   "bytes": 16555,
+   "sha256": "323d440c592ef5522364140164e12c1d3a7f43f8af0d742b7a9768eac3add2aa"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k42.json",
+   "bytes": 16619,
+   "sha256": "6b7d1e2116478d1f149ae98f92cb34886e9723b3b10940327076b69cd1b6c644"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k43.json",
+   "bytes": 16593,
+   "sha256": "f07718832d65955e835af2b35f3898a725e8d5d262f996e824ec503b6f183faf"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k44.json",
+   "bytes": 16609,
+   "sha256": "0c73f8a2e88512a8f9bd9a8ab060afc446b318027cf83baf10ca443004f15733"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k45.json",
+   "bytes": 16663,
+   "sha256": "d51316fd3989457d5d524080abcfa17b1be96ef225e825adf77b10c23718e0b8"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k46.json",
+   "bytes": 16626,
+   "sha256": "f03e6edf029ddada3c5e3996315c26e299d7e5dc16e3e5afd3dd2c7881caf52c"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k47.json",
+   "bytes": 16615,
+   "sha256": "2dac24e4f8f5a6c88fe80e7acfd7cbe6375b89ecde025d136671230fca66f726"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k48.json",
+   "bytes": 16620,
+   "sha256": "ed891a999ff91619715458fd64d44dac1d505a1d08414efddbb35beaaedb301f"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k49.json",
+   "bytes": 16646,
+   "sha256": "257bcba5f9a0eefb187e8e8fc77b0c8a0e12f4b89a3cc7219ac5d463bb64f9ed"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k50.json",
+   "bytes": 16347,
+   "sha256": "749200d11d781b97759629c1c52d28de364057429198073113a5f370b528da18"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k51.json",
+   "bytes": 16648,
+   "sha256": "46b80a11d4b67c1dc2b866e550acdc05afe23f03be2658622fcc7a6be02ac373"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k52.json",
+   "bytes": 16669,
+   "sha256": "118ec5e79ef292e3a005b9aa5707d2435b2260140765948ccd59fdf5b261a626"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k53.json",
+   "bytes": 16596,
+   "sha256": "83a52298374953e9ded18fd1b353b6c93e0b68736fec4b9b2939ab44fa0a7da7"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k54.json",
+   "bytes": 16639,
+   "sha256": "becdfb0bfc548d2bea1ea40a5d982a094ea504617a4da1710696c917d7c1158a"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k55.json",
+   "bytes": 16592,
+   "sha256": "066fee556f239c20fb2ebb3d4f0d946520ff11772a7d30e89db3b166c97420f4"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k56.json",
+   "bytes": 16623,
+   "sha256": "6e8e77e000af4f41526d01091c7811ca9191a8f8dbea24620dffead26eff78b2"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k57.json",
+   "bytes": 16577,
+   "sha256": "346de2da45d050f950a76a45e456a5cd5f82da92ffbf3ee3b625c11e57106046"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k58.json",
+   "bytes": 16362,
+   "sha256": "ef532b7ed557d989763a5b3f625c77ae61f07a6ad8d207e15cb79442a6bd98bf"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k59.json",
+   "bytes": 15447,
+   "sha256": "0cc3ffd94ce345e2201bc49417a3cbb8034f542430dd7ccc9294fcd0d43d0532"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k60.json",
+   "bytes": 15495,
+   "sha256": "84cb77c6752a94dd584bd024dbcd11f2a228983e7576d3f9ac35676cbe7db56d"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k61.json",
+   "bytes": 15437,
+   "sha256": "9d844e537fa48aede251f79d2ccdc902ee992d131a0313e359eb7b944ce73275"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k62.json",
+   "bytes": 15410,
+   "sha256": "871a927374fc00c1a814996346f57fa3064442acc9fea508ab36a347bb3cfab2"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k63.json",
+   "bytes": 15451,
+   "sha256": "20151db55d64a9c1b2fa890f10b58166f24dc26a6246401f2176725aa91184f0"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k64.json",
+   "bytes": 15437,
+   "sha256": "4267a110cb4279c0c19a3f8a3a17675cb7c718cf5b0f129f6fd8f192cfb364fb"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k65.json",
+   "bytes": 15364,
+   "sha256": "fa1c735bc713b2a88ecf5416e373b0813e130a0d2f37f7c5cd5c30851a3d5a2e"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k66.json",
+   "bytes": 15181,
+   "sha256": "f834f63b95674819b4c074932dde93e4026dab7a14ccb189d0f2d27a32333510"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k67.json",
+   "bytes": 15411,
+   "sha256": "480580cce26782449aacb0b0bba48b379b72df94ba45931097c8b7bf2da24fbf"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k68.json",
+   "bytes": 15395,
+   "sha256": "668393a52fc2e815f0014409bce177cc1195cc874a02c1cacf53852ad8a2d33f"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k69.json",
+   "bytes": 15417,
+   "sha256": "0628d8dd00c38e574fb88701e4b488aec295dcbce85f1491d6a1770f4d92aabd"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k70.json",
+   "bytes": 15444,
+   "sha256": "acf0109f00e442b88249fc8c2094da39c70b0c5337224ddee57a6b1f41e09d0c"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k71.json",
+   "bytes": 15375,
+   "sha256": "9397d628a16b8911c62734797449cad56c182f764bdf5a03e8a6e019ee804f11"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k72.json",
+   "bytes": 15328,
+   "sha256": "f218cb5a564903e5ef2c4da58e6c9e8e1b4123e995471f36aa03e205c1cfc2a3"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k73.json",
+   "bytes": 15361,
+   "sha256": "680110d8f59b9d70a0183a49c2485ad3f9c8609967f5646199ee7547a02a16e9"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k74.json",
+   "bytes": 15478,
+   "sha256": "dfd0f1bcaff297d7d1da6cf18e48ec44e308dab5aebbbdd95edfaa38f584f6b7"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k75.json",
+   "bytes": 16499,
+   "sha256": "c247287e80b187743ad9e4af33887f2fe627dac9c820ebc9efac64c22ee22ac2"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k76.json",
+   "bytes": 16351,
+   "sha256": "1823de0c9f7426d608b0e1e9e01a45cfae83956f98ceb881fa07d9bd908fa4cb"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k77.json",
+   "bytes": 16648,
+   "sha256": "0d10eefe294d5954359859f1ee10ddf422dd5680a9383655c48dc6bdbf4446b2"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k78.json",
+   "bytes": 16562,
+   "sha256": "1c0ef79dac20c7941126ab67f689e0d3edb9ff0dc29eb4f33a8ea4d696ce542f"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k79.json",
+   "bytes": 16488,
+   "sha256": "831f064fbfced425a254db0f5c1ec95250f54cdfa2569357f6869ee5a8eba981"
+  },
+  {
+   "path": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k80.json",
+   "bytes": 15512,
+   "sha256": "2d594ce2aa561d0363090e52513b99466b049f82674a2bb089e8553c434b9711"
+  },
+  {
+   "path": "evidence-006a/export_recovered_c_bodies.py",
+   "bytes": 2584,
+   "sha256": "1710bcd3965c44def6d6379dd7d9a8d2f6e524c942916dcd7c66e0c0151f8ec6"
+  },
+  {
+   "path": "evidence-006a/recover_c_from_local_capture.py",
+   "bytes": 5424,
+   "sha256": "2d5cbc66d483eb6297b0393d6db911acfd3e0ae97a7917eaa41a2f26aa91f440"
+  },
+  {
+   "path": "evidence-006a/surviving-run-timing-001.json",
+   "bytes": 1460,
+   "sha256": "0b666b888431d8494fccb0c948776f108801d146c2230895d6fd05371229bff6"
+  }
+ ],
+ "evidence_bytes_total": 718655,
+ "existing_packet_sha256": {
+  "protocol-006.md": "13e924978cbcd22ebbf5e41c0e7d18fbb252035154f00bfb7522c04d368796ae",
+  "p006.js": "ff5e9aae9e061d10fb156be77bb6f9125f8d6e33f709f52918222edfa97a201c",
+  "p006_check.py": "161387361129ab4bfb6ec85c7c42db739a6e492a876d789f2480c471499982b9",
+  "protocol-006-manifest.json": "b57b36175da3e930af174384597bf8f8d2ca5848e0e98dab460666fda4e8037e",
+  "protocol-006.frozen": "827092d18dc0607ba13b1b03a1e127e30e692dfd71f133b009c1885fde57bcab",
+  "results-006.md": "8a7cd2ef5955add9c2d18774c4420f1e82cf4e9d6c498bb4a2e999c676a20f74",
+  "results-006.json": "21658a668c6ef073bee93fb214c20a289b400bc78355393fefa72b6bbddb5290",
+  "run/receipts-001.txt": "dcc19c4d4463d579073d999b111b2ee81604b52052f5aabda6d71b35cfe5eee4",
+  "run/p006-export-001.json": "19d59536a9a9cb6b5e09297318b998c1b05b426418ab9f31502252d72e16904b",
+  "run/js-stats-001.json": "045739d30c8cdf5ca3b22b4ebd36bdbcc8e3a1e30481b3b70125717b863d7131",
+  "run/py-recheck-001.json": "43a7b4f73766957b80d6c7aee205d8b168839a3e285f81ba2784a8b864d24258",
+  "run/adapt_export.py": "4ee6b1eb4f19fe0eb78c3bb50df66dadb6f4312d7df5fc6b7e4575697f6a3841",
+  "independent-review-006-001.json": "6fc942dac4cd20882936d967f0f3bd80ddb741036bba41258d6d9beaaac56367",
+  "offline-checks/synthetic-tests-001.json": "679895227155bc292e6f4e008d2d68362d18e2f3c49888d4305ba53b59e5cb09"
+ },
+ "pre_existing_capture_sha256": {
+  "../shared-coinbase-SOL-USD-1h/coinbase-SOL-USD-1h-2021-12-01_2026-11-15.csv": "5e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae"
+ },
+ "recovered": {
+  "coinbase_sol_usd_bodies": "43 of 119 original response bodies, rebuilt from the pre-existing capture (rule R1), each equal to its original receipt in byte length and sha256",
+  "C_grid_series": "all 12,422 grid hours with a Coinbase SOL-USD close (10 hours absent, as in the run)"
+ },
+ "missing": [
+  "34 Binance spot monthly zips (SOLUSDT 17, BTCUSDT 17): no local copy",
+  "42 Coinbase USDT-USD response bodies: no local copy",
+  "aligned B, U, X grid and the canonical input digest 0942f5a2dce444e7742ee80b6212cb1d016e4e5df5e13a44edbc51d028a906ae",
+  "per-request start/end receipt times (only batch-level times survive)"
+ ],
+ "replay_status": "DATA-PROVENANCE/REPLAY GATE: full p006.js and p006_check.py hourly replay impossible from local files"
+}

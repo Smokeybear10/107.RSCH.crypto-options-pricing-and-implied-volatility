@@ -1,0 +1,2301 @@
+{
+ "summary": {
+  "cases": 28,
+  "x1": {
+   "PASS": 10,
+   "fail": 0,
+   "unverifiable": 18
+  },
+  "x-1": {
+   "PASS": 0,
+   "fail": 10,
+   "unverifiable": 18
+  },
+  "x2": {
+   "PASS": 8,
+   "fail": 2,
+   "unverifiable": 18
+  },
+  "x0.5": {
+   "PASS": 2,
+   "fail": 8,
+   "unverifiable": 18
+  },
+  "x3": {
+   "PASS": 0,
+   "fail": 10,
+   "unverifiable": 18
+  },
+  "x8": {
+   "PASS": 0,
+   "fail": 10,
+   "unverifiable": 18
+  },
+  "x12": {
+   "PASS": 0,
+   "fail": 10,
+   "unverifiable": 18
+  },
+  "x24": {
+   "PASS": 0,
+   "fail": 10,
+   "unverifiable": 18
+  },
+  "x100": {
+   "PASS": 0,
+   "fail": 10,
+   "unverifiable": 18
+  },
+  "x1_unverifiable_cases": [
+   [
+    "mean 0.0 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+    0.00142,
+    0.00089
+   ],
+   [
+    "mean 0.0 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+    0.00171,
+    0.00107
+   ],
+   [
+    "mean 0.0 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+    -0.00539,
+    0.00337
+   ],
+   [
+    "mean 0.0 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+    0.00505,
+    0.00316
+   ],
+   [
+    "mean 0.1 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+    0.00379,
+    0.00237
+   ],
+   [
+    "mean 0.1 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+    0.00173,
+    0.00108
+   ],
+   [
+    "mean 0.1 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+    0.00269,
+    0.00168
+   ],
+   [
+    "mean 0.1 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+    -0.00257,
+    0.0016
+   ],
+   [
+    "mean 0.2 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+    0.00903,
+    0.00564
+   ],
+   [
+    "mean 0.2 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+    0.00913,
+    0.00571
+   ],
+   [
+    "mean 0.2 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+    0.01256,
+    0.00785
+   ],
+   [
+    "mean 0.2 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+    0.01462,
+    0.00914
+   ],
+   [
+    "mean 0.3 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+    0.01105,
+    0.0069
+   ],
+   [
+    "mean 0.3 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+    0.00995,
+    0.00622
+   ],
+   [
+    "mean 0.3 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+    0.01874,
+    0.01171
+   ],
+   [
+    "mean 0.5 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+    0.01891,
+    0.01182
+   ],
+   [
+    "mean 0.5 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+    0.02168,
+    0.01355
+   ],
+   [
+    "mean 0.5 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+    0.01248,
+    0.0078
+   ]
+  ],
+  "x1_unverifiable_with_funding_on_capital_below_2pct_under_every_reading": 18
+ },
+ "rows": [
+  {
+   "case": "mean 0.0 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.236,
+    "beta": null,
+    "level_t": 1.2,
+    "level_ratio": null,
+    "ann": 0.0014
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.236,
+    "beta": null,
+    "level_t": 1.2,
+    "level_ratio": null,
+    "ann": -0.0014
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.236,
+    "beta": null,
+    "level_t": 1.2,
+    "level_ratio": null,
+    "ann": 0.0028
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.236,
+    "beta": null,
+    "level_t": 1.2,
+    "level_ratio": null,
+    "ann": 0.0007
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.236,
+    "beta": null,
+    "level_t": 1.2,
+    "level_ratio": null,
+    "ann": 0.0043
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.236,
+    "beta": null,
+    "level_t": 1.2,
+    "level_ratio": null,
+    "ann": 0.0114
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.236,
+    "beta": null,
+    "level_t": 1.2,
+    "level_ratio": null,
+    "ann": 0.017
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.236,
+    "beta": null,
+    "level_t": 1.2,
+    "level_ratio": null,
+    "ann": 0.0341
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.236,
+    "beta": null,
+    "level_t": 1.2,
+    "level_ratio": null,
+    "ann": 0.142
+   },
+   "true_funding_annualized_on_notional": 0.00142,
+   "max_funding_on_capital_any_reading": 0.00089
+  },
+  {
+   "case": "mean 0.0 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.234,
+    "beta": null,
+    "level_t": 1.5,
+    "level_ratio": null,
+    "ann": 0.0017
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.234,
+    "beta": null,
+    "level_t": 1.5,
+    "level_ratio": null,
+    "ann": -0.0017
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.234,
+    "beta": null,
+    "level_t": 1.5,
+    "level_ratio": null,
+    "ann": 0.0034
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.234,
+    "beta": null,
+    "level_t": 1.5,
+    "level_ratio": null,
+    "ann": 0.0009
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.234,
+    "beta": null,
+    "level_t": 1.5,
+    "level_ratio": null,
+    "ann": 0.0051
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.234,
+    "beta": null,
+    "level_t": 1.5,
+    "level_ratio": null,
+    "ann": 0.0137
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.234,
+    "beta": null,
+    "level_t": 1.5,
+    "level_ratio": null,
+    "ann": 0.0205
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.234,
+    "beta": null,
+    "level_t": 1.5,
+    "level_ratio": null,
+    "ann": 0.041
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.234,
+    "beta": null,
+    "level_t": 1.5,
+    "level_ratio": null,
+    "ann": 0.1709
+   },
+   "true_funding_annualized_on_notional": 0.00171,
+   "max_funding_on_capital_any_reading": 0.00107
+  },
+  {
+   "case": "mean 0.0 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.232,
+    "beta": null,
+    "level_t": -1.2,
+    "level_ratio": null,
+    "ann": -0.0054
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.232,
+    "beta": null,
+    "level_t": -1.2,
+    "level_ratio": null,
+    "ann": 0.0054
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.232,
+    "beta": null,
+    "level_t": -1.2,
+    "level_ratio": null,
+    "ann": -0.0108
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.232,
+    "beta": null,
+    "level_t": -1.2,
+    "level_ratio": null,
+    "ann": -0.0027
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.232,
+    "beta": null,
+    "level_t": -1.2,
+    "level_ratio": null,
+    "ann": -0.0162
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.232,
+    "beta": null,
+    "level_t": -1.2,
+    "level_ratio": null,
+    "ann": -0.0432
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.232,
+    "beta": null,
+    "level_t": -1.2,
+    "level_ratio": null,
+    "ann": -0.0647
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.232,
+    "beta": null,
+    "level_t": -1.2,
+    "level_ratio": null,
+    "ann": -0.1295
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.232,
+    "beta": null,
+    "level_t": -1.2,
+    "level_ratio": null,
+    "ann": -0.5394
+   },
+   "true_funding_annualized_on_notional": -0.00539,
+   "max_funding_on_capital_any_reading": 0.00337
+  },
+  {
+   "case": "mean 0.0 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.295,
+    "beta": null,
+    "level_t": 0.0,
+    "level_ratio": null,
+    "ann": 0.0051
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.295,
+    "beta": null,
+    "level_t": 0.0,
+    "level_ratio": null,
+    "ann": -0.0051
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.295,
+    "beta": null,
+    "level_t": 0.0,
+    "level_ratio": null,
+    "ann": 0.0101
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.295,
+    "beta": null,
+    "level_t": 0.0,
+    "level_ratio": null,
+    "ann": 0.0025
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.295,
+    "beta": null,
+    "level_t": 0.0,
+    "level_ratio": null,
+    "ann": 0.0152
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.295,
+    "beta": null,
+    "level_t": 0.0,
+    "level_ratio": null,
+    "ann": 0.0404
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.295,
+    "beta": null,
+    "level_t": 0.0,
+    "level_ratio": null,
+    "ann": 0.0606
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.295,
+    "beta": null,
+    "level_t": 0.0,
+    "level_ratio": null,
+    "ann": 0.1212
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.295,
+    "beta": null,
+    "level_t": 0.0,
+    "level_ratio": null,
+    "ann": 0.5052
+   },
+   "true_funding_annualized_on_notional": 0.00505,
+   "max_funding_on_capital_any_reading": 0.00316
+  },
+  {
+   "case": "mean 0.1 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 1.6,
+    "level_ratio": null,
+    "ann": 0.0038
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.281,
+    "beta": null,
+    "level_t": 1.6,
+    "level_ratio": null,
+    "ann": -0.0038
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 1.6,
+    "level_ratio": null,
+    "ann": 0.0076
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 1.6,
+    "level_ratio": null,
+    "ann": 0.0019
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 1.6,
+    "level_ratio": null,
+    "ann": 0.0114
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 1.6,
+    "level_ratio": null,
+    "ann": 0.0303
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 1.6,
+    "level_ratio": null,
+    "ann": 0.0455
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 1.6,
+    "level_ratio": null,
+    "ann": 0.0909
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 1.6,
+    "level_ratio": null,
+    "ann": 0.3789
+   },
+   "true_funding_annualized_on_notional": 0.00379,
+   "max_funding_on_capital_any_reading": 0.00237
+  },
+  {
+   "case": "mean 0.1 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.264,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.0017
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.264,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": -0.0017
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.264,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.0035
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.264,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.0009
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.264,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.0052
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.264,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.0139
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.264,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.0208
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.264,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.0416
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.264,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.1735
+   },
+   "true_funding_annualized_on_notional": 0.00173,
+   "max_funding_on_capital_any_reading": 0.00108
+  },
+  {
+   "case": "mean 0.1 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.0027
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.257,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": -0.0027
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.0054
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.0013
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.0081
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.0215
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.0323
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.0645
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 0.5,
+    "level_ratio": null,
+    "ann": 0.2689
+   },
+   "true_funding_annualized_on_notional": 0.00269,
+   "max_funding_on_capital_any_reading": 0.00168
+  },
+  {
+   "case": "mean 0.1 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.309,
+    "beta": null,
+    "level_t": -0.1,
+    "level_ratio": null,
+    "ann": -0.0026
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.309,
+    "beta": null,
+    "level_t": -0.1,
+    "level_ratio": null,
+    "ann": 0.0026
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.309,
+    "beta": null,
+    "level_t": -0.1,
+    "level_ratio": null,
+    "ann": -0.0051
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.309,
+    "beta": null,
+    "level_t": -0.1,
+    "level_ratio": null,
+    "ann": -0.0013
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.309,
+    "beta": null,
+    "level_t": -0.1,
+    "level_ratio": null,
+    "ann": -0.0077
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.309,
+    "beta": null,
+    "level_t": -0.1,
+    "level_ratio": null,
+    "ann": -0.0205
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.309,
+    "beta": null,
+    "level_t": -0.1,
+    "level_ratio": null,
+    "ann": -0.0308
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.309,
+    "beta": null,
+    "level_t": -0.1,
+    "level_ratio": null,
+    "ann": -0.0616
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.309,
+    "beta": null,
+    "level_t": -0.1,
+    "level_ratio": null,
+    "ann": -0.2568
+   },
+   "true_funding_annualized_on_notional": -0.00257,
+   "max_funding_on_capital_any_reading": 0.0016
+  },
+  {
+   "case": "mean 0.2 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.37,
+    "beta": null,
+    "level_t": 3.2,
+    "level_ratio": null,
+    "ann": 0.009
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.37,
+    "beta": null,
+    "level_t": 3.2,
+    "level_ratio": null,
+    "ann": -0.009
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.37,
+    "beta": null,
+    "level_t": 3.2,
+    "level_ratio": null,
+    "ann": 0.0181
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.37,
+    "beta": null,
+    "level_t": 3.2,
+    "level_ratio": null,
+    "ann": 0.0045
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.37,
+    "beta": null,
+    "level_t": 3.2,
+    "level_ratio": null,
+    "ann": 0.0271
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.37,
+    "beta": null,
+    "level_t": 3.2,
+    "level_ratio": null,
+    "ann": 0.0722
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.37,
+    "beta": null,
+    "level_t": 3.2,
+    "level_ratio": null,
+    "ann": 0.1083
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.37,
+    "beta": null,
+    "level_t": 3.2,
+    "level_ratio": null,
+    "ann": 0.2166
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.37,
+    "beta": null,
+    "level_t": 3.2,
+    "level_ratio": null,
+    "ann": 0.9025
+   },
+   "true_funding_annualized_on_notional": 0.00903,
+   "max_funding_on_capital_any_reading": 0.00564
+  },
+  {
+   "case": "mean 0.2 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.274,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.0091
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.274,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": -0.0091
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.274,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.0183
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.274,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.0046
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.274,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.0274
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.274,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.073
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.274,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.1096
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.274,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.2191
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.274,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.9131
+   },
+   "true_funding_annualized_on_notional": 0.00913,
+   "max_funding_on_capital_any_reading": 0.00571
+  },
+  {
+   "case": "mean 0.2 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.288,
+    "beta": null,
+    "level_t": 2.0,
+    "level_ratio": null,
+    "ann": 0.0126
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.288,
+    "beta": null,
+    "level_t": 2.0,
+    "level_ratio": null,
+    "ann": -0.0126
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.288,
+    "beta": null,
+    "level_t": 2.0,
+    "level_ratio": null,
+    "ann": 0.0251
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.288,
+    "beta": null,
+    "level_t": 2.0,
+    "level_ratio": null,
+    "ann": 0.0063
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.288,
+    "beta": null,
+    "level_t": 2.0,
+    "level_ratio": null,
+    "ann": 0.0377
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.288,
+    "beta": null,
+    "level_t": 2.0,
+    "level_ratio": null,
+    "ann": 0.1004
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.288,
+    "beta": null,
+    "level_t": 2.0,
+    "level_ratio": null,
+    "ann": 0.1507
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.288,
+    "beta": null,
+    "level_t": 2.0,
+    "level_ratio": null,
+    "ann": 0.3013
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.288,
+    "beta": null,
+    "level_t": 2.0,
+    "level_ratio": null,
+    "ann": 1.2556
+   },
+   "true_funding_annualized_on_notional": 0.01256,
+   "max_funding_on_capital_any_reading": 0.00785
+  },
+  {
+   "case": "mean 0.2 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.398,
+    "beta": null,
+    "level_t": 0.9,
+    "level_ratio": null,
+    "ann": 0.0146
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.398,
+    "beta": null,
+    "level_t": 0.9,
+    "level_ratio": null,
+    "ann": -0.0146
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.398,
+    "beta": null,
+    "level_t": 0.9,
+    "level_ratio": null,
+    "ann": 0.0292
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.398,
+    "beta": null,
+    "level_t": 0.9,
+    "level_ratio": null,
+    "ann": 0.0073
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.398,
+    "beta": null,
+    "level_t": 0.9,
+    "level_ratio": null,
+    "ann": 0.0439
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.398,
+    "beta": null,
+    "level_t": 0.9,
+    "level_ratio": null,
+    "ann": 0.117
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.398,
+    "beta": null,
+    "level_t": 0.9,
+    "level_ratio": null,
+    "ann": 0.1755
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.398,
+    "beta": null,
+    "level_t": 0.9,
+    "level_ratio": null,
+    "ann": 0.351
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.398,
+    "beta": null,
+    "level_t": 0.9,
+    "level_ratio": null,
+    "ann": 1.4625
+   },
+   "true_funding_annualized_on_notional": 0.01462,
+   "max_funding_on_capital_any_reading": 0.00914
+  },
+  {
+   "case": "mean 0.3 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.335,
+    "beta": null,
+    "level_t": 5.0,
+    "level_ratio": 0.726,
+    "ann": 0.011
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.335,
+    "beta": null,
+    "level_t": 5.0,
+    "level_ratio": -0.726,
+    "ann": -0.011
+   },
+   "x2": {
+    "verdict": "PASS",
+    "corr": 0.335,
+    "beta": null,
+    "level_t": 5.0,
+    "level_ratio": 1.451,
+    "ann": 0.022
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.335,
+    "beta": null,
+    "level_t": 5.0,
+    "level_ratio": 0.363,
+    "ann": 0.0055
+   },
+   "x3": {
+    "verdict": "fail",
+    "corr": 0.335,
+    "beta": null,
+    "level_t": 5.0,
+    "level_ratio": 2.177,
+    "ann": 0.033
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.335,
+    "beta": null,
+    "level_t": 5.0,
+    "level_ratio": 5.806,
+    "ann": 0.0879
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.335,
+    "beta": null,
+    "level_t": 5.0,
+    "level_ratio": 8.709,
+    "ann": 0.1319
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.335,
+    "beta": null,
+    "level_t": 5.0,
+    "level_ratio": 17.417,
+    "ann": 0.2638
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.335,
+    "beta": null,
+    "level_t": 5.0,
+    "level_ratio": 72.572,
+    "ann": 1.099
+   },
+   "true_funding_annualized_on_notional": 0.01099,
+   "max_funding_on_capital_any_reading": 0.00687
+  },
+  {
+   "case": "mean 0.3 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.258,
+    "beta": null,
+    "level_t": 1.4,
+    "level_ratio": null,
+    "ann": 0.011
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.258,
+    "beta": null,
+    "level_t": 1.4,
+    "level_ratio": null,
+    "ann": -0.011
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.258,
+    "beta": null,
+    "level_t": 1.4,
+    "level_ratio": null,
+    "ann": 0.0221
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.258,
+    "beta": null,
+    "level_t": 1.4,
+    "level_ratio": null,
+    "ann": 0.0055
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.258,
+    "beta": null,
+    "level_t": 1.4,
+    "level_ratio": null,
+    "ann": 0.0331
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.258,
+    "beta": null,
+    "level_t": 1.4,
+    "level_ratio": null,
+    "ann": 0.0884
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.258,
+    "beta": null,
+    "level_t": 1.4,
+    "level_ratio": null,
+    "ann": 0.1326
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.258,
+    "beta": null,
+    "level_t": 1.4,
+    "level_ratio": null,
+    "ann": 0.2651
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.258,
+    "beta": null,
+    "level_t": 1.4,
+    "level_ratio": null,
+    "ann": 1.1048
+   },
+   "true_funding_annualized_on_notional": 0.01105,
+   "max_funding_on_capital_any_reading": 0.0069
+  },
+  {
+   "case": "mean 0.3 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 2.1,
+    "level_ratio": null,
+    "ann": 0.01
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.257,
+    "beta": null,
+    "level_t": 2.1,
+    "level_ratio": null,
+    "ann": -0.01
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 2.1,
+    "level_ratio": null,
+    "ann": 0.0199
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 2.1,
+    "level_ratio": null,
+    "ann": 0.005
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 2.1,
+    "level_ratio": null,
+    "ann": 0.0299
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 2.1,
+    "level_ratio": null,
+    "ann": 0.0796
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 2.1,
+    "level_ratio": null,
+    "ann": 0.1194
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 2.1,
+    "level_ratio": null,
+    "ann": 0.2389
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.257,
+    "beta": null,
+    "level_t": 2.1,
+    "level_ratio": null,
+    "ann": 0.9954
+   },
+   "true_funding_annualized_on_notional": 0.00995,
+   "max_funding_on_capital_any_reading": 0.00622
+  },
+  {
+   "case": "mean 0.3 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.32,
+    "beta": null,
+    "level_t": 2.9,
+    "level_ratio": null,
+    "ann": 0.0187
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.32,
+    "beta": null,
+    "level_t": 2.9,
+    "level_ratio": null,
+    "ann": -0.0187
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.32,
+    "beta": null,
+    "level_t": 2.9,
+    "level_ratio": null,
+    "ann": 0.0375
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.32,
+    "beta": null,
+    "level_t": 2.9,
+    "level_ratio": null,
+    "ann": 0.0094
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.32,
+    "beta": null,
+    "level_t": 2.9,
+    "level_ratio": null,
+    "ann": 0.0562
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.32,
+    "beta": null,
+    "level_t": 2.9,
+    "level_ratio": null,
+    "ann": 0.1499
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.32,
+    "beta": null,
+    "level_t": 2.9,
+    "level_ratio": null,
+    "ann": 0.2248
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.32,
+    "beta": null,
+    "level_t": 2.9,
+    "level_ratio": null,
+    "ann": 0.4497
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.32,
+    "beta": null,
+    "level_t": 2.9,
+    "level_ratio": null,
+    "ann": 1.8736
+   },
+   "true_funding_annualized_on_notional": 0.01874,
+   "max_funding_on_capital_any_reading": 0.01171
+  },
+  {
+   "case": "mean 0.5 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.253,
+    "beta": null,
+    "level_t": 4.9,
+    "level_ratio": null,
+    "ann": 0.0189
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.253,
+    "beta": null,
+    "level_t": 4.9,
+    "level_ratio": null,
+    "ann": -0.0189
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.253,
+    "beta": null,
+    "level_t": 4.9,
+    "level_ratio": null,
+    "ann": 0.0378
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.253,
+    "beta": null,
+    "level_t": 4.9,
+    "level_ratio": null,
+    "ann": 0.0095
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.253,
+    "beta": null,
+    "level_t": 4.9,
+    "level_ratio": null,
+    "ann": 0.0567
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.253,
+    "beta": null,
+    "level_t": 4.9,
+    "level_ratio": null,
+    "ann": 0.1513
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.253,
+    "beta": null,
+    "level_t": 4.9,
+    "level_ratio": null,
+    "ann": 0.2269
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.253,
+    "beta": null,
+    "level_t": 4.9,
+    "level_ratio": null,
+    "ann": 0.4538
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.253,
+    "beta": null,
+    "level_t": 4.9,
+    "level_ratio": null,
+    "ann": 1.8908
+   },
+   "true_funding_annualized_on_notional": 0.01891,
+   "max_funding_on_capital_any_reading": 0.01182
+  },
+  {
+   "case": "mean 0.5 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.216,
+    "beta": null,
+    "level_t": 5.3,
+    "level_ratio": 0.748,
+    "ann": 0.0167
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.216,
+    "beta": null,
+    "level_t": 5.3,
+    "level_ratio": -0.748,
+    "ann": -0.0167
+   },
+   "x2": {
+    "verdict": "PASS",
+    "corr": 0.216,
+    "beta": null,
+    "level_t": 5.3,
+    "level_ratio": 1.497,
+    "ann": 0.0334
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.216,
+    "beta": null,
+    "level_t": 5.3,
+    "level_ratio": 0.374,
+    "ann": 0.0083
+   },
+   "x3": {
+    "verdict": "fail",
+    "corr": 0.216,
+    "beta": null,
+    "level_t": 5.3,
+    "level_ratio": 2.245,
+    "ann": 0.0501
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.216,
+    "beta": null,
+    "level_t": 5.3,
+    "level_ratio": 5.987,
+    "ann": 0.1335
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.216,
+    "beta": null,
+    "level_t": 5.3,
+    "level_ratio": 8.98,
+    "ann": 0.2002
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.216,
+    "beta": null,
+    "level_t": 5.3,
+    "level_ratio": 17.96,
+    "ann": 0.4004
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.216,
+    "beta": null,
+    "level_t": 5.3,
+    "level_ratio": 74.835,
+    "ann": 1.6685
+   },
+   "true_funding_annualized_on_notional": 0.01669,
+   "max_funding_on_capital_any_reading": 0.01043
+  },
+  {
+   "case": "mean 0.5 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.31,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.0217
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.31,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": -0.0217
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.31,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.0434
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.31,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.0108
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.31,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.065
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.31,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.1734
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.31,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.2601
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.31,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 0.5203
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.31,
+    "beta": null,
+    "level_t": 3.3,
+    "level_ratio": null,
+    "ann": 2.1678
+   },
+   "true_funding_annualized_on_notional": 0.02168,
+   "max_funding_on_capital_any_reading": 0.01355
+  },
+  {
+   "case": "mean 0.5 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+   "x1": {
+    "verdict": "unverifiable",
+    "corr": 0.438,
+    "beta": null,
+    "level_t": 3.6,
+    "level_ratio": null,
+    "ann": 0.0125
+   },
+   "x-1": {
+    "verdict": "unverifiable",
+    "corr": -0.438,
+    "beta": null,
+    "level_t": 3.6,
+    "level_ratio": null,
+    "ann": -0.0125
+   },
+   "x2": {
+    "verdict": "unverifiable",
+    "corr": 0.438,
+    "beta": null,
+    "level_t": 3.6,
+    "level_ratio": null,
+    "ann": 0.025
+   },
+   "x0.5": {
+    "verdict": "unverifiable",
+    "corr": 0.438,
+    "beta": null,
+    "level_t": 3.6,
+    "level_ratio": null,
+    "ann": 0.0062
+   },
+   "x3": {
+    "verdict": "unverifiable",
+    "corr": 0.438,
+    "beta": null,
+    "level_t": 3.6,
+    "level_ratio": null,
+    "ann": 0.0375
+   },
+   "x8": {
+    "verdict": "unverifiable",
+    "corr": 0.438,
+    "beta": null,
+    "level_t": 3.6,
+    "level_ratio": null,
+    "ann": 0.0999
+   },
+   "x12": {
+    "verdict": "unverifiable",
+    "corr": 0.438,
+    "beta": null,
+    "level_t": 3.6,
+    "level_ratio": null,
+    "ann": 0.1498
+   },
+   "x24": {
+    "verdict": "unverifiable",
+    "corr": 0.438,
+    "beta": null,
+    "level_t": 3.6,
+    "level_ratio": null,
+    "ann": 0.2996
+   },
+   "x100": {
+    "verdict": "unverifiable",
+    "corr": 0.438,
+    "beta": null,
+    "level_t": 3.6,
+    "level_ratio": null,
+    "ann": 1.2484
+   },
+   "true_funding_annualized_on_notional": 0.01248,
+   "max_funding_on_capital_any_reading": 0.0078
+  },
+  {
+   "case": "mean 1.0 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 13.7,
+    "level_ratio": 0.951,
+    "ann": 0.0361
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.281,
+    "beta": null,
+    "level_t": 13.7,
+    "level_ratio": -0.951,
+    "ann": -0.0361
+   },
+   "x2": {
+    "verdict": "PASS",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 13.7,
+    "level_ratio": 1.901,
+    "ann": 0.0722
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 13.7,
+    "level_ratio": 0.475,
+    "ann": 0.018
+   },
+   "x3": {
+    "verdict": "fail",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 13.7,
+    "level_ratio": 2.852,
+    "ann": 0.1083
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 13.7,
+    "level_ratio": 7.606,
+    "ann": 0.2887
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 13.7,
+    "level_ratio": 11.409,
+    "ann": 0.4331
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 13.7,
+    "level_ratio": 22.818,
+    "ann": 0.8661
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.281,
+    "beta": null,
+    "level_t": 13.7,
+    "level_ratio": 95.073,
+    "ann": 3.6089
+   },
+   "true_funding_annualized_on_notional": 0.03609,
+   "max_funding_on_capital_any_reading": 0.02256
+  },
+  {
+   "case": "mean 1.0 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.214,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 1.138,
+    "ann": 0.0376
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.214,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": -1.138,
+    "ann": -0.0376
+   },
+   "x2": {
+    "verdict": "fail",
+    "corr": 0.214,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 2.276,
+    "ann": 0.0752
+   },
+   "x0.5": {
+    "verdict": "PASS",
+    "corr": 0.214,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 0.569,
+    "ann": 0.0188
+   },
+   "x3": {
+    "verdict": "fail",
+    "corr": 0.214,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 3.414,
+    "ann": 0.1129
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.214,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 9.103,
+    "ann": 0.301
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.214,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 13.654,
+    "ann": 0.4514
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.214,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 27.309,
+    "ann": 0.9029
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.214,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 113.787,
+    "ann": 3.762
+   },
+   "true_funding_annualized_on_notional": 0.03762,
+   "max_funding_on_capital_any_reading": 0.02351
+  },
+  {
+   "case": "mean 1.0 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.198,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 0.825,
+    "ann": 0.0361
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.198,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": -0.825,
+    "ann": -0.0361
+   },
+   "x2": {
+    "verdict": "PASS",
+    "corr": 0.198,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 1.65,
+    "ann": 0.0722
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.198,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 0.412,
+    "ann": 0.0181
+   },
+   "x3": {
+    "verdict": "fail",
+    "corr": 0.198,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 2.475,
+    "ann": 0.1083
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.198,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 6.599,
+    "ann": 0.2889
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.198,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 9.898,
+    "ann": 0.4333
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.198,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 19.797,
+    "ann": 0.8666
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.198,
+    "beta": null,
+    "level_t": 7.6,
+    "level_ratio": 82.487,
+    "ann": 3.611
+   },
+   "true_funding_annualized_on_notional": 0.03611,
+   "max_funding_on_capital_any_reading": 0.02257
+  },
+  {
+   "case": "mean 1.0 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.392,
+    "beta": null,
+    "level_t": 5.5,
+    "level_ratio": 0.962,
+    "ann": 0.0318
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.392,
+    "beta": null,
+    "level_t": 5.5,
+    "level_ratio": -0.962,
+    "ann": -0.0318
+   },
+   "x2": {
+    "verdict": "PASS",
+    "corr": 0.392,
+    "beta": null,
+    "level_t": 5.5,
+    "level_ratio": 1.925,
+    "ann": 0.0636
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.392,
+    "beta": null,
+    "level_t": 5.5,
+    "level_ratio": 0.481,
+    "ann": 0.0159
+   },
+   "x3": {
+    "verdict": "fail",
+    "corr": 0.392,
+    "beta": null,
+    "level_t": 5.5,
+    "level_ratio": 2.887,
+    "ann": 0.0955
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.392,
+    "beta": null,
+    "level_t": 5.5,
+    "level_ratio": 7.7,
+    "ann": 0.2546
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.392,
+    "beta": null,
+    "level_t": 5.5,
+    "level_ratio": 11.55,
+    "ann": 0.3819
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.392,
+    "beta": null,
+    "level_t": 5.5,
+    "level_ratio": 23.1,
+    "ann": 0.7638
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.392,
+    "beta": null,
+    "level_t": 5.5,
+    "level_ratio": 96.249,
+    "ann": 3.1824
+   },
+   "true_funding_annualized_on_notional": 0.03182,
+   "max_funding_on_capital_any_reading": 0.01989
+  },
+  {
+   "case": "mean 3.0 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.213,
+    "beta": null,
+    "level_t": 39.0,
+    "level_ratio": 0.973,
+    "ann": 0.1097
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.213,
+    "beta": null,
+    "level_t": 39.0,
+    "level_ratio": -0.973,
+    "ann": -0.1097
+   },
+   "x2": {
+    "verdict": "PASS",
+    "corr": 0.213,
+    "beta": null,
+    "level_t": 39.0,
+    "level_ratio": 1.945,
+    "ann": 0.2194
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.213,
+    "beta": null,
+    "level_t": 39.0,
+    "level_ratio": 0.486,
+    "ann": 0.0549
+   },
+   "x3": {
+    "verdict": "fail",
+    "corr": 0.213,
+    "beta": null,
+    "level_t": 39.0,
+    "level_ratio": 2.918,
+    "ann": 0.3291
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.213,
+    "beta": null,
+    "level_t": 39.0,
+    "level_ratio": 7.782,
+    "ann": 0.8777
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.213,
+    "beta": null,
+    "level_t": 39.0,
+    "level_ratio": 11.673,
+    "ann": 1.3165
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.213,
+    "beta": null,
+    "level_t": 39.0,
+    "level_ratio": 23.345,
+    "ann": 2.6331
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.213,
+    "beta": null,
+    "level_t": 39.0,
+    "level_ratio": 97.272,
+    "ann": 10.9712
+   },
+   "true_funding_annualized_on_notional": 0.10971,
+   "max_funding_on_capital_any_reading": 0.06857
+  },
+  {
+   "case": "mean 3.0 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.25,
+    "beta": null,
+    "level_t": 24.0,
+    "level_ratio": 1.025,
+    "ann": 0.1101
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.25,
+    "beta": null,
+    "level_t": 24.0,
+    "level_ratio": -1.025,
+    "ann": -0.1101
+   },
+   "x2": {
+    "verdict": "fail",
+    "corr": 0.25,
+    "beta": null,
+    "level_t": 24.0,
+    "level_ratio": 2.051,
+    "ann": 0.2203
+   },
+   "x0.5": {
+    "verdict": "PASS",
+    "corr": 0.25,
+    "beta": null,
+    "level_t": 24.0,
+    "level_ratio": 0.513,
+    "ann": 0.0551
+   },
+   "x3": {
+    "verdict": "fail",
+    "corr": 0.25,
+    "beta": null,
+    "level_t": 24.0,
+    "level_ratio": 3.076,
+    "ann": 0.3304
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.25,
+    "beta": null,
+    "level_t": 24.0,
+    "level_ratio": 8.202,
+    "ann": 0.881
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.25,
+    "beta": null,
+    "level_t": 24.0,
+    "level_ratio": 12.303,
+    "ann": 1.3216
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.25,
+    "beta": null,
+    "level_t": 24.0,
+    "level_ratio": 24.606,
+    "ann": 2.6431
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.25,
+    "beta": null,
+    "level_t": 24.0,
+    "level_ratio": 102.527,
+    "ann": 11.0131
+   },
+   "true_funding_annualized_on_notional": 0.11013,
+   "max_funding_on_capital_any_reading": 0.06883
+  },
+  {
+   "case": "mean 3.0 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.175,
+    "beta": null,
+    "level_t": 18.1,
+    "level_ratio": 0.977,
+    "ann": 0.104
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.175,
+    "beta": null,
+    "level_t": 18.1,
+    "level_ratio": -0.977,
+    "ann": -0.104
+   },
+   "x2": {
+    "verdict": "PASS",
+    "corr": 0.175,
+    "beta": null,
+    "level_t": 18.1,
+    "level_ratio": 1.953,
+    "ann": 0.2081
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.175,
+    "beta": null,
+    "level_t": 18.1,
+    "level_ratio": 0.488,
+    "ann": 0.052
+   },
+   "x3": {
+    "verdict": "fail",
+    "corr": 0.175,
+    "beta": null,
+    "level_t": 18.1,
+    "level_ratio": 2.93,
+    "ann": 0.3121
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.175,
+    "beta": null,
+    "level_t": 18.1,
+    "level_ratio": 7.813,
+    "ann": 0.8322
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.175,
+    "beta": null,
+    "level_t": 18.1,
+    "level_ratio": 11.719,
+    "ann": 1.2484
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.175,
+    "beta": null,
+    "level_t": 18.1,
+    "level_ratio": 23.438,
+    "ann": 2.4967
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.175,
+    "beta": null,
+    "level_t": 18.1,
+    "level_ratio": 97.659,
+    "ann": 10.403
+   },
+   "true_funding_annualized_on_notional": 0.10403,
+   "max_funding_on_capital_any_reading": 0.06502
+  },
+  {
+   "case": "mean 3.0 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.342,
+    "beta": null,
+    "level_t": 19.7,
+    "level_ratio": 0.975,
+    "ann": 0.1154
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.342,
+    "beta": null,
+    "level_t": 19.7,
+    "level_ratio": -0.975,
+    "ann": -0.1154
+   },
+   "x2": {
+    "verdict": "PASS",
+    "corr": 0.342,
+    "beta": null,
+    "level_t": 19.7,
+    "level_ratio": 1.949,
+    "ann": 0.2307
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.342,
+    "beta": null,
+    "level_t": 19.7,
+    "level_ratio": 0.487,
+    "ann": 0.0577
+   },
+   "x3": {
+    "verdict": "fail",
+    "corr": 0.342,
+    "beta": null,
+    "level_t": 19.7,
+    "level_ratio": 2.924,
+    "ann": 0.3461
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.342,
+    "beta": null,
+    "level_t": 19.7,
+    "level_ratio": 7.796,
+    "ann": 0.9229
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.342,
+    "beta": null,
+    "level_t": 19.7,
+    "level_ratio": 11.695,
+    "ann": 1.3843
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.342,
+    "beta": null,
+    "level_t": 19.7,
+    "level_ratio": 23.389,
+    "ann": 2.7686
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.342,
+    "beta": null,
+    "level_t": 19.7,
+    "level_ratio": 97.456,
+    "ann": 11.536
+   },
+   "true_funding_annualized_on_notional": 0.11536,
+   "max_funding_on_capital_any_reading": 0.0721
+  }
+ ]
+}

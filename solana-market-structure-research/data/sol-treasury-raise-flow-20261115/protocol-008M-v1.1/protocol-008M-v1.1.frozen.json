@@ -1,0 +1,98 @@
+{
+  "protocol": "008M v1.1",
+  "frozen_utc": "2026-11-21T00:09:00Z",
+  "status": "PROTOCOL_008M_V1_1_METADATA_STAGE_FROZEN_FOR_ROOT_REVIEW_NO_TARGET_GETS_NO_OUTCOMES",
+  "target_dir": "/Users/thomasou/sol-research-staging-20261115/data/sol-treasury-raise-flow-20261115/protocol-008M-v1.1",
+  "answers": "/Users/thomasou/sol-research-staging-20261115/data/sol-treasury-raise-flow-20261115/root-source-handoff-review-008M-001.json (sha256 947d247ed97c56d03c2dfea7399191815c4102c3140893f8311205d49028e00e)",
+  "files_sha256": {
+    "protocol-008M-v1.1.md": "201b874e0576b9c00cb065a627e721e444d094621c9687fb92f6679fd308fdb9",
+    "p008m.py": "233cadfe17eb31c9939511539cb9a9f49daf7661a71092035e83ee8ab21b210c",
+    "test_p008m.py": "993d8dc15dba8fb90a31a1ab1f68634b3e88239495c36eef754764ed06df4fcc",
+    "mutate_p008m.py": "b939f060b1bc3b443060221cb04455b86260e239e20193ae21bf0fd4bec7e1a0",
+    "protocol-008M-v1.1-inputs.json": "25be34646f4d2a62c043f5829f47de03b10ce725ee9994686c33591f23094380",
+    "edgar-metadata-plan-008M-v1.1.json": "43f5a5dc32e4ec75ba13d4e155c6e8937fb956f45d702938e9b109da123d9622",
+    "source-contract-008M-v1.1.json": "499af62394df2f2daee0bb15490698108d55533b7f7eb280d53d1bb0f4301af6",
+    "synthetic-tests-008M-v1.1-001.json": "8f78b2b4605064a5322ddc1e1162cf73de80de445a5019d4499441df543febb1",
+    "mutation-sensitivity-008M-v1.1-001.json": "308c2d47b86773de9d677e655ae220d335256f08c95ed0891c0d4b845f82a94a"
+  },
+  "pins": {
+    "phase1_requests_canonical_sha256": "93175148d9231b8bdd1e19e9a98d2d67df6ca59b50529f38036509235df036ed",
+    "plan_sha256": "43f5a5dc32e4ec75ba13d4e155c6e8937fb956f45d702938e9b109da123d9622",
+    "inputs_sha256": "25be34646f4d2a62c043f5829f47de03b10ce725ee9994686c33591f23094380",
+    "code_sha256": "233cadfe17eb31c9939511539cb9a9f49daf7661a71092035e83ee8ab21b210c"
+  },
+  "preserved_unchanged": {
+    "protocol-008M/protocol-008M.sha256 (v1.0)": "9b52f73c7e11d21c2c84dfefc3bbf5cddd7e0b0eb2ec0ed6b6e0db4f2644d514",
+    "protocol-008.sha256": "6fb0afa9c83846805af9dda0247ad24e6dae7e3638d132c76423692cce38add0",
+    "protocol-008.frozen.json": "66db0a4d156d1ef95ccd0dbf0df9c8e43755fc5d5f8e54bc36540828153ab3d6"
+  },
+  "changes_from_v1_0": [
+    "reading-robust timing (ET wall with DST, fixed EST, true UTC must agree); no reading chosen or inferred for classification",
+    "DATA_GATE_TIMEZONE replaced by DATA_GATE_ACCEPTANCE_SEMANTICS (no candidate reading plausible); diagnostic descriptive only",
+    "UNKNOWN_OUTSIDE_RECENT_COVERAGE for accessions on or before the earliest recent filing date when older pages exist; never fetched",
+    "per-row matched / submissions / parseable / timing-basis / public-availability / financing statuses and full denominators",
+    "assumed lag measured from the latest candidate acceptance instant; requests, caps, gates and labels otherwise identical"
+  ],
+  "fixtures": {
+    "checks": 53,
+    "cases": 35,
+    "all_pass": true,
+    "cases_canonical_sha256": "a4b51630eac58a7d919be1d68b614dedd156b7fb52c336996bf73b7df1d5d214",
+    "runtimes": [
+      {
+        "implementation": "CPython",
+        "libc": "glibc-2.39",
+        "machine": "x86_64",
+        "python": "3.13.18",
+        "system": "Linux",
+        "all_pass": true,
+        "cases_canonical_sha256": "a4b51630eac58a7d919be1d68b614dedd156b7fb52c336996bf73b7df1d5d214"
+      },
+      {
+        "implementation": "CPython",
+        "libc": "glibc-2.39",
+        "machine": "x86_64",
+        "python": "3.12.3",
+        "system": "Linux",
+        "all_pass": true,
+        "cases_canonical_sha256": "a4b51630eac58a7d919be1d68b614dedd156b7fb52c336996bf73b7df1d5d214"
+      },
+      {
+        "implementation": "CPython",
+        "libc": "glibc-2.39",
+        "machine": "x86_64",
+        "python": "3.11.18",
+        "system": "Linux",
+        "all_pass": true,
+        "cases_canonical_sha256": "a4b51630eac58a7d919be1d68b614dedd156b7fb52c336996bf73b7df1d5d214"
+      }
+    ],
+    "identical_case_summaries_across_runtimes": true,
+    "note": "Anthropic cloud workspace container, Linux x86_64 glibc 2.39, CPython 3.13.18 / 3.12.3 / 3.11.18 (standard library only); Mac Linux-VM replay recorded separately at handoff. Not native macOS CPython 3.13.5: root replay decides. Fixture success is not evidence about real data or power."
+  },
+  "mutation_sensitivity": {
+    "mutants": 11,
+    "every_mutant_caught": true,
+    "failed_checks_per_mutant": {
+      "asof_uses_any_primary_of_issuer": 2,
+      "assumed_lag_shortened_to_60_min": 1,
+      "coverage_boundary_ignored": 3,
+      "cutoff_treated_as_22h": 1,
+      "filing_date_consistency_ignored": 6,
+      "phase2_fetches_every_issuer": 10,
+      "semantics_gate_disabled": 1,
+      "shard_health_ignored": 4,
+      "single_reading_et_wall_only": 10,
+      "timed_out_ignored": 2,
+      "ua_attestation_ignored": 2,
+      "unmutated": 0
+    }
+  },
+  "author_requests": {
+    "target_filing_or_search_gets": 0,
+    "documentation_reads_v1_1": 2
+  },
+  "real_outcomes_computed": false,
+  "prices_read": false,
+  "next": "Root review of v1.1 (and optionally the installed v1.0); P0: a declared SEC User-Agent decided by root/Thomas (unverified; none assumed); then root Phase 1 -> p008m plan2 -> Phase 2 only if PHASE2_PLAN_READY -> p008m metadata. Any DATA GATE stops the stage; no longer collector."
+}

@@ -1,0 +1,68 @@
+{
+  "protocol_code_sha256": "a77716f6ee404eeed70eca7469f2ee83d6be3aca176dbf9074e3ed390440879a",
+  "results": {
+    "conflicted_primary_never_known": {
+      "code_sha256": "706f9d467a5aad1f4a9ea14beee878787142588bea69cb512a597808e0f0c37e",
+      "failed_checks": [],
+      "survives": true
+    },
+    "gate_compares_acceptance_only": {
+      "code_sha256": "178f3b9d97068cf572d74f4362c4e481dd348be17a0bf77c6a66171589804a51",
+      "failed_checks": [],
+      "survives": true
+    },
+    "gate_exempts_any_unresolved": {
+      "code_sha256": "fdad4fe66ff82e98065b2b0d6b442875b337b3f25d0cd6f6b9ec2ce9e3144d5a",
+      "failed_checks": [
+        "f1_body_lacking_a_held_accession_gates_S4"
+      ],
+      "survives": false
+    },
+    "gate_lacking_ignores_coverage": {
+      "code_sha256": "092219810ea65e9b05dfdb051aecc1ea1586f3f48e8548a7bff14ccea600d481",
+      "failed_checks": [
+        "later_primary_cannot_upgrade_earlier_primary_A2",
+        "r1_backdated_primary_cannot_upgrade_earlier_primary",
+        "r1_known_date_invariance_generated_worlds"
+      ],
+      "survives": false
+    },
+    "gate_no_exemption": {
+      "code_sha256": "3ea7f235359938829920f51b6d8e2320131d480af58caff2c6b61f41a8853368",
+      "failed_checks": [
+        "baseline_every_accession_class_and_asof_as_planted",
+        "baseline_status_accepted",
+        "classes_by_reading_as_planted",
+        "conditional_and_in_kind_filings_keep_proxy_label",
+        "counts_as_planted",
+        "decision_mapping_edges",
+        "denominators_as_planted",
+        "f1_conflict_hidden_by_coverage_loss_gates_S2_S3",
+        "file_type_newline_cannot_split_table",
+        "later_primary_changes_no_earlier_row_A1",
+        "oracle_agrees_every_timed_row",
+        "prefix_invariance_rows_before_cutoff_identical",
+        "shards_skipped_counted_as_successful_accepted",
+        "status_vector_as_planted",
+        "utc_encoding_oracle_agrees_no_reading_chosen"
+      ],
+      "survives": false
+    },
+    "gate_skips_comparators": {
+      "code_sha256": "7a61e4bdb2841288ae07b8fe57cecda8f03d89603f897f1601a4db0c84f37840",
+      "failed_checks": [
+        "f1_conflict_hidden_by_coverage_loss_gates_S2_S3"
+      ],
+      "survives": false
+    },
+    "unmutated": {
+      "code_sha256": "a77716f6ee404eeed70eca7469f2ee83d6be3aca176dbf9074e3ed390440879a",
+      "failed_checks": [],
+      "survives": false
+    }
+  },
+  "runtime": {
+    "machine": "x86_64",
+    "python": "3.13.18"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "all_pass": true,
+  "capture_sha256": "2758a57bbc94d32d0991fa7241b77ceee5568e3ba710ac49a95a5292b74bd23e",
+  "checks": {
+    "accepts_name_and_one_bare_address": true,
+    "body_over_cap_stops_and_gates": true,
+    "e2e_baseline_two_pages_twelve_ciks_accepted": true,
+    "e2e_three_issuer_world_accepted": true,
+    "echoes_uses_the_bare_address_any_case_and_error_text": true,
+    "error_text_scrubbed_before_it_is_shortened": true,
+    "malformed_json_stops_and_gates": true,
+    "oversized_total_stops_after_page0": true,
+    "phase1_preflight_checks_both_hosts": true,
+    "phase2_failure_no_retry_gates": true,
+    "plan2_feasibility_matches_capture_rule": true,
+    "real_byte_cap": true,
+    "real_clock_check_never_sends_after_deadline": true,
+    "real_deadline_enforced_during_a_read": true,
+    "real_echo_across_byte_cap_not_saved": true,
+    "real_echoed_user_agent_never_written": true,
+    "real_failed_body_never_saved": true,
+    "real_malformed_content_length_fails_cleanly": true,
+    "real_redirect_not_followed": true,
+    "real_short_bodies_fail_full_body_passes": true,
+    "real_upper_case_echoes_stopped": true,
+    "real_watchdog_bounds_header_and_chunk_drips": true,
+    "real_watchdog_never_sends_after_deadline": true,
+    "redirect_stops_and_gates": true,
+    "refuses_reused_run_dir_and_invalid_user_agents": true,
+    "runner_crash_in_a_step_still_writes_the_record": true,
+    "runner_full_path_writes_one_complete_record": true,
+    "runner_gated_stage_writes_record_and_exits_1": true,
+    "runner_list_check_refuses_before_any_step": true,
+    "runner_phase1_refusal_leaves_no_record": true,
+    "runner_phase2_refusal_writes_the_record": true,
+    "runner_refuses_a_second_run_and_never_overwrites_the_record": true,
+    "runner_refuses_existing_run_or_output_dirs": true,
+    "scrub_is_case_insensitive": true,
+    "scrub_removes_user_agent_and_its_words": true,
+    "server_error_no_retry_gates": true,
+    "user_agent_never_written": true,
+    "worker_failure_is_a_result_never_a_crash": true
+  },
+  "notes": {
+    "bad_user_agent_exit_codes": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "echo_cases": {
+      "/address_header_upper": [
+        true,
+        false
+      ],
+      "/echo_403": [
+        true,
+        false
+      ],
+      "/echo_header": [
+        true,
+        false
+      ],
+      "/status_upper": [
+        true,
+        false
+      ]
+    },
+    "preflight_hosts": {
+      "phase1": [
+        "efts.sec.gov",
+        "data.sec.gov"
+      ],
+      "phase2": [
+        "data.sec.gov"
+      ]
+    },
+    "runner_full": {
+      "calls": [
+        "phase1",
+        "plan2",
+        "phase2",
+        "metadata"
+      ],
+      "exit": 0,
+      "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+      "stopped_at": "metadata"
+    },
+    "runner_list_cases": {
+      "inputs_changed": true,
+      "list_missing": true,
+      "malformed_line": true,
+      "plan_not_pinned": true,
+      "runner_not_pinned": true,
+      "tool_changed": true
+    },
+    "runner_phase1_failure": {
+      "calls": [
+        "phase1",
+        "plan2",
+        "metadata"
+      ],
+      "exit": 1,
+      "metadata_status": "DATA_GATE_PHASE1_CAPTURE",
+      "stopped_at": "metadata"
+    },
+    "runner_phase2_refusal": {
+      "calls": [
+        "phase1",
+        "plan2",
+        "phase2"
+      ],
+      "exit": 3,
+      "stopped_at": "phase2 refused (exit 3)"
+    },
+    "worker_failures": [
+      "request worker ended without a result",
+      "RuntimeError: worker failed for <UA>",
+      "FAILED: request worker ended without a result",
+      "FAILED: privacy: the response echoed the declared User-Agent; neither body nor headers saved"
+    ]
+  },
+  "p008m_sha256": "a77716f6ee404eeed70eca7469f2ee83d6be3aca176dbf9074e3ed390440879a",
+  "runner_sha256": "ee850132e5f437cbdd6f3080cb14a27ea132c3bf8601960dc0ca3207ef18ad4c",
+  "runtime": {
+    "machine": "x86_64",
+    "python": "3.13.18",
+    "system": "Linux"
+  },
+  "what": "capture_008m.py v1.3 and run_008m_v14.py offline tests (fake SEC, local real fetch, virtual clock, runner on temporary roots; frozen p008m.py v1.4)"
+}

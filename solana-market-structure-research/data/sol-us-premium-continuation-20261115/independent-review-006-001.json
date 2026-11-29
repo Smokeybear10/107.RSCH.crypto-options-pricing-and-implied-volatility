@@ -1,0 +1,31 @@
+{
+  "reviewed_at_utc": "2026-11-15T23:04:44.911422+00:00",
+  "scope": "Independent local protocol/source/data-packet audit; no new network or outcome experiment.",
+  "freeze_sha256": "827092d18dc0607ba13b1b03a1e127e30e692dfd71f133b009c1885fde57bcab",
+  "frozen_files": 8,
+  "pin_mismatches": [],
+  "reported_result_preserved": "NOT SUPPORTED for the single frozen continuation rule in the reused2025-11to2026-10sample; not a universal no-edge finding.",
+  "retained_packet": "192selectedtrade rows/prices,baseline tables,suppliedtrainingthresholds andOLS coefficients;receipt hashes/status/bytes/Last-Modified.",
+  "missing_replay_inputs": [
+    "Original119response bodies/ZIPs",
+    "Complete alignedhourly i,C,B,U,X grid",
+    "Complete original per-fetch start/end receipts"
+  ],
+  "verification_limit": "Python trades-mode is conditional arithmetic/selected-trade checking; it cannot independently recreate training quantile,trailingmedian,all omittedsignals,OLSfit,baselineconstruction or rawcoverage/CRC/parsing.",
+  "source_audit": {
+    "requests": 119,
+    "binance_requests": 34,
+    "coinbase_requests": 85,
+    "bytes_total": 2741031,
+    "all_recorded_statuses_200": true,
+    "older_coinbase_sol_response_hashes_matching": 43,
+    "pacing_duration": "Reported aggregates only; not independently timestamp-auditable in persisted receiptTXT."
+  },
+  "wording_qualifications": [
+    "Last-Modified consistency is not proof of no revisions or historical receipt availability.",
+    "A negative gross mean at fixedproxyfills cannot be rescued by nonnegativecosts; it does not rule out every possible rebate/strategy/route.",
+    "An upper incrementalCI near+40bps does not exclude all economical smaller effects at an assumed20bpsroundtrip.",
+    "Evaluation-fittedOLS is an ex-post diagnostic benchmark,not an out-of-sample deployableforecast;fixed-benchmark bootstrapisconditional."
+  ],
+  "needed_before_advancing": "Recover existing originalbuffers/receipts without network or retuning; persist andhash them; reproduce fullalignedgrid,inputdigest andfrozenJS/Pythonhourlypipeline. If unavailable,reportprovenancegate and keep priorresultqualified."
+}

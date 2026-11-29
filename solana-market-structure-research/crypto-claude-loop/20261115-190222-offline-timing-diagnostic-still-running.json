@@ -1,0 +1,27 @@
+{
+  "observed_at_utc": "2026-11-15T19:02:22.246579+00:00",
+  "status": "CLAUDE_OFFLINE_TIMING_DIAGNOSTIC_STILL_RUNNING",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "previous_checkpoint": "20261115-185218-native-dq002-guard-failure-offline-diagnosis-running.json",
+  "model_visible": "Opus 5.5",
+  "effort_visible": "Max",
+  "ui_evidence": [
+    "Claude is responding",
+    "About10m56s elapsed",
+    "Setting calibration tolerance bands against recorded data",
+    "Official Solana timing docs checked; replayable diagnostic in progress."
+  ],
+  "last_reviewed_result": "Native dq002 failed cleanly after65.118s on4.671slots/s vsfrozen4.0max;18reads427661bytes,allHTTP200,integrity/deadline/spacingcheckspass. Oldrec24terminal25segments1974records. No alpha result.",
+  "last_prompt": "Read-only diagnosis using existing native andrec24CLOCK/PERF/STATE/epochmetadata plusofficialdocs;propose separatelyversionedprospectivecalibration only. No newAPIrequests,collector,thresholdwidening,retry,power/account/taskchanges ormanualTerminalrequest.",
+  "active_experiments": {
+    "collectors": "NONE;allactualruns terminal.",
+    "current_work": "Offline timing diagnosis/proposedcalibration;newfinalresultnotyetavailable."
+  },
+  "new_completed_result": false,
+  "new_prompt_sent": false,
+  "verified_alpha": false,
+  "consecutive_external_blocker_checks": 0,
+  "root_actions": "Readcheckpoint/currentClaudeUI,wroteappend-onlycheckpoint;no interruption,duplicateanalysis,newcollection orfinancialactions.",
+  "notification_decision": "DONT_NOTIFY",
+  "next_step": "LetClaude finish. Whenidle independentlyreproduce timingdiagnostic andcheckwhichfactsarechainvsprovider/localclock. Preserve001/002failures. No freshpilot unlessseparatelyfrozenandreviewed."
+}

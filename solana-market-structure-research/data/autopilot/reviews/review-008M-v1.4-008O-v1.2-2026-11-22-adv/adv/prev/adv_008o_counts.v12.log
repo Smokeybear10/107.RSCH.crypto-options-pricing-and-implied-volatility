@@ -1,0 +1,26 @@
+{
+ "null-s801": [
+  true,
+  true,
+  true,
+  {
+   "primary_not_traded_by_availability": {
+    "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 8
+   },
+   "comparator_same_issuer_not_eligible": {},
+   "comparator_other_issuer_untimed": 10
+  }
+ ],
+ "planted_k0.020-s801": [
+  true,
+  true,
+  true,
+  {
+   "primary_not_traded_by_availability": {
+    "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 8
+   },
+   "comparator_same_issuer_not_eligible": {},
+   "comparator_other_issuer_untimed": 10
+  }
+ ]
+}

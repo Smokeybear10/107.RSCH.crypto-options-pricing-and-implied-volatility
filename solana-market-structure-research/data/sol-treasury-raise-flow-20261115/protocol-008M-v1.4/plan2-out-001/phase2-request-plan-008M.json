@@ -1,0 +1,61 @@
+{
+  "allowed_origin": "https://data.sec.gov (path ^/submissions/CIK[0-9]{10}\\.json$)",
+  "derived_from": {
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase1-run-001/STOPPED.json": "02a18dcce848b2bee903db23070ef6c5b17396ad0ad59ed39440140256d384fd",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase1-run-001/raw/00.body": "5458be4b0cda6bece6c37ecf8be330906a3c2f55a219746fe472107591d996bc",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase1-run-001/raw/01.body": "0d00404ddee18edc3c689b29785259dc8203c6fea5bc94b2292c3925cbf4bd2a",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase1-run-001/receipts.ndjson": "a8f32bbbdbe8fb40bb644b456a601dc8efae8938731ad43f021976eec76fbdbc"
+  },
+  "execute": "Root executes these requests only if status is PHASE2_PLAN_READY and after its own review: all of them, sequentially in this order, with its declared SEC User-Agent, no retries/redirects, within limits.",
+  "limits": {
+    "body_bytes": 600000,
+    "reads": 18,
+    "redirects": "not followed; a redirect or response_url != url is a failure",
+    "retries": 0,
+    "seconds": 118.031809,
+    "spacing_s": 1.1,
+    "total_bytes": 4934577
+  },
+  "protocol": "008M",
+  "receipt_contract": "identical to Phase 1 (edgar-metadata-plan-008M-v1.4.json receipt_contract, method required), index restarting at 0",
+  "requests": [
+    {
+      "id": "sec-submissions-CIK0000038264",
+      "method": "GET",
+      "url": "https://data.sec.gov/submissions/CIK0000038264.json"
+    },
+    {
+      "id": "sec-submissions-CIK0001610853",
+      "method": "GET",
+      "url": "https://data.sec.gov/submissions/CIK0001610853.json"
+    },
+    {
+      "id": "sec-submissions-CIK0001621221",
+      "method": "GET",
+      "url": "https://data.sec.gov/submissions/CIK0001621221.json"
+    },
+    {
+      "id": "sec-submissions-CIK0001737995",
+      "method": "GET",
+      "url": "https://data.sec.gov/submissions/CIK0001737995.json"
+    },
+    {
+      "id": "sec-submissions-CIK0001775194",
+      "method": "GET",
+      "url": "https://data.sec.gov/submissions/CIK0001775194.json"
+    },
+    {
+      "id": "sec-submissions-CIK0001805526",
+      "method": "GET",
+      "url": "https://data.sec.gov/submissions/CIK0001805526.json"
+    },
+    {
+      "id": "sec-submissions-CIK0002022308",
+      "method": "GET",
+      "url": "https://data.sec.gov/submissions/CIK0002022308.json"
+    }
+  ],
+  "requests_canonical_sha256": "437e0bf30e4adcb30c99d3236d8ad54cfde9e7d1901e6d4217c9da076d0a20db",
+  "run_dir": "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001",
+  "status": "PHASE2_PLAN_READY"
+}

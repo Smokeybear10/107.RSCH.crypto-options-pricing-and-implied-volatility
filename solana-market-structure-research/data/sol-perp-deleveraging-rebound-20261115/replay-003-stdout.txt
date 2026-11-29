@@ -1,0 +1,55 @@
+zero-OI handling: missing
+{
+ "window_hours_missing_OI": 10,
+ "window_hours_missing_price": 15,
+ "signals": 173,
+ "trades": 157,
+ "B1_trades": 568,
+ "trade_months": 53,
+ "meanGross_bps": 35.95,
+ "meanNet_bps": -44.05,
+ "ci1_bps": [
+  -109.97,
+  20.08
+ ],
+ "diffVsB1_bps": 18.8,
+ "ci2_bps": [
+  -36.76,
+  76.3
+ ],
+ "halves_bps": [
+  -21.06,
+  -66.74
+ ],
+ "without5best_bps": -83.96,
+ "meanNetStress_bps": -144.05,
+ "delay1h_meanNet_bps": -37.06,
+ "pass": {
+  "c1": false,
+  "c2": false,
+  "c3": false,
+  "c4": false,
+  "c5": false,
+  "c6": true
+ },
+ "decision": "NOT SUPPORTED"
+}
+OK   window_hours_missing_OI 10 
+OK   window_hours_missing_price 15 
+OK   signals 173 
+OK   trades 157 
+OK   B1_trades 568 
+OK   trade_months 53 
+OK   meanGross_bps 35.95 
+OK   meanNet_bps -44.05 
+OK   ci1_bps [-109.97, 20.08] 
+OK   diffVsB1_bps 18.8 
+OK   ci2_bps [-36.76, 76.3] 
+OK   halves_bps [-21.06, -66.74] 
+OK   without5best_bps -83.96 
+OK   meanNetStress_bps -144.05 
+OK   pass {"c1": false, "c2": false, "c3": false, "c4": false, "c5": false, "c6": true} 
+OK   decision "NOT SUPPORTED" 
+OK   delay1h_meanNet_bps -37.06
+OK   trade list (157 signal hours)
+MISMATCHES 0

@@ -1,0 +1,5 @@
+{"all_pass": true, "checks": 625, "failed": []}
+
+real	2m25.257s
+user	2m9.021s
+sys	0m6.281s

@@ -1,0 +1,72 @@
+{
+ "check_names": [
+  "body_over_cap_stops_and_gates",
+  "e2e_baseline_two_pages_twelve_ciks_accepted",
+  "e2e_three_issuer_world_accepted",
+  "malformed_json_stops_and_gates",
+  "oversized_total_stops_after_page0",
+  "phase2_failure_no_retry_gates",
+  "plan2_feasibility_matches_capture_rule",
+  "real_byte_cap",
+  "real_deadline_enforced_during_a_read",
+  "real_echoed_user_agent_never_written",
+  "real_redirect_not_followed",
+  "real_short_bodies_fail_full_body_passes",
+  "real_watchdog_bounds_header_and_chunk_drips",
+  "real_watchdog_never_sends_after_deadline",
+  "redirect_stops_and_gates",
+  "refuses_reused_run_dir_and_invalid_user_agents",
+  "scrub_removes_user_agent_and_its_words",
+  "server_error_no_retry_gates",
+  "user_agent_never_written"
+ ],
+ "runs": {
+  "311": {
+   "all_pass": true,
+   "capture_equal": true,
+   "checks_equal_stored": true,
+   "n": 19,
+   "p008m_equal": true,
+   "python": "3.11.18"
+  },
+  "312": {
+   "all_pass": true,
+   "capture_equal": true,
+   "checks_equal_stored": true,
+   "n": 19,
+   "p008m_equal": true,
+   "python": "3.12.3"
+  },
+  "313": {
+   "all_pass": true,
+   "capture_equal": true,
+   "checks_equal_stored": true,
+   "n": 19,
+   "p008m_equal": true,
+   "python": "3.13.18"
+  }
+ },
+ "stored": {
+  "all_pass": true,
+  "capture": "9f2f73c6bd2589fb174848a649626d75eaec0cac18271428b69aba962e41b98d",
+  "n": 19,
+  "p008m": "312734ee54d37c98ab1ddbedb1a02ce9b37215df8741548fbe02a81b63a2bcbb",
+  "runtime": {
+   "machine": "x86_64",
+   "python": "3.13.18",
+   "system": "Linux"
+  }
+ },
+ "vm": {
+  "all_pass": true,
+  "capture_equal": true,
+  "checks_equal_stored": true,
+  "n": 19,
+  "p008m_equal": true,
+  "runtime": {
+   "machine": "aarch64",
+   "python": "3.10.12",
+   "system": "Linux"
+  }
+ }
+}

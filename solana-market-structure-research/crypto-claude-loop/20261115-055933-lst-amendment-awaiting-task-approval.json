@@ -1,0 +1,53 @@
+{
+  "observed_at_utc": "2026-11-15T05:59:33.551682+00:00",
+  "status": "CLAUDE_PENDING_USER_APPROVAL_UPDATE_EXISTING_FINAL_ANALYSIS_TASK",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model": "Opus 5.5",
+  "effort": "Max",
+  "model_ui_verified": true,
+  "last_reviewed_result": {
+    "005": "DATA/IMPLEMENTATION GATE, not economic rejection. Claude confirmed future DEX retrieval, future state selection, nominal quote timing and label-receipt issues; preserved original files.",
+    "005a": "Availability amendment saved locally with timestamp-only audit; exact original d60 unavailable. Still assumes24hcoverage whenfewerthan300trades, requiringendpointcompleteness evidence.",
+    "005b": "Protocol saved; freezeT_b2026-11-15T05:38:08Z; laggedflow instead ofd60, as-ofstates/labelreceipts. AllinputsafterT_b; prefixtodevelopment. Analysiscode/freeze not yet onMac. No forward outcomes reviewed by root.",
+    "first_forward_segment_verified": {
+      "instance": "rec24-20261115T0518Z",
+      "file": "raw/rec24-20261115T0518Z/seg-0000.ndjson.gz",
+      "records": 78,
+      "compressed_bytes": 189928,
+      "raw_bytes": 976385,
+      "compressed_sha256": "a8fcd5d44be48e9be393cac963986c6822c9c5f7a55215faf895aa5329d16623",
+      "raw_sha256": "79482423d130d5c967d88e10e7aaa8b2eb89d1d8fdb812cc7bcc12901b5dea08",
+      "manifest_matches": true
+    },
+    "free_disk_bytes": 17684574208,
+    "study_bytes": 779419
+  },
+  "active_experiment": {
+    "instance": "rec24-20261115T0518Z",
+    "original_end_utc": "2026-11-16T05:18:29Z",
+    "do_not_duplicate_restart_or_extend": true,
+    "current_live_health_independently_verified": false,
+    "local_recorder_status_stale_at": "2026-11-15T05:18:48Z",
+    "raw_collection_continued_to_at_least": "2026-11-15T05:33:02Z"
+  },
+  "pending_user_action": {
+    "ui": "group Update scheduled task approval, buttons Cancel/Update; Send disabled; Needs your input",
+    "action": "Update existing LST recorder final analysis instructions to preserve005data gate and run005bcausal amendment after original24hwindow; no new schedule or finance action.",
+    "not_clicked_by_codex": true,
+    "user_notification_this_check": true,
+    "same_blocker_checks": 1,
+    "future_behavior": "Do not repeatedly notify unchanged pending approval. Recheck once nextheartbeat; preserveblockercount. If externalaccessblocker persists threechecks, notifyonce andpauseschedule underuserinstructions."
+  },
+  "last_prompt": "Prior05:32availabilityaudit follow-up remains thelatest. No new prompt sent because Claude is paused on pending approval; do not interrupt or duplicate.",
+  "remaining_audit_points": [
+    "ProveGTcoverageassumption,emptyresponseisnotprovenzeroflow",
+    "Reserveauthority/rent/forksemantics and netmintburnflowinterpretation",
+    "Hourlyblockbootstrapdependence and fullindependentreplaygates",
+    "Codefreeze and causal cutoff before newfutureoutcomes"
+  ],
+  "verified_alpha": false,
+  "root_financial_actions": 0,
+  "root_collectors_started": 0,
+  "notification_decision": "NOTIFY",
+  "reason": "Required user action in Claude approval UI."
+}

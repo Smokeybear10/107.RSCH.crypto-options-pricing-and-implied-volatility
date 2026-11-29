@@ -1,0 +1,163 @@
+{
+  "checks": {
+    "bytes_match_stopped": true,
+    "bytes_within_cap": true,
+    "global_spacing_ok": true,
+    "journal_integrity": true,
+    "metrics_match_stopped": true,
+    "no_torn_tail": true,
+    "reads_match_stopped": true,
+    "reads_within_cap": true,
+    "run_lock_present": true,
+    "start_record_first": true,
+    "stop_record_present": true,
+    "stopped_file_hashes_match": true,
+    "stopped_marker_present": true,
+    "stopped_seq_and_head_match": true,
+    "stream_spacing_ok": true,
+    "wall_within_cap": true
+  },
+  "data_quality": {
+    "metrics": {
+      "cb": {
+        "expected": 2,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 1,
+        "valid": 1
+      },
+      "clock": {
+        "expected": 1,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 1,
+        "valid": 0
+      },
+      "dex": {
+        "expected": 5,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 3,
+        "valid": 2
+      },
+      "pair_JitoSOL_10k": {
+        "expected": 2,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 1,
+        "valid": 1
+      },
+      "pair_JitoSOL_1k": {
+        "expected": 2,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 1,
+        "valid": 1
+      },
+      "pair_JupSOL_10k": {
+        "expected": 2,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 1,
+        "valid": 1
+      },
+      "pair_JupSOL_1k": {
+        "expected": 2,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 1,
+        "valid": 1
+      },
+      "pair_bbSOL_10k": {
+        "expected": 2,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 1,
+        "valid": 1
+      },
+      "pair_bbSOL_1k": {
+        "expected": 2,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 1,
+        "valid": 1
+      },
+      "state": {
+        "expected": 10,
+        "invalid": 0,
+        "missed": 0,
+        "not_run": 9,
+        "valid": 1
+      }
+    },
+    "missed_tasks": [],
+    "server_offset_ms": {
+      "api.geckoterminal.com": {
+        "max": 60,
+        "min": -61,
+        "n": 2,
+        "spread": 121
+      },
+      "lite-api.jup.ag": {
+        "max": -266,
+        "min": -453,
+        "n": 12,
+        "spread": 187
+      },
+      "solana-rpc.publicnode.com": {
+        "max": -254,
+        "min": -305,
+        "n": 3,
+        "spread": 51
+      }
+    },
+    "slot_rate_per_s": {
+      "max": 4.665,
+      "min": 4.665,
+      "n": 1
+    },
+    "slots": {
+      "first": 469834558,
+      "last": 469834838
+    }
+  },
+  "files_present": [
+    "RUN.lock",
+    "STOPPED.json",
+    "checkpoints.ndjson",
+    "journal-000.ndjson"
+  ],
+  "journal": {
+    "files": [
+      "journal-000.ndjson"
+    ],
+    "head_sha256": "62b7efd5c3caf66a67f58122ee530b7fd6de1268427ca44ac3fbb50f751910ae",
+    "last_seq": 26,
+    "records": 26,
+    "torn_tail": null
+  },
+  "problems": [],
+  "run": {
+    "bytes_rx": 427661,
+    "elapsed_s": 65.115,
+    "guards": [
+      "SLOT_RATE_ANOMALY"
+    ],
+    "max_lateness_ms": 34164,
+    "max_request_ms": 886,
+    "min_gap_by_stream_ms": {
+      "cb": null,
+      "gt": 4011,
+      "jup": 3011,
+      "rpc": 1015
+    },
+    "min_gap_global_ms": 1013,
+    "reads": 18,
+    "status_counts": {
+      "200": 18
+    },
+    "stop_reason": "GUARD_SLOT_RATE_ANOMALY"
+  },
+  "run_dir": "pilot-dq-002-native",
+  "verdict": "DATA-QUALITY FAIL (GUARD_SLOT_RATE_ANOMALY, expected samples missing or invalid, guards: SLOT_RATE_ANOMALY)"
+}

@@ -1,0 +1,65 @@
+{
+  "files": {
+    "fixtures/missing_clock_source/RECORDER.lock": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fixtures/missing_clock_source/runs/r1/RUN.lock": {
+      "bytes": 191,
+      "sha256": "d0ae36afbb7809b082f5c0ed0ce238b7e3a47fe2a57156ec94b6c2334c8ea5bf"
+    },
+    "fixtures/missing_clock_source/runs/r1/STOPPED.json": {
+      "bytes": 5296,
+      "sha256": "1cebb8514017e3504003d12b2c33d928a3c6831214c0d8f3c3be773089f87b44"
+    },
+    "fixtures/missing_clock_source/runs/r1/checkpoints.ndjson": {
+      "bytes": 22508,
+      "sha256": "af01e2bf194571d77b157da8ea140d88de87c8e41d726089b1f3f70bacdde1df"
+    },
+    "fixtures/missing_clock_source/runs/r1/journal-000.ndjson": {
+      "bytes": 142195,
+      "sha256": "c64aa82cffaed650439b626be856289dfb9f88a177793576036ca7298f04d417"
+    },
+    "fixtures/missing_clock_source/verifier-report.json": {
+      "bytes": 5060,
+      "sha256": "39ebeb635e0afdc019f04733b69f79d864147c6baa7eca99ff3db05d77a15836"
+    },
+    "fixtures/slow_calibration_sync/RECORDER.lock": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fixtures/slow_calibration_sync/runs/r1/RUN.lock": {
+      "bytes": 191,
+      "sha256": "d0ae36afbb7809b082f5c0ed0ce238b7e3a47fe2a57156ec94b6c2334c8ea5bf"
+    },
+    "fixtures/slow_calibration_sync/runs/r1/STOPPED.json": {
+      "bytes": 5296,
+      "sha256": "a2a3761ef9e09b9b05816c3f5dabfe4a61c58b16646c19f5d2add4d26360f10e"
+    },
+    "fixtures/slow_calibration_sync/runs/r1/checkpoints.ndjson": {
+      "bytes": 22508,
+      "sha256": "b65e2aa943ebd1c1f5b9a26d81aced441e8ea87e0560a56132e9632be598da7a"
+    },
+    "fixtures/slow_calibration_sync/runs/r1/journal-000.ndjson": {
+      "bytes": 142201,
+      "sha256": "31ee2f6e439614eeea53916111bcb40f3be7f804c8fa42e16215cbcd6ed6bf47"
+    },
+    "fixtures/slow_calibration_sync/verifier-report.json": {
+      "bytes": 4931,
+      "sha256": "8284520829c91a715f99273e8d6cf6a1a0bbeb17c02fd6c8bd9441a67428b2f6"
+    },
+    "mocked-tests-native-3.10.21.json": {
+      "bytes": 27392,
+      "sha256": "1832da068e6b01d3603aae647d0680f97060e7face126b9041b31131cca8fa96"
+    },
+    "reproduce_review.py": {
+      "bytes": 4162,
+      "sha256": "6bffd3edfaa1fc15f56267cac82a40ba95ae35970be974ba64332bb183432127"
+    },
+    "review-report.json": {
+      "bytes": 7929,
+      "sha256": "173c14d01843523b97537c474582b91366551e03b0c69978d6c1fb5be46ac35e"
+    }
+  },
+  "scope": "All archived files except this manifest; production source pins are recorded in review-report.json."
+}

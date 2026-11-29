@@ -1,0 +1,23 @@
+{
+  "all_pass": true,
+  "capture_sha256": "fe2537df82425ddd812b7d7d1f0340b6892e30d63c12af5e10089b29835ecbe9",
+  "checks": {
+    "body_over_cap_stops_and_gates": true,
+    "e2e_baseline_two_pages_twelve_ciks_accepted": true,
+    "e2e_three_issuer_world_accepted": true,
+    "malformed_json_stops_and_gates": true,
+    "oversized_total_stops_after_page0": true,
+    "phase2_failure_no_retry_gates": true,
+    "redirect_stops_and_gates": true,
+    "refuses_reused_run_dir_and_missing_user_agent": true,
+    "server_error_no_retry_gates": true,
+    "user_agent_never_written": true
+  },
+  "p008m_sha256": "233cadfe17eb31c9939511539cb9a9f49daf7661a71092035e83ee8ab21b210c",
+  "runtime": {
+    "machine": "x86_64",
+    "python": "3.13.18",
+    "system": "Linux"
+  },
+  "what": "capture_008m.py offline tests (fake SEC, frozen p008m.py v1.1)"
+}

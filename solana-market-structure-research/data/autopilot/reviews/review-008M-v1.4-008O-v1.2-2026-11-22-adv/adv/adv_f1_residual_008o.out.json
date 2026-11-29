@@ -1,0 +1,341 @@
+{
+ "EX": {
+  "with_X": {
+   "C5": false,
+   "comparator_n_scheduled": 17,
+   "comparator_trades_by_key": {
+    "P0": [],
+    "Pb": [],
+    "R": [
+     "2025-07-02"
+    ],
+    "X": []
+   },
+   "decision": "NOT SUPPORTED",
+   "gates_B0": true,
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "primary_n_scheduled": 20,
+   "primary_trades_by_key": {
+    "P0": [
+     "2025-05-02"
+    ],
+    "Pb": [
+     "2025-05-16"
+    ],
+    "R": [],
+    "X": []
+   },
+   "rows": {
+    "P0": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-05-02T00:00:00Z",
+     "role": "PRIMARY_PROXY_3_02"
+    },
+    "Pb": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-05-16T00:00:00Z",
+     "role": "PRIMARY_PROXY_3_02"
+    },
+    "R": {
+     "asof_comparator": "ELIGIBLE_ASOF",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-07-02T00:00:00Z",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+    },
+    "X": {
+     "asof_comparator": "",
+     "availability": "UNRESOLVED_SOURCE_CONFLICT",
+     "decision_utc": "",
+     "role": "PRIMARY_PROXY_3_02"
+    }
+   },
+   "sig_comparator_2025-07-02": "1"
+  },
+  "with_X_swapped": {
+   "C5": false,
+   "comparator_n_scheduled": 16,
+   "comparator_trades_by_key": {
+    "P0": [],
+    "Pb": [],
+    "R": [],
+    "X": []
+   },
+   "decision": "NOT SUPPORTED",
+   "gates_B0": true,
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "primary_n_scheduled": 20,
+   "primary_trades_by_key": {
+    "P0": [
+     "2025-05-02"
+    ],
+    "Pb": [
+     "2025-05-16"
+    ],
+    "R": [],
+    "X": []
+   },
+   "rows": {
+    "P0": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-05-02T00:00:00Z",
+     "role": "PRIMARY_PROXY_3_02"
+    },
+    "Pb": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-05-16T00:00:00Z",
+     "role": "PRIMARY_PROXY_3_02"
+    },
+    "R": {
+     "asof_comparator": "UNRESOLVED_AVAILABILITY",
+     "availability": "UNRESOLVED_NOT_FETCHED",
+     "decision_utc": "",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+    },
+    "X": {
+     "asof_comparator": "",
+     "availability": "UNRESOLVED_SOURCE_CONFLICT",
+     "decision_utc": "",
+     "role": "PRIMARY_PROXY_3_02"
+    }
+   },
+   "sig_comparator_2025-07-02": "0"
+  }
+ },
+ "S3x": {
+  "A": {
+   "C5": false,
+   "comparator_n_scheduled": 16,
+   "comparator_trades_by_key": {
+    "Cx": [],
+    "P": [],
+    "P1": []
+   },
+   "decision": "NOT SUPPORTED",
+   "gates_B0": true,
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "primary_n_scheduled": 20,
+   "primary_trades_by_key": {
+    "Cx": [],
+    "P": [
+     "2025-05-16"
+    ],
+    "P1": [
+     "2025-05-02"
+    ]
+   },
+   "rows": {
+    "Cx": {
+     "asof_comparator": "UNRESOLVED_AVAILABILITY",
+     "availability": "UNRESOLVED_SOURCE_CONFLICT",
+     "decision_utc": "",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+    },
+    "P": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-05-16T00:00:00Z",
+     "role": "PRIMARY_PROXY_3_02"
+    },
+    "P1": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-05-02T00:00:00Z",
+     "role": "PRIMARY_PROXY_3_02"
+    }
+   },
+   "sig_comparator_2025-07-02": "0"
+  },
+  "B": {
+   "C5": null,
+   "comparator_n_scheduled": null,
+   "comparator_trades_by_key": {
+    "Cx": [],
+    "P": [],
+    "P1": []
+   },
+   "decision": "DATA GATE",
+   "gates_B0": null,
+   "metadata_status": "DATA_GATE_SUBMISSIONS_DISAGREE",
+   "primary_n_scheduled": null,
+   "primary_trades_by_key": {
+    "Cx": [],
+    "P": [],
+    "P1": []
+   },
+   "rows": {
+    "Cx": {
+     "asof_comparator": null,
+     "availability": null,
+     "decision_utc": null,
+     "role": null
+    },
+    "P": {
+     "asof_comparator": null,
+     "availability": null,
+     "decision_utc": null,
+     "role": null
+    },
+    "P1": {
+     "asof_comparator": null,
+     "availability": null,
+     "decision_utc": null,
+     "role": null
+    }
+   },
+   "sig_comparator_2025-07-02": null
+  },
+  "B2": {
+   "C5": false,
+   "comparator_n_scheduled": 18,
+   "comparator_trades_by_key": {
+    "Cx": [
+     "2025-07-02"
+    ],
+    "P": [],
+    "P1": []
+   },
+   "decision": "NOT SUPPORTED",
+   "gates_B0": true,
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "primary_n_scheduled": 19,
+   "primary_trades_by_key": {
+    "Cx": [],
+    "P": [],
+    "P1": [
+     "2025-05-02"
+    ]
+   },
+   "rows": {
+    "Cx": {
+     "asof_comparator": "ELIGIBLE_ASOF",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-07-02T00:00:00Z",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+    },
+    "P": {
+     "asof_comparator": "",
+     "availability": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+     "decision_utc": "",
+     "role": "PRIMARY_PROXY_3_02"
+    },
+    "P1": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-05-02T00:00:00Z",
+     "role": "PRIMARY_PROXY_3_02"
+    }
+   },
+   "sig_comparator_2025-07-02": "1"
+  }
+ },
+ "S4x": {
+  "A": {
+   "C5": false,
+   "comparator_n_scheduled": 16,
+   "comparator_trades_by_key": {
+    "Ce": [],
+    "P": [],
+    "Pe": [],
+    "Q": []
+   },
+   "decision": "NOT SUPPORTED",
+   "gates_B0": true,
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "primary_n_scheduled": 21,
+   "primary_trades_by_key": {
+    "Ce": [],
+    "P": [
+     "2025-05-16"
+    ],
+    "Pe": [
+     "2025-05-02"
+    ],
+    "Q": [
+     "2025-06-26"
+    ]
+   },
+   "rows": {
+    "Ce": {
+     "asof_comparator": "ELIGIBLE_ASOF",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-07-02T00:00:00Z",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+    },
+    "P": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-05-16T00:00:00Z",
+     "role": "PRIMARY_PROXY_3_02"
+    },
+    "Pe": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-05-02T00:00:00Z",
+     "role": "PRIMARY_PROXY_3_02"
+    },
+    "Q": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-06-26T00:00:00Z",
+     "role": "PRIMARY_PROXY_3_02"
+    }
+   },
+   "sig_comparator_2025-07-02": "0"
+  },
+  "B": {
+   "C5": false,
+   "comparator_n_scheduled": 18,
+   "comparator_trades_by_key": {
+    "Ce": [
+     "2025-07-02"
+    ],
+    "P": [],
+    "Pe": [],
+    "Q": []
+   },
+   "decision": "NOT SUPPORTED",
+   "gates_B0": true,
+   "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+   "primary_n_scheduled": 19,
+   "primary_trades_by_key": {
+    "Ce": [],
+    "P": [],
+    "Pe": [
+     "2025-05-02"
+    ],
+    "Q": []
+   },
+   "rows": {
+    "Ce": {
+     "asof_comparator": "ELIGIBLE_ASOF",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-07-02T00:00:00Z",
+     "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+    },
+    "P": {
+     "asof_comparator": "",
+     "availability": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+     "decision_utc": "",
+     "role": "PRIMARY_PROXY_3_02"
+    },
+    "Pe": {
+     "asof_comparator": "",
+     "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+     "decision_utc": "2025-05-02T00:00:00Z",
+     "role": "PRIMARY_PROXY_3_02"
+    },
+    "Q": {
+     "asof_comparator": "",
+     "availability": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+     "decision_utc": "",
+     "role": "PRIMARY_PROXY_3_02"
+    }
+   },
+   "sig_comparator_2025-07-02": "1"
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+  "automation_id": "continue-crypto-research-with-claude",
+  "checked_utc": "2026-11-16T05:05:49.131389+00:00",
+  "prior_checkpoint": "/Users/thomasou/sol-research-staging-20261115/crypto-claude-loop/20261116-043627-008m-handoff-runtime-blocked-check2.json",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "access_check": {
+    "attempts_this_check": 1,
+    "result": "failed to start Node runtime: No such file or directory (os error 2)",
+    "current_chat_state": "Cannot inspect; no new research prompt submitted."
+  },
+  "external_access_blocker_consecutive_checks": 3,
+  "automation": {
+    "as_of_utc": "2026-11-16T05:05:49.131389+00:00",
+    "automation_id": "continue-crypto-research-with-claude",
+    "status": "PAUSED",
+    "reason": "Identical CUA Node runtime startup ENOENT on three consecutive heartbeat checks; user explicitly required notify once and pause.",
+    "blocker_fingerprint": "failed to start Node runtime: No such file or directory (os error 2)",
+    "consecutive_checks": 3,
+    "pause_verified_from": "automation_update returned PAUSED and automation.toml read-back confirms it. Only status and updated_at changed.",
+    "prompt_schedule_and_target_preserved": true,
+    "latest_model_verification": "Unavailable; last successful observation was Opus5.5 Max with completed008M response.",
+    "research_status": "008M cloud-reported freeze; archive/code not verified locally. Original008 remains untested;007a rejection and all earlier failures preserved.",
+    "handoff_files": [
+      "sol-treasury-raise-flow-protocol-008M.tar.gz",
+      "its SHA256 checksum attachment"
+    ],
+    "handoff_location": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+    "next": "Recover existing browser-control access, then explicitly resume this schedule. Alternatively user may download existing archive+checksum into Downloads for local verification/review. Do not recreate original missing folder, resume old goal, infer runtime-error cause, or repeat completed tests.",
+    "actual_trades_or_money_movement": 0
+  },
+  "last_reviewed_result": {
+    "protocol": "008-M metadata-only preparation",
+    "status": "CLOUD_REPORTED_FREEZE_LOCAL_HANDOFF_UNVERIFIED",
+    "source_review_path": "/Users/thomasou/sol-research-staging-20261115/data/sol-treasury-raise-flow-20261115/root-source-handoff-review-008M-001.json",
+    "source_review_sha256": "947d247ed97c56d03c2dfea7399191815c4102c3140893f8311205d49028e00e",
+    "financial_outcomes": false,
+    "local_artifact_handoff_verified": false
+  },
+  "prompt": {
+    "new_prompt_sent_this_check": false,
+    "last_completed_prompt": "Prior008-M source/metadata repair request remains latest authorized research prompt; do not duplicate cloud preparation.",
+    "pending_after_recovery": "Verify exact chat/model, obtain archive+checksum, check full hashes and safe extraction, independently review metadata-only source/code gates before target retrieval or price analysis."
+  },
+  "active_experiment": "No new experiment running under root.008M local review pending access or manual archive download; schedule paused by explicit three-check rule.",
+  "source_inventory": {
+    "path": "/Users/thomasou/.codex/context/research-sources.json",
+    "sha256": "283464eeb4ceb4659d9a60133fb8eb9cfc2c132e7813808fb101efdf45297256",
+    "updated_this_check": true
+  },
+  "target_EDGAR_requests_this_check": 0,
+  "market_data_GETs_this_check": 0,
+  "real_financial_outcomes_this_check": 0,
+  "new_collectors_started": false,
+  "actual_trades_or_money_movement": 0,
+  "paused_old_goal_resumed": false,
+  "missing_original_folder_restored": false,
+  "notification": {
+    "decision": "NOTIFY",
+    "reason": "Third consecutive external-access failure; schedule pause verified. Notify once and stop recurring work until recovery and user resume.",
+    "pause_notice_sent_this_check": true
+  },
+  "next_check": "Automation is PAUSED. Do not resume it or separately paused old goal automatically. On explicit user resume, use a fresh blocked audit and latest verified source record. Preserve checkpoints and failures; no candidate has passed untouched-data plus executable validation."
+}

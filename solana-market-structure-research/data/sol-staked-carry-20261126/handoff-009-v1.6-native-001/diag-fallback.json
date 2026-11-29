@@ -1,0 +1,63 @@
+{
+ "all_pass": true,
+ "capture_sha256": "a5aaacb860b545389aa271fd713bf933a48d9f3d7f2cd40f513f4c81c30b712b",
+ "cases": {
+  "fred_blocked": {
+   "criteria": {
+    "C1_excess_ci_above_zero": true,
+    "C2_economic_hurdle_2pct": true,
+    "C3_both_halves": true,
+    "C4_stress_costs_S3": true,
+    "C5_no_liquidation": true,
+    "C6_drawdown_within_10pct": true,
+    "C7_not_top3_driven": true,
+    "C8_us_venue_hurdle_and_funding": true,
+    "C9_us_10k_contracts": true
+   },
+   "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, margin and eligibility checks and a later unused window)",
+   "numbers_sha256": "bdc4ea261ff23f0d7ed18c2e73ed49ac69048a659e403e327b019756beebbdda",
+   "primary_S1": {
+    "liquidations": 0,
+    "max_drawdown_daily": -0.002953094352401764,
+    "mean_x": 0.003218185703302702,
+    "rebalances": 75
+   },
+   "us_gate": true,
+   "us_mean_x": 0.0032439003748932415
+  },
+  "fred_html": {
+   "criteria": {
+    "C1_excess_ci_above_zero": true,
+    "C2_economic_hurdle_2pct": true,
+    "C3_both_halves": true,
+    "C4_stress_costs_S3": true,
+    "C5_no_liquidation": true,
+    "C6_drawdown_within_10pct": true,
+    "C7_not_top3_driven": true,
+    "C8_us_venue_hurdle_and_funding": true,
+    "C9_us_10k_contracts": true
+   },
+   "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, margin and eligibility checks and a later unused window)",
+   "numbers_sha256": "d30458fe010b67a239f19c227e7cae93df368b56b7e8c7bafdf3767b48884a57",
+   "primary_S1": {
+    "liquidations": 0,
+    "max_drawdown_daily": -0.002953094352401764,
+    "mean_x": 0.003218185703302702,
+    "rebalances": 75
+   },
+   "us_gate": true,
+   "us_mean_x": 0.0032439003748932415
+  }
+ },
+ "cases_canonical_sha256": "67afe0566f8df345cfde52d4d1424dcc44427342553c326aa343b78544ae99a6",
+ "checks": 35,
+ "failed": [],
+ "p009_sha256": "baaa8cbcada2151b93152e8a24cf85d7637ab050f1180b4111320566cc5a615a",
+ "runtime": {
+  "implementation": "cpython",
+  "platform": "darwin",
+  "python": "3.13.5",
+  "seconds": 12.014536,
+  "started_utc": "2026-11-26T22:35:44.923417+00:00"
+ }
+}

@@ -1,0 +1,5916 @@
+{
+ "summary": {
+  "part1": {
+   "cases": 28,
+   "x1": {
+    "verified": 10,
+    "failed": 0,
+    "unverifiable": 18
+   },
+   "x-1": {
+    "verified": 0,
+    "failed": 10,
+    "unverifiable": 18
+   },
+   "x2": {
+    "verified": 8,
+    "failed": 2,
+    "unverifiable": 18
+   },
+   "x0.5": {
+    "verified": 2,
+    "failed": 8,
+    "unverifiable": 18
+   },
+   "x3": {
+    "verified": 0,
+    "failed": 10,
+    "unverifiable": 18
+   },
+   "x8": {
+    "verified": 0,
+    "failed": 10,
+    "unverifiable": 18
+   },
+   "x12": {
+    "verified": 0,
+    "failed": 10,
+    "unverifiable": 18
+   },
+   "x24": {
+    "verified": 0,
+    "failed": 10,
+    "unverifiable": 18
+   },
+   "x100": {
+    "verified": 0,
+    "failed": 10,
+    "unverifiable": 18
+   }
+  },
+  "part2": {
+   "cases": 6,
+   "x1": {
+    "verified": 4,
+    "failed": 2,
+    "unverifiable": 0
+   },
+   "x-1": {
+    "verified": 0,
+    "failed": 6,
+    "unverifiable": 0
+   },
+   "x2": {
+    "verified": 1,
+    "failed": 5,
+    "unverifiable": 0
+   },
+   "x0.5": {
+    "verified": 1,
+    "failed": 5,
+    "unverifiable": 0
+   },
+   "x3": {
+    "verified": 0,
+    "failed": 6,
+    "unverifiable": 0
+   },
+   "x8": {
+    "verified": 0,
+    "failed": 6,
+    "unverifiable": 0
+   },
+   "x12": {
+    "verified": 0,
+    "failed": 6,
+    "unverifiable": 0
+   },
+   "x24": {
+    "verified": 0,
+    "failed": 6,
+    "unverifiable": 0
+   },
+   "x100": {
+    "verified": 0,
+    "failed": 6,
+    "unverifiable": 0
+   }
+  },
+  "part3": {
+   "cases": 40,
+   "x1": {
+    "verified": 23,
+    "failed": 10,
+    "unverifiable": 7
+   },
+   "x-1": {
+    "verified": 0,
+    "failed": 33,
+    "unverifiable": 7
+   },
+   "x2": {
+    "verified": 17,
+    "failed": 16,
+    "unverifiable": 7
+   },
+   "x0.5": {
+    "verified": 7,
+    "failed": 26,
+    "unverifiable": 7
+   },
+   "x3": {
+    "verified": 7,
+    "failed": 26,
+    "unverifiable": 7
+   },
+   "x8": {
+    "verified": 0,
+    "failed": 33,
+    "unverifiable": 7
+   },
+   "x12": {
+    "verified": 0,
+    "failed": 33,
+    "unverifiable": 7
+   },
+   "x24": {
+    "verified": 0,
+    "failed": 33,
+    "unverifiable": 7
+   },
+   "x100": {
+    "verified": 0,
+    "failed": 33,
+    "unverifiable": 7
+   }
+  },
+  "part3_correct_unit_failed": [
+   [
+    "P3 mean 0.2 bp, snapshot bias +0.30 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    0.00447,
+    0.383,
+    17.6
+   ],
+   [
+    "P3 mean 0.2 bp, snapshot bias +0.30 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    0.00542,
+    0.464,
+    6.1
+   ],
+   [
+    "P3 mean 0.2 bp, snapshot bias +0.60 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    0.00501,
+    0.263,
+    28.2
+   ],
+   [
+    "P3 mean 0.2 bp, snapshot bias +0.60 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    0.00502,
+    0.308,
+    8.8
+   ],
+   [
+    "P3 mean 0.3 bp, snapshot bias +0.30 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    0.00646,
+    0.484,
+    20.7
+   ],
+   [
+    "P3 mean 0.3 bp, snapshot bias +0.60 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    0.00791,
+    0.361,
+    34.0
+   ],
+   [
+    "P3 mean 0.3 bp, snapshot bias +0.60 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    0.00681,
+    0.331,
+    10.3
+   ],
+   [
+    "P3 mean 0.5 bp, snapshot bias -0.30 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    0.01089,
+    2.503,
+    6.2
+   ],
+   [
+    "P3 mean 0.5 bp, snapshot bias +0.60 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    0.01277,
+    0.475,
+    39.5
+   ],
+   [
+    "P3 mean 0.5 bp, snapshot bias +0.60 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    0.01221,
+    0.478,
+    14.0
+   ]
+  ]
+ },
+ "rows": {
+  "part1": [
+   {
+    "case": "P1 mean 0.0 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.236,
+     "beta": null,
+     "level_t": 1.2,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.236,
+     "beta": null,
+     "level_t": 1.2,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.236,
+     "beta": null,
+     "level_t": 1.2,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.236,
+     "beta": null,
+     "level_t": 1.2,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.236,
+     "beta": null,
+     "level_t": 1.2,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.236,
+     "beta": null,
+     "level_t": 1.2,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.236,
+     "beta": null,
+     "level_t": 1.2,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.236,
+     "beta": null,
+     "level_t": 1.2,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.236,
+     "beta": null,
+     "level_t": 1.2,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00142,
+    "funding_on_capital_per_year_x1": 0.00089
+   },
+   {
+    "case": "P1 mean 0.0 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.234,
+     "beta": null,
+     "level_t": 1.5,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.234,
+     "beta": null,
+     "level_t": 1.5,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.234,
+     "beta": null,
+     "level_t": 1.5,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.234,
+     "beta": null,
+     "level_t": 1.5,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.234,
+     "beta": null,
+     "level_t": 1.5,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.234,
+     "beta": null,
+     "level_t": 1.5,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.234,
+     "beta": null,
+     "level_t": 1.5,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.234,
+     "beta": null,
+     "level_t": 1.5,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.234,
+     "beta": null,
+     "level_t": 1.5,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00171,
+    "funding_on_capital_per_year_x1": 0.00107
+   },
+   {
+    "case": "P1 mean 0.0 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.232,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.232,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.232,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.232,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.232,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.232,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.232,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.232,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.232,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": -0.00539,
+    "funding_on_capital_per_year_x1": -0.00337
+   },
+   {
+    "case": "P1 mean 0.0 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.295,
+     "beta": null,
+     "level_t": 0.0,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.295,
+     "beta": null,
+     "level_t": 0.0,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.295,
+     "beta": null,
+     "level_t": 0.0,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.295,
+     "beta": null,
+     "level_t": 0.0,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.295,
+     "beta": null,
+     "level_t": 0.0,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.295,
+     "beta": null,
+     "level_t": 0.0,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.295,
+     "beta": null,
+     "level_t": 0.0,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.295,
+     "beta": null,
+     "level_t": 0.0,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.295,
+     "beta": null,
+     "level_t": 0.0,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00505,
+    "funding_on_capital_per_year_x1": 0.00316
+   },
+   {
+    "case": "P1 mean 0.1 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 1.6,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.281,
+     "beta": null,
+     "level_t": 1.6,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 1.6,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 1.6,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 1.6,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 1.6,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 1.6,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 1.6,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 1.6,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00379,
+    "funding_on_capital_per_year_x1": 0.00237
+   },
+   {
+    "case": "P1 mean 0.1 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.264,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.264,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.264,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.264,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.264,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.264,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.264,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.264,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.264,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00173,
+    "funding_on_capital_per_year_x1": 0.00108
+   },
+   {
+    "case": "P1 mean 0.1 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.257,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 0.5,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00269,
+    "funding_on_capital_per_year_x1": 0.00168
+   },
+   {
+    "case": "P1 mean 0.1 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.309,
+     "beta": null,
+     "level_t": -0.1,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.309,
+     "beta": null,
+     "level_t": -0.1,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.309,
+     "beta": null,
+     "level_t": -0.1,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.309,
+     "beta": null,
+     "level_t": -0.1,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.309,
+     "beta": null,
+     "level_t": -0.1,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.309,
+     "beta": null,
+     "level_t": -0.1,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.309,
+     "beta": null,
+     "level_t": -0.1,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.309,
+     "beta": null,
+     "level_t": -0.1,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.309,
+     "beta": null,
+     "level_t": -0.1,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": -0.00257,
+    "funding_on_capital_per_year_x1": -0.0016
+   },
+   {
+    "case": "P1 mean 0.2 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.37,
+     "beta": null,
+     "level_t": 3.2,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.37,
+     "beta": null,
+     "level_t": 3.2,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.37,
+     "beta": null,
+     "level_t": 3.2,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.37,
+     "beta": null,
+     "level_t": 3.2,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.37,
+     "beta": null,
+     "level_t": 3.2,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.37,
+     "beta": null,
+     "level_t": 3.2,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.37,
+     "beta": null,
+     "level_t": 3.2,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.37,
+     "beta": null,
+     "level_t": 3.2,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.37,
+     "beta": null,
+     "level_t": 3.2,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00903,
+    "funding_on_capital_per_year_x1": 0.00564
+   },
+   {
+    "case": "P1 mean 0.2 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.274,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.274,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.274,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.274,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.274,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.274,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.274,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.274,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.274,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00913,
+    "funding_on_capital_per_year_x1": 0.00571
+   },
+   {
+    "case": "P1 mean 0.2 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.288,
+     "beta": null,
+     "level_t": 2.0,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.288,
+     "beta": null,
+     "level_t": 2.0,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.288,
+     "beta": null,
+     "level_t": 2.0,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.288,
+     "beta": null,
+     "level_t": 2.0,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.288,
+     "beta": null,
+     "level_t": 2.0,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.288,
+     "beta": null,
+     "level_t": 2.0,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.288,
+     "beta": null,
+     "level_t": 2.0,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.288,
+     "beta": null,
+     "level_t": 2.0,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": true,
+     "corr": 0.288,
+     "beta": null,
+     "level_t": 2.0,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.01256,
+    "funding_on_capital_per_year_x1": 0.00785
+   },
+   {
+    "case": "P1 mean 0.2 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.398,
+     "beta": null,
+     "level_t": 0.9,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.398,
+     "beta": null,
+     "level_t": 0.9,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.398,
+     "beta": null,
+     "level_t": 0.9,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.398,
+     "beta": null,
+     "level_t": 0.9,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.398,
+     "beta": null,
+     "level_t": 0.9,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.398,
+     "beta": null,
+     "level_t": 0.9,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.398,
+     "beta": null,
+     "level_t": 0.9,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.398,
+     "beta": null,
+     "level_t": 0.9,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": true,
+     "corr": 0.398,
+     "beta": null,
+     "level_t": 0.9,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.01462,
+    "funding_on_capital_per_year_x1": 0.00914
+   },
+   {
+    "case": "P1 mean 0.3 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.335,
+     "beta": null,
+     "level_t": 5.0,
+     "level_ratio": 0.726
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.335,
+     "beta": null,
+     "level_t": 5.0,
+     "level_ratio": -0.726
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.335,
+     "beta": null,
+     "level_t": 5.0,
+     "level_ratio": 1.451
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.335,
+     "beta": null,
+     "level_t": 5.0,
+     "level_ratio": 0.363
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.335,
+     "beta": null,
+     "level_t": 5.0,
+     "level_ratio": 2.177
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.335,
+     "beta": null,
+     "level_t": 5.0,
+     "level_ratio": 5.806
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.335,
+     "beta": null,
+     "level_t": 5.0,
+     "level_ratio": 8.709
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.335,
+     "beta": null,
+     "level_t": 5.0,
+     "level_ratio": 17.417
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.335,
+     "beta": null,
+     "level_t": 5.0,
+     "level_ratio": 72.572
+    },
+    "funding_on_notional_per_year_x1": 0.01099,
+    "funding_on_capital_per_year_x1": 0.00687
+   },
+   {
+    "case": "P1 mean 0.3 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.258,
+     "beta": null,
+     "level_t": 1.4,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.258,
+     "beta": null,
+     "level_t": 1.4,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.258,
+     "beta": null,
+     "level_t": 1.4,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.258,
+     "beta": null,
+     "level_t": 1.4,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.258,
+     "beta": null,
+     "level_t": 1.4,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.258,
+     "beta": null,
+     "level_t": 1.4,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.258,
+     "beta": null,
+     "level_t": 1.4,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.258,
+     "beta": null,
+     "level_t": 1.4,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": true,
+     "corr": 0.258,
+     "beta": null,
+     "level_t": 1.4,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.01105,
+    "funding_on_capital_per_year_x1": 0.0069
+   },
+   {
+    "case": "P1 mean 0.3 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.257,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.257,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00995,
+    "funding_on_capital_per_year_x1": 0.00622
+   },
+   {
+    "case": "P1 mean 0.3 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.32,
+     "beta": null,
+     "level_t": 2.9,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.32,
+     "beta": null,
+     "level_t": 2.9,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.32,
+     "beta": null,
+     "level_t": 2.9,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.32,
+     "beta": null,
+     "level_t": 2.9,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.32,
+     "beta": null,
+     "level_t": 2.9,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.32,
+     "beta": null,
+     "level_t": 2.9,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.32,
+     "beta": null,
+     "level_t": 2.9,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.32,
+     "beta": null,
+     "level_t": 2.9,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": true,
+     "corr": 0.32,
+     "beta": null,
+     "level_t": 2.9,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.01874,
+    "funding_on_capital_per_year_x1": 0.01171
+   },
+   {
+    "case": "P1 mean 0.5 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.253,
+     "beta": null,
+     "level_t": 4.9,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.253,
+     "beta": null,
+     "level_t": 4.9,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.253,
+     "beta": null,
+     "level_t": 4.9,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.253,
+     "beta": null,
+     "level_t": 4.9,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.253,
+     "beta": null,
+     "level_t": 4.9,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.253,
+     "beta": null,
+     "level_t": 4.9,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.253,
+     "beta": null,
+     "level_t": 4.9,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.253,
+     "beta": null,
+     "level_t": 4.9,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": true,
+     "corr": 0.253,
+     "beta": null,
+     "level_t": 4.9,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.01891,
+    "funding_on_capital_per_year_x1": 0.01182
+   },
+   {
+    "case": "P1 mean 0.5 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.216,
+     "beta": null,
+     "level_t": 5.3,
+     "level_ratio": 0.748
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.216,
+     "beta": null,
+     "level_t": 5.3,
+     "level_ratio": -0.748
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.216,
+     "beta": null,
+     "level_t": 5.3,
+     "level_ratio": 1.497
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.216,
+     "beta": null,
+     "level_t": 5.3,
+     "level_ratio": 0.374
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.216,
+     "beta": null,
+     "level_t": 5.3,
+     "level_ratio": 2.245
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.216,
+     "beta": null,
+     "level_t": 5.3,
+     "level_ratio": 5.987
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.216,
+     "beta": null,
+     "level_t": 5.3,
+     "level_ratio": 8.98
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.216,
+     "beta": null,
+     "level_t": 5.3,
+     "level_ratio": 17.96
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.216,
+     "beta": null,
+     "level_t": 5.3,
+     "level_ratio": 74.835
+    },
+    "funding_on_notional_per_year_x1": 0.01669,
+    "funding_on_capital_per_year_x1": 0.01043
+   },
+   {
+    "case": "P1 mean 0.5 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.31,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.31,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.31,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.31,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.31,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.31,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.31,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.31,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": true,
+     "corr": 0.31,
+     "beta": null,
+     "level_t": 3.3,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.02168,
+    "funding_on_capital_per_year_x1": 0.01355
+   },
+   {
+    "case": "P1 mean 0.5 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.438,
+     "beta": null,
+     "level_t": 3.6,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.438,
+     "beta": null,
+     "level_t": 3.6,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.438,
+     "beta": null,
+     "level_t": 3.6,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.438,
+     "beta": null,
+     "level_t": 3.6,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.438,
+     "beta": null,
+     "level_t": 3.6,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.438,
+     "beta": null,
+     "level_t": 3.6,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.438,
+     "beta": null,
+     "level_t": 3.6,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.438,
+     "beta": null,
+     "level_t": 3.6,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": true,
+     "corr": 0.438,
+     "beta": null,
+     "level_t": 3.6,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.01248,
+    "funding_on_capital_per_year_x1": 0.0078
+   },
+   {
+    "case": "P1 mean 1.0 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 13.7,
+     "level_ratio": 0.951
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.281,
+     "beta": null,
+     "level_t": 13.7,
+     "level_ratio": -0.951
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 13.7,
+     "level_ratio": 1.901
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 13.7,
+     "level_ratio": 0.475
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 13.7,
+     "level_ratio": 2.852
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 13.7,
+     "level_ratio": 7.606
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 13.7,
+     "level_ratio": 11.409
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 13.7,
+     "level_ratio": 22.818
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.281,
+     "beta": null,
+     "level_t": 13.7,
+     "level_ratio": 95.073
+    },
+    "funding_on_notional_per_year_x1": 0.03609,
+    "funding_on_capital_per_year_x1": 0.02256
+   },
+   {
+    "case": "P1 mean 1.0 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 1.138
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.214,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": -1.138
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 2.276
+    },
+    "x0.5": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 0.569
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 3.414
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 9.103
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 13.654
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 27.309
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 113.787
+    },
+    "funding_on_notional_per_year_x1": 0.03762,
+    "funding_on_capital_per_year_x1": 0.02351
+   },
+   {
+    "case": "P1 mean 1.0 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.198,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 0.825
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.198,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": -0.825
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.198,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 1.65
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.198,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 0.412
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.198,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 2.475
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.198,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 6.599
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.198,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 9.898
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.198,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 19.797
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.198,
+     "beta": null,
+     "level_t": 7.6,
+     "level_ratio": 82.487
+    },
+    "funding_on_notional_per_year_x1": 0.03611,
+    "funding_on_capital_per_year_x1": 0.02257
+   },
+   {
+    "case": "P1 mean 1.0 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.392,
+     "beta": null,
+     "level_t": 5.5,
+     "level_ratio": 0.962
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.392,
+     "beta": null,
+     "level_t": 5.5,
+     "level_ratio": -0.962
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.392,
+     "beta": null,
+     "level_t": 5.5,
+     "level_ratio": 1.925
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.392,
+     "beta": null,
+     "level_t": 5.5,
+     "level_ratio": 0.481
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.392,
+     "beta": null,
+     "level_t": 5.5,
+     "level_ratio": 2.887
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.392,
+     "beta": null,
+     "level_t": 5.5,
+     "level_ratio": 7.7
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.392,
+     "beta": null,
+     "level_t": 5.5,
+     "level_ratio": 11.55
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.392,
+     "beta": null,
+     "level_t": 5.5,
+     "level_ratio": 23.1
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.392,
+     "beta": null,
+     "level_t": 5.5,
+     "level_ratio": 96.249
+    },
+    "funding_on_notional_per_year_x1": 0.03182,
+    "funding_on_capital_per_year_x1": 0.01989
+   },
+   {
+    "case": "P1 mean 3.0 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.213,
+     "beta": null,
+     "level_t": 39.0,
+     "level_ratio": 0.973
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.213,
+     "beta": null,
+     "level_t": 39.0,
+     "level_ratio": -0.973
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.213,
+     "beta": null,
+     "level_t": 39.0,
+     "level_ratio": 1.945
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.213,
+     "beta": null,
+     "level_t": 39.0,
+     "level_ratio": 0.486
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.213,
+     "beta": null,
+     "level_t": 39.0,
+     "level_ratio": 2.918
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.213,
+     "beta": null,
+     "level_t": 39.0,
+     "level_ratio": 7.782
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.213,
+     "beta": null,
+     "level_t": 39.0,
+     "level_ratio": 11.673
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.213,
+     "beta": null,
+     "level_t": 39.0,
+     "level_ratio": 23.345
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.213,
+     "beta": null,
+     "level_t": 39.0,
+     "level_ratio": 97.272
+    },
+    "funding_on_notional_per_year_x1": 0.10971,
+    "funding_on_capital_per_year_x1": 0.06857
+   },
+   {
+    "case": "P1 mean 3.0 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.25,
+     "beta": null,
+     "level_t": 24.0,
+     "level_ratio": 1.025
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.25,
+     "beta": null,
+     "level_t": 24.0,
+     "level_ratio": -1.025
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.25,
+     "beta": null,
+     "level_t": 24.0,
+     "level_ratio": 2.051
+    },
+    "x0.5": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.25,
+     "beta": null,
+     "level_t": 24.0,
+     "level_ratio": 0.513
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.25,
+     "beta": null,
+     "level_t": 24.0,
+     "level_ratio": 3.076
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.25,
+     "beta": null,
+     "level_t": 24.0,
+     "level_ratio": 8.202
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.25,
+     "beta": null,
+     "level_t": 24.0,
+     "level_ratio": 12.303
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.25,
+     "beta": null,
+     "level_t": 24.0,
+     "level_ratio": 24.606
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.25,
+     "beta": null,
+     "level_t": 24.0,
+     "level_ratio": 102.527
+    },
+    "funding_on_notional_per_year_x1": 0.11013,
+    "funding_on_capital_per_year_x1": 0.06883
+   },
+   {
+    "case": "P1 mean 3.0 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.175,
+     "beta": null,
+     "level_t": 18.1,
+     "level_ratio": 0.977
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.175,
+     "beta": null,
+     "level_t": 18.1,
+     "level_ratio": -0.977
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.175,
+     "beta": null,
+     "level_t": 18.1,
+     "level_ratio": 1.953
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.175,
+     "beta": null,
+     "level_t": 18.1,
+     "level_ratio": 0.488
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.175,
+     "beta": null,
+     "level_t": 18.1,
+     "level_ratio": 2.93
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.175,
+     "beta": null,
+     "level_t": 18.1,
+     "level_ratio": 7.813
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.175,
+     "beta": null,
+     "level_t": 18.1,
+     "level_ratio": 11.719
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.175,
+     "beta": null,
+     "level_t": 18.1,
+     "level_ratio": 23.438
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.175,
+     "beta": null,
+     "level_t": 18.1,
+     "level_ratio": 97.659
+    },
+    "funding_on_notional_per_year_x1": 0.10403,
+    "funding_on_capital_per_year_x1": 0.06502
+   },
+   {
+    "case": "P1 mean 3.0 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.342,
+     "beta": null,
+     "level_t": 19.7,
+     "level_ratio": 0.975
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.342,
+     "beta": null,
+     "level_t": 19.7,
+     "level_ratio": -0.975
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.342,
+     "beta": null,
+     "level_t": 19.7,
+     "level_ratio": 1.949
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.342,
+     "beta": null,
+     "level_t": 19.7,
+     "level_ratio": 0.487
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.342,
+     "beta": null,
+     "level_t": 19.7,
+     "level_ratio": 2.924
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.342,
+     "beta": null,
+     "level_t": 19.7,
+     "level_ratio": 7.796
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.342,
+     "beta": null,
+     "level_t": 19.7,
+     "level_ratio": 11.695
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.342,
+     "beta": null,
+     "level_t": 19.7,
+     "level_ratio": 23.389
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.342,
+     "beta": null,
+     "level_t": 19.7,
+     "level_ratio": 97.456
+    },
+    "funding_on_notional_per_year_x1": 0.11536,
+    "funding_on_capital_per_year_x1": 0.0721
+   }
+  ],
+  "part2": [
+   {
+    "case": "P2 slow premium, negative stretches (1 bp mean, 3 bp 60-day wave), tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.914,
+     "beta": 1.008,
+     "level_t": 6.7,
+     "level_ratio": 1.097
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.914,
+     "beta": -1.008,
+     "level_t": 6.7,
+     "level_ratio": -1.097
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.914,
+     "beta": 2.016,
+     "level_t": 6.7,
+     "level_ratio": 2.194
+    },
+    "x0.5": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.914,
+     "beta": 0.504,
+     "level_t": 6.7,
+     "level_ratio": 0.549
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.914,
+     "beta": 3.024,
+     "level_t": 6.7,
+     "level_ratio": 3.291
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.914,
+     "beta": 8.065,
+     "level_t": 6.7,
+     "level_ratio": 8.777
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.914,
+     "beta": 12.097,
+     "level_t": 6.7,
+     "level_ratio": 13.166
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.914,
+     "beta": 24.195,
+     "level_t": 6.7,
+     "level_ratio": 26.331
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.914,
+     "beta": 100.81,
+     "level_t": 6.7,
+     "level_ratio": 109.714
+    },
+    "funding_on_notional_per_year_x1": 0.02492,
+    "funding_on_capital_per_year_x1": 0.01557
+   },
+   {
+    "case": "P2 zero mean, 2 bp 30-day wave, one closed hour a day, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.941,
+     "beta": 0.989,
+     "level_t": 2.6,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.941,
+     "beta": -0.989,
+     "level_t": 2.6,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.941,
+     "beta": 1.979,
+     "level_t": 2.6,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.941,
+     "beta": 0.495,
+     "level_t": 2.6,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.941,
+     "beta": 2.968,
+     "level_t": 2.6,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.941,
+     "beta": 7.914,
+     "level_t": 2.6,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.941,
+     "beta": 11.871,
+     "level_t": 2.6,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.941,
+     "beta": 23.743,
+     "level_t": 2.6,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.941,
+     "beta": 98.928,
+     "level_t": 2.6,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.01122,
+    "funding_on_capital_per_year_x1": 0.00701
+   },
+   {
+    "case": "P2 tiny premium 0.3 bp, $150, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.746,
+     "beta": 0.959,
+     "level_t": 9.0,
+     "level_ratio": 1.063
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.746,
+     "beta": -0.959,
+     "level_t": 9.0,
+     "level_ratio": -1.063
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.746,
+     "beta": 1.917,
+     "level_t": 9.0,
+     "level_ratio": 2.127
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.746,
+     "beta": 0.479,
+     "level_t": 9.0,
+     "level_ratio": 0.532
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.746,
+     "beta": 2.876,
+     "level_t": 9.0,
+     "level_ratio": 3.19
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.746,
+     "beta": 7.67,
+     "level_t": 9.0,
+     "level_ratio": 8.507
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.746,
+     "beta": 11.505,
+     "level_t": 9.0,
+     "level_ratio": 12.761
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.746,
+     "beta": 23.01,
+     "level_t": 9.0,
+     "level_ratio": 25.521
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.746,
+     "beta": 95.874,
+     "level_t": 9.0,
+     "level_ratio": 106.339
+    },
+    "funding_on_notional_per_year_x1": 0.01056,
+    "funding_on_capital_per_year_x1": 0.0066
+   },
+   {
+    "case": "P2 outliers: 0.2% of snapshots off by 50 bp",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.859,
+     "beta": 0.964,
+     "level_t": 19.1,
+     "level_ratio": 1.05
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.859,
+     "beta": -0.964,
+     "level_t": 19.1,
+     "level_ratio": -1.05
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.859,
+     "beta": 1.927,
+     "level_t": 19.1,
+     "level_ratio": 2.101
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.859,
+     "beta": 0.482,
+     "level_t": 19.1,
+     "level_ratio": 0.525
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.859,
+     "beta": 2.891,
+     "level_t": 19.1,
+     "level_ratio": 3.151
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.859,
+     "beta": 7.708,
+     "level_t": 19.1,
+     "level_ratio": 8.403
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.859,
+     "beta": 11.563,
+     "level_t": 19.1,
+     "level_ratio": 12.605
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.859,
+     "beta": 23.125,
+     "level_t": 19.1,
+     "level_ratio": 25.209
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.859,
+     "beta": 96.354,
+     "level_t": 19.1,
+     "level_ratio": 105.039
+    },
+    "funding_on_notional_per_year_x1": 0.03979,
+    "funding_on_capital_per_year_x1": 0.02487
+   },
+   {
+    "case": "P2 funding-instant dip 0.5 bp, 1 bp mean",
+    "x1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.767,
+     "beta": 0.984,
+     "level_t": 13.6,
+     "level_ratio": 2.29
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.767,
+     "beta": -0.984,
+     "level_t": 13.6,
+     "level_ratio": -2.29
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.767,
+     "beta": 1.968,
+     "level_t": 13.6,
+     "level_ratio": 4.58
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.767,
+     "beta": 0.492,
+     "level_t": 13.6,
+     "level_ratio": 1.145
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.767,
+     "beta": 2.952,
+     "level_t": 13.6,
+     "level_ratio": 6.869
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.767,
+     "beta": 7.872,
+     "level_t": 13.6,
+     "level_ratio": 18.318
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.767,
+     "beta": 11.808,
+     "level_t": 13.6,
+     "level_ratio": 27.477
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.767,
+     "beta": 23.616,
+     "level_t": 13.6,
+     "level_ratio": 54.955
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.767,
+     "beta": 98.401,
+     "level_t": 13.6,
+     "level_ratio": 228.978
+    },
+    "funding_on_notional_per_year_x1": 0.0336,
+    "funding_on_capital_per_year_x1": 0.021
+   },
+   {
+    "case": "P2 funding-instant dip 0.7 bp, 1 bp mean",
+    "x1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.713,
+     "beta": 1.05,
+     "level_t": 7.9,
+     "level_ratio": 4.168
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.713,
+     "beta": -1.05,
+     "level_t": 7.9,
+     "level_ratio": -4.168
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.713,
+     "beta": 2.1,
+     "level_t": 7.9,
+     "level_ratio": 8.336
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.713,
+     "beta": 0.525,
+     "level_t": 7.9,
+     "level_ratio": 2.084
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.713,
+     "beta": 3.151,
+     "level_t": 7.9,
+     "level_ratio": 12.504
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.713,
+     "beta": 8.401,
+     "level_t": 7.9,
+     "level_ratio": 33.345
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.713,
+     "beta": 12.602,
+     "level_t": 7.9,
+     "level_ratio": 50.018
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.713,
+     "beta": 25.204,
+     "level_t": 7.9,
+     "level_ratio": 100.036
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.713,
+     "beta": 105.018,
+     "level_t": 7.9,
+     "level_ratio": 416.816
+    },
+    "funding_on_notional_per_year_x1": 0.03424,
+    "funding_on_capital_per_year_x1": 0.0214
+   }
+  ],
+  "part3": [
+   {
+    "case": "P3 mean 0.2 bp, snapshot bias -0.30 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.775,
+     "beta": 0.986,
+     "level_t": -2.8,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.775,
+     "beta": -0.986,
+     "level_t": -2.8,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.775,
+     "beta": 1.971,
+     "level_t": -2.8,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.775,
+     "beta": 0.493,
+     "level_t": -2.8,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.775,
+     "beta": 2.957,
+     "level_t": -2.8,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.775,
+     "beta": 7.885,
+     "level_t": -2.8,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.775,
+     "beta": 11.827,
+     "level_t": -2.8,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.775,
+     "beta": 23.654,
+     "level_t": -2.8,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.775,
+     "beta": 98.56,
+     "level_t": -2.8,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00832,
+    "funding_on_capital_per_year_x1": 0.0052
+   },
+   {
+    "case": "P3 mean 0.2 bp, snapshot bias -0.30 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.376,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.376,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.376,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.376,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.376,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.376,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.376,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.376,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.376,
+     "beta": null,
+     "level_t": -1.2,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00761,
+    "funding_on_capital_per_year_x1": 0.00476
+   },
+   {
+    "case": "P3 mean 0.2 bp, snapshot bias -0.15 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.696,
+     "beta": 1.086,
+     "level_t": 1.9,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.696,
+     "beta": -1.086,
+     "level_t": 1.9,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.696,
+     "beta": 2.173,
+     "level_t": 1.9,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.696,
+     "beta": 0.543,
+     "level_t": 1.9,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.696,
+     "beta": 3.259,
+     "level_t": 1.9,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.696,
+     "beta": 8.69,
+     "level_t": 1.9,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.696,
+     "beta": 13.035,
+     "level_t": 1.9,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.696,
+     "beta": 26.071,
+     "level_t": 1.9,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.696,
+     "beta": 108.627,
+     "level_t": 1.9,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00749,
+    "funding_on_capital_per_year_x1": 0.00468
+   },
+   {
+    "case": "P3 mean 0.2 bp, snapshot bias -0.15 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.377,
+     "beta": null,
+     "level_t": -1.3,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.377,
+     "beta": null,
+     "level_t": -1.3,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.377,
+     "beta": null,
+     "level_t": -1.3,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.377,
+     "beta": null,
+     "level_t": -1.3,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.377,
+     "beta": null,
+     "level_t": -1.3,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.377,
+     "beta": null,
+     "level_t": -1.3,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.377,
+     "beta": null,
+     "level_t": -1.3,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.377,
+     "beta": null,
+     "level_t": -1.3,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.377,
+     "beta": null,
+     "level_t": -1.3,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00469,
+    "funding_on_capital_per_year_x1": 0.00293
+   },
+   {
+    "case": "P3 mean 0.2 bp, snapshot bias +0.15 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.719,
+     "beta": 1.01,
+     "level_t": 13.1,
+     "level_ratio": 0.583
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.719,
+     "beta": -1.01,
+     "level_t": 13.1,
+     "level_ratio": -0.583
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.719,
+     "beta": 2.019,
+     "level_t": 13.1,
+     "level_ratio": 1.166
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.719,
+     "beta": 0.505,
+     "level_t": 13.1,
+     "level_ratio": 0.291
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.719,
+     "beta": 3.029,
+     "level_t": 13.1,
+     "level_ratio": 1.749
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.719,
+     "beta": 8.077,
+     "level_t": 13.1,
+     "level_ratio": 4.664
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.719,
+     "beta": 12.116,
+     "level_t": 13.1,
+     "level_ratio": 6.996
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.719,
+     "beta": 24.232,
+     "level_t": 13.1,
+     "level_ratio": 13.992
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.719,
+     "beta": 100.968,
+     "level_t": 13.1,
+     "level_ratio": 58.299
+    },
+    "funding_on_notional_per_year_x1": 0.0081,
+    "funding_on_capital_per_year_x1": 0.00507
+   },
+   {
+    "case": "P3 mean 0.2 bp, snapshot bias +0.15 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.321,
+     "beta": null,
+     "level_t": 3.0,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.321,
+     "beta": null,
+     "level_t": 3.0,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.321,
+     "beta": null,
+     "level_t": 3.0,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.321,
+     "beta": null,
+     "level_t": 3.0,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.321,
+     "beta": null,
+     "level_t": 3.0,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.321,
+     "beta": null,
+     "level_t": 3.0,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.321,
+     "beta": null,
+     "level_t": 3.0,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.321,
+     "beta": null,
+     "level_t": 3.0,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.321,
+     "beta": null,
+     "level_t": 3.0,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.0066,
+    "funding_on_capital_per_year_x1": 0.00413
+   },
+   {
+    "case": "P3 mean 0.2 bp, snapshot bias +0.30 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.733,
+     "beta": 0.982,
+     "level_t": 17.6,
+     "level_ratio": 0.383
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.733,
+     "beta": -0.982,
+     "level_t": 17.6,
+     "level_ratio": -0.383
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.733,
+     "beta": 1.964,
+     "level_t": 17.6,
+     "level_ratio": 0.766
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.733,
+     "beta": 0.491,
+     "level_t": 17.6,
+     "level_ratio": 0.191
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.733,
+     "beta": 2.946,
+     "level_t": 17.6,
+     "level_ratio": 1.148
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.733,
+     "beta": 7.856,
+     "level_t": 17.6,
+     "level_ratio": 3.062
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.733,
+     "beta": 11.784,
+     "level_t": 17.6,
+     "level_ratio": 4.593
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.733,
+     "beta": 23.569,
+     "level_t": 17.6,
+     "level_ratio": 9.186
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.733,
+     "beta": 98.204,
+     "level_t": 17.6,
+     "level_ratio": 38.275
+    },
+    "funding_on_notional_per_year_x1": 0.00714,
+    "funding_on_capital_per_year_x1": 0.00447
+   },
+   {
+    "case": "P3 mean 0.2 bp, snapshot bias +0.30 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.269,
+     "beta": null,
+     "level_t": 6.1,
+     "level_ratio": 0.464
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.269,
+     "beta": null,
+     "level_t": 6.1,
+     "level_ratio": -0.464
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.269,
+     "beta": null,
+     "level_t": 6.1,
+     "level_ratio": 0.929
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.269,
+     "beta": null,
+     "level_t": 6.1,
+     "level_ratio": 0.232
+    },
+    "x3": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.269,
+     "beta": null,
+     "level_t": 6.1,
+     "level_ratio": 1.393
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.269,
+     "beta": null,
+     "level_t": 6.1,
+     "level_ratio": 3.716
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.269,
+     "beta": null,
+     "level_t": 6.1,
+     "level_ratio": 5.573
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.269,
+     "beta": null,
+     "level_t": 6.1,
+     "level_ratio": 11.147
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.269,
+     "beta": null,
+     "level_t": 6.1,
+     "level_ratio": 46.446
+    },
+    "funding_on_notional_per_year_x1": 0.00867,
+    "funding_on_capital_per_year_x1": 0.00542
+   },
+   {
+    "case": "P3 mean 0.2 bp, snapshot bias +0.60 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.737,
+     "beta": 1.001,
+     "level_t": 28.2,
+     "level_ratio": 0.263
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.737,
+     "beta": -1.001,
+     "level_t": 28.2,
+     "level_ratio": -0.263
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.737,
+     "beta": 2.002,
+     "level_t": 28.2,
+     "level_ratio": 0.526
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.737,
+     "beta": 0.501,
+     "level_t": 28.2,
+     "level_ratio": 0.131
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.737,
+     "beta": 3.003,
+     "level_t": 28.2,
+     "level_ratio": 0.789
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.737,
+     "beta": 8.009,
+     "level_t": 28.2,
+     "level_ratio": 2.103
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.737,
+     "beta": 12.013,
+     "level_t": 28.2,
+     "level_ratio": 3.155
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.737,
+     "beta": 24.026,
+     "level_t": 28.2,
+     "level_ratio": 6.309
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.737,
+     "beta": 100.107,
+     "level_t": 28.2,
+     "level_ratio": 26.289
+    },
+    "funding_on_notional_per_year_x1": 0.00801,
+    "funding_on_capital_per_year_x1": 0.00501
+   },
+   {
+    "case": "P3 mean 0.2 bp, snapshot bias +0.60 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.389,
+     "beta": null,
+     "level_t": 8.8,
+     "level_ratio": 0.308
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.389,
+     "beta": null,
+     "level_t": 8.8,
+     "level_ratio": -0.308
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.389,
+     "beta": null,
+     "level_t": 8.8,
+     "level_ratio": 0.616
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.389,
+     "beta": null,
+     "level_t": 8.8,
+     "level_ratio": 0.154
+    },
+    "x3": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.389,
+     "beta": null,
+     "level_t": 8.8,
+     "level_ratio": 0.924
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.389,
+     "beta": null,
+     "level_t": 8.8,
+     "level_ratio": 2.464
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.389,
+     "beta": null,
+     "level_t": 8.8,
+     "level_ratio": 3.696
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.389,
+     "beta": null,
+     "level_t": 8.8,
+     "level_ratio": 7.392
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.389,
+     "beta": null,
+     "level_t": 8.8,
+     "level_ratio": 30.799
+    },
+    "funding_on_notional_per_year_x1": 0.00803,
+    "funding_on_capital_per_year_x1": 0.00502
+   },
+   {
+    "case": "P3 mean 0.3 bp, snapshot bias -0.30 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.75,
+     "beta": 1.08,
+     "level_t": -1.6,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.75,
+     "beta": -1.08,
+     "level_t": -1.6,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.75,
+     "beta": 2.16,
+     "level_t": -1.6,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.75,
+     "beta": 0.54,
+     "level_t": -1.6,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.75,
+     "beta": 3.24,
+     "level_t": -1.6,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.75,
+     "beta": 8.64,
+     "level_t": -1.6,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.75,
+     "beta": 12.961,
+     "level_t": -1.6,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.75,
+     "beta": 25.921,
+     "level_t": -1.6,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.75,
+     "beta": 108.005,
+     "level_t": -1.6,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00812,
+    "funding_on_capital_per_year_x1": 0.00507
+   },
+   {
+    "case": "P3 mean 0.3 bp, snapshot bias -0.30 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.256,
+     "beta": null,
+     "level_t": 1.1,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.256,
+     "beta": null,
+     "level_t": 1.1,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.256,
+     "beta": null,
+     "level_t": 1.1,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.256,
+     "beta": null,
+     "level_t": 1.1,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.256,
+     "beta": null,
+     "level_t": 1.1,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.256,
+     "beta": null,
+     "level_t": 1.1,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.256,
+     "beta": null,
+     "level_t": 1.1,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.256,
+     "beta": null,
+     "level_t": 1.1,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": true,
+     "corr": 0.256,
+     "beta": null,
+     "level_t": 1.1,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.01186,
+    "funding_on_capital_per_year_x1": 0.00741
+   },
+   {
+    "case": "P3 mean 0.3 bp, snapshot bias -0.15 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.764,
+     "beta": 0.966,
+     "level_t": 4.5,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.764,
+     "beta": -0.966,
+     "level_t": 4.5,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.764,
+     "beta": 1.932,
+     "level_t": 4.5,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.764,
+     "beta": 0.483,
+     "level_t": 4.5,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.764,
+     "beta": 2.897,
+     "level_t": 4.5,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.764,
+     "beta": 7.726,
+     "level_t": 4.5,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.764,
+     "beta": 11.59,
+     "level_t": 4.5,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.764,
+     "beta": 23.179,
+     "level_t": 4.5,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.764,
+     "beta": 96.58,
+     "level_t": 4.5,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.00993,
+    "funding_on_capital_per_year_x1": 0.0062
+   },
+   {
+    "case": "P3 mean 0.3 bp, snapshot bias -0.15 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.349,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.349,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.349,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.349,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.349,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.349,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.349,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.349,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": true,
+     "corr": 0.349,
+     "beta": null,
+     "level_t": 2.1,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.01125,
+    "funding_on_capital_per_year_x1": 0.00703
+   },
+   {
+    "case": "P3 mean 0.3 bp, snapshot bias +0.15 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.757,
+     "beta": 1.002,
+     "level_t": 18.0,
+     "level_ratio": 0.682
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.757,
+     "beta": -1.002,
+     "level_t": 18.0,
+     "level_ratio": -0.682
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.757,
+     "beta": 2.004,
+     "level_t": 18.0,
+     "level_ratio": 1.364
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.757,
+     "beta": 0.501,
+     "level_t": 18.0,
+     "level_ratio": 0.341
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.757,
+     "beta": 3.006,
+     "level_t": 18.0,
+     "level_ratio": 2.046
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.757,
+     "beta": 8.016,
+     "level_t": 18.0,
+     "level_ratio": 5.455
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.757,
+     "beta": 12.025,
+     "level_t": 18.0,
+     "level_ratio": 8.183
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.757,
+     "beta": 24.049,
+     "level_t": 18.0,
+     "level_ratio": 16.366
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.757,
+     "beta": 100.205,
+     "level_t": 18.0,
+     "level_ratio": 68.192
+    },
+    "funding_on_notional_per_year_x1": 0.01328,
+    "funding_on_capital_per_year_x1": 0.0083
+   },
+   {
+    "case": "P3 mean 0.3 bp, snapshot bias +0.15 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.365,
+     "beta": null,
+     "level_t": 5.8,
+     "level_ratio": 0.7
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.365,
+     "beta": null,
+     "level_t": 5.8,
+     "level_ratio": -0.7
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.365,
+     "beta": null,
+     "level_t": 5.8,
+     "level_ratio": 1.401
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.365,
+     "beta": null,
+     "level_t": 5.8,
+     "level_ratio": 0.35
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.365,
+     "beta": null,
+     "level_t": 5.8,
+     "level_ratio": 2.101
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.365,
+     "beta": null,
+     "level_t": 5.8,
+     "level_ratio": 5.603
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.365,
+     "beta": null,
+     "level_t": 5.8,
+     "level_ratio": 8.404
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.365,
+     "beta": null,
+     "level_t": 5.8,
+     "level_ratio": 16.808
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.365,
+     "beta": null,
+     "level_t": 5.8,
+     "level_ratio": 70.033
+    },
+    "funding_on_notional_per_year_x1": 0.0118,
+    "funding_on_capital_per_year_x1": 0.00737
+   },
+   {
+    "case": "P3 mean 0.3 bp, snapshot bias +0.30 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.736,
+     "beta": 1.031,
+     "level_t": 20.7,
+     "level_ratio": 0.484
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.736,
+     "beta": -1.031,
+     "level_t": 20.7,
+     "level_ratio": -0.484
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.736,
+     "beta": 2.062,
+     "level_t": 20.7,
+     "level_ratio": 0.968
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.736,
+     "beta": 0.515,
+     "level_t": 20.7,
+     "level_ratio": 0.242
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.736,
+     "beta": 3.093,
+     "level_t": 20.7,
+     "level_ratio": 1.452
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.736,
+     "beta": 8.247,
+     "level_t": 20.7,
+     "level_ratio": 3.872
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.736,
+     "beta": 12.371,
+     "level_t": 20.7,
+     "level_ratio": 5.808
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.736,
+     "beta": 24.741,
+     "level_t": 20.7,
+     "level_ratio": 11.616
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.736,
+     "beta": 103.088,
+     "level_t": 20.7,
+     "level_ratio": 48.402
+    },
+    "funding_on_notional_per_year_x1": 0.01033,
+    "funding_on_capital_per_year_x1": 0.00646
+   },
+   {
+    "case": "P3 mean 0.3 bp, snapshot bias +0.30 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 6.4,
+     "level_ratio": 0.566
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.33,
+     "beta": null,
+     "level_t": 6.4,
+     "level_ratio": -0.566
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 6.4,
+     "level_ratio": 1.132
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 6.4,
+     "level_ratio": 0.283
+    },
+    "x3": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 6.4,
+     "level_ratio": 1.698
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 6.4,
+     "level_ratio": 4.529
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 6.4,
+     "level_ratio": 6.793
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 6.4,
+     "level_ratio": 13.587
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 6.4,
+     "level_ratio": 56.611
+    },
+    "funding_on_notional_per_year_x1": 0.01111,
+    "funding_on_capital_per_year_x1": 0.00694
+   },
+   {
+    "case": "P3 mean 0.3 bp, snapshot bias +0.60 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.776,
+     "beta": 0.967,
+     "level_t": 34.0,
+     "level_ratio": 0.361
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.776,
+     "beta": -0.967,
+     "level_t": 34.0,
+     "level_ratio": -0.361
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.776,
+     "beta": 1.935,
+     "level_t": 34.0,
+     "level_ratio": 0.721
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.776,
+     "beta": 0.484,
+     "level_t": 34.0,
+     "level_ratio": 0.18
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.776,
+     "beta": 2.902,
+     "level_t": 34.0,
+     "level_ratio": 1.082
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.776,
+     "beta": 7.739,
+     "level_t": 34.0,
+     "level_ratio": 2.886
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.776,
+     "beta": 11.608,
+     "level_t": 34.0,
+     "level_ratio": 4.329
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.776,
+     "beta": 23.217,
+     "level_t": 34.0,
+     "level_ratio": 8.658
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.776,
+     "beta": 96.737,
+     "level_t": 34.0,
+     "level_ratio": 36.075
+    },
+    "funding_on_notional_per_year_x1": 0.01265,
+    "funding_on_capital_per_year_x1": 0.00791
+   },
+   {
+    "case": "P3 mean 0.3 bp, snapshot bias +0.60 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.362,
+     "beta": null,
+     "level_t": 10.3,
+     "level_ratio": 0.331
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.362,
+     "beta": null,
+     "level_t": 10.3,
+     "level_ratio": -0.331
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.362,
+     "beta": null,
+     "level_t": 10.3,
+     "level_ratio": 0.661
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.362,
+     "beta": null,
+     "level_t": 10.3,
+     "level_ratio": 0.165
+    },
+    "x3": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.362,
+     "beta": null,
+     "level_t": 10.3,
+     "level_ratio": 0.992
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.362,
+     "beta": null,
+     "level_t": 10.3,
+     "level_ratio": 2.645
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.362,
+     "beta": null,
+     "level_t": 10.3,
+     "level_ratio": 3.968
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.362,
+     "beta": null,
+     "level_t": 10.3,
+     "level_ratio": 7.936
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.362,
+     "beta": null,
+     "level_t": 10.3,
+     "level_ratio": 33.066
+    },
+    "funding_on_notional_per_year_x1": 0.0109,
+    "funding_on_capital_per_year_x1": 0.00681
+   },
+   {
+    "case": "P3 mean 0.5 bp, snapshot bias -0.30 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.795,
+     "beta": 0.942,
+     "level_t": 6.2,
+     "level_ratio": 2.503
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.795,
+     "beta": -0.942,
+     "level_t": 6.2,
+     "level_ratio": -2.503
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.795,
+     "beta": 1.884,
+     "level_t": 6.2,
+     "level_ratio": 5.005
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.795,
+     "beta": 0.471,
+     "level_t": 6.2,
+     "level_ratio": 1.251
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.795,
+     "beta": 2.826,
+     "level_t": 6.2,
+     "level_ratio": 7.508
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.795,
+     "beta": 7.535,
+     "level_t": 6.2,
+     "level_ratio": 20.022
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.795,
+     "beta": 11.303,
+     "level_t": 6.2,
+     "level_ratio": 30.033
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.795,
+     "beta": 22.606,
+     "level_t": 6.2,
+     "level_ratio": 60.065
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.795,
+     "beta": 94.19,
+     "level_t": 6.2,
+     "level_ratio": 250.271
+    },
+    "funding_on_notional_per_year_x1": 0.01742,
+    "funding_on_capital_per_year_x1": 0.01089
+   },
+   {
+    "case": "P3 mean 0.5 bp, snapshot bias -0.30 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.333,
+     "beta": null,
+     "level_t": 4.3,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.333,
+     "beta": null,
+     "level_t": 4.3,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.333,
+     "beta": null,
+     "level_t": 4.3,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.333,
+     "beta": null,
+     "level_t": 4.3,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.333,
+     "beta": null,
+     "level_t": 4.3,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.333,
+     "beta": null,
+     "level_t": 4.3,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.333,
+     "beta": null,
+     "level_t": 4.3,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.333,
+     "beta": null,
+     "level_t": 4.3,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": true,
+     "corr": 0.333,
+     "beta": null,
+     "level_t": 4.3,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.01868,
+    "funding_on_capital_per_year_x1": 0.01168
+   },
+   {
+    "case": "P3 mean 0.5 bp, snapshot bias -0.15 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.74,
+     "beta": 1.024,
+     "level_t": 9.9,
+     "level_ratio": 1.451
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.74,
+     "beta": -1.024,
+     "level_t": 9.9,
+     "level_ratio": -1.451
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.74,
+     "beta": 2.047,
+     "level_t": 9.9,
+     "level_ratio": 2.902
+    },
+    "x0.5": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.74,
+     "beta": 0.512,
+     "level_t": 9.9,
+     "level_ratio": 0.726
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.74,
+     "beta": 3.071,
+     "level_t": 9.9,
+     "level_ratio": 4.353
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.74,
+     "beta": 8.188,
+     "level_t": 9.9,
+     "level_ratio": 11.608
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.74,
+     "beta": 12.282,
+     "level_t": 9.9,
+     "level_ratio": 17.412
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.74,
+     "beta": 24.565,
+     "level_t": 9.9,
+     "level_ratio": 34.825
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.74,
+     "beta": 102.353,
+     "level_t": 9.9,
+     "level_ratio": 145.104
+    },
+    "funding_on_notional_per_year_x1": 0.01582,
+    "funding_on_capital_per_year_x1": 0.00989
+   },
+   {
+    "case": "P3 mean 0.5 bp, snapshot bias -0.15 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 3.7,
+     "level_ratio": null
+    },
+    "x-1": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": -0.33,
+     "beta": null,
+     "level_t": 3.7,
+     "level_ratio": null
+    },
+    "x2": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 3.7,
+     "level_ratio": null
+    },
+    "x0.5": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 3.7,
+     "level_ratio": null
+    },
+    "x3": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 3.7,
+     "level_ratio": null
+    },
+    "x8": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 3.7,
+     "level_ratio": null
+    },
+    "x12": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 3.7,
+     "level_ratio": null
+    },
+    "x24": {
+     "verdict": "unverifiable",
+     "gate_problem": false,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 3.7,
+     "level_ratio": null
+    },
+    "x100": {
+     "verdict": "unverifiable",
+     "gate_problem": true,
+     "corr": 0.33,
+     "beta": null,
+     "level_t": 3.7,
+     "level_ratio": null
+    },
+    "funding_on_notional_per_year_x1": 0.01851,
+    "funding_on_capital_per_year_x1": 0.01157
+   },
+   {
+    "case": "P3 mean 0.5 bp, snapshot bias +0.15 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.735,
+     "beta": 1.068,
+     "level_t": 24.0,
+     "level_ratio": 0.792
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.735,
+     "beta": -1.068,
+     "level_t": 24.0,
+     "level_ratio": -0.792
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.735,
+     "beta": 2.136,
+     "level_t": 24.0,
+     "level_ratio": 1.583
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.735,
+     "beta": 0.534,
+     "level_t": 24.0,
+     "level_ratio": 0.396
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.735,
+     "beta": 3.204,
+     "level_t": 24.0,
+     "level_ratio": 2.375
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.735,
+     "beta": 8.545,
+     "level_t": 24.0,
+     "level_ratio": 6.334
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.735,
+     "beta": 12.817,
+     "level_t": 24.0,
+     "level_ratio": 9.501
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.735,
+     "beta": 25.634,
+     "level_t": 24.0,
+     "level_ratio": 19.002
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.735,
+     "beta": 106.81,
+     "level_t": 24.0,
+     "level_ratio": 79.175
+    },
+    "funding_on_notional_per_year_x1": 0.01909,
+    "funding_on_capital_per_year_x1": 0.01193
+   },
+   {
+    "case": "P3 mean 0.5 bp, snapshot bias +0.15 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.8,
+     "level_ratio": 0.744
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.214,
+     "beta": null,
+     "level_t": 7.8,
+     "level_ratio": -0.744
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.8,
+     "level_ratio": 1.488
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.8,
+     "level_ratio": 0.372
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.8,
+     "level_ratio": 2.232
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.8,
+     "level_ratio": 5.953
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.8,
+     "level_ratio": 8.929
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.8,
+     "level_ratio": 17.859
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.214,
+     "beta": null,
+     "level_t": 7.8,
+     "level_ratio": 74.412
+    },
+    "funding_on_notional_per_year_x1": 0.01774,
+    "funding_on_capital_per_year_x1": 0.01109
+   },
+   {
+    "case": "P3 mean 0.5 bp, snapshot bias +0.30 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.734,
+     "beta": 1.057,
+     "level_t": 28.8,
+     "level_ratio": 0.606
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.734,
+     "beta": -1.057,
+     "level_t": 28.8,
+     "level_ratio": -0.606
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.734,
+     "beta": 2.114,
+     "level_t": 28.8,
+     "level_ratio": 1.212
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.734,
+     "beta": 0.529,
+     "level_t": 28.8,
+     "level_ratio": 0.303
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.734,
+     "beta": 3.171,
+     "level_t": 28.8,
+     "level_ratio": 1.818
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.734,
+     "beta": 8.457,
+     "level_t": 28.8,
+     "level_ratio": 4.848
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.734,
+     "beta": 12.685,
+     "level_t": 28.8,
+     "level_ratio": 7.272
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.734,
+     "beta": 25.371,
+     "level_t": 28.8,
+     "level_ratio": 14.544
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.734,
+     "beta": 105.711,
+     "level_t": 28.8,
+     "level_ratio": 60.598
+    },
+    "funding_on_notional_per_year_x1": 0.01777,
+    "funding_on_capital_per_year_x1": 0.0111
+   },
+   {
+    "case": "P3 mean 0.5 bp, snapshot bias +0.30 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.354,
+     "beta": null,
+     "level_t": 9.1,
+     "level_ratio": 0.661
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.354,
+     "beta": null,
+     "level_t": 9.1,
+     "level_ratio": -0.661
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.354,
+     "beta": null,
+     "level_t": 9.1,
+     "level_ratio": 1.321
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.354,
+     "beta": null,
+     "level_t": 9.1,
+     "level_ratio": 0.33
+    },
+    "x3": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.354,
+     "beta": null,
+     "level_t": 9.1,
+     "level_ratio": 1.982
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.354,
+     "beta": null,
+     "level_t": 9.1,
+     "level_ratio": 5.285
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.354,
+     "beta": null,
+     "level_t": 9.1,
+     "level_ratio": 7.928
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.354,
+     "beta": null,
+     "level_t": 9.1,
+     "level_ratio": 15.855
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.354,
+     "beta": null,
+     "level_t": 9.1,
+     "level_ratio": 66.064
+    },
+    "funding_on_notional_per_year_x1": 0.01856,
+    "funding_on_capital_per_year_x1": 0.0116
+   },
+   {
+    "case": "P3 mean 0.5 bp, snapshot bias +0.60 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.752,
+     "beta": 1.016,
+     "level_t": 39.5,
+     "level_ratio": 0.475
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.752,
+     "beta": -1.016,
+     "level_t": 39.5,
+     "level_ratio": -0.475
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.752,
+     "beta": 2.033,
+     "level_t": 39.5,
+     "level_ratio": 0.95
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.752,
+     "beta": 0.508,
+     "level_t": 39.5,
+     "level_ratio": 0.237
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.752,
+     "beta": 3.049,
+     "level_t": 39.5,
+     "level_ratio": 1.424
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.752,
+     "beta": 8.131,
+     "level_t": 39.5,
+     "level_ratio": 3.798
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.752,
+     "beta": 12.197,
+     "level_t": 39.5,
+     "level_ratio": 5.697
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.752,
+     "beta": 24.394,
+     "level_t": 39.5,
+     "level_ratio": 11.395
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.752,
+     "beta": 101.643,
+     "level_t": 39.5,
+     "level_ratio": 47.479
+    },
+    "funding_on_notional_per_year_x1": 0.02043,
+    "funding_on_capital_per_year_x1": 0.01277
+   },
+   {
+    "case": "P3 mean 0.5 bp, snapshot bias +0.60 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.359,
+     "beta": null,
+     "level_t": 14.0,
+     "level_ratio": 0.478
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.359,
+     "beta": null,
+     "level_t": 14.0,
+     "level_ratio": -0.478
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.359,
+     "beta": null,
+     "level_t": 14.0,
+     "level_ratio": 0.955
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.359,
+     "beta": null,
+     "level_t": 14.0,
+     "level_ratio": 0.239
+    },
+    "x3": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.359,
+     "beta": null,
+     "level_t": 14.0,
+     "level_ratio": 1.433
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.359,
+     "beta": null,
+     "level_t": 14.0,
+     "level_ratio": 3.82
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.359,
+     "beta": null,
+     "level_t": 14.0,
+     "level_ratio": 5.73
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.359,
+     "beta": null,
+     "level_t": 14.0,
+     "level_ratio": 11.46
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.359,
+     "beta": null,
+     "level_t": 14.0,
+     "level_ratio": 47.751
+    },
+    "funding_on_notional_per_year_x1": 0.01953,
+    "funding_on_capital_per_year_x1": 0.01221
+   },
+   {
+    "case": "P3 mean 0.8 bp, snapshot bias -0.30 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.709,
+     "beta": 1.042,
+     "level_t": 15.7,
+     "level_ratio": 1.704
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.709,
+     "beta": -1.042,
+     "level_t": 15.7,
+     "level_ratio": -1.704
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.709,
+     "beta": 2.084,
+     "level_t": 15.7,
+     "level_ratio": 3.408
+    },
+    "x0.5": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.709,
+     "beta": 0.521,
+     "level_t": 15.7,
+     "level_ratio": 0.852
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.709,
+     "beta": 3.126,
+     "level_t": 15.7,
+     "level_ratio": 5.112
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.709,
+     "beta": 8.336,
+     "level_t": 15.7,
+     "level_ratio": 13.631
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.709,
+     "beta": 12.504,
+     "level_t": 15.7,
+     "level_ratio": 20.447
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.709,
+     "beta": 25.008,
+     "level_t": 15.7,
+     "level_ratio": 40.893
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.709,
+     "beta": 104.201,
+     "level_t": 15.7,
+     "level_ratio": 170.389
+    },
+    "funding_on_notional_per_year_x1": 0.02763,
+    "funding_on_capital_per_year_x1": 0.01727
+   },
+   {
+    "case": "P3 mean 0.8 bp, snapshot bias -0.30 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.299,
+     "beta": null,
+     "level_t": 6.0,
+     "level_ratio": 1.652
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.299,
+     "beta": null,
+     "level_t": 6.0,
+     "level_ratio": -1.652
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.299,
+     "beta": null,
+     "level_t": 6.0,
+     "level_ratio": 3.304
+    },
+    "x0.5": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.299,
+     "beta": null,
+     "level_t": 6.0,
+     "level_ratio": 0.826
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.299,
+     "beta": null,
+     "level_t": 6.0,
+     "level_ratio": 4.956
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.299,
+     "beta": null,
+     "level_t": 6.0,
+     "level_ratio": 13.215
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.299,
+     "beta": null,
+     "level_t": 6.0,
+     "level_ratio": 19.823
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.299,
+     "beta": null,
+     "level_t": 6.0,
+     "level_ratio": 39.645
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.299,
+     "beta": null,
+     "level_t": 6.0,
+     "level_ratio": 165.189
+    },
+    "funding_on_notional_per_year_x1": 0.02899,
+    "funding_on_capital_per_year_x1": 0.01812
+   },
+   {
+    "case": "P3 mean 0.8 bp, snapshot bias -0.15 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.724,
+     "beta": 1.086,
+     "level_t": 21.3,
+     "level_ratio": 1.265
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.724,
+     "beta": -1.086,
+     "level_t": 21.3,
+     "level_ratio": -1.265
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.724,
+     "beta": 2.172,
+     "level_t": 21.3,
+     "level_ratio": 2.531
+    },
+    "x0.5": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.724,
+     "beta": 0.543,
+     "level_t": 21.3,
+     "level_ratio": 0.633
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.724,
+     "beta": 3.257,
+     "level_t": 21.3,
+     "level_ratio": 3.796
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.724,
+     "beta": 8.687,
+     "level_t": 21.3,
+     "level_ratio": 10.123
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.724,
+     "beta": 13.03,
+     "level_t": 21.3,
+     "level_ratio": 15.185
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.724,
+     "beta": 26.06,
+     "level_t": 21.3,
+     "level_ratio": 30.37
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.724,
+     "beta": 108.583,
+     "level_t": 21.3,
+     "level_ratio": 126.543
+    },
+    "funding_on_notional_per_year_x1": 0.02789,
+    "funding_on_capital_per_year_x1": 0.01743
+   },
+   {
+    "case": "P3 mean 0.8 bp, snapshot bias -0.15 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.43,
+     "beta": null,
+     "level_t": 9.6,
+     "level_ratio": 1.019
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.43,
+     "beta": null,
+     "level_t": 9.6,
+     "level_ratio": -1.019
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.43,
+     "beta": null,
+     "level_t": 9.6,
+     "level_ratio": 2.038
+    },
+    "x0.5": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.43,
+     "beta": null,
+     "level_t": 9.6,
+     "level_ratio": 0.509
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.43,
+     "beta": null,
+     "level_t": 9.6,
+     "level_ratio": 3.056
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.43,
+     "beta": null,
+     "level_t": 9.6,
+     "level_ratio": 8.15
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.43,
+     "beta": null,
+     "level_t": 9.6,
+     "level_ratio": 12.226
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.43,
+     "beta": null,
+     "level_t": 9.6,
+     "level_ratio": 24.451
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.43,
+     "beta": null,
+     "level_t": 9.6,
+     "level_ratio": 101.88
+    },
+    "funding_on_notional_per_year_x1": 0.02887,
+    "funding_on_capital_per_year_x1": 0.01804
+   },
+   {
+    "case": "P3 mean 0.8 bp, snapshot bias +0.15 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.756,
+     "beta": 0.996,
+     "level_t": 31.1,
+     "level_ratio": 0.837
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.756,
+     "beta": -0.996,
+     "level_t": 31.1,
+     "level_ratio": -0.837
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.756,
+     "beta": 1.993,
+     "level_t": 31.1,
+     "level_ratio": 1.673
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.756,
+     "beta": 0.498,
+     "level_t": 31.1,
+     "level_ratio": 0.418
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.756,
+     "beta": 2.989,
+     "level_t": 31.1,
+     "level_ratio": 2.51
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.756,
+     "beta": 7.97,
+     "level_t": 31.1,
+     "level_ratio": 6.692
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.756,
+     "beta": 11.955,
+     "level_t": 31.1,
+     "level_ratio": 10.038
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.756,
+     "beta": 23.91,
+     "level_t": 31.1,
+     "level_ratio": 20.077
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.756,
+     "beta": 99.626,
+     "level_t": 31.1,
+     "level_ratio": 83.653
+    },
+    "funding_on_notional_per_year_x1": 0.02919,
+    "funding_on_capital_per_year_x1": 0.01825
+   },
+   {
+    "case": "P3 mean 0.8 bp, snapshot bias +0.15 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.292,
+     "beta": null,
+     "level_t": 12.2,
+     "level_ratio": 0.847
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.292,
+     "beta": null,
+     "level_t": 12.2,
+     "level_ratio": -0.847
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.292,
+     "beta": null,
+     "level_t": 12.2,
+     "level_ratio": 1.695
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.292,
+     "beta": null,
+     "level_t": 12.2,
+     "level_ratio": 0.424
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.292,
+     "beta": null,
+     "level_t": 12.2,
+     "level_ratio": 2.542
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.292,
+     "beta": null,
+     "level_t": 12.2,
+     "level_ratio": 6.779
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.292,
+     "beta": null,
+     "level_t": 12.2,
+     "level_ratio": 10.169
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.292,
+     "beta": null,
+     "level_t": 12.2,
+     "level_ratio": 20.338
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.292,
+     "beta": null,
+     "level_t": 12.2,
+     "level_ratio": 84.742
+    },
+    "funding_on_notional_per_year_x1": 0.02988,
+    "funding_on_capital_per_year_x1": 0.01868
+   },
+   {
+    "case": "P3 mean 0.8 bp, snapshot bias +0.30 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.769,
+     "beta": 1.038,
+     "level_t": 34.6,
+     "level_ratio": 0.743
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.769,
+     "beta": -1.038,
+     "level_t": 34.6,
+     "level_ratio": -0.743
+    },
+    "x2": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.769,
+     "beta": 2.075,
+     "level_t": 34.6,
+     "level_ratio": 1.487
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.769,
+     "beta": 0.519,
+     "level_t": 34.6,
+     "level_ratio": 0.372
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.769,
+     "beta": 3.113,
+     "level_t": 34.6,
+     "level_ratio": 2.23
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.769,
+     "beta": 8.301,
+     "level_t": 34.6,
+     "level_ratio": 5.948
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.769,
+     "beta": 12.452,
+     "level_t": 34.6,
+     "level_ratio": 8.921
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.769,
+     "beta": 24.904,
+     "level_t": 34.6,
+     "level_ratio": 17.843
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.769,
+     "beta": 103.767,
+     "level_t": 34.6,
+     "level_ratio": 74.345
+    },
+    "funding_on_notional_per_year_x1": 0.02877,
+    "funding_on_capital_per_year_x1": 0.01798
+   },
+   {
+    "case": "P3 mean 0.8 bp, snapshot bias +0.30 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.384,
+     "beta": null,
+     "level_t": 14.5,
+     "level_ratio": 0.711
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.384,
+     "beta": null,
+     "level_t": 14.5,
+     "level_ratio": -0.711
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.384,
+     "beta": null,
+     "level_t": 14.5,
+     "level_ratio": 1.421
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.384,
+     "beta": null,
+     "level_t": 14.5,
+     "level_ratio": 0.355
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.384,
+     "beta": null,
+     "level_t": 14.5,
+     "level_ratio": 2.132
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.384,
+     "beta": null,
+     "level_t": 14.5,
+     "level_ratio": 5.685
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.384,
+     "beta": null,
+     "level_t": 14.5,
+     "level_ratio": 8.528
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.384,
+     "beta": null,
+     "level_t": 14.5,
+     "level_ratio": 17.056
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.384,
+     "beta": null,
+     "level_t": 14.5,
+     "level_ratio": 71.066
+    },
+    "funding_on_notional_per_year_x1": 0.02957,
+    "funding_on_capital_per_year_x1": 0.01848
+   },
+   {
+    "case": "P3 mean 0.8 bp, snapshot bias +0.60 bp, hourly sd 0.5 bp, snapshot noise 2 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.753,
+     "beta": 0.978,
+     "level_t": 46.5,
+     "level_ratio": 0.568
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.753,
+     "beta": -0.978,
+     "level_t": 46.5,
+     "level_ratio": -0.568
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.753,
+     "beta": 1.956,
+     "level_t": 46.5,
+     "level_ratio": 1.136
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.753,
+     "beta": 0.489,
+     "level_t": 46.5,
+     "level_ratio": 0.284
+    },
+    "x3": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.753,
+     "beta": 2.934,
+     "level_t": 46.5,
+     "level_ratio": 1.704
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.753,
+     "beta": 7.823,
+     "level_t": 46.5,
+     "level_ratio": 4.544
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.753,
+     "beta": 11.735,
+     "level_t": 46.5,
+     "level_ratio": 6.816
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.753,
+     "beta": 23.469,
+     "level_t": 46.5,
+     "level_ratio": 13.633
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.753,
+     "beta": 97.789,
+     "level_t": 46.5,
+     "level_ratio": 56.804
+    },
+    "funding_on_notional_per_year_x1": 0.02824,
+    "funding_on_capital_per_year_x1": 0.01765
+   },
+   {
+    "case": "P3 mean 0.8 bp, snapshot bias +0.60 bp, hourly sd 0.5 bp, snapshot noise 8 bp, tick 0.01",
+    "x1": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.34,
+     "beta": null,
+     "level_t": 17.2,
+     "level_ratio": 0.537
+    },
+    "x-1": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": -0.34,
+     "beta": null,
+     "level_t": 17.2,
+     "level_ratio": -0.537
+    },
+    "x2": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.34,
+     "beta": null,
+     "level_t": 17.2,
+     "level_ratio": 1.074
+    },
+    "x0.5": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.34,
+     "beta": null,
+     "level_t": 17.2,
+     "level_ratio": 0.268
+    },
+    "x3": {
+     "verdict": "verified",
+     "gate_problem": false,
+     "corr": 0.34,
+     "beta": null,
+     "level_t": 17.2,
+     "level_ratio": 1.611
+    },
+    "x8": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.34,
+     "beta": null,
+     "level_t": 17.2,
+     "level_ratio": 4.296
+    },
+    "x12": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.34,
+     "beta": null,
+     "level_t": 17.2,
+     "level_ratio": 6.443
+    },
+    "x24": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.34,
+     "beta": null,
+     "level_t": 17.2,
+     "level_ratio": 12.887
+    },
+    "x100": {
+     "verdict": "failed",
+     "gate_problem": true,
+     "corr": 0.34,
+     "beta": null,
+     "level_t": 17.2,
+     "level_ratio": 53.695
+    },
+    "funding_on_notional_per_year_x1": 0.02737,
+    "funding_on_capital_per_year_x1": 0.01711
+   }
+  ]
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "L_1.5e-06_exact_None": {
+  "C8": false,
+  "C9": false,
+  "L_rate_per_hour": 1.5e-06,
+  "corr": 0.9999999999808773,
+  "decision": "NOT SUPPORTED",
+  "funding_on_notional_per_year": 0.01314,
+  "level_ratio": 1.0000000019421726,
+  "level_t": 522.7033145992664,
+  "mean_premium_bp": 0.36,
+  "snapshot_noise_halfwidth_bp_of_premium": null,
+  "us_S1_annualized_excess": 0.00022812180458745397,
+  "us_gate": true,
+  "us_problems": []
+ },
+ "L_1.5e-06_noisy_2.5e-05": {
+  "C8": false,
+  "C9": false,
+  "L_rate_per_hour": 1.5e-06,
+  "corr": -0.05408414118971044,
+  "decision": "NOT SUPPORTED",
+  "funding_on_notional_per_year": 0.01314,
+  "level_ratio": 1.0244485215483603,
+  "level_t": 9.850856768047938,
+  "mean_premium_bp": 0.36,
+  "snapshot_noise_halfwidth_bp_of_premium": 6.000000000000001,
+  "us_S1_annualized_excess": 0.00022812180458745397,
+  "us_gate": true,
+  "us_problems": []
+ },
+ "L_1.5e-06_noisy_6e-05": {
+  "C8": null,
+  "C9": null,
+  "L_rate_per_hour": 1.5e-06,
+  "corr": -0.06530249158116344,
+  "decision": "INCOMPLETE (US venue unverified: US funding sign and unit unverifiable: daily |corr| below 0.5 and the mean premium/24 within 5.0 standard errors of 0)",
+  "funding_on_notional_per_year": 0.01314,
+  "level_ratio": null,
+  "level_t": 3.961370923683603,
+  "mean_premium_bp": 0.36,
+  "snapshot_noise_halfwidth_bp_of_premium": 14.4,
+  "us_S1_annualized_excess": null,
+  "us_gate": false,
+  "us_problems": [
+   "US funding sign and unit unverifiable: daily |corr| below 0.5 and the mean premium/24 within 5.0 standard errors of 0"
+  ]
+ },
+ "L_5.0e-07_exact_None": {
+  "C8": false,
+  "C9": false,
+  "L_rate_per_hour": 5e-07,
+  "corr": 0.9999999999789094,
+  "decision": "NOT SUPPORTED",
+  "funding_on_notional_per_year": 0.00438,
+  "level_ratio": 0.9999999850213437,
+  "level_t": 174.18612358550067,
+  "mean_premium_bp": 0.12000000000000001,
+  "snapshot_noise_halfwidth_bp_of_premium": null,
+  "us_S1_annualized_excess": -0.005099892390821013,
+  "us_gate": true,
+  "us_problems": []
+ },
+ "L_5.0e-07_noisy_2.5e-05": {
+  "C8": null,
+  "C9": null,
+  "L_rate_per_hour": 5e-07,
+  "corr": -0.054084142943854316,
+  "decision": "INCOMPLETE (US venue unverified: US funding sign and unit unverifiable: daily |corr| below 0.5 and the mean premium/24 within 5.0 standard errors of 0)",
+  "funding_on_notional_per_year": 0.00438,
+  "level_ratio": null,
+  "level_t": 3.1221248047505563,
+  "mean_premium_bp": 0.12000000000000001,
+  "snapshot_noise_halfwidth_bp_of_premium": 6.000000000000001,
+  "us_S1_annualized_excess": null,
+  "us_gate": false,
+  "us_problems": [
+   "US funding sign and unit unverifiable: daily |corr| below 0.5 and the mean premium/24 within 5.0 standard errors of 0"
+  ]
+ },
+ "L_5.0e-07_noisy_6e-05": {
+  "C8": null,
+  "C9": null,
+  "L_rate_per_hour": 5e-07,
+  "corr": -0.06530249440721642,
+  "decision": "INCOMPLETE (US venue unverified: US funding sign and unit unverifiable: daily |corr| below 0.5 and the mean premium/24 within 5.0 standard errors of 0)",
+  "funding_on_notional_per_year": 0.00438,
+  "level_ratio": null,
+  "level_t": 1.1596163089173663,
+  "mean_premium_bp": 0.12000000000000001,
+  "snapshot_noise_halfwidth_bp_of_premium": 14.4,
+  "us_S1_annualized_excess": null,
+  "us_gate": false,
+  "us_problems": [
+   "US funding sign and unit unverifiable: daily |corr| below 0.5 and the mean premium/24 within 5.0 standard errors of 0"
+  ]
+ }
+}

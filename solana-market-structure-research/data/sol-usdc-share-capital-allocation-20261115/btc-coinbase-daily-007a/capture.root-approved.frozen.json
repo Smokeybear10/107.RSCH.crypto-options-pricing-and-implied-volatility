@@ -1,0 +1,15 @@
+{
+  "status": "ROOT_APPROVED_BTC_007A_CAPTURE",
+  "approved_one_shot": true,
+  "approved_utc": "2026-11-16T02:08:02.157420+00:00",
+  "scope": "Exactly one observational anonymous capture of six frozen Coinbase BTC-USD daily requests, no retries/resume or financial transactions. Root reviewed scientific freeze and real-data analysis code before new outcomes.",
+  "files": {
+    "retrieve_btc.py": "c5d7ce2960673f9ec71172d4f4fac8d304b505f6ab4acd3d79f312e1ce311c1d",
+    "test_retrieve_btc.py": "00599cc5962ff10b042d569bb1ca212ef7a81ff7377ced5b9933430daa9af8cf",
+    "capture.config.json": "997f20580a7bd7509e57c0ea1a2f62a34742e4c9b885ea1818fe2bed22b3dfaa",
+    "../protocol-007a-v1.1/btc-request-manifest-007a-v1.1.json": "20cf69a66664aa7d9b085c39b1d4700b2c4adef96ad9a2d2bad3553c2b4e1ff4",
+    "../protocol-007a-v1.1/protocol-007a-v1.1.frozen.json": "3f674aa8b2a364832a18c67892fbd7c0daa30613156b273bef51744605d4f54a",
+    "../protocol-007a-v1.1/independent-synthetic-native-audit-001.json": "a116e77dc69d54f1bddec6dbb9c6287bf2c9ac7eca0816cfea0d61e34ba20bd2",
+    "../root-preflight-acceptance-007a-v1.1.json": "ebf6fe134b9873c0e9fa4b5bdf62044ba4c5c4624aed92e37731764ba5c17aa7"
+  }
+}

@@ -1,0 +1,236 @@
+[
+ {
+  "instance": "pilot-20261115T0456Z",
+  "quote_cycles": 4,
+  "prediction_time_minus_nominal_s": {
+   "1": {
+    "JitoSOL": {
+     "n": 4,
+     "min": 3.113,
+     "median": 3.257,
+     "max": 3.34
+    },
+    "JupSOL": {
+     "n": 4,
+     "min": 15.13,
+     "median": 15.278,
+     "max": 15.401
+    },
+    "bbSOL": {
+     "n": 4,
+     "min": 27.156,
+     "median": 27.334,
+     "max": 27.522
+    }
+   },
+   "10": {
+    "JitoSOL": {
+     "n": 4,
+     "min": 9.214,
+     "median": 9.241,
+     "max": 9.325
+    },
+    "JupSOL": {
+     "n": 4,
+     "min": 21.265,
+     "median": 21.303,
+     "max": 21.391
+    },
+    "bbSOL": {
+     "n": 4,
+     "min": 33.246,
+     "median": 33.292,
+     "max": 33.368
+    }
+   }
+  },
+  "original_state_pick": {
+   "observations": 12,
+   "picked_receipt_after_nominal_time": 0,
+   "picked_receipt_after_prediction_time": 0,
+   "last_known_as_of_prediction_within_120s": 12
+  },
+  "dex_polls": {
+   "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp": [
+    {
+     "recv_utc": "04:57:47",
+     "trades": 300,
+     "span_h": 7.66,
+     "newest_trade_age_min": 2.6
+    }
+   ],
+   "BoeMUkCLHchTD31HdXsbDExuZZfcUppSLpYtV3LZTH6U": [
+    {
+     "recv_utc": "04:57:52",
+     "trades": 178,
+     "span_h": 24.0,
+     "newest_trade_age_min": 19.9
+    }
+   ],
+   "DtYKbQELgMZ3ihFUrCcCs9gy4djcUuhwgR7UpxVpP2Tg": [
+    {
+     "recv_utc": "04:57:56",
+     "trades": 217,
+     "span_h": 24.0,
+     "newest_trade_age_min": 55.2
+    }
+   ],
+   "bNcdL9Hy85c9qb4hRavAUFtJUiyRPh3u96jerFqZQq6": [
+    {
+     "recv_utc": "04:57:59",
+     "trades": 15,
+     "span_h": 24.0,
+     "newest_trade_age_min": 55.2
+    }
+   ],
+   "87pbGHxigtjdMovzkAAFEe8XFVTETjDomoEFfpSFd2yD": [
+    {
+     "recv_utc": "04:58:03",
+     "trades": 106,
+     "span_h": 24.0,
+     "newest_trade_age_min": 4.5
+    }
+   ]
+  },
+  "first_seen_lag_min_after_first_poll": null,
+  "exact_d60_available_as_of_prediction": {
+   "observations": 12,
+   "available": 0
+  },
+  "lagged_dex_window_available": {
+   "observations": 12,
+   "available": 12,
+   "age_min": {
+    "n": 12,
+    "min": 7.424,
+    "median": 14.997,
+    "max": 22.565
+   }
+  },
+  "frozen_code_d60": {
+   "computed": 0,
+   "using_a_trade_first_seen_after_prediction": 0
+  },
+  "labels_from_s_eq_t_minus_12": {
+   "admitted_by_frozen_rule": 0,
+   "received_strictly_before_prediction": 0
+  }
+ },
+ {
+  "instance": "rec24-20261115T0518Z",
+  "quote_cycles": 3,
+  "prediction_time_minus_nominal_s": {
+   "1": {
+    "JitoSOL": {
+     "n": 3,
+     "min": 3.103,
+     "median": 3.167,
+     "max": 3.168
+    },
+    "JupSOL": {
+     "n": 3,
+     "min": 15.123,
+     "median": 15.155,
+     "max": 15.201
+    },
+    "bbSOL": {
+     "n": 3,
+     "min": 27.192,
+     "median": 27.211,
+     "max": 27.212
+    }
+   },
+   "10": {
+    "JitoSOL": {
+     "n": 3,
+     "min": 9.136,
+     "median": 9.22,
+     "max": 9.324
+    },
+    "JupSOL": {
+     "n": 3,
+     "min": 21.188,
+     "median": 21.291,
+     "max": 21.34
+    },
+    "bbSOL": {
+     "n": 3,
+     "min": 33.176,
+     "median": 33.205,
+     "max": 33.303
+    }
+   }
+  },
+  "original_state_pick": {
+   "observations": 9,
+   "picked_receipt_after_nominal_time": 0,
+   "picked_receipt_after_prediction_time": 0,
+   "last_known_as_of_prediction_within_120s": 9
+  },
+  "dex_polls": {
+   "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp": [
+    {
+     "recv_utc": "05:19:30",
+     "trades": 300,
+     "span_h": 8.02,
+     "newest_trade_age_min": 1.8
+    }
+   ],
+   "BoeMUkCLHchTD31HdXsbDExuZZfcUppSLpYtV3LZTH6U": [
+    {
+     "recv_utc": "05:19:34",
+     "trades": 178,
+     "span_h": 24.0,
+     "newest_trade_age_min": 41.6
+    }
+   ],
+   "DtYKbQELgMZ3ihFUrCcCs9gy4djcUuhwgR7UpxVpP2Tg": [
+    {
+     "recv_utc": "05:19:38",
+     "trades": 217,
+     "span_h": 24.0,
+     "newest_trade_age_min": 76.9
+    }
+   ],
+   "bNcdL9Hy85c9qb4hRavAUFtJUiyRPh3u96jerFqZQq6": [
+    {
+     "recv_utc": "05:19:41",
+     "trades": 15,
+     "span_h": 24.0,
+     "newest_trade_age_min": 76.9
+    }
+   ],
+   "87pbGHxigtjdMovzkAAFEe8XFVTETjDomoEFfpSFd2yD": [
+    {
+     "recv_utc": "05:19:45",
+     "trades": 109,
+     "span_h": 24.0,
+     "newest_trade_age_min": 0.4
+    }
+   ]
+  },
+  "first_seen_lag_min_after_first_poll": null,
+  "exact_d60_available_as_of_prediction": {
+   "observations": 9,
+   "available": 0
+  },
+  "lagged_dex_window_available": {
+   "observations": 9,
+   "available": 9,
+   "age_min": {
+    "n": 9,
+    "min": 5.707,
+    "median": 10.784,
+    "max": 15.855
+   }
+  },
+  "frozen_code_d60": {
+   "computed": 0,
+   "using_a_trade_first_seen_after_prediction": 0
+  },
+  "labels_from_s_eq_t_minus_12": {
+   "admitted_by_frozen_rule": 0,
+   "received_strictly_before_prediction": 0
+  }
+ }
+]

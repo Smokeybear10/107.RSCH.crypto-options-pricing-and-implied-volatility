@@ -1,0 +1,73 @@
+{
+  "observed_at_utc": "2026-11-15T05:32:45.737001+00:00",
+  "status": "PROTOCOL005_PILOT_REPRODUCED_CAUSAL_AVAILABILITY_BLOCKERS_FOLLOWUP_RUNNING",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model": "Opus 5.5",
+  "effort": "Max",
+  "selected_model_verified": true,
+  "last_completed_result": {
+    "protocol": "005 LST discount state prospective pilot",
+    "study_path": "/Users/thomasou/sol-research-staging-20261115/data/sol-lst-discount-state-20261115",
+    "independently_reproduced": "Ten frozen file hashes and both compressed/raw pilot segment hashes match. Pilot checker reproduces20validSTATE,48quotes,5DEXpolls. Duplicate/export-history flags are supplied booleans, not wholly independently proven.",
+    "not_a_profit_result": true,
+    "causal_blockers": [
+      "DEX first-seen recv_ms discarded;120minute polls backfill60minute predictors by block_timestamp. Replay repeats this.",
+      "nearest_state can choose future receipt; nominal cycles precede sequential quote replies; training labels gated by cycle arithmetic rather than availability.",
+      "Less than300trades or emptyresponse treated as24hcomplete coverage without endpoint completeness proof.",
+      "Reserve balance includes rent and fork authority/lockup/executable capacity unproven. Supply changes are net mint/burn, not identified redemptions.",
+      "Hourly blocks contain overlapping60minute target horizons; full final decision gates not independently implemented in replay."
+    ],
+    "prior_rejections_preserved": [
+      "001 epoch pressure",
+      "002 funding settlement",
+      "003 deleveraging rebound",
+      "004 account positioning"
+    ]
+  },
+  "active_experiment": {
+    "reported_instance": "rec24-20261115T0518Z",
+    "reported_start_utc": "2026-11-15T05:18:29Z",
+    "original_end_utc": "2026-11-16T05:18:29Z",
+    "latest_local_status_at_read_utc": "2026-11-15T05:18:48Z",
+    "reported_health_note_utc": "2026-11-15T05:20:31Z",
+    "current_live_status_independently_verified": false,
+    "forward_segments_visible_on_disk_at_review": 0,
+    "do_not_duplicate_restart_or_extend": true,
+    "purpose": "Raw LST state/quotes/DEX recording; no forward outcome reviewed by Codex.005original requires data/availability qualification, new version must freeze before new outcome window.",
+    "existing_claude_checkpoints_utc": [
+      "2026-11-15T06:05:00Z",
+      "2026-11-15T08:30:00Z",
+      "2026-11-15T11:30:00Z",
+      "2026-11-15T14:30:00Z",
+      "2026-11-15T17:30:00Z",
+      "2026-11-15T20:30:00Z",
+      "2026-11-15T23:30:00Z",
+      "2026-11-16T02:30:00Z"
+    ],
+    "existing_claude_final_analysis_utc": "2026-11-16T05:25:00Z"
+  },
+  "last_prompt": {
+    "sent_this_turn": true,
+    "delivery_verified": "Submitted message visible; Claude is responding after Send.",
+    "summary": "Independently confirm005availability issues; preserve originalspec/code. Before outcomes freeze versioned receipt-aware join with as-ofSTATE,DEXfirstseen/coverage and targetlabelreceipts. No backfilling/droppingd60underpilotescape. If infeasible markdataimplementationgate; freeze distinct feasiblelaggedflowtest for postfreezeobservations, prefixdevelopmentonly. Keep boundedexistingcollector; verifyactualhealth and export+checksum firstforwardsegment; no duplicaterestart/extension/additionalschedules. Noalphaassertion.",
+    "specific_issues_sent": [
+      "DEXallpollblocktimestampbackfill",
+      "future nearest_state",
+      "nominaltimebeforequotereceipts",
+      "labelreceiptcutoff"
+    ],
+    "additional_independent_findings_not_yet_sent": [
+      "coverageassumptionunder300trades",
+      "netmintburnversusredemptionmechanism",
+      "reserveexecutionsemantics",
+      "bootstrapdependenceandpartialreplaygates"
+    ],
+    "do_not_interrupt_or_duplicate_while_running": true
+  },
+  "root_actions": "Read-only file inspection, delegated read-only audit and one authorized research prompt. Wrote only this append-only checkpoint. No outcomes computed, root collectors started or financial actions.",
+  "source_inventory_read": "/Users/thomasou/.codex/context/research-sources.json",
+  "verified_alpha": false,
+  "consecutive_external_blocker_checks": 0,
+  "notification_decision": "DONT_NOTIFY",
+  "next_step": "Inspect Claude response. Verify actual recorder/checkpoint and versioned causal freeze before relying on005. Additional audit findings above can be included in next focused follow-up once idle. Missing originalworkspace warning already sent; do not repeat without newinformation."
+}

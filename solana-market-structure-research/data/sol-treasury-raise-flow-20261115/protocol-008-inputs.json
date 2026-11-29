@@ -1,0 +1,61 @@
+{
+  "protocol": "008",
+  "what": "Frozen input manifest for p008.py. Paths are relative to --data-root (root's native run: /Users/thomasou/sol-research-staging-20261115/data). Stage A checks every pin and receipt before any value is parsed.",
+  "evidence": [
+    {
+      "path": "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/capture.root-approved.frozen.json",
+      "sha256": "28bcb73e91f641424079407be8042209852c72b330fa1726f7b9fbed88660005",
+      "role": "root freeze of the BTC daily capture tool"
+    },
+    {
+      "path": "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/INDEPENDENT_ROOT_ACCEPTANCE.json",
+      "sha256": "5314f30377fa17937c888318fb97138ab700c191e15b3f129114758ebbdba57a",
+      "role": "root independent acceptance of the BTC capture"
+    },
+    {
+      "path": "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/CAPTURE_ACCEPTANCE.json",
+      "sha256": "32c307455be6d502b0dadcad9d6c8a9e29e7142fa9d8e7932636b03e2cbd9619",
+      "role": "capture acceptance"
+    },
+    {
+      "path": "sol-usdc-share-capital-allocation-20261115/protocol-007a-v1.1/protocol-007a-v1.1.frozen.json",
+      "sha256": "3f674aa8b2a364832a18c67892fbd7c0daa30613156b273bef51744605d4f54a",
+      "role": "frozen Coinbase boundary contract reused here"
+    },
+    {
+      "path": "sol-usdc-share-capital-allocation-20261115/native-verdict-007a-v1.1.json",
+      "sha256": "bbd61eb03437c761770441a4ab094f426b8801d715c3e53794a2fab8d6247247",
+      "role": "007a v1.1 NOT SUPPORTED verdict preserved"
+    }
+  ],
+  "edgar": {
+    "manifest_path": "sol-treasury-raise-flow-20261115/edgar-request-manifest-008.json",
+    "manifest_sha256": "b8399425be3bde6fb6eb0203946aef6ef279eb233523547aff91e72f4424976c",
+    "requests_canonical_sha256": "93175148d9231b8bdd1e19e9a98d2d67df6ca59b50529f38036509235df036ed",
+    "run_dir": "sol-treasury-raise-flow-20261115/edgar-efts-008/run-001",
+    "required": "receipts.ndjson (1..20, a prefix of the manifest requests), raw/NN.body, STOPPED.json (COMPLETED, reads = receipts, no_retry, matching bytes, <= 120 s)",
+    "note": "Not yet retrieved. Until root's separate native retrieval exists, p008.py stops with DATA GATE in stage A."
+  },
+  "sol": {
+    "path": "shared-coinbase-SOL-USD-1h/coinbase-SOL-USD-1h-2021-12-01_2026-11-15.csv",
+    "sha256": "5e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae",
+    "header": "hour_start_unix,open,high,low,close,volume",
+    "rows": 43427
+  },
+  "btc": {
+    "manifest_path": "sol-usdc-share-capital-allocation-20261115/protocol-007a-v1.1/btc-request-manifest-007a-v1.1.json",
+    "manifest_sha256": "20cf69a66664aa7d9b085c39b1d4700b2c4adef96ad9a2d2bad3553c2b4e1ff4",
+    "run_dir": "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001",
+    "pins": {
+      "receipts.ndjson": "d3a2e222476a7f24b57fbfcc2f478649e76082b8bd892b350c2acdf9fb62b0ce",
+      "STOPPED.json": "422a9024a4130ec6fad26fe189146533c85eb501185103d7b4aaa1e3849503bc",
+      "raw/00.body": "1b252672cc098d9989f7389be202c42bb5685543019f9397b54611eea32e3986",
+      "raw/01.body": "4239475cabf6995e45c3ca6546dad609c7a701be95cad9b353ea067644bf1ee3",
+      "raw/02.body": "531a8352cc0374cdbf4425eeb79ca8169f261fc8c8b0ebc70b0df276ae5e8013",
+      "raw/03.body": "45b0a1b175b4fbea56e60648f43e4c8d2698a24e9e605202cffcbc8115823f37",
+      "raw/04.body": "df676ce981f587a386cd9e30db0177b3045969f55dd24035150cded7b3fdcb74",
+      "raw/05.body": "10a250349b7caf4028cee323808d27be4ba9ddd8458f790c5ed5220dba6a3674"
+    },
+    "note": "Root's accepted 007a v1.1 capture (6 GETs, already local); reused read-only, no new BTC request."
+  }
+}

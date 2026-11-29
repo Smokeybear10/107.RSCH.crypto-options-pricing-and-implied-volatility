@@ -1,0 +1,15 @@
+{
+  "manifest_file": "../protocol-007a-v1.1/btc-request-manifest-007a-v1.1.json",
+  "scientific_freeze_file": "../protocol-007a-v1.1/protocol-007a-v1.1.frozen.json",
+  "limits": {
+    "reads": 6,
+    "total_bytes": 2000000,
+    "body_bytes": 400000,
+    "seconds": 120,
+    "spacing_s": 1.1,
+    "min_free_bytes": 5000000000,
+    "capture_root_bytes": 5000000,
+    "study_bytes": 25000000,
+    "data_root_bytes": 250000000
+  }
+}

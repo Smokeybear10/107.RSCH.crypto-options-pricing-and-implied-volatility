@@ -1,0 +1,18 @@
+{
+ "started_utc": "2026-11-21T20:11:01.811425+00:00",
+ "finished_utc": "2026-11-21T20:11:01.852384+00:00",
+ "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+ "platform": "Linux-6.8.0-149-generic-aarch64-with-glibc2.35",
+ "machine": "aarch64",
+ "implementation": "CPython",
+ "argv": [
+  "sol-treasury-raise-flow-20261115/protocol-008O/p008o.py",
+  "--data-root",
+  ".",
+  "--inputs",
+  "sol-treasury-raise-flow-20261115/protocol-008O/protocol-008O-inputs.json",
+  "--out",
+  "sol-treasury-raise-flow-20261115/handoff-008O-001/dry-run-data-gate-001"
+ ],
+ "excluded_from_digests": true
+}

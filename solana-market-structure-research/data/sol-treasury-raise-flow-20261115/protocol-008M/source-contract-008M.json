@@ -1,0 +1,74 @@
+{
+  "protocol": "008M",
+  "what": "Source and measurement contract for the metadata-only 008-M stage. Documentation reads only (2026-11-16 UTC); zero target filing or search GETs; no study data, prices or outcomes.",
+  "documentation_reads": [
+    {
+      "url": "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data",
+      "established": [
+        "EDGAR accepts filings each business day, Monday through Friday, 6:00 a.m. to 10:00 p.m. ET",
+        "some submissions that begin after 5:30 p.m. ET are disseminated the next business day and appear in that day's index",
+        "daily indexes are updated nightly starting about 10:00 p.m. ET, usually within a few hours",
+        "fair access: current maximum 10 requests/second; declare a User-Agent such as 'Sample Company Name AdminContact@<sample company domain>.com'"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/submit-filings/filer-support-resources/how-do-i-guides/request-filing-date-adjustment",
+      "established": [
+        "the SEC may adjust a filing date for situations beyond the filer's control (Rule 13(b) of Regulation S-T), to the date of the initial attempted transmission",
+        "the SEC does not adjust the filing time or the acceptance time"
+      ]
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-17/chapter-II/part-232/section-232.13",
+      "read_via": "https://www.law.cornell.edu/cfr/text/17/232.13 (the eCFR page returned a client error to this reader; root's cited eCFR URL stays the primary)",
+      "established": [
+        "(a)(2): a direct transmission COMMENCING on or before 5:30 p.m. ET on a business day is deemed filed that day; one commencing later is deemed filed the next business day",
+        "(a)(3)-(a)(4): a 10 p.m. same-day rule applies to Rule 462(b) registration statements and to Forms 3, 4, 5, Schedule 14N, Form 144 and Schedules 13D/13G (not to Form 8-K)",
+        "(b): a filer delayed in good faith by technical difficulties beyond its control may request a filing-date adjustment"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/files/form8-k.pdf",
+      "established": [
+        "Item 3.02(a): no obligation to disclose until the registrant enters into an agreement enforceable against it, whether or not subject to conditions, under which the equity securities are to be sold; without such an agreement, within four business days after closing or settlement (root cites PDF p. 22; this reader's tool reported PDF page 24 of 40)"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "established": [
+        "submissions API URL pattern https://data.sec.gov/submissions/CIK##########.json (10-digit CIK with leading zeros)",
+        "holds at least one year or 1,000 of the most recent filings (whichever is more) in a compact columnar array; further filings are in additional JSON files listed with their date ranges",
+        "JSON structures are updated throughout the day, in real time, as submissions are disseminated; typical processing delay under a second",
+        "the page names no per-filing field definitions and states no timezone for timestamps"
+      ]
+    },
+    {
+      "url": "https://sec.gov/newsroom/whats-new/edgar-closed-january-9-2025",
+      "established": ["EDGAR closed Thursday 2025-01-09; filings not accepted"]
+    },
+    {
+      "url": "https://www.gunder.com/en/news-insights/blogs/public-ventures/edgar-closed-december-24-26-2025",
+      "cites": "https://www.sec.gov/newsroom/whats-new/edgar-will-be-closed-december-24-2025-through-december-26-2025",
+      "established": ["EDGAR closed 2025-12-24 through 2025-12-26; filings not accepted (law-firm summary of the SEC notice; the SEC page itself was not read)"]
+    },
+    {
+      "url": "https://www.sec.gov/edgar/search/efts-faq.html",
+      "read_in": "protocol 008 (2026-11-16)",
+      "established": ["quoted exact phrases, capitalised OR, case-insensitive; each filing and its attachments since 2001; relevance-ranked results"]
+    }
+  ],
+  "observed_or_assumed_schemas": {
+    "efts": "Observed in the protocol-008 schema probe (one GET on unrelated 2001 filings): took, timed_out, _shards, hits{total{value,relation}, hits[{_id, _source{ciks, file_date, form, adsh, items, file_type, ...}}]}, aggregations, query. Not a documented API: any deviation gates.",
+    "submissions": "Author's prior knowledge of the API, not verified by any request in this stage: cik; filings.recent columns accessionNumber, filingDate, acceptanceDateTime ('YYYY-MM-DDTHH:MM:SS.sssZ'), form, items ('3.02,9.01'), primaryDocument; filings.files[{name, filingFrom, filingTo}]. Any absence or malformation gates (DATA_GATE_SUBMISSIONS_SCHEMA). The acceptanceDateTime timezone is undocumented; p008m decides between ET wall-clock digits and true UTC from the data or gates."
+  },
+  "distinct_times": {
+    "transmission_commencement": "decides the deemed filing date under Rule 13(a)(2); not observed",
+    "acceptance": "observed per accession (submissions acceptanceDateTime); the SEC does not adjust it",
+    "filing_date": "observed (EFTS file_date, submissions filingDate); may be adjusted (Rule 13(b)); not a timestamp",
+    "public_dissemination": "not observed per accession by any source in this plan",
+    "efts_indexing": "not observed; enumeration is of the current index only",
+    "current_vintage": "removals and corrections after the fact are invisible"
+  },
+  "budget": "Phase 1 (<= 20 EFTS pages) + Phase 2 (one submissions GET per distinct primary CIK) together <= 20 GETs, 5,000,000 bytes, 120 s, >= 1.1 s between starts, zero retries/redirects; otherwise DATA_GATE_COMBINED_BUDGET with the exact count.",
+  "author_requests": {"target_filing_or_search_gets": 0, "documentation_fetch_attempts": 8, "documentation_reads_successful": 7, "web_searches": 2}
+}

@@ -1,0 +1,18 @@
+{
+ "started_utc": "2026-11-21T21:58:18.098300+00:00",
+ "finished_utc": "2026-11-21T21:58:18.133940+00:00",
+ "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+ "platform": "Linux-6.8.0-149-generic-aarch64-with-glibc2.35",
+ "machine": "aarch64",
+ "implementation": "CPython",
+ "argv": [
+  "p008o.py",
+  "--data-root",
+  "data",
+  "--inputs",
+  "protocol-008O-v1.1-inputs.json",
+  "--out",
+  "dry-run-data-gate-001"
+ ],
+ "excluded_from_digests": true
+}

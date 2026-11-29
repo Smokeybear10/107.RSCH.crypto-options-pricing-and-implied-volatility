@@ -1,0 +1,405 @@
+{
+ "all_pass": true,
+ "passed": 22,
+ "python": "3.10.12",
+ "results": {
+  "cap_byte_cap": {
+   "info": {
+    "bytes_rx": 5000000,
+    "reads": 22,
+    "reason": "BYTE_CAP"
+   },
+   "pass": true
+  },
+  "cap_disk_guard": {
+   "info": {
+    "bytes_rx": 0,
+    "reads": 0,
+    "reason": "DISK_GUARD"
+   },
+   "pass": true
+  },
+  "cap_request_cap": {
+   "info": {
+    "bytes_rx": 821,
+    "reads": 5,
+    "reason": "REQUEST_CAP"
+   },
+   "pass": true
+  },
+  "cap_study_size_cap": {
+   "info": {
+    "bytes_rx": 0,
+    "reads": 0,
+    "reason": "STUDY_SIZE_CAP"
+   },
+   "pass": true
+  },
+  "cap_wall_cap": {
+   "info": {
+    "bytes_rx": 2383,
+    "reads": 22,
+    "reason": "WALL_CAP"
+   },
+   "pass": true
+  },
+  "duplicate_concurrent_start_refused": {
+   "info": {
+    "flock": "held",
+    "refusal": "DUPLICATE_START: another recorder process holds the study lock"
+   },
+   "pass": true
+  },
+  "every_stopped_run_self_consistent": {
+   "info": {
+    "rows": [
+     [
+      "normal",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "http429",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "fetch_error",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "rpc_error",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "http500",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "wall_jump",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "suspend",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "stall",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "frozen_vm_pause",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "wall_backward",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "stale_slot",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "late_miss",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "request_cap",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "byte_cap",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "disk_guard",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "study_size_cap",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "wall_cap",
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     [
+      "reuse",
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    ]
+   },
+   "pass": true
+  },
+  "finished_run_id_not_restartable": {
+   "info": {
+    "refusal": "DUPLICATE_START: run directory already exists (no restart or resume)"
+   },
+   "pass": true
+  },
+  "guard_frozen_vm_pause": {
+   "info": {
+    "guards": [
+     "SERVER_TIME_JUMP"
+    ],
+    "reason": "GUARD_SERVER_TIME_JUMP",
+    "verdict": "DATA-QUALITY FAIL (GUARD_SERVER_TIME_JUMP, expected samples missing or invalid, guards: SERVER_TIME_JUMP)"
+   },
+   "pass": true
+  },
+  "guard_stall": {
+   "info": {
+    "guards": [
+     "STALL"
+    ],
+    "reason": "GUARD_STALL",
+    "verdict": "DATA-QUALITY FAIL (GUARD_STALL, expected samples missing or invalid, guards: STALL)"
+   },
+   "pass": true
+  },
+  "guard_suspend": {
+   "info": {
+    "guards": [
+     "SUSPEND_DETECTED"
+    ],
+    "reason": "GUARD_SUSPEND_DETECTED",
+    "verdict": "DATA-QUALITY FAIL (GUARD_SUSPEND_DETECTED, expected samples missing or invalid, guards: SUSPEND_DETECTED)"
+   },
+   "pass": true
+  },
+  "guard_wall_backward": {
+   "info": {
+    "guards": [
+     "WALL_BACKWARD"
+    ],
+    "reason": "GUARD_WALL_BACKWARD",
+    "verdict": "DATA-QUALITY FAIL (GUARD_WALL_BACKWARD, expected samples missing or invalid, guards: WALL_BACKWARD)"
+   },
+   "pass": true
+  },
+  "guard_wall_jump": {
+   "info": {
+    "guards": [
+     "WALL_MONO_DIVERGENCE"
+    ],
+    "reason": "GUARD_WALL_MONO_DIVERGENCE",
+    "verdict": "DATA-QUALITY FAIL (GUARD_WALL_MONO_DIVERGENCE, expected samples missing or invalid, guards: WALL_MONO_DIVERGENCE)"
+   },
+   "pass": true
+  },
+  "late_sample_missed_fail_closed": {
+   "info": {
+    "metrics_state": {
+     "expected": 10,
+     "invalid": 0,
+     "missed": 1,
+     "not_run": 8,
+     "valid": 1
+    },
+    "missed": [
+     {
+      "deadline_rel_ms": 80000,
+      "due_rel_ms": 65000,
+      "label": "state_gma",
+      "now_rel_ms": 84000,
+      "occ": 1,
+      "reason": "LATE",
+      "series": "state"
+     },
+     {
+      "deadline_rel_ms": 85000,
+      "due_rel_ms": 65000,
+      "label": "state_epoch",
+      "now_rel_ms": 84000,
+      "occ": 1,
+      "reason": "DEP_FAILED",
+      "series": "state"
+     }
+    ],
+    "reason": "COVERAGE_UNRECOVERABLE"
+   },
+   "pass": true
+  },
+  "normal_completed_all_expected_valid": {
+   "info": {
+    "expected": {
+     "cb": 2,
+     "clock": 1,
+     "dex": 5,
+     "pair_JitoSOL_10k": 2,
+     "pair_JitoSOL_1k": 2,
+     "pair_JupSOL_10k": 2,
+     "pair_JupSOL_1k": 2,
+     "pair_bbSOL_10k": 2,
+     "pair_bbSOL_1k": 2,
+     "state": 10
+    },
+    "reads": 52,
+    "reason": "COMPLETED",
+    "verdict": "DATA-QUALITY PASS (every expected sample observed valid; no guard; caps and spacing held; journal intact)"
+   },
+   "pass": true
+  },
+  "normal_spacing_and_integrity": {
+   "info": {
+    "checks": {
+     "bytes_match_stopped": true,
+     "bytes_within_cap": true,
+     "global_spacing_ok": true,
+     "journal_integrity": true,
+     "metrics_match_stopped": true,
+     "no_torn_tail": true,
+     "reads_match_stopped": true,
+     "reads_within_cap": true,
+     "run_lock_present": true,
+     "start_record_first": true,
+     "stop_record_present": true,
+     "stopped_file_hashes_match": true,
+     "stopped_marker_present": true,
+     "stopped_seq_and_head_match": true,
+     "stream_spacing_ok": true,
+     "wall_within_cap": true
+    },
+    "min_gap_by_stream_ms": {
+     "cb": 300000,
+     "gt": 4010,
+     "jup": 3010,
+     "rpc": 1010
+    },
+    "min_gap_global_ms": 1010
+   },
+   "pass": true
+  },
+  "partial_write_crash": {
+   "info": {
+    "admitted_after_closure": true,
+    "records_before_tear": 11,
+    "refused_new_id": true,
+    "refused_same_id": true,
+    "torn_tail": {
+     "bytes": 495,
+     "file": "journal-000.ndjson",
+     "offset": 16246
+    }
+   },
+   "pass": true
+  },
+  "stale_slot_fail_closed": {
+   "info": {
+    "reason": "COVERAGE_UNRECOVERABLE",
+    "state": {
+     "expected": 10,
+     "invalid": 1,
+     "missed": 0,
+     "not_run": 8,
+     "valid": 1
+    }
+   },
+   "pass": true
+  },
+  "stop_fetch_error": {
+   "info": {
+    "reads": 1,
+    "reason": "FETCH_ERROR",
+    "verdict": "DATA GATE (FETCH_ERROR: native public route unavailable under existing no-cost access; no retry)"
+   },
+   "pass": true
+  },
+  "stop_http429": {
+   "info": {
+    "reads": 3,
+    "reason": "HTTP_429",
+    "verdict": "DATA-QUALITY FAIL (HTTP_429, expected samples missing or invalid)"
+   },
+   "pass": true
+  },
+  "stop_http500": {
+   "info": {
+    "reads": 5,
+    "reason": "HTTP_500",
+    "verdict": "DATA-QUALITY FAIL (HTTP_500, expected samples missing or invalid)"
+   },
+   "pass": true
+  },
+  "stop_rpc_error": {
+   "info": {
+    "reads": 2,
+    "reason": "RPC_ERROR",
+    "verdict": "DATA-QUALITY FAIL (RPC_ERROR, expected samples missing or invalid)"
+   },
+   "pass": true
+  }
+ },
+ "total": 22,
+ "what": "offline mocked tests of lst_recorder_v2.py and verify_run_v2.py (no network)"
+}

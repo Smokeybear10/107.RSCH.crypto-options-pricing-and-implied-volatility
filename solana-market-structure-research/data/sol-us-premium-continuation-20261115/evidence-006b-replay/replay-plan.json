@@ -1,0 +1,77 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "/opt/homebrew/bin/node",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/replay_frozen_006.cjs"
+      ]
+    },
+    {
+      "argv": [
+        "/Users/thomasou/Github/RSCH/quant-platform/.venv/bin/python",
+        "-B",
+        "-I",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/p006_check.py",
+        "hourly",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/aligned-hourly.csv",
+        "--out",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/python-hourly-full.json"
+      ]
+    },
+    {
+      "argv": [
+        "/Users/thomasou/Github/RSCH/quant-platform/.venv/bin/python",
+        "-B",
+        "-I",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/tests/compare.py",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/js-full.json",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/python-hourly-full.json"
+      ],
+      "capture_stdout_exclusively_to": "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/frozen-compare.txt"
+    },
+    {
+      "argv": [
+        "/Users/thomasou/Github/RSCH/quant-platform/.venv/bin/python",
+        "-B",
+        "-I",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/compare_replay.py",
+        "--study-dir",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115",
+        "--replay-dir",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay",
+        "--out",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/comparison.json"
+      ]
+    }
+  ],
+  "comparison_tolerance": "abs(a-b) <= 1e-6 * max(1,abs(a)), where a is the original reference; discrete identity and shape checks exact. Frozen tests/compare.py also applies its stricter 1e-7 beta tolerance.",
+  "created_utc": "2026-11-15T23:42:44.496744+00:00",
+  "network": "No network. Adapter disables global fetch and uses only 119 local body files.",
+  "purpose": "Offline end-to-end reproducibility check of the original frozen protocol 006 on byte-identical recovered inputs; not a new statistical trial.",
+  "required_input_digest_before_analysis": "0942f5a2dce444e7742ee80b6212cb1d016e4e5df5e13a44edbc51d028a906ae",
+  "required_original_body_matches": 119,
+  "required_original_freeze_pins": 8,
+  "runtime": {
+    "node": "/opt/homebrew/bin/node v24.6.0",
+    "numpy": "2.5.2",
+    "python": "/Users/thomasou/Github/RSCH/quant-platform/.venv/bin/python 3.13.5"
+  },
+  "scope_constraints": [
+    "Preserve all original protocol, code, results and 006a qualifications.",
+    "No tuning, alternate sign/horizon, new data, network, financial action or fresh confirmation test.",
+    "Original 22:35 per-request timestamps and point-in-time availability remain missing even if every input and statistic matches."
+  ],
+  "steps": [
+    "Hash all original freeze pins and 119 local body files against the original receipt ledger and manifest.",
+    "Use unchanged p006.js parsing to build all 12,432 hourly rows, then require the exact original canonical digest before deriving features or outcomes.",
+    "Persist aligned-hourly.csv with i,C,B,U,X header and blank missing values; document the digest of data lines separately from the complete CSV SHA256.",
+    "Use unchanged p006.js derive/gates/analyze and persist full JS output.",
+    "Run unchanged p006_check.py hourly mode on the full aligned CSV.",
+    "Run frozen tests/compare.py and complete comparisons against all original exported trade fields, training thresholds, benchmark, baselines, counts, stats, criteria and cash."
+  ],
+  "unchanged_sources": [
+    "p006.js",
+    "p006_check.py",
+    "tests/compare.py"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "observed_at_utc": "2026-11-15T21:37:49.235735+00:00",
+  "status": "NATIVE_DQ003_FROZEN_AND_ONE_BOUNDED_PILOT_RUNNING",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "previous_checkpoint": "20261115-210218-offline-211-corrections-still-running.json",
+  "model_visible": "Opus5.5",
+  "effort_visible": "Max",
+  "ui_evidence": [
+    "Claude completed2.1.1 and was idle. No prompt sent while root reviews/runs."
+  ],
+  "last_reviewed_result": {
+    "native_mock_suite": "64/64 pass,76runs,no skips,Python3.10.21; not live proof.",
+    "independent_review": "Previous source/budget defects repaired. Standalone verifier retains recorded-stream dispatch qualification; normal recorder derives stream from label.",
+    "prospective_mitigation": "verify_native_pilot_v1.py derives stream from frozen label; requires recorded equality and host/read-method/status/spacing/header checks before accepting pinned verifier. Normal mock passes, known wrong-stream fixture fails.",
+    "freeze": "/Users/thomasou/sol-research-staging-20261115/data/lst-recorder-v2-20261115/pilot-dq-003-native.frozen",
+    "freeze_utc": "2026-11-15T21:36:56.793925+00:00",
+    "freeze_sha256": "9120aaa27a5d74c06aed0f427435f553d4011ed71c43c184de4fbd40166a8401",
+    "files_pinned": 16,
+    "official_target": "Re-read official Solana upgrade page on freeze day;still200ms. No constants changed."
+  },
+  "last_prompt": {
+    "sent_this_check": false,
+    "scope": "ONE focused offline correction job; new recorder/verifier/tests2.1.1 and separate revised dq003 PROPOSAL only. Preserve existing versions/rules/proposals/runs.",
+    "requests": [
+      "Gate PASS on semantic problems; recompute critical raw request/reply facts and fixed cardinalities from config.",
+      "Recheck both preflight and remaining-window budgets after durable calibration immediately before t0. Enforce total cap during completed-task idle tail; describe blocking I/O limits honestly.",
+      "Use existing harness for source/body/denominator/slow-I/O fixtures; no scientific threshold retuning.",
+      "Record primary-source semantics in new addendum. Return exact tests/hashes for independent root review before any freeze/run."
+    ],
+    "budget": "8preflight+52scheduled=60 reads;120+600<=720s;5MB total/100kB preflight;5GB free/100MB study.",
+    "restrictions": "No public API/preflight/collector, paid/keyed data, real sleep/power/security/access/account/task changes, financial actions, other messages, commits/pushes, README churn, broad checksum regeneration, folder restoration or paused-goal restart."
+  },
+  "primary_source_checks": {
+    "urls": [
+      "https://solana.com/docs/rpc/http/getblocktime",
+      "https://github.com/anza-xyz/agave/blob/v3.1.8/rpc/src/rpc.rs#L1481-L1512",
+      "https://github.com/anza-xyz/agave/blob/v3.1.8/rpc-client-api/src/custom_error.rs",
+      "https://developers.cloudflare.com/cache/concepts/cache-responses/"
+    ],
+    "rpc": "null is unavailable timestamp; -32004 unavailable block; -32007 skipped OR missing after snapshot/ledger jump; -32009 skipped OR missing long-term storage. Bounded alternate is methodological; no guarantee or provider-version attestation.",
+    "cache": "HIT/STALE/UPDATING/REVALIDATED are cached, not all stale. REVALIDATED may lack Age. Missing cache headers do not prove state freshness.",
+    "rpc_calls": 0
+  },
+  "active_experiments": {
+    "collectors": "One root-owned bounded native dq003 data-quality pilot; no other new collector.",
+    "run_id": "pilot-dq-003-native",
+    "pid": 73455,
+    "exec_session_id": 6869,
+    "launched_utc": "2026-11-15T21:37:21.221167+00:00",
+    "external_timeout_s": 720,
+    "bounds": "8+52<=60reads;120+600<=720s;5MB/100kBpreflight;5GBfree/100MBstudy. No retries/replacements.",
+    "evidence_dir": "/Users/thomasou/sol-research-staging-20261115/data/lst-recorder-v2-20261115/runs/pilot-dq-003-native",
+    "controller_log": "/Users/thomasou/sol-research-staging-20261115/data/lst-recorder-v2-20261115/controller-pilot-dq-003-native.ndjson",
+    "old_runs": "dq002 FAIL and rec24 STOP-DATA remain terminal."
+  },
+  "preserved_results": "dq002 stays FAIL; rec24 stays STOP-DATA; original negative trading results retained. They do not exhaust all crypto edges.",
+  "inventory_loaded": {
+    "path": "/Users/thomasou/.codex/context/research-sources.json",
+    "sha256": "1a0d881c2ea707db801ced0215552aaace4ae885b364cf35d703bf3446365b92"
+  },
+  "verified_alpha": false,
+  "consecutive_external_blocker_checks": 0,
+  "new_completed_trading_result": false,
+  "new_prompt_sent": false,
+  "notification_decision": "DONT_NOTIFY",
+  "next_step": "Monitor own bounded session. Inspect STOPPED/timeout; run frozen combined audit and verify16pins. Preserve failure, do not retry. Then send one focused next research follow-up to idle Opus5.5Max."
+}

@@ -1,0 +1,33 @@
+{
+ "with_PY": {
+  "metadata": "METADATA_ACCEPTED_NO_RESOLVED_PRIMARY",
+  "rows": {
+   "PY": {
+    "availability": "UNRESOLVED_FILING_DATE_ADJUSTED_OR_INCONSISTENT",
+    "decision_utc": "",
+    "fetch_cik": "0001900061",
+    "role": "PRIMARY_PROXY_3_02",
+    "submissions": "FOUND"
+   },
+   "X1": {
+    "availability": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "decision_utc": "",
+    "fetch_cik": "0001900060",
+    "role": "PRIMARY_PROXY_3_02",
+    "submissions": "OUTSIDE_RECENT_COVERAGE"
+   }
+  }
+ },
+ "without_PY": {
+  "metadata": "METADATA_ACCEPTED_NO_RESOLVED_PRIMARY",
+  "rows": {
+   "X1": {
+    "availability": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "decision_utc": "",
+    "fetch_cik": "0001900060",
+    "role": "PRIMARY_PROXY_3_02",
+    "submissions": "OUTSIDE_RECENT_COVERAGE"
+   }
+  }
+ }
+}

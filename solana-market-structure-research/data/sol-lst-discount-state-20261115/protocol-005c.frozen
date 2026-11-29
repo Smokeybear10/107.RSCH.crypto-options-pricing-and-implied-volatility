@@ -1,0 +1,7 @@
+amendment 005c, assumption register, replay and entry-point check frozen before any 005b outcome was computed
+frozen_utc 2026-11-15T06:38:20Z
+7dab4d6d0b61b555f9c7e56096cb8621a884a1ed2ff0009ff10aaa8a0322c563  amendment-005c-dependence.md
+ed74bd8f398573ad49018e202faa64394fe62e15f14258028df7b4dbc7cb31c9  assumptions-005b.md
+4c7e9e79397e41411c952cad3a77a486e6cad16e7d62216f1656428f58a56f65  replay_005b.py
+4ce78066607761cdc1d4ad689848cb3f560a885af05c857867fc058c28dfbf64  final_check_005b.py
+d1a13d8efe5d24bd1e8f4f7aedb144c9b9f1db33e542d2d9a518a6bb9e6b1b97  causality_check/compare_005b_fixtures.py

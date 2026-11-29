@@ -1,0 +1,750 @@
+{
+ "protocol": "protocol-006",
+ "what": "Frozen per-source retrieval manifest (119 anonymous GETs); no request is made outside this list",
+ "caps": {
+  "requests": 119,
+  "bytes": 25000000,
+  "seconds": 900,
+  "spacing_ms": 1100,
+  "per_source": {
+   "binance": {
+    "requests": 34,
+    "bytes": 8000000
+   },
+   "coinbase": {
+    "requests": 85,
+    "bytes": 12000000
+   }
+  }
+ },
+ "per_source": {
+  "data.binance.vision": {
+   "requests": 34
+  },
+  "api.exchange.coinbase.com": {
+   "requests": 85
+  }
+ },
+ "rules": [
+  "sequential, >=1.1 s between request starts",
+  "cache no-store, credentials omit, redirect error",
+  "no retries: the first non-200/transport/redirect/parse failure stops all retrieval => DATA GATE",
+  "raw bodies stay in browser page memory and are not saved"
+ ],
+ "requests": [
+  {
+   "id": "bn-SOLUSDT-2025-06",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-06.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2025-07",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-07.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2025-08",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-08.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2025-09",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-09.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2025-10",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-10.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2025-11",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-11.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2025-12",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-12.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2026-01",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-01.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2026-02",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-02.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2026-03",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-03.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2026-04",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-04.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2026-05",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-05.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2026-06",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-06.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2026-07",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-07.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2026-08",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-08.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2026-09",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-09.zip"
+  },
+  {
+   "id": "bn-SOLUSDT-2026-10",
+   "source": "binance",
+   "series": "B",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-10.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2025-06",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-06.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2025-07",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-07.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2025-08",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-08.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2025-09",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-09.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2025-10",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-10.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2025-11",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-11.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2025-12",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-12.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2026-01",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-01.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2026-02",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-02.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2026-03",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-03.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2026-04",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-04.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2026-05",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-05.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2026-06",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-06.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2026-07",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-07.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2026-08",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-08.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2026-09",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-09.zip"
+  },
+  {
+   "id": "bn-BTCUSDT-2026-10",
+   "source": "binance",
+   "series": "X",
+   "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-10.zip"
+  },
+  {
+   "id": "cb-SOL-USD-k38",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-05-21T00:00:00Z&end=2025-06-02T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k39",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-06-02T12:00:00Z&end=2025-06-14T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k40",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-06-15T00:00:00Z&end=2025-06-27T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k41",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-06-27T12:00:00Z&end=2025-07-09T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k42",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-07-10T00:00:00Z&end=2025-07-22T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k43",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-07-22T12:00:00Z&end=2025-08-03T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k44",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-08-04T00:00:00Z&end=2025-08-16T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k45",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-08-16T12:00:00Z&end=2025-08-28T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k46",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-08-29T00:00:00Z&end=2025-09-10T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k47",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-09-10T12:00:00Z&end=2025-09-22T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k48",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-09-23T00:00:00Z&end=2025-10-05T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k49",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-10-05T12:00:00Z&end=2025-10-17T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k50",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-10-18T00:00:00Z&end=2025-10-30T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k51",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-10-30T12:00:00Z&end=2025-11-11T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k52",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-11-12T00:00:00Z&end=2025-11-24T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k53",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-11-24T12:00:00Z&end=2025-12-06T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k54",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-12-07T00:00:00Z&end=2025-12-19T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k55",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-12-19T12:00:00Z&end=2025-12-31T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k56",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-01-01T00:00:00Z&end=2026-01-13T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k57",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-01-13T12:00:00Z&end=2026-01-25T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k58",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-01-26T00:00:00Z&end=2026-02-07T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k59",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-02-07T12:00:00Z&end=2026-02-19T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k60",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-02-20T00:00:00Z&end=2026-03-04T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k61",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-03-04T12:00:00Z&end=2026-03-16T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k62",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-03-17T00:00:00Z&end=2026-03-29T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k63",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-03-29T12:00:00Z&end=2026-04-10T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k64",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-04-11T00:00:00Z&end=2026-04-23T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k65",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-04-23T12:00:00Z&end=2026-05-05T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k66",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-05-06T00:00:00Z&end=2026-05-18T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k67",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-05-18T12:00:00Z&end=2026-05-30T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k68",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-05-31T00:00:00Z&end=2026-06-12T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k69",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-06-12T12:00:00Z&end=2026-06-24T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k70",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-06-25T00:00:00Z&end=2026-07-07T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k71",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-07-07T12:00:00Z&end=2026-07-19T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k72",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-07-20T00:00:00Z&end=2026-08-01T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k73",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-08-01T12:00:00Z&end=2026-08-13T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k74",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-08-14T00:00:00Z&end=2026-08-26T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k75",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-08-26T12:00:00Z&end=2026-09-07T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k76",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-09-08T00:00:00Z&end=2026-09-20T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k77",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-09-20T12:00:00Z&end=2026-10-02T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k78",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-10-03T00:00:00Z&end=2026-10-15T11:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k79",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-10-15T12:00:00Z&end=2026-10-27T23:00:00Z"
+  },
+  {
+   "id": "cb-SOL-USD-k80",
+   "source": "coinbase",
+   "series": "C",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-10-28T00:00:00Z&end=2026-11-09T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-06-01T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-06-01T00:00:00Z&end=2025-06-13T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-06-13T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-06-13T12:00:00Z&end=2025-06-25T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-06-26T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-06-26T00:00:00Z&end=2025-07-08T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-07-08T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-07-08T12:00:00Z&end=2025-07-20T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-07-21T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-07-21T00:00:00Z&end=2025-08-02T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-08-02T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-08-02T12:00:00Z&end=2025-08-14T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-08-15T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-08-15T00:00:00Z&end=2025-08-27T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-08-27T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-08-27T12:00:00Z&end=2025-09-08T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-09-09T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-09-09T00:00:00Z&end=2025-09-21T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-09-21T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-09-21T12:00:00Z&end=2025-10-03T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-10-04T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-10-04T00:00:00Z&end=2025-10-16T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-10-16T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-10-16T12:00:00Z&end=2025-10-28T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-10-29T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-10-29T00:00:00Z&end=2025-11-10T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-11-10T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-11-10T12:00:00Z&end=2025-11-22T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-11-23T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-11-23T00:00:00Z&end=2025-12-05T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-12-05T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-12-05T12:00:00Z&end=2025-12-17T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-12-18T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-12-18T00:00:00Z&end=2025-12-30T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2025-12-30T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-12-30T12:00:00Z&end=2026-01-11T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-01-12T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-01-12T00:00:00Z&end=2026-01-24T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-01-24T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-01-24T12:00:00Z&end=2026-02-05T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-02-06T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-02-06T00:00:00Z&end=2026-02-18T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-02-18T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-02-18T12:00:00Z&end=2026-03-02T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-03-03T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-03-03T00:00:00Z&end=2026-03-15T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-03-15T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-03-15T12:00:00Z&end=2026-03-27T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-03-28T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-03-28T00:00:00Z&end=2026-04-09T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-04-09T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-04-09T12:00:00Z&end=2026-04-21T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-04-22T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-04-22T00:00:00Z&end=2026-05-04T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-05-04T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-05-04T12:00:00Z&end=2026-05-16T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-05-17T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-05-17T00:00:00Z&end=2026-05-29T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-05-29T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-05-29T12:00:00Z&end=2026-06-10T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-06-11T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-06-11T00:00:00Z&end=2026-06-23T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-06-23T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-06-23T12:00:00Z&end=2026-07-05T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-07-06T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-07-06T00:00:00Z&end=2026-07-18T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-07-18T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-07-18T12:00:00Z&end=2026-07-30T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-07-31T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-07-31T00:00:00Z&end=2026-08-12T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-08-12T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-08-12T12:00:00Z&end=2026-08-24T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-08-25T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-08-25T00:00:00Z&end=2026-09-06T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-09-06T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-09-06T12:00:00Z&end=2026-09-18T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-09-19T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-09-19T00:00:00Z&end=2026-10-01T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-10-01T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-10-01T12:00:00Z&end=2026-10-13T23:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-10-14T00:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-10-14T00:00:00Z&end=2026-10-26T11:00:00Z"
+  },
+  {
+   "id": "cb-USDT-USD-2026-10-26T12:00:00Z",
+   "source": "coinbase",
+   "series": "U",
+   "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2026-10-26T12:00:00Z&end=2026-10-31T23:00:00Z"
+  }
+ ]
+}

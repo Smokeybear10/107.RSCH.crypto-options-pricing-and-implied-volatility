@@ -1,0 +1,18 @@
+{
+ "started_utc": "2026-11-16T02:09:25.458726+00:00",
+ "finished_utc": "2026-11-16T02:09:26.061658+00:00",
+ "python": "3.13.5 (main, Jul 23 2025, 00:18:28) [Clang 20.1.4 ]",
+ "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+ "machine": "arm64",
+ "implementation": "CPython",
+ "argv": [
+  "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/protocol-007a-v1.1/p007a_v1_1.py",
+  "--data-root",
+  "/Users/thomasou/sol-research-staging-20261115/data",
+  "--inputs",
+  "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/protocol-007a-v1.1/protocol-007a-v1.1-inputs.json",
+  "--out",
+  "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/run-007a-v1.1-002"
+ ],
+ "excluded_from_digests": true
+}

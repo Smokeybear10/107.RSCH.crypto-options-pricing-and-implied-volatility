@@ -1,0 +1,1375 @@
+[
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730471,
+  "channel_rayusdc_accounts_moved": [],
+  "collect_instructions": 1,
+  "collect_legs": [
+   {
+    "amount_raw": 1150319726,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "identity_failures": [],
+    "identity_ok": true,
+    "isolated_recipient_flow": true,
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8",
+    "panel": false,
+    "pool": "6hYFMyE2BYYScTErqUeCKhihQ5X9j2WD2z9waTdwy38N",
+    "program": "CPMM",
+    "recipient": "FzFMnM5zUvKYPfV46sK5MA1bAAwP6KiHtpYwMc1abL8F",
+    "recipient_owner": "ProCXqRcXJjoUd1RNoo28bSizAA6EEqt9wURZYPDc5u",
+    "recipient_owner_name": "cpmm_collector",
+    "reconciled": true,
+    "requested_raw": null,
+    "side": 0,
+    "signer_role": "config_owner"
+   },
+   {
+    "amount_raw": 197715502787,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "identity_failures": [],
+    "identity_ok": true,
+    "isolated_recipient_flow": true,
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "panel": false,
+    "pool": "6hYFMyE2BYYScTErqUeCKhihQ5X9j2WD2z9waTdwy38N",
+    "program": "CPMM",
+    "recipient": "94FJKMZdk2w6rCAE2vHZqxFv4PZq5vVvmnQJW4zsP63W",
+    "recipient_owner": "ProCXqRcXJjoUd1RNoo28bSizAA6EEqt9wURZYPDc5u",
+    "recipient_owner_name": "cpmm_collector",
+    "reconciled": true,
+    "requested_raw": null,
+    "side": 1,
+    "signer_role": "config_owner"
+   }
+  ],
+  "components": [
+   {
+    "amount_raw": 1150319726,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8",
+    "to_owner": "cpmm_collector",
+    "type": "COLLECT_LEG"
+   },
+   {
+    "amount_raw": 197715502787,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "to_owner": "cpmm_collector",
+    "type": "COLLECT_LEG"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "COLLECT_PROTOCOL",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [],
+  "owner_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 2,
+  "programs_top": [
+   "11111111111111111111111111111111",
+   "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "2kKB3AV8wyXHss8JvWiLDHF9QKJb5LjFRhSkDkCqwtBzzAyvvZUk9VK2ftNZgcSV9EXa5nD72aJEwZxa7jG18svA",
+  "slot": 469658705,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": false,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 1387339,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730474,
+  "channel_rayusdc_accounts_moved": [
+   "2UYALq5MMJbDsxyftrjWjP1jDfQ3iQHXTEXh6zGxoo9H"
+  ],
+  "collect_instructions": 0,
+  "collect_legs": [],
+  "components": [
+   {
+    "other_received_raw": {},
+    "paid_raw": {
+     "5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8": 1150319726
+    },
+    "payers": [
+     "cpmm_collector"
+    ],
+    "ray_by_owner": {
+     "cpmm_collector": 1387339
+    },
+    "ray_raw": 1387339,
+    "type": "SWAP_ACQUISITION"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "SWAP",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [],
+  "owner_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 1387339,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 1,
+  "programs_top": [
+   "routeUGWgWzqBWFcrCfv8tritsqukccJPu3q5GPP3xS",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "8NuFkjpbbGq4He3FhC3L8aRAraD9fYCXhSFnJZxzpYsK855cXfbkY7QCGFSJfXrM8ov5XJ6QCP92qF3EkpxSmNQ",
+  "slot": 469658716,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": true,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730475,
+  "channel_rayusdc_accounts_moved": [],
+  "collect_instructions": 1,
+  "collect_legs": [
+   {
+    "amount_raw": 17479,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "identity_failures": [],
+    "identity_ok": true,
+    "isolated_recipient_flow": true,
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "B2GESkSErPjuCq6n4LcaJP5v2z1kJnw3xHVZnop2sZx",
+    "panel": false,
+    "pool": "CnHqem7jPbjA5p2xHBGPHQG7E9NkZWcQr9q6R9YWb7zf",
+    "program": "CPMM",
+    "recipient": "6SwN9jxjSkwAte5rMVatxsDRzXwdbpSFawMG9zRPr2H",
+    "recipient_owner": "ProCXqRcXJjoUd1RNoo28bSizAA6EEqt9wURZYPDc5u",
+    "recipient_owner_name": "cpmm_collector",
+    "reconciled": false,
+    "requested_raw": null,
+    "side": 0,
+    "signer_role": "config_owner"
+   }
+  ],
+  "components": [
+   {
+    "amount_raw": 17479,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "B2GESkSErPjuCq6n4LcaJP5v2z1kJnw3xHVZnop2sZx",
+    "to_owner": "cpmm_collector",
+    "type": "COLLECT_LEG"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "COLLECT_PROTOCOL",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [
+   "6SwN9jxjSkwAte5rMVatxsDRzXwdbpSFawMG9zRPr2H"
+  ],
+  "owner_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 2,
+  "programs_top": [
+   "11111111111111111111111111111111",
+   "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "5qtPyHLYrg7NHFkvvA6vUpf4c4aFv8y5c2S6VtEwkdQbNyY6QC9U5XEQitnJoYJBrWrYJc4gLtWY7dVbhaCoQ2QU",
+  "slot": 469658723,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": false,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 10105713,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730533,
+  "channel_rayusdc_accounts_moved": [
+   "J2qVJJK9CeCVSMQtbUwi8KJiMZfETZUHSawM3E4AgJpS"
+  ],
+  "collect_instructions": 1,
+  "collect_legs": [
+   {
+    "amount_raw": 15204338,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "identity_failures": [],
+    "identity_ok": true,
+    "isolated_recipient_flow": true,
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "9F4UatNR9XnvQVffUu6MojWEywTqwAwD1CtNL7Lht3pT",
+    "panel": false,
+    "pool": "6twoGe7EQh15eQgpE3gjuNyfJQBdoye7DkCdvyUiQ1Ko",
+    "program": "CLMM",
+    "recipient": "Gn8oi6K4NAPRBQAPAyhzwDVBJnPWMFTF5DgzS7w9PjUt",
+    "recipient_owner": "projjosVCPQH49d5em7VYS7fJZzaqKixqKtus7yk416",
+    "recipient_owner_name": "clmm_collector",
+    "reconciled": true,
+    "requested_raw": [
+     18446744073709551615,
+     18446744073709551615
+    ],
+    "side": 0,
+    "signer_role": "documented_collector"
+   },
+   {
+    "amount_raw": 10105713,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "identity_failures": [],
+    "identity_ok": true,
+    "isolated_recipient_flow": true,
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "panel": false,
+    "pool": "6twoGe7EQh15eQgpE3gjuNyfJQBdoye7DkCdvyUiQ1Ko",
+    "program": "CLMM",
+    "recipient": "J2qVJJK9CeCVSMQtbUwi8KJiMZfETZUHSawM3E4AgJpS",
+    "recipient_owner": "projjosVCPQH49d5em7VYS7fJZzaqKixqKtus7yk416",
+    "recipient_owner_name": "clmm_collector",
+    "reconciled": true,
+    "requested_raw": [
+     18446744073709551615,
+     18446744073709551615
+    ],
+    "side": 1,
+    "signer_role": "documented_collector"
+   }
+  ],
+  "components": [
+   {
+    "amount_raw": 15204338,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "9F4UatNR9XnvQVffUu6MojWEywTqwAwD1CtNL7Lht3pT",
+    "to_owner": "clmm_collector",
+    "type": "COLLECT_LEG"
+   },
+   {
+    "amount_raw": 10105713,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "to_owner": "clmm_collector",
+    "type": "COLLECT_LEG"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "COLLECT_PROTOCOL",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [],
+  "owner_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 10105713,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 1,
+  "programs_top": [
+   "11111111111111111111111111111111",
+   "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "4ijN8C6GpgAnyw6Nkx8SMTkc8Ss5GNFjH6evrqusZ24UciL8CEjt7F9gg4GEFpdDcoyYukQA5tGiDV3QNhDn59im",
+  "slot": 469658982,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": false,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 7409367,
+   "clmm_collector:usdc": -10105713,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730536,
+  "channel_rayusdc_accounts_moved": [
+   "CAVvfNWWPK3E3omyEDkvh55B9YeYAoydiJpagMY7M6KX",
+   "J2qVJJK9CeCVSMQtbUwi8KJiMZfETZUHSawM3E4AgJpS"
+  ],
+  "collect_instructions": 0,
+  "collect_legs": [],
+  "components": [
+   {
+    "other_received_raw": {},
+    "paid_raw": {
+     "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 10105713
+    },
+    "payers": [
+     "clmm_collector"
+    ],
+    "ray_by_owner": {
+     "clmm_collector": 7409367
+    },
+    "ray_raw": 7409367,
+    "type": "SWAP_ACQUISITION"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "SWAP",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [],
+  "owner_deltas": {
+   "clmm_collector:ray": 7409367,
+   "clmm_collector:usdc": -10105713,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 1,
+  "programs_top": [
+   "routeUGWgWzqBWFcrCfv8tritsqukccJPu3q5GPP3xS",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "4WeXvuUhhV6cL21HSzfXkPJePBPtbzWr1nJ4bbohob7PkBnv591uJcbYFAbW2Cbp9FC6kZNpu6Hy2ceBm5iE39KG",
+  "slot": 469658996,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": true,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730602,
+  "channel_rayusdc_accounts_moved": [],
+  "collect_instructions": 1,
+  "collect_legs": [
+   {
+    "amount_raw": 1354683,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "identity_failures": [],
+    "identity_ok": true,
+    "isolated_recipient_flow": true,
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "panel": true,
+    "pool": "BTccxxTFi7a9xJTE1exKn38Jgie35s6gNeRxd8DM61Rc",
+    "program": "CLMM",
+    "recipient": "AU8NhqCer37tJd9KVwbNCNXM3VTuY1cEHXdt8A2UbbDf",
+    "recipient_owner": "projjosVCPQH49d5em7VYS7fJZzaqKixqKtus7yk416",
+    "recipient_owner_name": "clmm_collector",
+    "reconciled": true,
+    "requested_raw": [
+     18446744073709551615,
+     18446744073709551615
+    ],
+    "side": 0,
+    "signer_role": "config_owner"
+   }
+  ],
+  "components": [
+   {
+    "amount_raw": 1354683,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "to_owner": "clmm_collector",
+    "type": "COLLECT_LEG"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "COLLECT_PROTOCOL",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [],
+  "owner_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 2,
+  "programs_top": [
+   "11111111111111111111111111111111",
+   "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "4ZwP391P7BJFk3F3vDEZNobs5Qdgy5jmVcKcVfvHk4fNHPSyq3TriDMTcsG3EUWa78MuCiG9hsm8YCVy4Hwc6fc",
+  "slot": 469659305,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": false,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 4457037,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730644,
+  "channel_rayusdc_accounts_moved": [
+   "J2qVJJK9CeCVSMQtbUwi8KJiMZfETZUHSawM3E4AgJpS"
+  ],
+  "collect_instructions": 1,
+  "collect_legs": [
+   {
+    "amount_raw": 148676120,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "identity_failures": [],
+    "identity_ok": true,
+    "isolated_recipient_flow": true,
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+    "panel": false,
+    "pool": "EQp1nZgMJPkbvoYeCkrFpAUdhfzM65TvxtXdBc2BjGN5",
+    "program": "CLMM",
+    "recipient": "DxBtZqxTFWrQJHUAeCw2VrY6ostChkQykVtDbBwjiC4C",
+    "recipient_owner": "projjosVCPQH49d5em7VYS7fJZzaqKixqKtus7yk416",
+    "recipient_owner_name": "clmm_collector",
+    "reconciled": true,
+    "requested_raw": [
+     18446744073709551615,
+     18446744073709551615
+    ],
+    "side": 0,
+    "signer_role": "config_owner"
+   },
+   {
+    "amount_raw": 4457037,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "identity_failures": [],
+    "identity_ok": true,
+    "isolated_recipient_flow": true,
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "panel": false,
+    "pool": "EQp1nZgMJPkbvoYeCkrFpAUdhfzM65TvxtXdBc2BjGN5",
+    "program": "CLMM",
+    "recipient": "J2qVJJK9CeCVSMQtbUwi8KJiMZfETZUHSawM3E4AgJpS",
+    "recipient_owner": "projjosVCPQH49d5em7VYS7fJZzaqKixqKtus7yk416",
+    "recipient_owner_name": "clmm_collector",
+    "reconciled": true,
+    "requested_raw": [
+     18446744073709551615,
+     18446744073709551615
+    ],
+    "side": 1,
+    "signer_role": "config_owner"
+   }
+  ],
+  "components": [
+   {
+    "amount_raw": 148676120,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+    "to_owner": "clmm_collector",
+    "type": "COLLECT_LEG"
+   },
+   {
+    "amount_raw": 4457037,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "to_owner": "clmm_collector",
+    "type": "COLLECT_LEG"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "COLLECT_PROTOCOL",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [],
+  "owner_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 4457037,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 1,
+  "programs_top": [
+   "11111111111111111111111111111111",
+   "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+   "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "2TrTWk2v2HLYmUrAhtSFQKwaBAFUUUyskFjVzBbYV8f1msxL7ByUw7izVhTAVyeKzHZTiuZXfymbkZPU8ygMjkna",
+  "slot": 469659505,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": false,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 3269927,
+   "clmm_collector:usdc": -4457037,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730646,
+  "channel_rayusdc_accounts_moved": [
+   "CAVvfNWWPK3E3omyEDkvh55B9YeYAoydiJpagMY7M6KX",
+   "J2qVJJK9CeCVSMQtbUwi8KJiMZfETZUHSawM3E4AgJpS"
+  ],
+  "collect_instructions": 0,
+  "collect_legs": [],
+  "components": [
+   {
+    "other_received_raw": {},
+    "paid_raw": {
+     "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 4457037
+    },
+    "payers": [
+     "clmm_collector"
+    ],
+    "ray_by_owner": {
+     "clmm_collector": 3269927
+    },
+    "ray_raw": 3269927,
+    "type": "SWAP_ACQUISITION"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "SWAP",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [],
+  "owner_deltas": {
+   "clmm_collector:ray": 3269927,
+   "clmm_collector:usdc": -4457037,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 1,
+  "programs_top": [
+   "routeUGWgWzqBWFcrCfv8tritsqukccJPu3q5GPP3xS",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "3uKCmoJtoWn99yPXuhp8f7RMRK4bzMB956bNyfFgL7FvAcV77ZBLHhcGWKnCsPcFX7HmFzQaBaRcNLaCGHBiEaY1",
+  "slot": 469659514,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": true,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 4133213,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730646,
+  "channel_rayusdc_accounts_moved": [
+   "CAVvfNWWPK3E3omyEDkvh55B9YeYAoydiJpagMY7M6KX"
+  ],
+  "collect_instructions": 0,
+  "collect_legs": [],
+  "components": [
+   {
+    "other_received_raw": {},
+    "paid_raw": {
+     "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": 148676120
+    },
+    "payers": [
+     "clmm_collector"
+    ],
+    "ray_by_owner": {
+     "clmm_collector": 4133213
+    },
+    "ray_raw": 4133213,
+    "type": "SWAP_ACQUISITION"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "SWAP",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [],
+  "owner_deltas": {
+   "clmm_collector:ray": 4133213,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 1,
+  "programs_top": [
+   "routeUGWgWzqBWFcrCfv8tritsqukccJPu3q5GPP3xS",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "4PqgDNwebgtb1QDFhm99XAsjYctnWXS5N7qUVrPXCbotMqPH5GzPjJ1pP87eVKiFb2GJ8m3oZ8xi8CgaoFcoPGUV",
+  "slot": 469659514,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": true,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 55743084,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730658,
+  "channel_rayusdc_accounts_moved": [
+   "J2qVJJK9CeCVSMQtbUwi8KJiMZfETZUHSawM3E4AgJpS"
+  ],
+  "collect_instructions": 1,
+  "collect_legs": [
+   {
+    "amount_raw": 55743084,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "identity_failures": [],
+    "identity_ok": true,
+    "isolated_recipient_flow": true,
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "panel": true,
+    "pool": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+    "program": "CLMM",
+    "recipient": "J2qVJJK9CeCVSMQtbUwi8KJiMZfETZUHSawM3E4AgJpS",
+    "recipient_owner": "projjosVCPQH49d5em7VYS7fJZzaqKixqKtus7yk416",
+    "recipient_owner_name": "clmm_collector",
+    "reconciled": true,
+    "requested_raw": [
+     18446744073709551615,
+     18446744073709551615
+    ],
+    "side": 1,
+    "signer_role": "config_owner"
+   }
+  ],
+  "components": [
+   {
+    "amount_raw": 55743084,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "to_owner": "clmm_collector",
+    "type": "COLLECT_LEG"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "COLLECT_PROTOCOL",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [],
+  "owner_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 55743084,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 1,
+  "programs_top": [
+   "11111111111111111111111111111111",
+   "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "4VXNL2s8nbxJiS5GmfZ2fRGmoUTaFYzsXop1wbtdAoqSo1QTWGMbpyUvVAHyDBSyCTbNuMR27LqB3HyuuRBPbzA3",
+  "slot": 469659569,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": false,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 40883129,
+   "clmm_collector:usdc": -55743084,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730661,
+  "channel_rayusdc_accounts_moved": [
+   "CAVvfNWWPK3E3omyEDkvh55B9YeYAoydiJpagMY7M6KX",
+   "J2qVJJK9CeCVSMQtbUwi8KJiMZfETZUHSawM3E4AgJpS"
+  ],
+  "collect_instructions": 0,
+  "collect_legs": [],
+  "components": [
+   {
+    "other_received_raw": {},
+    "paid_raw": {
+     "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 55743084
+    },
+    "payers": [
+     "clmm_collector"
+    ],
+    "ray_by_owner": {
+     "clmm_collector": 40883129
+    },
+    "ray_raw": 40883129,
+    "type": "SWAP_ACQUISITION"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "SWAP",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [],
+  "owner_deltas": {
+   "clmm_collector:ray": 40883129,
+   "clmm_collector:usdc": -55743084,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 1,
+  "programs_top": [
+   "routeUGWgWzqBWFcrCfv8tritsqukccJPu3q5GPP3xS",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "jdgwkNEzTnkyEM6hvGFb4Vowhx237fGuSqzm3BKchrZYd6iVAGzEGQzDREtcB3AKEQTjtFJ2cPtbc65RHj5fxg2",
+  "slot": 469659584,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": true,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730812,
+  "channel_rayusdc_accounts_moved": [],
+  "collect_instructions": 1,
+  "collect_legs": [
+   {
+    "amount_raw": 1455000105,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "identity_failures": [],
+    "identity_ok": true,
+    "isolated_recipient_flow": true,
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "9ZhBWrsVTgdWsM31EP9nBEvw3KXEE4qL4Aq2FFZrhLxX",
+    "panel": false,
+    "pool": "DAt17ezUMUsXomrQaGMAjyw1i8u8rgJvY7ywLYTCo1Yg",
+    "program": "CPMM",
+    "recipient": "J27h1uomeYRALmSZ3kJHfjWKZNjDcmYupbzMJKRhS1WH",
+    "recipient_owner": "ProCXqRcXJjoUd1RNoo28bSizAA6EEqt9wURZYPDc5u",
+    "recipient_owner_name": "cpmm_collector",
+    "reconciled": false,
+    "requested_raw": null,
+    "side": 0,
+    "signer_role": "config_owner"
+   }
+  ],
+  "components": [
+   {
+    "amount_raw": 1455000105,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "9ZhBWrsVTgdWsM31EP9nBEvw3KXEE4qL4Aq2FFZrhLxX",
+    "to_owner": "cpmm_collector",
+    "type": "COLLECT_LEG"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "COLLECT_PROTOCOL",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [
+   "J27h1uomeYRALmSZ3kJHfjWKZNjDcmYupbzMJKRhS1WH"
+  ],
+  "owner_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 2,
+  "programs_top": [
+   "11111111111111111111111111111111",
+   "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "3s7BGYmeBMgGY1j9SxWqZwCBpY2aHvuAT3hfmJb4iSxMgWRwMxJEw4H1kfVDra4wzrEMdvfeGVBws2ddgQaGb1ki",
+  "slot": 469660291,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": false,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730816,
+  "channel_rayusdc_accounts_moved": [],
+  "collect_instructions": 1,
+  "collect_legs": [
+   {
+    "amount_raw": 59501,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "identity_failures": [],
+    "identity_ok": true,
+    "isolated_recipient_flow": true,
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4",
+    "panel": false,
+    "pool": "FtdLoN4KDtZ8yLLexwupsRWQ8E4r6xsZhGAn3hwNX2x8",
+    "program": "CPMM",
+    "recipient": "HbH3pqT8wAHGi2uGgmA9vfyEoLdZG6mbP3t4PtyXC9g1",
+    "recipient_owner": "ProCXqRcXJjoUd1RNoo28bSizAA6EEqt9wURZYPDc5u",
+    "recipient_owner_name": "cpmm_collector",
+    "reconciled": true,
+    "requested_raw": null,
+    "side": 0,
+    "signer_role": "config_owner"
+   },
+   {
+    "amount_raw": 454615476,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "identity_failures": [],
+    "identity_ok": true,
+    "isolated_recipient_flow": true,
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "52jE5rFRmQYTwQJk9TNZc1c6S1EU6refuNyLNhXEqUeW",
+    "panel": false,
+    "pool": "FtdLoN4KDtZ8yLLexwupsRWQ8E4r6xsZhGAn3hwNX2x8",
+    "program": "CPMM",
+    "recipient": "3Q86KC3gLZGC66RtWfNcug8Kgz7BP237v7y8a6UqrJTX",
+    "recipient_owner": "ProCXqRcXJjoUd1RNoo28bSizAA6EEqt9wURZYPDc5u",
+    "recipient_owner_name": "cpmm_collector",
+    "reconciled": false,
+    "requested_raw": null,
+    "side": 1,
+    "signer_role": "config_owner"
+   }
+  ],
+  "components": [
+   {
+    "amount_raw": 59501,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4",
+    "to_owner": "cpmm_collector",
+    "type": "COLLECT_LEG"
+   },
+   {
+    "amount_raw": 454615476,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "52jE5rFRmQYTwQJk9TNZc1c6S1EU6refuNyLNhXEqUeW",
+    "to_owner": "cpmm_collector",
+    "type": "COLLECT_LEG"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "COLLECT_PROTOCOL",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [
+   "3Q86KC3gLZGC66RtWfNcug8Kgz7BP237v7y8a6UqrJTX"
+  ],
+  "owner_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 2,
+  "programs_top": [
+   "11111111111111111111111111111111",
+   "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+   "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "2mEPgJunAUY2XN3Gg8YhKpkSkDeu8YHoDnCoCcEst5pxpueQDq8gGTroudAfrkE8r3zYDvMFEMBeXC4ZrEb69uAb",
+  "slot": 469660310,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": false,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 2797,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730817,
+  "channel_rayusdc_accounts_moved": [
+   "2UYALq5MMJbDsxyftrjWjP1jDfQ3iQHXTEXh6zGxoo9H"
+  ],
+  "collect_instructions": 0,
+  "collect_legs": [],
+  "components": [
+   {
+    "other_received_raw": {},
+    "paid_raw": {
+     "9ZhBWrsVTgdWsM31EP9nBEvw3KXEE4qL4Aq2FFZrhLxX": 4598900395
+    },
+    "payers": [
+     "cpmm_collector"
+    ],
+    "ray_by_owner": {
+     "cpmm_collector": 2797
+    },
+    "ray_raw": 2797,
+    "type": "SWAP_ACQUISITION"
+   }
+  ],
+  "flows_to_unknown_accounts": [
+   "9q6sPM3osVmtVx41aXExrBNabhDNqMeRgDpKpoccgiG"
+  ],
+  "kinds": [
+   "BENIGN",
+   "SWAP",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [
+   "7CkXWJfTXUNBjMcHTpmxRjoeD1SXSG3qHZvKMGW1qrwt"
+  ],
+  "owner_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 2797,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 1,
+  "programs_top": [
+   "routeUGWgWzqBWFcrCfv8tritsqukccJPu3q5GPP3xS",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "5bKpfivgSnXmjjgpViTe8pcLRtyvwGcuZctB3cr1V1Yp31WDSTbcgUkvB8LMNfAyBcaefn4H1TpDR5rWpzeEzbtZ",
+  "slot": 469660311,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": true,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 70477,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730820,
+  "channel_rayusdc_accounts_moved": [
+   "2UYALq5MMJbDsxyftrjWjP1jDfQ3iQHXTEXh6zGxoo9H"
+  ],
+  "collect_instructions": 0,
+  "collect_legs": [],
+  "components": [
+   {
+    "other_received_raw": {},
+    "paid_raw": {
+     "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4": 59501
+    },
+    "payers": [
+     "cpmm_collector"
+    ],
+    "ray_by_owner": {
+     "cpmm_collector": 70477
+    },
+    "ray_raw": 70477,
+    "type": "SWAP_ACQUISITION"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "SWAP",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [],
+  "owner_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 70477,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 1,
+  "programs_top": [
+   "routeUGWgWzqBWFcrCfv8tritsqukccJPu3q5GPP3xS",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "4RCiEodhoWZaBpKNDX1CXoFT6M4k7SptoUMxrrGaGhQodQ8PYzTKCV3tahzouad8VFF7aWUeyjnnAMbBTpwnmkHm",
+  "slot": 469660328,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": true,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 895,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730820,
+  "channel_rayusdc_accounts_moved": [
+   "2UYALq5MMJbDsxyftrjWjP1jDfQ3iQHXTEXh6zGxoo9H"
+  ],
+  "collect_instructions": 0,
+  "collect_legs": [],
+  "components": [
+   {
+    "other_received_raw": {},
+    "paid_raw": {
+     "52jE5rFRmQYTwQJk9TNZc1c6S1EU6refuNyLNhXEqUeW": 450121002
+    },
+    "payers": [
+     "cpmm_collector"
+    ],
+    "ray_by_owner": {
+     "cpmm_collector": 895
+    },
+    "ray_raw": 895,
+    "type": "SWAP_ACQUISITION"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "SWAP",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [
+   "Fcgh38m3XgC6Jfy8TA3AonwxsWwDjkNwBpQQJ1mvv6Di"
+  ],
+  "owner_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 895,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 1,
+  "programs_top": [
+   "routeUGWgWzqBWFcrCfv8tritsqukccJPu3q5GPP3xS",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "4Wuapu3RPdQTrE1gajeXdEFM2kMh5XvFHW8xow6XLB5GEGCHLaRCHeathfVerv8h5WPphdiYeoVocjRaP9bFaNWs",
+  "slot": 469660328,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": true,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730820,
+  "channel_rayusdc_accounts_moved": [],
+  "collect_instructions": 1,
+  "collect_legs": [
+   {
+    "amount_raw": 45570123,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "identity_failures": [],
+    "identity_ok": true,
+    "isolated_recipient_flow": true,
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "SCGBBnSwnekytGFHgyeHHxPMiN7xDxsWFGg9JgFSTNK",
+    "panel": false,
+    "pool": "HPeXruE5Msv7paz5WPViwScLeSYWgZr8vhDakuiEp5ku",
+    "program": "CPMM",
+    "recipient": "7ixRSqxgU2CH7Ys42YWQ7Xw4SSrfK495Xig6HU8qgNDp",
+    "recipient_owner": "ProCXqRcXJjoUd1RNoo28bSizAA6EEqt9wURZYPDc5u",
+    "recipient_owner_name": "cpmm_collector",
+    "reconciled": true,
+    "requested_raw": null,
+    "side": 0,
+    "signer_role": "config_owner"
+   },
+   {
+    "amount_raw": 7147366,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "identity_failures": [],
+    "identity_ok": true,
+    "isolated_recipient_flow": true,
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "panel": false,
+    "pool": "HPeXruE5Msv7paz5WPViwScLeSYWgZr8vhDakuiEp5ku",
+    "program": "CPMM",
+    "recipient": "94FJKMZdk2w6rCAE2vHZqxFv4PZq5vVvmnQJW4zsP63W",
+    "recipient_owner": "ProCXqRcXJjoUd1RNoo28bSizAA6EEqt9wURZYPDc5u",
+    "recipient_owner_name": "cpmm_collector",
+    "reconciled": true,
+    "requested_raw": null,
+    "side": 1,
+    "signer_role": "config_owner"
+   }
+  ],
+  "components": [
+   {
+    "amount_raw": 45570123,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "SCGBBnSwnekytGFHgyeHHxPMiN7xDxsWFGg9JgFSTNK",
+    "to_owner": "cpmm_collector",
+    "type": "COLLECT_LEG"
+   },
+   {
+    "amount_raw": 7147366,
+    "channel": "RAY_CHANNEL_INVENTORY",
+    "kind": "COLLECT_PROTOCOL",
+    "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "to_owner": "cpmm_collector",
+    "type": "COLLECT_LEG"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "COLLECT_PROTOCOL",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [],
+  "owner_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 0,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 2,
+  "programs_top": [
+   "11111111111111111111111111111111",
+   "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "2B82UH9ooTYwYcHF3uwu2yEAFK41P1SCtzSfnDYpZ7b4qWe59Trd9VKmSrSexrPUsJusgf7B8QawVC1sJ66aB6NG",
+  "slot": 469660329,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": false,
+  "unparsed_token_instructions": 0
+ },
+ {
+  "ata_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 5006,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "blockTime": 1794730824,
+  "channel_rayusdc_accounts_moved": [
+   "2UYALq5MMJbDsxyftrjWjP1jDfQ3iQHXTEXh6zGxoo9H"
+  ],
+  "collect_instructions": 0,
+  "collect_legs": [],
+  "components": [
+   {
+    "other_received_raw": {},
+    "paid_raw": {
+     "SCGBBnSwnekytGFHgyeHHxPMiN7xDxsWFGg9JgFSTNK": 45570144
+    },
+    "payers": [
+     "cpmm_collector"
+    ],
+    "ray_by_owner": {
+     "cpmm_collector": 5006
+    },
+    "ray_raw": 5006,
+    "type": "SWAP_ACQUISITION"
+   }
+  ],
+  "flows_to_unknown_accounts": [],
+  "kinds": [
+   "BENIGN",
+   "SWAP",
+   "TOKEN"
+  ],
+  "notes": [],
+  "other_mint_unreconciled_accounts": [],
+  "owner_deltas": {
+   "clmm_collector:ray": 0,
+   "clmm_collector:usdc": 0,
+   "cpmm_collector:ray": 5006,
+   "cpmm_collector:usdc": 0,
+   "ray_buyback_holding:ray": 0
+  },
+  "priority": 1,
+  "programs_top": [
+   "routeUGWgWzqBWFcrCfv8tritsqukccJPu3q5GPP3xS",
+   "ComputeBudget111111111111111111111111111111",
+   "ComputeBudget111111111111111111111111111111"
+  ],
+  "r4_ok": true,
+  "ray_usdc_reconciled": true,
+  "signature": "rrxgCvC39FSrmXDuddMvkrpkfgv88c5nxf6erfNDHLQve9DwjjwUqzQjoLZp5LYgDFG2i4doPcD29bGxxjAGcD1",
+  "slot": 469660345,
+  "slot_matches_list": true,
+  "success": true,
+  "touches_channel_ray": true,
+  "unparsed_token_instructions": 0
+ }
+]

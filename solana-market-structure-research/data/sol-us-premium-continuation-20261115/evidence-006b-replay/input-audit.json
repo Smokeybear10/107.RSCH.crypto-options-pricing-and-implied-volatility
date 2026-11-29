@@ -1,0 +1,1126 @@
+{
+  "scope": "Raw byte identity and frozen parsing only; this file is written before feature derivation and analysis",
+  "original_freeze_sha256": "827092d18dc0607ba13b1b03a1e127e30e692dfd71f133b009c1885fde57bcab",
+  "original_source_pins": [
+    {
+      "file": "protocol-006.md",
+      "sha256": "13e924978cbcd22ebbf5e41c0e7d18fbb252035154f00bfb7522c04d368796ae"
+    },
+    {
+      "file": "p006.js",
+      "sha256": "ff5e9aae9e061d10fb156be77bb6f9125f8d6e33f709f52918222edfa97a201c"
+    },
+    {
+      "file": "p006_check.py",
+      "sha256": "161387361129ab4bfb6ec85c7c42db739a6e492a876d789f2480c471499982b9"
+    },
+    {
+      "file": "protocol-006-manifest.json",
+      "sha256": "b57b36175da3e930af174384597bf8f8d2ca5848e0e98dab460666fda4e8037e"
+    },
+    {
+      "file": "tests/make_synthetic.py",
+      "sha256": "1870466fbbaf971d90b5faa9aba8bf7e0783d0ac0d0c309e62aea2876b8f2745"
+    },
+    {
+      "file": "tests/run_js_on_synthetic.js",
+      "sha256": "f769580fc178852d11d2bbc3d09a08121c34517990442f7683c149e273670b21"
+    },
+    {
+      "file": "tests/compare.py",
+      "sha256": "af8687c59fdec365c54787ebf84391d04c68701f562bc26d10551cf9cbcbcb84"
+    },
+    {
+      "file": "offline-checks/synthetic-tests-001.json",
+      "sha256": "679895227155bc292e6f4e008d2d68362d18e2f3c49888d4305ba53b59e5cb09"
+    }
+  ],
+  "matched_bodies": 119,
+  "total_body_bytes": 2741031,
+  "files": [
+    {
+      "i": 0,
+      "id": "bn-SOLUSDT-2025-06",
+      "series": "B",
+      "file": "evidence-006b/raw/000-bn-SOLUSDT-2025-06.body",
+      "bytes": 37425,
+      "sha256": "082af5c4634055a860eb765f2b0549344ae6dfd9274eaa09b06859eb7125ad0f",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 1,
+      "id": "bn-SOLUSDT-2025-07",
+      "series": "B",
+      "file": "evidence-006b/raw/001-bn-SOLUSDT-2025-07.body",
+      "bytes": 38894,
+      "sha256": "c2e17bfe68c0ae9ac8c12162c7a64534d91f56a9f9ec0560f300fa6414fc8f19",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 2,
+      "id": "bn-SOLUSDT-2025-08",
+      "series": "B",
+      "file": "evidence-006b/raw/002-bn-SOLUSDT-2025-08.body",
+      "bytes": 39308,
+      "sha256": "7ea49f6b1196a1c26473433850dfe139b775380cc4cdf03bf853fb553ee6c4e0",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 3,
+      "id": "bn-SOLUSDT-2025-09",
+      "series": "B",
+      "file": "evidence-006b/raw/003-bn-SOLUSDT-2025-09.body",
+      "bytes": 38047,
+      "sha256": "87ad6a05fe9d7fa90d4abd08cc3e6806759e9f3dcab69869fa3566d43bc876da",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 4,
+      "id": "bn-SOLUSDT-2025-10",
+      "series": "B",
+      "file": "evidence-006b/raw/004-bn-SOLUSDT-2025-10.body",
+      "bytes": 39348,
+      "sha256": "3cbcc4ed883fe75c9b095cb5981c810b39196b015940bff7cdd7fb6d68cb0865",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 5,
+      "id": "bn-SOLUSDT-2025-11",
+      "series": "B",
+      "file": "evidence-006b/raw/005-bn-SOLUSDT-2025-11.body",
+      "bytes": 37789,
+      "sha256": "311effa24632be0dfc523980554d876d5516e6acd6c08c7aa7daa3000ba393b9",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 6,
+      "id": "bn-SOLUSDT-2025-12",
+      "series": "B",
+      "file": "evidence-006b/raw/006-bn-SOLUSDT-2025-12.body",
+      "bytes": 38236,
+      "sha256": "d8259dd2f6758b7cd4166564bf8aa7219d6aa140ecf68a3667749da41d4c2560",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 7,
+      "id": "bn-SOLUSDT-2026-01",
+      "series": "B",
+      "file": "evidence-006b/raw/007-bn-SOLUSDT-2026-01.body",
+      "bytes": 38232,
+      "sha256": "949d8838cf48d6bd348762534e6307601574f82d58126dc26f0d91740622c27c",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 8,
+      "id": "bn-SOLUSDT-2026-02",
+      "series": "B",
+      "file": "evidence-006b/raw/008-bn-SOLUSDT-2026-02.body",
+      "bytes": 34633,
+      "sha256": "5e219b1a7d7384327e40b27b8accb7f1ae797f3c6ee628441de3035bc1fa3964",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 9,
+      "id": "bn-SOLUSDT-2026-03",
+      "series": "B",
+      "file": "evidence-006b/raw/009-bn-SOLUSDT-2026-03.body",
+      "bytes": 37896,
+      "sha256": "5bfab930f6e73e8a486ad1281de8df114d2c6a71cc08f7a449e6c6697af369b6",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 10,
+      "id": "bn-SOLUSDT-2026-04",
+      "series": "B",
+      "file": "evidence-006b/raw/010-bn-SOLUSDT-2026-04.body",
+      "bytes": 36216,
+      "sha256": "7266fae3d30b6b693bb731e7d392cdf132066b2e71a86b1695b0ab0c8a6b8507",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 11,
+      "id": "bn-SOLUSDT-2026-05",
+      "series": "B",
+      "file": "evidence-006b/raw/011-bn-SOLUSDT-2026-05.body",
+      "bytes": 37204,
+      "sha256": "bc33dc72343c662cb0614d4afe2ce7030ec7a4648d7c9a2dd1e99477e0001101",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 12,
+      "id": "bn-SOLUSDT-2026-06",
+      "series": "B",
+      "file": "evidence-006b/raw/012-bn-SOLUSDT-2026-06.body",
+      "bytes": 36564,
+      "sha256": "feb36f4d0a5bb0c13596b57d9477f60e7331cec8762b23102cb5ea188eddcdaf",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 13,
+      "id": "bn-SOLUSDT-2026-07",
+      "series": "B",
+      "file": "evidence-006b/raw/013-bn-SOLUSDT-2026-07.body",
+      "bytes": 36861,
+      "sha256": "62abffc3fdbf438465dc44432d16a1806e6c140ab3e1824ffceb908d831f67e2",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 14,
+      "id": "bn-SOLUSDT-2026-08",
+      "series": "B",
+      "file": "evidence-006b/raw/014-bn-SOLUSDT-2026-08.body",
+      "bytes": 37177,
+      "sha256": "fcec8b92044eb5a2cdcbfb038afce21bb8e02a06b18b1eaffc4ef88bacb1185e",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 15,
+      "id": "bn-SOLUSDT-2026-09",
+      "series": "B",
+      "file": "evidence-006b/raw/015-bn-SOLUSDT-2026-09.body",
+      "bytes": 36836,
+      "sha256": "3253ecc95e95ccac49036d4efb297e40906df5e1516f91b5288121e20457e343",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 16,
+      "id": "bn-SOLUSDT-2026-10",
+      "series": "B",
+      "file": "evidence-006b/raw/016-bn-SOLUSDT-2026-10.body",
+      "bytes": 37551,
+      "sha256": "3a69a17c4210265106863f63e1efeb2ea22d026efef97362a3a40c17e767a557",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 17,
+      "id": "bn-BTCUSDT-2025-06",
+      "series": "X",
+      "file": "evidence-006b/raw/017-bn-BTCUSDT-2025-06.body",
+      "bytes": 42662,
+      "sha256": "d0760943538f48032dd066401e53f46bbf4868e6545929678e23bcdee032a5e8",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 18,
+      "id": "bn-BTCUSDT-2025-07",
+      "series": "X",
+      "file": "evidence-006b/raw/018-bn-BTCUSDT-2025-07.body",
+      "bytes": 43886,
+      "sha256": "487738ee596380eaad32a2a93c75d17e1ebdd165a9b544c0e44be36079f5c02e",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 19,
+      "id": "bn-BTCUSDT-2025-08",
+      "series": "X",
+      "file": "evidence-006b/raw/019-bn-BTCUSDT-2025-08.body",
+      "bytes": 44104,
+      "sha256": "a99ec5bac64333fb521b2ab1bac5e8387eede6413cc7841656a02be95613c64f",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 20,
+      "id": "bn-BTCUSDT-2025-09",
+      "series": "X",
+      "file": "evidence-006b/raw/020-bn-BTCUSDT-2025-09.body",
+      "bytes": 42491,
+      "sha256": "b0ad5b54097f6adb440d07204fd215dae9b224fb73569fd4309a55c9234d46b3",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 21,
+      "id": "bn-BTCUSDT-2025-10",
+      "series": "X",
+      "file": "evidence-006b/raw/021-bn-BTCUSDT-2025-10.body",
+      "bytes": 44751,
+      "sha256": "5426b1b48905963d50e11d1243910b5fa05a89c9a2003bcd5082561d352a2123",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 22,
+      "id": "bn-BTCUSDT-2025-11",
+      "series": "X",
+      "file": "evidence-006b/raw/022-bn-BTCUSDT-2025-11.body",
+      "bytes": 43273,
+      "sha256": "1f28f02e33e1f19e5163cd45b67c07b3b75870e78dbbf9f861d1348ca372d942",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 23,
+      "id": "bn-BTCUSDT-2025-12",
+      "series": "X",
+      "file": "evidence-006b/raw/023-bn-BTCUSDT-2025-12.body",
+      "bytes": 43894,
+      "sha256": "d546c6e44b443e34cef5122043c5cdd3b9c76980e23cc408dafd9f6f76d65c05",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 24,
+      "id": "bn-BTCUSDT-2026-01",
+      "series": "X",
+      "file": "evidence-006b/raw/024-bn-BTCUSDT-2026-01.body",
+      "bytes": 43807,
+      "sha256": "a40e86beb4f1e6d4b19ca022c87b8b2f0e4e40874d349a5a75b27baa9634c858",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 25,
+      "id": "bn-BTCUSDT-2026-02",
+      "series": "X",
+      "file": "evidence-006b/raw/025-bn-BTCUSDT-2026-02.body",
+      "bytes": 40150,
+      "sha256": "0be4e5c92892495c5da5b371fe8755f2d508b28a58414b4171284480806ed6c4",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 26,
+      "id": "bn-BTCUSDT-2026-03",
+      "series": "X",
+      "file": "evidence-006b/raw/026-bn-BTCUSDT-2026-03.body",
+      "bytes": 44392,
+      "sha256": "44f383f9423f96cdc29e03b4ba8062296763dd740ab1d93f04b62c88bac30aa6",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 27,
+      "id": "bn-BTCUSDT-2026-04",
+      "series": "X",
+      "file": "evidence-006b/raw/027-bn-BTCUSDT-2026-04.body",
+      "bytes": 42394,
+      "sha256": "9f8e49b70978177414a005a6e84b1cf891f97b0196526cbd579535449c14b6f6",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 28,
+      "id": "bn-BTCUSDT-2026-05",
+      "series": "X",
+      "file": "evidence-006b/raw/028-bn-BTCUSDT-2026-05.body",
+      "bytes": 43547,
+      "sha256": "11b8537dc1769a7de9d6cb2e0354dd4a376018986a826c67d1078e25fbf8fb80",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 29,
+      "id": "bn-BTCUSDT-2026-06",
+      "series": "X",
+      "file": "evidence-006b/raw/029-bn-BTCUSDT-2026-06.body",
+      "bytes": 42265,
+      "sha256": "7c446aee297f382ee92b8d9b3300a1d7c21bed8166118f3bb261275bed5e308e",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 30,
+      "id": "bn-BTCUSDT-2026-07",
+      "series": "X",
+      "file": "evidence-006b/raw/030-bn-BTCUSDT-2026-07.body",
+      "bytes": 43238,
+      "sha256": "ec98553c10acdbf3f210c55045614e8d3daf616e407c36718269361b1e972b16",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 31,
+      "id": "bn-BTCUSDT-2026-08",
+      "series": "X",
+      "file": "evidence-006b/raw/031-bn-BTCUSDT-2026-08.body",
+      "bytes": 43110,
+      "sha256": "1fa85817e358f73e0dd9509f6f31c79bf9b23d9470971a882c8f814871a3fccf",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 32,
+      "id": "bn-BTCUSDT-2026-09",
+      "series": "X",
+      "file": "evidence-006b/raw/032-bn-BTCUSDT-2026-09.body",
+      "bytes": 41901,
+      "sha256": "39b31046d702bd7e482e03b125d6fbfd730147aa5d9ad03d8b04bf1961a8e9bd",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 33,
+      "id": "bn-BTCUSDT-2026-10",
+      "series": "X",
+      "file": "evidence-006b/raw/033-bn-BTCUSDT-2026-10.body",
+      "bytes": 43248,
+      "sha256": "da174c1563c8436f1700be3587800376f6edadfa12e28a142ac8a5dc53f2d1a3",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 34,
+      "id": "cb-SOL-USD-k38",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k38.json",
+      "bytes": 16610,
+      "sha256": "be191eb2dee325a0a57297b65f1e36a3941f01052a5f7f59f17db1072ed9469f",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 35,
+      "id": "cb-SOL-USD-k39",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k39.json",
+      "bytes": 16580,
+      "sha256": "aefb7cfbf924b49fa387037cc4bef884b88d673bbff235eae3f29d497bb49271",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 36,
+      "id": "cb-SOL-USD-k40",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k40.json",
+      "bytes": 16580,
+      "sha256": "f110a50c6d0eca0be8ba81500d46bce242652bb279a23c622f50d134c5ac6cfc",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 37,
+      "id": "cb-SOL-USD-k41",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k41.json",
+      "bytes": 16555,
+      "sha256": "323d440c592ef5522364140164e12c1d3a7f43f8af0d742b7a9768eac3add2aa",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 38,
+      "id": "cb-SOL-USD-k42",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k42.json",
+      "bytes": 16619,
+      "sha256": "6b7d1e2116478d1f149ae98f92cb34886e9723b3b10940327076b69cd1b6c644",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 39,
+      "id": "cb-SOL-USD-k43",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k43.json",
+      "bytes": 16593,
+      "sha256": "f07718832d65955e835af2b35f3898a725e8d5d262f996e824ec503b6f183faf",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 40,
+      "id": "cb-SOL-USD-k44",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k44.json",
+      "bytes": 16609,
+      "sha256": "0c73f8a2e88512a8f9bd9a8ab060afc446b318027cf83baf10ca443004f15733",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 41,
+      "id": "cb-SOL-USD-k45",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k45.json",
+      "bytes": 16663,
+      "sha256": "d51316fd3989457d5d524080abcfa17b1be96ef225e825adf77b10c23718e0b8",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 42,
+      "id": "cb-SOL-USD-k46",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k46.json",
+      "bytes": 16626,
+      "sha256": "f03e6edf029ddada3c5e3996315c26e299d7e5dc16e3e5afd3dd2c7881caf52c",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 43,
+      "id": "cb-SOL-USD-k47",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k47.json",
+      "bytes": 16615,
+      "sha256": "2dac24e4f8f5a6c88fe80e7acfd7cbe6375b89ecde025d136671230fca66f726",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 44,
+      "id": "cb-SOL-USD-k48",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k48.json",
+      "bytes": 16620,
+      "sha256": "ed891a999ff91619715458fd64d44dac1d505a1d08414efddbb35beaaedb301f",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 45,
+      "id": "cb-SOL-USD-k49",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k49.json",
+      "bytes": 16646,
+      "sha256": "257bcba5f9a0eefb187e8e8fc77b0c8a0e12f4b89a3cc7219ac5d463bb64f9ed",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 46,
+      "id": "cb-SOL-USD-k50",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k50.json",
+      "bytes": 16347,
+      "sha256": "749200d11d781b97759629c1c52d28de364057429198073113a5f370b528da18",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 47,
+      "id": "cb-SOL-USD-k51",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k51.json",
+      "bytes": 16648,
+      "sha256": "46b80a11d4b67c1dc2b866e550acdc05afe23f03be2658622fcc7a6be02ac373",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 48,
+      "id": "cb-SOL-USD-k52",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k52.json",
+      "bytes": 16669,
+      "sha256": "118ec5e79ef292e3a005b9aa5707d2435b2260140765948ccd59fdf5b261a626",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 49,
+      "id": "cb-SOL-USD-k53",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k53.json",
+      "bytes": 16596,
+      "sha256": "83a52298374953e9ded18fd1b353b6c93e0b68736fec4b9b2939ab44fa0a7da7",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 50,
+      "id": "cb-SOL-USD-k54",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k54.json",
+      "bytes": 16639,
+      "sha256": "becdfb0bfc548d2bea1ea40a5d982a094ea504617a4da1710696c917d7c1158a",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 51,
+      "id": "cb-SOL-USD-k55",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k55.json",
+      "bytes": 16592,
+      "sha256": "066fee556f239c20fb2ebb3d4f0d946520ff11772a7d30e89db3b166c97420f4",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 52,
+      "id": "cb-SOL-USD-k56",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k56.json",
+      "bytes": 16623,
+      "sha256": "6e8e77e000af4f41526d01091c7811ca9191a8f8dbea24620dffead26eff78b2",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 53,
+      "id": "cb-SOL-USD-k57",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k57.json",
+      "bytes": 16577,
+      "sha256": "346de2da45d050f950a76a45e456a5cd5f82da92ffbf3ee3b625c11e57106046",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 54,
+      "id": "cb-SOL-USD-k58",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k58.json",
+      "bytes": 16362,
+      "sha256": "ef532b7ed557d989763a5b3f625c77ae61f07a6ad8d207e15cb79442a6bd98bf",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 55,
+      "id": "cb-SOL-USD-k59",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k59.json",
+      "bytes": 15447,
+      "sha256": "0cc3ffd94ce345e2201bc49417a3cbb8034f542430dd7ccc9294fcd0d43d0532",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 56,
+      "id": "cb-SOL-USD-k60",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k60.json",
+      "bytes": 15495,
+      "sha256": "84cb77c6752a94dd584bd024dbcd11f2a228983e7576d3f9ac35676cbe7db56d",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 57,
+      "id": "cb-SOL-USD-k61",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k61.json",
+      "bytes": 15437,
+      "sha256": "9d844e537fa48aede251f79d2ccdc902ee992d131a0313e359eb7b944ce73275",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 58,
+      "id": "cb-SOL-USD-k62",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k62.json",
+      "bytes": 15410,
+      "sha256": "871a927374fc00c1a814996346f57fa3064442acc9fea508ab36a347bb3cfab2",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 59,
+      "id": "cb-SOL-USD-k63",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k63.json",
+      "bytes": 15451,
+      "sha256": "20151db55d64a9c1b2fa890f10b58166f24dc26a6246401f2176725aa91184f0",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 60,
+      "id": "cb-SOL-USD-k64",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k64.json",
+      "bytes": 15437,
+      "sha256": "4267a110cb4279c0c19a3f8a3a17675cb7c718cf5b0f129f6fd8f192cfb364fb",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 61,
+      "id": "cb-SOL-USD-k65",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k65.json",
+      "bytes": 15364,
+      "sha256": "fa1c735bc713b2a88ecf5416e373b0813e130a0d2f37f7c5cd5c30851a3d5a2e",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 62,
+      "id": "cb-SOL-USD-k66",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k66.json",
+      "bytes": 15181,
+      "sha256": "f834f63b95674819b4c074932dde93e4026dab7a14ccb189d0f2d27a32333510",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 63,
+      "id": "cb-SOL-USD-k67",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k67.json",
+      "bytes": 15411,
+      "sha256": "480580cce26782449aacb0b0bba48b379b72df94ba45931097c8b7bf2da24fbf",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 64,
+      "id": "cb-SOL-USD-k68",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k68.json",
+      "bytes": 15395,
+      "sha256": "668393a52fc2e815f0014409bce177cc1195cc874a02c1cacf53852ad8a2d33f",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 65,
+      "id": "cb-SOL-USD-k69",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k69.json",
+      "bytes": 15417,
+      "sha256": "0628d8dd00c38e574fb88701e4b488aec295dcbce85f1491d6a1770f4d92aabd",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 66,
+      "id": "cb-SOL-USD-k70",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k70.json",
+      "bytes": 15444,
+      "sha256": "acf0109f00e442b88249fc8c2094da39c70b0c5337224ddee57a6b1f41e09d0c",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 67,
+      "id": "cb-SOL-USD-k71",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k71.json",
+      "bytes": 15375,
+      "sha256": "9397d628a16b8911c62734797449cad56c182f764bdf5a03e8a6e019ee804f11",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 68,
+      "id": "cb-SOL-USD-k72",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k72.json",
+      "bytes": 15328,
+      "sha256": "f218cb5a564903e5ef2c4da58e6c9e8e1b4123e995471f36aa03e205c1cfc2a3",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 69,
+      "id": "cb-SOL-USD-k73",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k73.json",
+      "bytes": 15361,
+      "sha256": "680110d8f59b9d70a0183a49c2485ad3f9c8609967f5646199ee7547a02a16e9",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 70,
+      "id": "cb-SOL-USD-k74",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k74.json",
+      "bytes": 15478,
+      "sha256": "dfd0f1bcaff297d7d1da6cf18e48ec44e308dab5aebbbdd95edfaa38f584f6b7",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 71,
+      "id": "cb-SOL-USD-k75",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k75.json",
+      "bytes": 16499,
+      "sha256": "c247287e80b187743ad9e4af33887f2fe627dac9c820ebc9efac64c22ee22ac2",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 72,
+      "id": "cb-SOL-USD-k76",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k76.json",
+      "bytes": 16351,
+      "sha256": "1823de0c9f7426d608b0e1e9e01a45cfae83956f98ceb881fa07d9bd908fa4cb",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 73,
+      "id": "cb-SOL-USD-k77",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k77.json",
+      "bytes": 16648,
+      "sha256": "0d10eefe294d5954359859f1ee10ddf422dd5680a9383655c48dc6bdbf4446b2",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 74,
+      "id": "cb-SOL-USD-k78",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k78.json",
+      "bytes": 16562,
+      "sha256": "1c0ef79dac20c7941126ab67f689e0d3edb9ff0dc29eb4f33a8ea4d696ce542f",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 75,
+      "id": "cb-SOL-USD-k79",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k79.json",
+      "bytes": 16488,
+      "sha256": "831f064fbfced425a254db0f5c1ec95250f54cdfa2569357f6869ee5a8eba981",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 76,
+      "id": "cb-SOL-USD-k80",
+      "series": "C",
+      "file": "evidence-006a/coinbase-sol-usd-bodies/cb-SOL-USD-k80.json",
+      "bytes": 15512,
+      "sha256": "2d594ce2aa561d0363090e52513b99466b049f82674a2bb089e8553c434b9711",
+      "origin": "006a offline reconstruction"
+    },
+    {
+      "i": 77,
+      "id": "cb-USDT-USD-2025-06-01T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/077-cb-USDT-USD-2025-06-01T00:00:00Z.body",
+      "bytes": 16490,
+      "sha256": "e755a164b86b62fa67f5f67d125cc7d1a628ff2e863ed4eea4c53a92e8cc5250",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 78,
+      "id": "cb-USDT-USD-2025-06-13T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/078-cb-USDT-USD-2025-06-13T12:00:00Z.body",
+      "bytes": 16427,
+      "sha256": "64761c39ad88d05076d982c396f1efbbcc0a6d442f727b6bdf349a4d7ab8ff92",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 79,
+      "id": "cb-USDT-USD-2025-06-26T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/079-cb-USDT-USD-2025-06-26T00:00:00Z.body",
+      "bytes": 16439,
+      "sha256": "80b6fb7e3ab36659bed161fec04ceac0deac7dfa643dc5ccd2d682703b38102b",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 80,
+      "id": "cb-USDT-USD-2025-07-08T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/080-cb-USDT-USD-2025-07-08T12:00:00Z.body",
+      "bytes": 16307,
+      "sha256": "56b0bd80221125cb0d8e7c717a1a87802b3b2155bd81f7b1bb7a0e1c59a180fa",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 81,
+      "id": "cb-USDT-USD-2025-07-21T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/081-cb-USDT-USD-2025-07-21T00:00:00Z.body",
+      "bytes": 16066,
+      "sha256": "bfbe888fa508097e5f109ef47f81120b8fcfe3d57f8cd0943b2eb32709911b95",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 82,
+      "id": "cb-USDT-USD-2025-08-02T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/082-cb-USDT-USD-2025-08-02T12:00:00Z.body",
+      "bytes": 16427,
+      "sha256": "cfcd0516e0ca06e58dd7811d171ef5c646889226f6214a42cbb1a07b5322fb29",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 83,
+      "id": "cb-USDT-USD-2025-08-15T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/083-cb-USDT-USD-2025-08-15T00:00:00Z.body",
+      "bytes": 16384,
+      "sha256": "5f396cdeff5ac02a924ccb2981ebadeb0387ad2b50b5d374f67b0e5dfd935474",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 84,
+      "id": "cb-USDT-USD-2025-08-27T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/084-cb-USDT-USD-2025-08-27T12:00:00Z.body",
+      "bytes": 16215,
+      "sha256": "3132d32dbb75c636ad2d0be9616218bfcdf24db2eb5e6c4342400ad49b0f155b",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 85,
+      "id": "cb-USDT-USD-2025-09-09T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/085-cb-USDT-USD-2025-09-09T00:00:00Z.body",
+      "bytes": 16446,
+      "sha256": "8a2d5eb88ef5b85c00cb9e1a52dc98b03d91cc8694768352f22409f91c389429",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 86,
+      "id": "cb-USDT-USD-2025-09-21T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/086-cb-USDT-USD-2025-09-21T12:00:00Z.body",
+      "bytes": 16468,
+      "sha256": "103aa92759a2fea0baac4525d3c0b30793d6289351080591c3ee2849e0fb1d49",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 87,
+      "id": "cb-USDT-USD-2025-10-04T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/087-cb-USDT-USD-2025-10-04T00:00:00Z.body",
+      "bytes": 16474,
+      "sha256": "089abcfa3da81236d66b2814e46d059ffb70f14be46a620004d28a9fd6438f09",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 88,
+      "id": "cb-USDT-USD-2025-10-16T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/088-cb-USDT-USD-2025-10-16T12:00:00Z.body",
+      "bytes": 16056,
+      "sha256": "b9bd6becaadd887e7562545ed9ef5d4f305bae8152c326337a3c040af2650f07",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 89,
+      "id": "cb-USDT-USD-2025-10-29T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/089-cb-USDT-USD-2025-10-29T00:00:00Z.body",
+      "bytes": 16064,
+      "sha256": "7a9cd012ef48e12173a0659c7cbca3fa89ba09ceac56de0dc60e48bcd426afcf",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 90,
+      "id": "cb-USDT-USD-2025-11-10T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/090-cb-USDT-USD-2025-11-10T12:00:00Z.body",
+      "bytes": 16346,
+      "sha256": "7989cc7c62e738a62ca033114f6ddba0698ea91cf36eb7d597767b2b8e08b65c",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 91,
+      "id": "cb-USDT-USD-2025-11-23T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/091-cb-USDT-USD-2025-11-23T00:00:00Z.body",
+      "bytes": 16017,
+      "sha256": "b2102f71fe66d5623b36747235069c9616d8b64584c8e9f83cb09bf37b527f22",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 92,
+      "id": "cb-USDT-USD-2025-12-05T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/092-cb-USDT-USD-2025-12-05T12:00:00Z.body",
+      "bytes": 16174,
+      "sha256": "d3751134b9c8821c6faa42ad14d46cb4cb2cd521c338e0cc6526e141f04fbb5e",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 93,
+      "id": "cb-USDT-USD-2025-12-18T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/093-cb-USDT-USD-2025-12-18T00:00:00Z.body",
+      "bytes": 16408,
+      "sha256": "eedc5332a9b88f34749afa4582b1c1a9b8e97b9c20ed2843442cffcff885600d",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 94,
+      "id": "cb-USDT-USD-2025-12-30T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/094-cb-USDT-USD-2025-12-30T12:00:00Z.body",
+      "bytes": 16359,
+      "sha256": "182cf96e3ecb6ea0e798a5393879e688f378931c4b6c606831f326aacd798741",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 95,
+      "id": "cb-USDT-USD-2026-01-12T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/095-cb-USDT-USD-2026-01-12T00:00:00Z.body",
+      "bytes": 16377,
+      "sha256": "343d0252297c5e6f4950ec396cca963a046c44343573ee86f075cedb43e0799c",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 96,
+      "id": "cb-USDT-USD-2026-01-24T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/096-cb-USDT-USD-2026-01-24T12:00:00Z.body",
+      "bytes": 16447,
+      "sha256": "b8e41aebe57e33413b17c665256e970d4e5122e012d7e72f3f301f5575dfca20",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 97,
+      "id": "cb-USDT-USD-2026-02-06T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/097-cb-USDT-USD-2026-02-06T00:00:00Z.body",
+      "bytes": 16365,
+      "sha256": "68f60daef95ebc371ac1c3cef42d3e2fd90a46ae41b6fe6c619e2c17c3d234d3",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 98,
+      "id": "cb-USDT-USD-2026-02-18T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/098-cb-USDT-USD-2026-02-18T12:00:00Z.body",
+      "bytes": 16154,
+      "sha256": "0beed42295df96c3a97ab85e4e78ef13169c5ae60215c33ccd7066598a172f23",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 99,
+      "id": "cb-USDT-USD-2026-03-03T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/099-cb-USDT-USD-2026-03-03T00:00:00Z.body",
+      "bytes": 16098,
+      "sha256": "ab489934b65d81890939c73229094807a8d4fef87157c0df7b7e9bd83593d01f",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 100,
+      "id": "cb-USDT-USD-2026-03-15T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/100-cb-USDT-USD-2026-03-15T12:00:00Z.body",
+      "bytes": 16180,
+      "sha256": "991a0b36028a26f1e5b62098b9024f57944f2f67a88340400daad43f36bbf3dd",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 101,
+      "id": "cb-USDT-USD-2026-03-28T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/101-cb-USDT-USD-2026-03-28T00:00:00Z.body",
+      "bytes": 16229,
+      "sha256": "d009dd198acaac4c9ee65b3f6f7977212a48dfa41aeaacf2afc5e6f8578a12a5",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 102,
+      "id": "cb-USDT-USD-2026-04-09T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/102-cb-USDT-USD-2026-04-09T12:00:00Z.body",
+      "bytes": 16347,
+      "sha256": "9591e1c1b473088eed2259405c8c7e8c54f914f2db825985364b31f7a50ef50d",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 103,
+      "id": "cb-USDT-USD-2026-04-22T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/103-cb-USDT-USD-2026-04-22T00:00:00Z.body",
+      "bytes": 16299,
+      "sha256": "ff3f3b18b1ed99fd6727f51c53bde54bc86710b7f6808626833a3e55f1f42bbe",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 104,
+      "id": "cb-USDT-USD-2026-05-04T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/104-cb-USDT-USD-2026-05-04T12:00:00Z.body",
+      "bytes": 16106,
+      "sha256": "1f76edc571d688799b6e63a0e445983439c1f83f493351f00c5e87c41b791ba7",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 105,
+      "id": "cb-USDT-USD-2026-05-17T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/105-cb-USDT-USD-2026-05-17T00:00:00Z.body",
+      "bytes": 16344,
+      "sha256": "25437b32a8d5668386c652e911b74ceda623fe2806a82bccaf81e5cf604b00c3",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 106,
+      "id": "cb-USDT-USD-2026-05-29T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/106-cb-USDT-USD-2026-05-29T12:00:00Z.body",
+      "bytes": 16380,
+      "sha256": "0ecf82618831ed082099136d5134961c3bdd2cce3067fcac0bc0327ab968bac5",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 107,
+      "id": "cb-USDT-USD-2026-06-11T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/107-cb-USDT-USD-2026-06-11T00:00:00Z.body",
+      "bytes": 16359,
+      "sha256": "8b6b1fa3b11e336464668febfe7d4c0e0ad2f3d718b2b51c864f033a3074a2b1",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 108,
+      "id": "cb-USDT-USD-2026-06-23T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/108-cb-USDT-USD-2026-06-23T12:00:00Z.body",
+      "bytes": 16382,
+      "sha256": "dd67f92b684375aae1adb21dfe076faca2f11db3b712b8765662b3633540823d",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 109,
+      "id": "cb-USDT-USD-2026-07-06T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/109-cb-USDT-USD-2026-07-06T00:00:00Z.body",
+      "bytes": 16360,
+      "sha256": "0e5af23047a172e06d3ffb31f4648f393440c598fb5f343aef4ad788b0f4b5a0",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 110,
+      "id": "cb-USDT-USD-2026-07-18T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/110-cb-USDT-USD-2026-07-18T12:00:00Z.body",
+      "bytes": 16347,
+      "sha256": "8c956aa2e15e2d71ec3fa28ecb60e1794cbf167605cd1727ffde33af3e10fdcc",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 111,
+      "id": "cb-USDT-USD-2026-07-31T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/111-cb-USDT-USD-2026-07-31T00:00:00Z.body",
+      "bytes": 16336,
+      "sha256": "42d7d5081cb935801624a34beb2db3160d1c2c237e4fd46862a667e934febb2b",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 112,
+      "id": "cb-USDT-USD-2026-08-12T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/112-cb-USDT-USD-2026-08-12T12:00:00Z.body",
+      "bytes": 16307,
+      "sha256": "93ddadeebe7aad78a702673bfd095343e39ea7c13aad699490f9572b2968d53a",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 113,
+      "id": "cb-USDT-USD-2026-08-25T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/113-cb-USDT-USD-2026-08-25T00:00:00Z.body",
+      "bytes": 16329,
+      "sha256": "379606239080ad5d808d82e15efb909d063c05c578abcdabaf416078da4cb9d9",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 114,
+      "id": "cb-USDT-USD-2026-09-06T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/114-cb-USDT-USD-2026-09-06T12:00:00Z.body",
+      "bytes": 16649,
+      "sha256": "010a473cfa74f22950e1112659086600584fbd9c01462d76a30276a6274642a3",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 115,
+      "id": "cb-USDT-USD-2026-09-19T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/115-cb-USDT-USD-2026-09-19T00:00:00Z.body",
+      "bytes": 16627,
+      "sha256": "56ab1f03b101ac4276746047e39945a12b9da5839a87a123cc28ce1df9c103bd",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 116,
+      "id": "cb-USDT-USD-2026-10-01T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/116-cb-USDT-USD-2026-10-01T12:00:00Z.body",
+      "bytes": 16546,
+      "sha256": "a42ce7ba64eea95c9779129282fd9e99308648d5dfb90173f0fa45b6b31cbe7e",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 117,
+      "id": "cb-USDT-USD-2026-10-14T00:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/117-cb-USDT-USD-2026-10-14T00:00:00Z.body",
+      "bytes": 16463,
+      "sha256": "ad9bca0841384991d195b585ed8aa8fa7f36bd623dcfd89c5077784c58aa95dc",
+      "origin": "006b byte-identical re-fetch"
+    },
+    {
+      "i": 118,
+      "id": "cb-USDT-USD-2026-10-26T12:00:00Z",
+      "series": "U",
+      "file": "evidence-006b/raw/118-cb-USDT-USD-2026-10-26T12:00:00Z.body",
+      "bytes": 7243,
+      "sha256": "38cb1ad641a9c6e18d5350660eb2db0628fe66595e8c6416427472005e0b6358",
+      "origin": "006b byte-identical re-fetch"
+    }
+  ],
+  "parser_problems": [],
+  "zip_crc_all_pass": true,
+  "rows_per_series": {
+    "C": 12890,
+    "B": 12432,
+    "U": 12421,
+    "X": 12432
+  },
+  "canonical_input_digest": "0942f5a2dce444e7742ee80b6212cb1d016e4e5df5e13a44edbc51d028a906ae",
+  "expected_input_digest": "0942f5a2dce444e7742ee80b6212cb1d016e4e5df5e13a44edbc51d028a906ae",
+  "canonical_input_digest_matches": true,
+  "original_per_request_times_restored": false,
+  "network_fetch_calls": 0
+}

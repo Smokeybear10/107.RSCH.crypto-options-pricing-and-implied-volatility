@@ -1,0 +1,36 @@
+{
+ "R0_forged_record_kept": {
+  "B0_pass": false,
+  "B0_problems": [
+   "capture record does not match the current files (4 differ or are missing)"
+  ],
+  "decision": "MEASUREMENT GATE",
+  "primary_candidates": null,
+  "record_files_listed": null,
+  "stored_metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY"
+ },
+ "R1_forged_record_rewritten": {
+  "B0_pass": true,
+  "B0_problems": [],
+  "decision": "NOT SUPPORTED",
+  "primary_candidates": 31,
+  "record_files_listed": 19,
+  "stored_metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY"
+ },
+ "R2_minimal_record": {
+  "B0_pass": true,
+  "B0_problems": [],
+  "decision": "NOT SUPPORTED",
+  "primary_candidates": 32,
+  "record_files_listed": 2,
+  "stored_metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY"
+ },
+ "R3_unlisted_extra_file": {
+  "B0_pass": true,
+  "B0_problems": [],
+  "decision": "NOT SUPPORTED",
+  "primary_candidates": 32,
+  "record_files_listed": 19,
+  "stored_metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY"
+ }
+}

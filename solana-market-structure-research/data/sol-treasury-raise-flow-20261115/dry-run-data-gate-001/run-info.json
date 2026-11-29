@@ -1,0 +1,18 @@
+{
+ "started_utc": "2026-11-16T02:39:34.865958+00:00",
+ "finished_utc": "2026-11-16T02:39:34.989233+00:00",
+ "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+ "platform": "Linux-6.8.0-138-generic-aarch64-with-glibc2.35",
+ "machine": "aarch64",
+ "implementation": "CPython",
+ "argv": [
+  "p008.py",
+  "--data-root",
+  "/sessions/rcw-01ujecng2hnv4htug7avu6qn/mnt/thomasou/sol-research-staging-20261115/data",
+  "--inputs",
+  "/sessions/rcw-01ujecng2hnv4htug7avu6qn/mnt/thomasou/sol-research-staging-20261115/data/sol-treasury-raise-flow-20261115/protocol-008-inputs.json",
+  "--out",
+  "/sessions/rcw-01ujecng2hnv4htug7avu6qn/mnt/thomasou/sol-research-staging-20261115/data/sol-treasury-raise-flow-20261115/dry-run-data-gate-001"
+ ],
+ "excluded_from_digests": true
+}

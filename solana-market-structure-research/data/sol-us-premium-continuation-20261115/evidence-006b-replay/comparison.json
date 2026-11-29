@@ -1,0 +1,275 @@
+{
+  "accepted": false,
+  "artifact_sha256": {
+    "aligned-hourly.csv": "58044846f5f3ae5554d1df534a70312f73f9aa99889f48bd444a137f9bf63ca0",
+    "aligned-hourly.schema.json": "f4e9d24297278ecc39ba25ae5f931c52b5dac59214eb75da79d280827070d050",
+    "frozen-compare.txt": "ded0cdf250f871b83e9e26b056731ddd5d567e879ec8d9782f3f0ddc43d7b0d4",
+    "input-audit.json": "0fe9752f3ac60ab067566dad4afdeebfc79ecf1aae1996e48349b98bd419e088",
+    "js-full.json": "f4314d5cec150f2214492a09b974f9789f86f48764deb5399f14dd8e815c8400",
+    "python-hourly-full.json": "16db53c97141cacec0a8840144e8ce992e111927adcfca6516645f6ae770cfe8",
+    "replay-plan.json": "1c31e18b2137de765d2e0b348258ad95ca3791b29515f1915879ec70eac17e7a"
+  },
+  "comparator_sha256": "c3b18f0441ac8349703c1337d93e0ac56537482c83d203a840361f5459eaba69",
+  "coverage": {
+    "JS": "All14 selected fields, selected prices, ordered baseline/delay tables, all training/benchmark fields, all saved statistics/criteria/cash, data gates and core signal descriptives",
+    "Python_hourly": "All available training/benchmark fields, ordered primary trade indices, all available statistics/criteria/cash and gate counts",
+    "Python_output_limits": "Unchanged hourly output omits full trades, baseline tables, HOD vectors, n_m24 and n_b24; frozen JS replay checks these against original exports"
+  },
+  "groups": {
+    "JS_identity": {
+      "checks": 2,
+      "mismatches": 0
+    },
+    "Python_hourly": {
+      "checks": 360,
+      "mismatches": 0
+    },
+    "ZIP_metadata": {
+      "checks": 70,
+      "mismatches": 0
+    },
+    "all_cash_fields": {
+      "checks": 140,
+      "mismatches": 0
+    },
+    "baseline_tables": {
+      "checks": 1128,
+      "mismatches": 0
+    },
+    "benchmark": {
+      "checks": 95,
+      "mismatches": 0
+    },
+    "data_gates": {
+      "checks": 49,
+      "mismatches": 0
+    },
+    "frozen_compare": {
+      "checks": 3,
+      "mismatches": 0
+    },
+    "input_identity": {
+      "checks": 188,
+      "mismatches": 0
+    },
+    "original_reports": {
+      "checks": 122,
+      "mismatches": 0
+    },
+    "selected_trades": {
+      "checks": 6162,
+      "mismatches": 0
+    },
+    "signal_descriptives": {
+      "checks": 38,
+      "mismatches": 30
+    },
+    "trade_prices": {
+      "checks": 2306,
+      "mismatches": 0
+    },
+    "training": {
+      "checks": 20,
+      "mismatches": 0
+    }
+  },
+  "input_identity_verified_before_outcomes": true,
+  "limitations": [
+    "Original per-request timestamps and historical availability remain unrestored",
+    "Post-hoc USDT descriptives are not produced by frozen P6.run and are not regenerated",
+    "Replay equality does not validate executable fills, alpha or income"
+  ],
+  "mismatch_count": 30,
+  "mismatches": [
+    {
+      "actual": -3.0045594117833474,
+      "group": "signal_descriptives",
+      "path": "train.p_q_bps[0]",
+      "reference": -3.0
+    },
+    {
+      "actual": -1.9873779428802862,
+      "group": "signal_descriptives",
+      "path": "train.p_q_bps[1]",
+      "reference": -1.99
+    },
+    {
+      "actual": -0.694890254075986,
+      "group": "signal_descriptives",
+      "path": "train.p_q_bps[2]",
+      "reference": -0.69
+    },
+    {
+      "actual": 0.1754038595880303,
+      "group": "signal_descriptives",
+      "path": "train.p_q_bps[3]",
+      "reference": 0.18
+    },
+    {
+      "actual": 1.030908676780129,
+      "group": "signal_descriptives",
+      "path": "train.p_q_bps[4]",
+      "reference": 1.03
+    },
+    {
+      "actual": 2.409019957871905,
+      "group": "signal_descriptives",
+      "path": "train.p_q_bps[5]",
+      "reference": 2.41
+    },
+    {
+      "actual": 3.8581181040253654,
+      "group": "signal_descriptives",
+      "path": "train.p_q_bps[6]",
+      "reference": 3.86
+    },
+    {
+      "actual": -3.155027246384279,
+      "group": "signal_descriptives",
+      "path": "train.a_q_bps[0]",
+      "reference": -3.16
+    },
+    {
+      "actual": -2.101870230970526,
+      "group": "signal_descriptives",
+      "path": "train.a_q_bps[1]",
+      "reference": -2.1
+    },
+    {
+      "actual": -0.8778608344872652,
+      "group": "signal_descriptives",
+      "path": "train.a_q_bps[2]",
+      "reference": -0.88
+    },
+    {
+      "actual": -0.015559757846617117,
+      "group": "signal_descriptives",
+      "path": "train.a_q_bps[3]",
+      "reference": -0.02
+    },
+    {
+      "actual": 0.8315035857675568,
+      "group": "signal_descriptives",
+      "path": "train.a_q_bps[4]",
+      "reference": 0.83
+    },
+    {
+      "actual": 2.1770327968084757,
+      "group": "signal_descriptives",
+      "path": "train.a_q_bps[5]",
+      "reference": 2.18
+    },
+    {
+      "actual": 3.6473352234311918,
+      "group": "signal_descriptives",
+      "path": "train.a_q_bps[6]",
+      "reference": 3.65
+    },
+    {
+      "actual": 0.5526014865637507,
+      "group": "signal_descriptives",
+      "path": "train.share_p_positive",
+      "reference": 0.55
+    },
+    {
+      "actual": -4.099159729671342,
+      "group": "signal_descriptives",
+      "path": "eval.p_q_bps[0]",
+      "reference": -4.1
+    },
+    {
+      "actual": -2.679365297550973,
+      "group": "signal_descriptives",
+      "path": "eval.p_q_bps[1]",
+      "reference": -2.68
+    },
+    {
+      "actual": -1.091343505104092,
+      "group": "signal_descriptives",
+      "path": "eval.p_q_bps[2]",
+      "reference": -1.09
+    },
+    {
+      "actual": -0.02860060180687185,
+      "group": "signal_descriptives",
+      "path": "eval.p_q_bps[3]",
+      "reference": -0.03
+    },
+    {
+      "actual": 1.0000500033324755,
+      "group": "signal_descriptives",
+      "path": "eval.p_q_bps[4]",
+      "reference": 1.0
+    },
+    {
+      "actual": 2.590361948158204,
+      "group": "signal_descriptives",
+      "path": "eval.p_q_bps[5]",
+      "reference": 2.59
+    },
+    {
+      "actual": 3.828497348798976,
+      "group": "signal_descriptives",
+      "path": "eval.p_q_bps[6]",
+      "reference": 3.83
+    },
+    {
+      "actual": -3.868918636840135,
+      "group": "signal_descriptives",
+      "path": "eval.a_q_bps[0]",
+      "reference": -3.87
+    },
+    {
+      "actual": -2.488866063941053,
+      "group": "signal_descriptives",
+      "path": "eval.a_q_bps[1]",
+      "reference": -2.49
+    },
+    {
+      "actual": -0.9482450775211149,
+      "group": "signal_descriptives",
+      "path": "eval.a_q_bps[2]",
+      "reference": -0.95
+    },
+    {
+      "actual": -0.004464060285869209,
+      "group": "signal_descriptives",
+      "path": "eval.a_q_bps[3]",
+      "reference": 0.0
+    },
+    {
+      "actual": 0.9584075392732316,
+      "group": "signal_descriptives",
+      "path": "eval.a_q_bps[4]",
+      "reference": 0.96
+    },
+    {
+      "actual": 2.532318893178065,
+      "group": "signal_descriptives",
+      "path": "eval.a_q_bps[5]",
+      "reference": 2.53
+    },
+    {
+      "actual": 3.803985790149511,
+      "group": "signal_descriptives",
+      "path": "eval.a_q_bps[6]",
+      "reference": 3.8
+    },
+    {
+      "actual": 0.48980526918671247,
+      "group": "signal_descriptives",
+      "path": "eval.share_p_positive",
+      "reference": 0.49
+    }
+  ],
+  "network_requests": 0,
+  "original_reference_sha256": {
+    "protocol-006.frozen": "827092d18dc0607ba13b1b03a1e127e30e692dfd71f133b009c1885fde57bcab",
+    "results-006.json": "21658a668c6ef073bee93fb214c20a289b400bc78355393fefa72b6bbddb5290",
+    "run/js-stats-001.json": "045739d30c8cdf5ca3b22b4ebd36bdbcc8e3a1e30481b3b70125717b863d7131",
+    "run/p006-export-001.json": "19d59536a9a9cb6b5e09297318b998c1b05b426418ab9f31502252d72e16904b"
+  },
+  "outcome_outputs_opened": true,
+  "scope": "Offline replay on recovered original inputs; not a new statistical trial",
+  "tolerance": "abs(reference-replay)<=1e-6*max(1,abs(reference)); booleans/counts/indices/strings/keys/lengths exact"
+}

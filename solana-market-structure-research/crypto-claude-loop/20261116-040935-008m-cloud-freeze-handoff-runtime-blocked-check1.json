@@ -1,0 +1,95 @@
+{
+  "automation_id": "continue-crypto-research-with-claude",
+  "checked_utc": "2026-11-16T04:09:35.833234+00:00",
+  "prior_checkpoint": "/Users/thomasou/sol-research-staging-20261115/crypto-claude-loop/20261116-033330-008m-repair-still-running.json",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "last_observed_model": "Opus5.5 Max, idle with completed008M response before CUA startup failure",
+  "last_reviewed_result": {
+    "as_of_utc": "2026-11-16T04:09:35.833234+00:00",
+    "status": "CLOUD_REPORTED_008M_FREEZE_LOCAL_HANDOFF_UNVERIFIED",
+    "author_report_only": {
+      "archive_name": "sol-treasury-raise-flow-protocol-008M.tar.gz",
+      "archive_sha256_prefix_unverified": "d7a8a542",
+      "expected_files": 11,
+      "checksum_entries": 10,
+      "fixture_checks_claimed": 47,
+      "synthetic_cases_claimed": 34,
+      "claimed_runtimes": "Cloud Python3.13.18/3.12.3/3.11.18; no native3.13.5 verification.",
+      "scope": "Metadata only; current-index query matches and acceptance metadata. Verified public availability/event financing class/open-market buying remain gated; no prices/outcomes."
+    },
+    "root_observations": {
+      "chat_last_observed": "Finished response under Opus5.5 Max; downloadable archive/checksum buttons visible.",
+      "local_protocol_008M_exists": false,
+      "matching_download_file_found": false,
+      "source_inventory_author_update": false,
+      "download_attempt": "Browser download event timed out. Subsequent CUA read timed out/reset kernel, then startup failed.",
+      "current_CUA_blocker": "failed to start Node runtime: No such file or directory (os error 2)",
+      "independent_CUA_attempt": "Source-audit agent made one attempt and saw same startup failure, no download.",
+      "node_available_to_explicit_shell": "/opt/homebrew/bin/node",
+      "cause": "Unverified. Original cwd remains absent, but no assertion that it caused runtime startup failure or that host changed. No directory restoration or access/settings changes attempted."
+    },
+    "independent_source_prerequisites": [
+      {
+        "issue": "acceptanceDateTime timezone",
+        "finding": "SEC API documentation does not define JSON field timezone semantics. Separate SGML/PDS acceptance fields described as EST do not prove JSON mapping. ET/UTC chosen by hours/date plausibility remains inference and cannot establish verified historical eligibility.",
+        "sources": [
+          "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+          "https://www.sec.gov/about/webmaster-frequently-asked-questions",
+          "https://www.sec.gov/info/edgar/specifications/pds_dissemination_spec.pdf"
+        ]
+      },
+      {
+        "issue": "Public availability",
+        "finding": "Acceptance plus90min remains an assumed lag; no guaranteed/predictable dissemination delay or first-website-availability timestamp. Filing-date equality does not resolve that.",
+        "sources": [
+          "https://www.sec.gov/about/webmaster-frequently-asked-questions"
+        ]
+      },
+      {
+        "issue": "Coverage",
+        "finding": "One recent submissions response perCIK guarantees only at least one year or1000filings, not full22month study coverage. Missing older accessions remain UNKNOWN; no unbudgeted replacements.",
+        "sources": [
+          "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
+        ]
+      },
+      {
+        "issue": "Causality and scope",
+        "finding": "Freeze separate matched/parseable/timezone-inferred/public-unverified/financing-unverified statuses and full denominators. Comparator eligibility must use only prior metadata; whole-period timezone inference cannot become verified past knowledge. Metadata version must not read prices or claim verified cash raises/purchases."
+      }
+    ],
+    "target_requests": 0,
+    "financial_outcomes": false,
+    "native_archive_or_code_acceptance": false,
+    "next": "Restore existing CUA access without recreating missing original folder; acquire exact existing chat archive+checksum, validate full hashes and archive safety before extraction/review. No new message successfully sent this check. Source/capture gates must be independently accepted before any retrieval; original008 remains untested."
+  },
+  "review_file_sha256": "947d247ed97c56d03c2dfea7399191815c4102c3140893f8311205d49028e00e",
+  "prompt": {
+    "new_prompt_sent_this_check": false,
+    "last_completed_prompt": "008-M metadata-only source-contract repair from031241 checkpoint.",
+    "pending_followup": "Finish durable handoff of the already-frozen008M code archive/checksum and clarify any source qualification. Do not duplicate preparation or send until exact chat/model/state is available again.",
+    "exact_text_location": "Latest existing user message in authorized Claude chat remains the prior008M repair request; nothing new submitted."
+  },
+  "active_experiment": "008M cloud-reported preparation complete; local transfer/code validation pending. No financial outcome or validated candidate.",
+  "source_inventory": {
+    "path": "/Users/thomasou/.codex/context/research-sources.json",
+    "sha256": "5d107a2dc952f05ca170d4be7734c73cf36796564ff6850023574819d3259b74",
+    "updated_this_check": true
+  },
+  "external_access_blocker_consecutive_checks": 1,
+  "blocker_fingerprint": "CUA Node runtime cannot start: ENOENT",
+  "blocker_count_rule": "Count this as one check despite multiple same-turn diagnostics. If identical external blocker persists through three consecutive checks, notify once and pause this schedule using automation API. Not a request to resume or modify paused old goal.",
+  "automation_paused": false,
+  "target_EDGAR_requests_this_check": 0,
+  "market_data_GETs_this_check": 0,
+  "real_financial_outcomes_this_check": 0,
+  "new_collectors_started": false,
+  "actual_trades_or_money_movement": 0,
+  "paused_old_goal_resumed": false,
+  "missing_original_folder_restored": false,
+  "notification": {
+    "decision": "DONT_NOTIFY",
+    "reason": "First check of a new external UI-runtime blocker; artifact handoff unverified. No user action identified yet, no economic result. Source-only review made progress.",
+    "already_notified_007a_rejection": true
+  },
+  "next_check": "Read checkpoint/inventory. Attempt existing CUA access once; if stillENOENT increment consecutive blocker checks, do not recreate originalcwd or change access/settings. If access returns, reacquire same exact chat under browser1, verify model, inspect/obtain archive+checksum without duplicate prompts or work. Verify full hashes/safe archive paths and frozen metadata-only code; use independent source qualifications above. No target retrieval or financial run approved."
+}

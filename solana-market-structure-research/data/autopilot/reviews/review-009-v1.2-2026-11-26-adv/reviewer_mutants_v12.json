@@ -1,0 +1,64 @@
+{
+ "mutants": 6,
+ "results": [
+  {
+   "caught": false,
+   "failed": [],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "us_trailing_gap_ignored",
+   "where": null
+  },
+  {
+   "caught": false,
+   "failed": [],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "us_leading_gap_ignored",
+   "where": null
+  },
+  {
+   "caught": true,
+   "error": "TypeError: unsupported operand type(s) for -: 'NoneType' and 'int'",
+   "how": "harness error",
+   "kind": "p009",
+   "mutant": "premium_level_t_50",
+   "trace": [
+    "    abs(out['level_ratio'] - 1) < 1e-6 and out['days_used'] == 200",
+    "        ~~~~~~~~~~~~~~~~~~~^~~",
+    "TypeError: unsupported operand type(s) for -: 'NoneType' and 'int'"
+   ]
+  },
+  {
+   "caught": false,
+   "failed": [],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "cde_object_body_not_bad",
+   "where": null
+  },
+  {
+   "caught": false,
+   "failed": [],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "fred_DATE_header_rejected",
+   "where": null
+  },
+  {
+   "caught": false,
+   "failed": [],
+   "how": "failed checks",
+   "kind": "capture",
+   "mutant": "preflight_proxy_port_443",
+   "where": "capture tests"
+  }
+ ],
+ "survivors": [
+  "p009:us_trailing_gap_ignored",
+  "p009:us_leading_gap_ignored",
+  "p009:cde_object_body_not_bad",
+  "p009:fred_DATE_header_rejected",
+  "capture:preflight_proxy_port_443"
+ ]
+}

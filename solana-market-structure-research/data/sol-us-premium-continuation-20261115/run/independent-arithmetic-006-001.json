@@ -1,0 +1,40 @@
+{
+  "cash_usd_1000": {
+    "S0": 626.670472455371,
+    "S1": 426.76295224421807,
+    "S2_kraken": 83.85449233609847,
+    "S3": 57.524429109720764
+  },
+  "checker_sha256": "161387361129ab4bfb6ec85c7c42db739a6e492a876d789f2480c471499982b9",
+  "chronology_counts": {
+    "hold_hours": [
+      24
+    ],
+    "nonoverlap": true,
+    "signal_to_entry_bar_close_hours": [
+      1
+    ]
+  },
+  "decision": "NOT SUPPORTED",
+  "differences_against_saved_python_recheck": [],
+  "execution_note": "Frozen Python trade-mode functions, with only the unused numpy import omitted in memory because native numpy is unavailable. Hourly mode was not executed; no source files changed.",
+  "problems": [],
+  "stats": {
+    "ci_e_bps": [
+      -48.8995299617474,
+      39.99236075842142
+    ],
+    "ci_netS1_bps": [
+      -87.24560098310138,
+      -0.017079080649501626
+    ],
+    "delay_mean_netS1_bps": -49.42463669231238,
+    "mean_e_bps": -5.1717343158271625,
+    "mean_e_half1_bps": -34.12264477052788,
+    "mean_e_half2_bps": 25.011129775243795,
+    "mean_netS1_bps": -44.35034202467106,
+    "mean_rc_bps": -24.170382921822885,
+    "n_trades": 192
+  },
+  "temporary_result": "/var/folders/7m/h1nq0h550zz0syygmyfq4xh40000gn/T/p006-trade-arithmetic-review-d9i5fuwd/replay.json"
+}

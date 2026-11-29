@@ -1,0 +1,67 @@
+{
+  "automation_id": "continue-crypto-research-with-claude",
+  "checked_utc": "2026-11-16T01:11:05.967349+00:00",
+  "prior_checkpoint": "/Users/thomasou/sol-research-staging-20261115/crypto-claude-loop/20261116-003233-007a-preparation-still-running.json",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model": {
+    "selected": "Opus 5.5",
+    "effort": "Max",
+    "verified_before_prompt": true,
+    "fable": "Previously credit blocked; user authorized fallback. No credit retry or purchase."
+  },
+  "last_reviewed_result": "007a author freeze complete at 2026-11-16T00:58:00Z. No real analysis or BTC retrieval; author dry run stopped DATA GATE at A4. Root and two independent agents reviewed code/source contracts and native fixture results.",
+  "review": {
+    "as_of_utc": "2026-11-16T01:11:05.967349+00:00",
+    "status": "PRE_DATA_REVISION_REQUESTED_NO_BTC_RETRIEVAL_OR_REAL_OUTCOMES",
+    "original_freeze_preserved": true,
+    "pins_verified": "All seven SHA256SUMS entries, six author-frozen input files, ten source/input evidence pins and BTC manifest hash match.",
+    "native_synthetic": {
+      "report": "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/protocol-007a/independent-synthetic-native-audit-001.json",
+      "sha256": "c8ac732f70adb2dd690bb40b344fb0a0b833ad134510ff5410e1f5dba07b81df",
+      "all_pass": true,
+      "checks": 15,
+      "fixture_cases": 25,
+      "all_case_digests_match": true,
+      "independent_OLS_forecast_dates": 26,
+      "worst_relative_difference": 1.29e-13
+    },
+    "blocking_repairs_before_real_run": [
+      "Freeze documented Coinbase pre-start extra-candle handling before retrieval; retain complete raw bodies and boundary exclusions. The original strict out-of-window rejection may gate on a documented response.",
+      "Freeze attempted schedules without using future primary/delayed exit availability; unresolved future marks must not cause hindsight skips or capital reallocation. Add missingness perturbations.",
+      "Require explicit complete forecast coverage for incremental support; undefined OLS forecasts must not silently shrink the tested subset. Add insufficient/singular OLS checks.",
+      "Remove already-started Nov15 confirmation window as untouched; defer genuinely unused future decisions and decision-time evidence to separate freeze."
+    ],
+    "other_qualifications": [
+      "Current provider vintage and assumed availability lag are not point-in-time evidence.",
+      "Non-overlapping trades need not be independent; month clustering misses cross-month regimes.",
+      "Momentum controls do not establish that reverse causality is absorbed.",
+      "Synthetic five-seed illustrations do not calibrate real-world detectable effects.",
+      "Mean trade return is distinct from compounded cash wealth."
+    ],
+    "retrieval_pending": "Exact six Coinbase BTC-USD URLs remain proposed only. Root must review/freeze actual native retriever and independently verify durability, byte/time/spacing limits, no retries/redirects and completed terminal status. No data GETs this check.",
+    "next": "Review separate protocol-007a-v1.1 once Claude is idle; do not duplicate while responding."
+  },
+  "prompt": {
+    "kind": "Single focused pre-outcome data-contract and causal-schedule repair",
+    "content_summary": "Root reviewed original 007a and independently replayed its fixture suite. Preserve the original freeze and all earlier failures. Prepare ONE separate protocol-007a-v1.1 pre-data repair, fixtures only, no real values/outcomes or market GETs. Keep the economic measure, lookbacks, lag, training p90, direction, seven-day holding, calendar, price conventions, controls, finite cash and costs unchanged. (1) Freeze documented Coinbase pre-start candle exclusions with full raw preservation and boundary audit; preserve exact six URLs/caps and missing buckets, reject malformed/unexpected future rows. (2) Select attempted schedules without future primary or delayed-exit availability, report unresolved marks rather than hindsight skip/reallocate; add missingness perturbations. (3) Require complete explicit benchmark coverage before incremental support and test insufficient/singular OLS; qualify independent-event, reverse-causality and compounded-wealth claims. (4) Defer untouched confirmation to a genuinely unused separately frozen future window with decision-time evidence; later revised-history fetch is not PIT. Qualify five-seed power illustrations. Native retrieval enforcement/approval remains a separate root-owned phase. Deliver versioned protocol/code/inputs/hashes and adversarial fixtures in actual available runtime; provide native commands without asking Thomas to execute. Narrow versioned inventory update only. No financial/account/access/settings/Git actions, messages elsewhere, installs, collector, old-goal resume or original-folder restoration. Stop for root review; no validated edge exists.",
+    "exact_text_location": "Latest user message in the exact authorized Claude chat; posted and visibly confirmed responding during this check."
+  },
+  "active_experiment": "007a-v1.1 preparation on unchanged economic hypothesis; Claude responding under Opus 5.5 Max. Root real-data run and separate BTC retrieval not started.",
+  "source_inventory": {
+    "path": "/Users/thomasou/.codex/context/research-sources.json",
+    "sha256": "a6e5d4ebaa813f55118bba577c42960bb0881bb4d3b14e30729927e854d4268d",
+    "updated_utc": "2026-11-16T01:11:05.967349+00:00"
+  },
+  "no_active_new_collector": true,
+  "data_GETs_this_check": 0,
+  "real_financial_outcomes_this_check": 0,
+  "actual_trades_or_money_movement": 0,
+  "external_access_blocker_consecutive_checks": 0,
+  "paused_old_goal_resumed": false,
+  "missing_original_folder_restored": false,
+  "notification": {
+    "decision": "DONT_NOTIFY",
+    "reason": "Pre-data validation and repair in progress; no completed economic result, credible validated candidate, failure requiring user action, or new access blocker."
+  },
+  "next_check": "Read this checkpoint and inventory, inspect chat running/model state. If responding, do not interrupt or duplicate. When idle, review versioned repair and adversarial fixtures before approving/fetching exact BTC manifest or computing any real financial outcomes."
+}

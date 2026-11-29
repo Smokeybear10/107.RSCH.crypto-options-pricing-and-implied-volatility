@@ -1,0 +1,48 @@
+{
+ "phase1_30_recovered_60s_timeouts": {
+  "capture_exit": 0,
+  "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, margin and eligibility checks and a later unused window)",
+  "stopped": {
+   "phase1-run-001": {
+    "bytes": 297257,
+    "elapsed_s": 2066.65,
+    "reads": 107,
+    "reason": "COMPLETED",
+    "retries": 30,
+    "tool": "capture-009-1.3"
+   },
+   "phase2-run-001": {
+    "bytes": 1735776,
+    "elapsed_s": 264.05,
+    "reads": 441,
+    "reason": "COMPLETED",
+    "retries": 0,
+    "tool": "capture-009-1.3"
+   }
+  },
+  "timeouts_injected": 30
+ },
+ "phase2_40_recovered_30s_timeouts": {
+  "capture_exit": 0,
+  "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, margin and eligibility checks and a later unused window)",
+  "stopped": {
+   "phase1-run-001": {
+    "bytes": 297257,
+    "elapsed_s": 116.65,
+    "reads": 107,
+    "reason": "COMPLETED",
+    "retries": 0,
+    "tool": "capture-009-1.3"
+   },
+   "phase2-run-001": {
+    "bytes": 1735776,
+    "elapsed_s": 1664.05,
+    "reads": 441,
+    "reason": "COMPLETED",
+    "retries": 40,
+    "tool": "capture-009-1.3"
+   }
+  },
+  "timeouts_injected": 40
+ }
+}

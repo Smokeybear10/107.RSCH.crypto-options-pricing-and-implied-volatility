@@ -1,0 +1,17 @@
+{
+ "mutants": [
+  {
+   "applied": true,
+   "failed_checks": [],
+   "how": "failed checks",
+   "killed": false,
+   "mutant_sha256": "aa76c089cae5313c601ea5de1273ddf9bf7fa1b35f14184e7794287a27e85d64",
+   "name": "yhat_without_btc_term",
+   "what": "OLS forecast without the BTC term"
+  }
+ ],
+ "python": "3.12.3",
+ "survivors": [
+  "yhat_without_btc_term"
+ ]
+}

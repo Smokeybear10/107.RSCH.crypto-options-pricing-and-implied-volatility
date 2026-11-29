@@ -1,0 +1,45 @@
+{
+  "aggregate_pass": true,
+  "checks": {
+    "76_missing_requests_accounted_for": true,
+    "all14_prior_packet_hashes_unchanged": true,
+    "all48_evidence_manifest_files_match": true,
+    "all_original_C_requests_recovered": true,
+    "original_eight_frozen_pins_unchanged": true,
+    "recovered43_match_original_receipt_lengths_and_sha256": true,
+    "recovered_C_timestamp_coverage_matches_report": true
+  },
+  "created_utc": "2026-11-15T23:36:07.820192+00:00",
+  "errors": [],
+  "full_pipeline_replay_available_now": false,
+  "input_sha256": {
+    "addendum-006a-provenance-replay.md": "947d173a10e99eab547b878b771900e7ec00e6b25eb4f64e6ecf71abab25716e",
+    "evidence-006a/coinbase-sol-usd-bodies/bodies-manifest.json": "c68e047de59a404d7d3d76f508d6db152e4730dc2a4f18f152c85c17aee0d258",
+    "evidence-006a/manifest.json": "533af21038824b9550b1a4b5fab5cec3c485d46927f96c69338ac89969149801",
+    "protocol-006-manifest.json": "b57b36175da3e930af174384597bf8f8d2ca5848e0e98dab460666fda4e8037e",
+    "protocol-006.frozen": "827092d18dc0607ba13b1b03a1e127e30e692dfd71f133b009c1885fde57bcab",
+    "run/receipts-001.txt": "dcc19c4d4463d579073d999b111b2ee81604b52052f5aabda6d71b35cfe5eee4"
+  },
+  "original_decision_preserved": "NOT SUPPORTED, provisional under data-provenance/replay gate",
+  "qualification": "Byte-identical recovery of the remaining 76 responses could restore the raw-input pipeline for an unchanged offline replay, but cannot recreate the lost original per-request receipt timestamps or independently prove historical decision-time availability. No new requests or replay are authorized by this audit.",
+  "recovered": {
+    "body_bytes": 692860,
+    "grid_hours_missing_C_timestamp": 10,
+    "grid_hours_with_C_timestamp": 12422,
+    "responses": 43,
+    "series": "C: Coinbase SOL-USD",
+    "windows_rows_timestamp_only": 12890
+  },
+  "scope": "Offline aggregate provenance and timestamp-only coverage audit. No network requests, body recovery script execution, price/return calculations or statistical outcomes. A single new audit JSON is written.",
+  "still_missing": {
+    "aligned_full_C_B_U_X_grid": true,
+    "by_series": {
+      "B": 17,
+      "U": 42,
+      "X": 17
+    },
+    "original_per_request_fetch_times": true,
+    "original_receipt_bytes": 2048171,
+    "responses": 76
+  }
+}

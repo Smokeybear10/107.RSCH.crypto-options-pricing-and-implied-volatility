@@ -1,0 +1,395 @@
+{
+ "what": "Coinbase SOL-USD protocol-006 response bodies rebuilt from the pre-existing local capture (rule R1); each written only if byte length and sha256 equal the original receipt",
+ "provenance": "byte-identical to the original 2026-11-15T22:35-22:37Z browser responses by sha256; source file shared-coinbase-SOL-USD-1h/coinbase-SOL-USD-1h-2021-12-01_2026-11-15.csv",
+ "bodies": [
+  {
+   "i": 34,
+   "id": "cb-SOL-USD-k38",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-05-21T00:00:00Z&end=2025-06-02T11:00:00Z",
+   "bytes": 16610,
+   "sha256": "be191eb2dee325a0a57297b65f1e36a3941f01052a5f7f59f17db1072ed9469f",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 35,
+   "id": "cb-SOL-USD-k39",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-06-02T12:00:00Z&end=2025-06-14T23:00:00Z",
+   "bytes": 16580,
+   "sha256": "aefb7cfbf924b49fa387037cc4bef884b88d673bbff235eae3f29d497bb49271",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 36,
+   "id": "cb-SOL-USD-k40",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-06-15T00:00:00Z&end=2025-06-27T11:00:00Z",
+   "bytes": 16580,
+   "sha256": "f110a50c6d0eca0be8ba81500d46bce242652bb279a23c622f50d134c5ac6cfc",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 37,
+   "id": "cb-SOL-USD-k41",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-06-27T12:00:00Z&end=2025-07-09T23:00:00Z",
+   "bytes": 16555,
+   "sha256": "323d440c592ef5522364140164e12c1d3a7f43f8af0d742b7a9768eac3add2aa",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 38,
+   "id": "cb-SOL-USD-k42",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-07-10T00:00:00Z&end=2025-07-22T11:00:00Z",
+   "bytes": 16619,
+   "sha256": "6b7d1e2116478d1f149ae98f92cb34886e9723b3b10940327076b69cd1b6c644",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 39,
+   "id": "cb-SOL-USD-k43",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-07-22T12:00:00Z&end=2025-08-03T23:00:00Z",
+   "bytes": 16593,
+   "sha256": "f07718832d65955e835af2b35f3898a725e8d5d262f996e824ec503b6f183faf",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 40,
+   "id": "cb-SOL-USD-k44",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-08-04T00:00:00Z&end=2025-08-16T11:00:00Z",
+   "bytes": 16609,
+   "sha256": "0c73f8a2e88512a8f9bd9a8ab060afc446b318027cf83baf10ca443004f15733",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 41,
+   "id": "cb-SOL-USD-k45",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-08-16T12:00:00Z&end=2025-08-28T23:00:00Z",
+   "bytes": 16663,
+   "sha256": "d51316fd3989457d5d524080abcfa17b1be96ef225e825adf77b10c23718e0b8",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 42,
+   "id": "cb-SOL-USD-k46",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-08-29T00:00:00Z&end=2025-09-10T11:00:00Z",
+   "bytes": 16626,
+   "sha256": "f03e6edf029ddada3c5e3996315c26e299d7e5dc16e3e5afd3dd2c7881caf52c",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 43,
+   "id": "cb-SOL-USD-k47",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-09-10T12:00:00Z&end=2025-09-22T23:00:00Z",
+   "bytes": 16615,
+   "sha256": "2dac24e4f8f5a6c88fe80e7acfd7cbe6375b89ecde025d136671230fca66f726",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 44,
+   "id": "cb-SOL-USD-k48",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-09-23T00:00:00Z&end=2025-10-05T11:00:00Z",
+   "bytes": 16620,
+   "sha256": "ed891a999ff91619715458fd64d44dac1d505a1d08414efddbb35beaaedb301f",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 45,
+   "id": "cb-SOL-USD-k49",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-10-05T12:00:00Z&end=2025-10-17T23:00:00Z",
+   "bytes": 16646,
+   "sha256": "257bcba5f9a0eefb187e8e8fc77b0c8a0e12f4b89a3cc7219ac5d463bb64f9ed",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 46,
+   "id": "cb-SOL-USD-k50",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-10-18T00:00:00Z&end=2025-10-30T11:00:00Z",
+   "bytes": 16347,
+   "sha256": "749200d11d781b97759629c1c52d28de364057429198073113a5f370b528da18",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 47,
+   "id": "cb-SOL-USD-k51",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-10-30T12:00:00Z&end=2025-11-11T23:00:00Z",
+   "bytes": 16648,
+   "sha256": "46b80a11d4b67c1dc2b866e550acdc05afe23f03be2658622fcc7a6be02ac373",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 48,
+   "id": "cb-SOL-USD-k52",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-11-12T00:00:00Z&end=2025-11-24T11:00:00Z",
+   "bytes": 16669,
+   "sha256": "118ec5e79ef292e3a005b9aa5707d2435b2260140765948ccd59fdf5b261a626",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 49,
+   "id": "cb-SOL-USD-k53",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-11-24T12:00:00Z&end=2025-12-06T23:00:00Z",
+   "bytes": 16596,
+   "sha256": "83a52298374953e9ded18fd1b353b6c93e0b68736fec4b9b2939ab44fa0a7da7",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 50,
+   "id": "cb-SOL-USD-k54",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-12-07T00:00:00Z&end=2025-12-19T11:00:00Z",
+   "bytes": 16639,
+   "sha256": "becdfb0bfc548d2bea1ea40a5d982a094ea504617a4da1710696c917d7c1158a",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 51,
+   "id": "cb-SOL-USD-k55",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2025-12-19T12:00:00Z&end=2025-12-31T23:00:00Z",
+   "bytes": 16592,
+   "sha256": "066fee556f239c20fb2ebb3d4f0d946520ff11772a7d30e89db3b166c97420f4",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 52,
+   "id": "cb-SOL-USD-k56",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-01-01T00:00:00Z&end=2026-01-13T11:00:00Z",
+   "bytes": 16623,
+   "sha256": "6e8e77e000af4f41526d01091c7811ca9191a8f8dbea24620dffead26eff78b2",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 53,
+   "id": "cb-SOL-USD-k57",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-01-13T12:00:00Z&end=2026-01-25T23:00:00Z",
+   "bytes": 16577,
+   "sha256": "346de2da45d050f950a76a45e456a5cd5f82da92ffbf3ee3b625c11e57106046",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 54,
+   "id": "cb-SOL-USD-k58",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-01-26T00:00:00Z&end=2026-02-07T11:00:00Z",
+   "bytes": 16362,
+   "sha256": "ef532b7ed557d989763a5b3f625c77ae61f07a6ad8d207e15cb79442a6bd98bf",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 55,
+   "id": "cb-SOL-USD-k59",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-02-07T12:00:00Z&end=2026-02-19T23:00:00Z",
+   "bytes": 15447,
+   "sha256": "0cc3ffd94ce345e2201bc49417a3cbb8034f542430dd7ccc9294fcd0d43d0532",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 56,
+   "id": "cb-SOL-USD-k60",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-02-20T00:00:00Z&end=2026-03-04T11:00:00Z",
+   "bytes": 15495,
+   "sha256": "84cb77c6752a94dd584bd024dbcd11f2a228983e7576d3f9ac35676cbe7db56d",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 57,
+   "id": "cb-SOL-USD-k61",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-03-04T12:00:00Z&end=2026-03-16T23:00:00Z",
+   "bytes": 15437,
+   "sha256": "9d844e537fa48aede251f79d2ccdc902ee992d131a0313e359eb7b944ce73275",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 58,
+   "id": "cb-SOL-USD-k62",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-03-17T00:00:00Z&end=2026-03-29T11:00:00Z",
+   "bytes": 15410,
+   "sha256": "871a927374fc00c1a814996346f57fa3064442acc9fea508ab36a347bb3cfab2",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 59,
+   "id": "cb-SOL-USD-k63",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-03-29T12:00:00Z&end=2026-04-10T23:00:00Z",
+   "bytes": 15451,
+   "sha256": "20151db55d64a9c1b2fa890f10b58166f24dc26a6246401f2176725aa91184f0",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 60,
+   "id": "cb-SOL-USD-k64",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-04-11T00:00:00Z&end=2026-04-23T11:00:00Z",
+   "bytes": 15437,
+   "sha256": "4267a110cb4279c0c19a3f8a3a17675cb7c718cf5b0f129f6fd8f192cfb364fb",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 61,
+   "id": "cb-SOL-USD-k65",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-04-23T12:00:00Z&end=2026-05-05T23:00:00Z",
+   "bytes": 15364,
+   "sha256": "fa1c735bc713b2a88ecf5416e373b0813e130a0d2f37f7c5cd5c30851a3d5a2e",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 62,
+   "id": "cb-SOL-USD-k66",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-05-06T00:00:00Z&end=2026-05-18T11:00:00Z",
+   "bytes": 15181,
+   "sha256": "f834f63b95674819b4c074932dde93e4026dab7a14ccb189d0f2d27a32333510",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 63,
+   "id": "cb-SOL-USD-k67",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-05-18T12:00:00Z&end=2026-05-30T23:00:00Z",
+   "bytes": 15411,
+   "sha256": "480580cce26782449aacb0b0bba48b379b72df94ba45931097c8b7bf2da24fbf",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 64,
+   "id": "cb-SOL-USD-k68",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-05-31T00:00:00Z&end=2026-06-12T11:00:00Z",
+   "bytes": 15395,
+   "sha256": "668393a52fc2e815f0014409bce177cc1195cc874a02c1cacf53852ad8a2d33f",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 65,
+   "id": "cb-SOL-USD-k69",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-06-12T12:00:00Z&end=2026-06-24T23:00:00Z",
+   "bytes": 15417,
+   "sha256": "0628d8dd00c38e574fb88701e4b488aec295dcbce85f1491d6a1770f4d92aabd",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 66,
+   "id": "cb-SOL-USD-k70",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-06-25T00:00:00Z&end=2026-07-07T11:00:00Z",
+   "bytes": 15444,
+   "sha256": "acf0109f00e442b88249fc8c2094da39c70b0c5337224ddee57a6b1f41e09d0c",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 67,
+   "id": "cb-SOL-USD-k71",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-07-07T12:00:00Z&end=2026-07-19T23:00:00Z",
+   "bytes": 15375,
+   "sha256": "9397d628a16b8911c62734797449cad56c182f764bdf5a03e8a6e019ee804f11",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 68,
+   "id": "cb-SOL-USD-k72",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-07-20T00:00:00Z&end=2026-08-01T11:00:00Z",
+   "bytes": 15328,
+   "sha256": "f218cb5a564903e5ef2c4da58e6c9e8e1b4123e995471f36aa03e205c1cfc2a3",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 69,
+   "id": "cb-SOL-USD-k73",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-08-01T12:00:00Z&end=2026-08-13T23:00:00Z",
+   "bytes": 15361,
+   "sha256": "680110d8f59b9d70a0183a49c2485ad3f9c8609967f5646199ee7547a02a16e9",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 70,
+   "id": "cb-SOL-USD-k74",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-08-14T00:00:00Z&end=2026-08-26T11:00:00Z",
+   "bytes": 15478,
+   "sha256": "dfd0f1bcaff297d7d1da6cf18e48ec44e308dab5aebbbdd95edfaa38f584f6b7",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 71,
+   "id": "cb-SOL-USD-k75",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-08-26T12:00:00Z&end=2026-09-07T23:00:00Z",
+   "bytes": 16499,
+   "sha256": "c247287e80b187743ad9e4af33887f2fe627dac9c820ebc9efac64c22ee22ac2",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 72,
+   "id": "cb-SOL-USD-k76",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-09-08T00:00:00Z&end=2026-09-20T11:00:00Z",
+   "bytes": 16351,
+   "sha256": "1823de0c9f7426d608b0e1e9e01a45cfae83956f98ceb881fa07d9bd908fa4cb",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 73,
+   "id": "cb-SOL-USD-k77",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-09-20T12:00:00Z&end=2026-10-02T23:00:00Z",
+   "bytes": 16648,
+   "sha256": "0d10eefe294d5954359859f1ee10ddf422dd5680a9383655c48dc6bdbf4446b2",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 74,
+   "id": "cb-SOL-USD-k78",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-10-03T00:00:00Z&end=2026-10-15T11:00:00Z",
+   "bytes": 16562,
+   "sha256": "1c0ef79dac20c7941126ab67f689e0d3edb9ff0dc29eb4f33a8ea4d696ce542f",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 75,
+   "id": "cb-SOL-USD-k79",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-10-15T12:00:00Z&end=2026-10-27T23:00:00Z",
+   "bytes": 16488,
+   "sha256": "831f064fbfced425a254db0f5c1ec95250f54cdfa2569357f6869ee5a8eba981",
+   "equals_original_receipt": true,
+   "written": true
+  },
+  {
+   "i": 76,
+   "id": "cb-SOL-USD-k80",
+   "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2026-10-28T00:00:00Z&end=2026-11-09T11:00:00Z",
+   "bytes": 15512,
+   "sha256": "2d594ce2aa561d0363090e52513b99466b049f82674a2bb089e8553c434b9711",
+   "equals_original_receipt": true,
+   "written": true
+  }
+ ],
+ "written": 43,
+ "of": 43
+}

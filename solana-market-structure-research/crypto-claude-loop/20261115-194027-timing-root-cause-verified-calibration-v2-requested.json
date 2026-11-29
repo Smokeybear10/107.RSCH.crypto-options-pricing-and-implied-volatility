@@ -1,0 +1,56 @@
+{
+  "observed_at_utc": "2026-11-15T19:40:27.403312+00:00",
+  "status": "TIMING_BOUND_MISCALIBRATION_CONFIRMED_CALIBRATION_V2_OFFLINE_IMPLEMENTATION_REQUESTED",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model": "Opus 5.5",
+  "effort": "Max",
+  "model_verified_before_prompt": true,
+  "last_reviewed_result": {
+    "timing_diagnostic": "Independent read-only replay reproduces JSON and report byte for byte;all5registry diagnostic/rule pins match.25rec24gzip/rawsegments and1-1974sequence intact. All7dq002pins/terminalreceipts match.",
+    "rates_slots_per_second": {
+      "clock_consistent_state_minutes_median": 4.661,
+      "performance_sample_median": 4.667,
+      "chain_blocktime_median": 4.656,
+      "official_anchor_longspan": 4.651
+    },
+    "old_guard": "Frozen1.5-4.0band rejects325/325clock-consistent minute intervals. It was unjustified for currentregime; this was our recorder-assumption error. dq002remainsFAIL,no retry.",
+    "primary_web_verification": {
+      "url": "https://solana.com/upgrades/reduced-slot-times",
+      "verified_this_turn": true,
+      "fact": "OfficialFoundationpage says target200msmainnetslots,finalstageactivatedepoch1053/slot454896000 onOct9,2026,approx14:35UTC.432000slots/epochunchanged.",
+      "rpc_docs": [
+        "https://solana.com/docs/rpc/http/getrecentperformancesamples",
+        "https://solana.com/docs/rpc/http/getblocktime"
+      ],
+      "rpc_semantics": "Performance60secondwindows,max720samples;blocktime is estimated stake-weighted vote timestamp,notexactphysicalclock."
+    },
+    "v1_calibration_replay": "Design-fit0/325clock-consistent intervals and41/42clock-divergence intervals;existing2swall/monoguard42/42bydefineddivergence mask. Not heldout orproofnativeOSsleep.",
+    "largest_gap": "1848.063swall,46.111smono;apparentpaused1801.952s. Onlyslot-guardmiss19.174sintervalwith4.731sclockdivergence;existing2sguardtrips.",
+    "material_review_issues": [
+      "P0formula simplifies epoch*432000;counter consistency doesnotattest200msactivation.",
+      "Mostreferences sharePublicNode/chain history; callcross-checks,notindependentsources.",
+      "Thresholds25slots/5%/2%/lag setwith exposedrec24;in-sampledesignfitnotvalidation.",
+      "Preflightminimum4+52scheduled=56reads,butv1worst44+52=96exceeds60;reservefullscheduledbudget andglobaltime/bytes.",
+      "Define referenceage,middle/latestperformance set,missingDate/cachepolicy,fewerthan2states,actualresolvedslots andlimitedskippedslotcases.",
+      "Nativebootclockmissing;suspendbehavior documentedbutnotempiricallyobserved onnativepath."
+    ],
+    "integrity_qualification": "SharedlivingREADME changedafterdq001freeze duringdocupdates:8/9pins nowmatch;code/config/protocol intact. CurrentREADME9cee44b36f11f0adbcb7991562a028c5153c7a33c9b2fa88b57428b3e47c5f26;frozenf685df84b30bb349385c0a6ea776298f39b63a1f5f1e02b1bbc56a187d8e6cd9. Do not claimall001artifactsunchanged orrestore/rewritehashes. All7dq002pins stillmatch."
+  },
+  "active_experiments": {
+    "collectors": "NONE. Oldrec24andnative002terminal;001neverrun;RAYterminal;Midnightproposalsnotstarted.",
+    "new_work": "Claudeofflineonly:correctcalibration-rule-v2,newversionedrecorder/verifier+mocktests,proposedfuturepilot. No publicAPIpreflight/live run authorizedyet.",
+    "proposed_future_envelope": "Atmost8preflight+52scheduled=60totalreads;preflight<=120s,collection600s,total<=720s,5MB,5GBfree,study100MB;notimplemented/reviewed/frozenyet."
+  },
+  "last_prompt": {
+    "sent_this_turn": true,
+    "delivery_verified": "Submittedvisible;StopresponseandClaudeisrespondingunderOpus5.5Max.",
+    "summary": "Independentlyreproducedtimingdiagnosis andofficialslotupgrade. Preserve002FAILand001/002experimental files. Offlineonlyproducev2ruleandversionedminimalimplementation+verifier/mocks. Fixepochidentity/independence/designfitclaims;reservepreflightread/timebudget;bounded documentedslot-nullalternativesonly;freshness/header/nativeclockedgecases;correctREADMEfreezequalificationwithoutrestoration. Samepublicsources,stdlibrary,no actualpowerchanges,newAPIcalls,collector,replacementpilot,userTerminalrequest,financial/access/task/othermessages/commits/pushesormissingfolderrestoration. Returntests/hashes/proposedpilotforrootreview."
+  },
+  "consecutive_external_blocker_checks": 0,
+  "approval_pending": false,
+  "verified_alpha": false,
+  "root_actions": "Readcheckpoint/currentClaude;delegatedreadonlyreplay;verifiedthreeofficialprimarywebpages;sentonefocusedofflineimplementationprompt;append-onlycheckpoint. No APIdatarequests,newprocesscollector orfinancialactions.",
+  "notification_decision": "NOTIFY",
+  "notification_reason": "Materialroot-causeevidence:recorderguardcarriedanoutdatedassumption;physicalnetworktargetchanged. Thisisengineeringcorrection,notalpha. Notifyonce.",
+  "next_step": "LetClaudefinishofflineimplementation. Independentlyreviewrule/budgets/source/tests andnewverifierbeforeanyfutureprospectivelyfrozenrun. PreserveoldfailedresultsandREADMEdriftqualification. No livecollectorscurrently."
+}

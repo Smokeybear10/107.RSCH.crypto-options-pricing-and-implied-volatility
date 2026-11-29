@@ -1,0 +1,69 @@
+{
+  "what": "pre-pull rules for the 008-M v1.4 capture and the 008-O v1.2 run (binding before any SEC request)",
+  "frozen_utc": "2026-11-22T02:21:04.555792+00:00",
+  "answers": "$HOME/sol-research-staging-20261115/data/autopilot/reviews/review-008M-v1.4-008O-v1.2-2026-11-22.md (sha256 e7391d38601999056efad40efad684b3d4a82a6fd5d2c5d78c4e763846b3c6c8)",
+  "builds_on": {
+    "protocol-008M-v1.4/protocol-008M-v1.4.sha256": "2f35c2d3ed06f107c2f7015f3a2305982bce1bea0bf2d726e140000d261f9800",
+    "protocol-008O-v1.2/protocol-008O-v1.2.sha256": "197b74521290810e2fde27183d67f18a4ef97fc47e1698d1d3ba9b880260646c"
+  },
+  "files_sha256": {
+    "prepull-rules-008M-v1.4-001.md": "dc034fc46781241bc3dbe55989869360921d2241e0efd0b0c2d2349e42db8cac",
+    "check_cofiled_008m.py": "c056ba31ab5ea3a77032c0aab4285058f957d4dae6179ad735856a168eb916c3",
+    "test_check_cofiled_008m.py": "bf91d44105f88673d6cb8d17f547baeb272e08ea11bb5e4e0dfb5f4a70a1f2f8",
+    "synthetic-tests-check-cofiled-001.json": "6fd3a168ceabfda0666e5d96c1511b41e812e1204dc7eab5145605e9781a59bb"
+  },
+  "fixtures": {
+    "runtimes": [
+      {
+        "machine": "x86_64",
+        "python": "3.13.18",
+        "system": "Linux",
+        "all_pass": true
+      },
+      {
+        "machine": "x86_64",
+        "python": "3.12.3",
+        "system": "Linux",
+        "all_pass": true
+      },
+      {
+        "machine": "x86_64",
+        "python": "3.11.18",
+        "system": "Linux",
+        "all_pass": true
+      }
+    ],
+    "statuses": {
+      "W1_A": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+      "W1_B2": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+      "W3_B": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+      "W4_with_X": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+      "W5_backdated": "STAGE_NOT_ACCEPTED",
+      "before_older_page_end": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+      "cofiled_clean": "N1_CLEAR",
+      "single_cik": "N1_NOT_APPLICABLE"
+    },
+    "mutants_caught": {
+      "conflict_rows_exempt": [
+        "W1_A",
+        "W4_with_X"
+      ],
+      "coverage_unchecked": [
+        "before_older_page_end"
+      ],
+      "older_page_end_ignored": [
+        "before_older_page_end"
+      ],
+      "one_fetched_cik_enough": [
+        "single_cik"
+      ],
+      "rows_unchecked": [
+        "W1_A",
+        "W4_with_X"
+      ]
+    },
+    "note": "container Linux x86_64; synthetic only; only the 3.13 results file is stored"
+  },
+  "sec_requests": 0,
+  "real_outcomes_computed": false
+}

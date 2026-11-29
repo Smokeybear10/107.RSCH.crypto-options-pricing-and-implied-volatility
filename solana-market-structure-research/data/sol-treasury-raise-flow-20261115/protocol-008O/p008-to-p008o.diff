@@ -1,0 +1,584 @@
+--- p008.py (protocol 008, frozen)
++++ p008o.py (protocol 008-O)
+@@ -1,20 +1,29 @@
+ #!/usr/bin/env python3
+-"""Protocol 008 (exploratory): SOL-treasury capital raises (EDGAR 8-K Item 3.02) -> mandate-driven SOL buying -> 14-day SOL return.
++"""Protocol 008-O (exploratory association screen): SOL 14-day return after phase-matched SOL-treasury Item 3.02 8-Ks.
+ 
+-Frozen analysis code for root's native real-data run, built on the verified 007a v1.1 pipeline patterns (stage-A provenance
+-before any parse, boundary-checked Coinbase BTC bodies, causal attempted schedule with explicit UNRESOLVED trades, prior-
+-matured expanding OLS benchmark, tri-state criteria, month-cluster bootstrap, finite-cash replay). Standard library only;
+-every reported number uses IEEE-754 + - * /, square root, comparisons and math.fsum (no log/exp/pow).
+-
+-Events: every EDGAR 8-K (form exactly '8-K') filed 2025-01-01..2026-10-29 with at least one document matching the frozen
+-full-text query '"Solana treasury" OR "SOL treasury"'. Primary = the filing lists Item 3.02 (unregistered sale of equity
+-securities); placebo = the same universe's other matching 8-Ks. A filing dated D (Eastern) is decided at T = D+1 00:00 UTC,
+-after any acceptance that could carry filing date D (EDGAR 5:30 p.m. ET cutoff).
++Outcome stage on top of the frozen metadata stage 008-M v1.2. The analysis engine is protocol 008's. That covers:
++  - stage-A provenance before any value is parsed;
++  - boundary-checked Coinbase BTC bodies;
++  - the causal attempted schedule, with explicit UNRESOLVED trades;
++  - the prior-matured expanding OLS benchmark;
++  - tri-state criteria, the month-cluster bootstrap and the finite-cash replay.
++What changes:
++  - events and comparators come from 008-M v1.2. The frozen p008m.py is re-run on the captured runs and must reproduce the
++    stored metadata outputs byte for byte;
++  - primary = PHRASE_MATCHED_ITEM_3_02_8K with availability REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG, traded at its decision_utc;
++  - comparator = COMPARATOR_SAME_ISSUER_CANDIDATE with asof_comparator ELIGIBLE_ASOF, deciding on a day with no resolved
++    primary decision in the preceding 14 days (protocol 008 excluded only a same-day primary);
++  - an issuer is the smallest filer CIK of a filing (the 008-M convention; protocol 008 counted every filer CIK).
++Public availability is an ASSUMED lag and financing is unverified, so this screens an association. It does not test
++mandate-driven market buying.
+ 
+-usage: python -B -I p008.py --data-root DATA_ROOT --inputs protocol-008-inputs.json --out NEW_OUTPUT_DIR
++Standard library only. Every reported number uses IEEE-754 + - * /, square root, comparisons and math.fsum (no log/exp/pow).
++
++usage: python -B -I p008o.py --data-root DATA_ROOT --inputs protocol-008O-inputs.json --out NEW_OUTPUT_DIR
+ """
+ import datetime
+ import hashlib
++import importlib.util
+ import json
+ import math
+ import os
+@@ -22,7 +31,7 @@
+ import re
+ import sys
+ 
+-VERSION = 'p008-1.0'
++VERSION = 'p008o-1.0'
+ DAY, HOUR = 86400, 3600
+ UTC = datetime.timezone.utc
+ 
+@@ -42,12 +51,22 @@
+ I_E0 = (EV0 - J0) // DAY
+ I_L = NZ - (HOLD + DELAY)         # last decision whose delayed exit fix is day Z (2026-11-14 - 15 days = 2026-10-30)
+ QUERY = '"Solana treasury" OR "SOL treasury"'
+-PRIMARY_ITEM = re.compile(r'^(item\s*)?3\.02$', re.IGNORECASE)
++META_VERSION, META_PROTOCOL = 'p008m-1.2', '008M'
++META_ACCEPTED = 'METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY'
++P008M_SHA256 = 'ae04e4b4deb87aa181a6f0ff646437031e798a87a45fd897238ebdf532a8d9a0'          # frozen 008-M v1.2 validator
++PLAN_SHA256 = '3f4c5eb0fa87972ef662e389cf0b464b09e56c9d06970b00fc2492156631c048'           # frozen 008-M v1.2 request plan
++ROLE_P, ROLE_CS, ROLE_CO = 'PRIMARY_PROXY_3_02', 'COMPARATOR_SAME_ISSUER_CANDIDATE', 'COMPARATOR_NO_EARLIER_PRIMARY_UNTIMED'
++A_REG, Q_ELIG = 'REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG', 'ELIGIBLE_ASOF'
++META_CSV_COLS = ('adsh', 'role', 'event_label', 'event_class', 'financing', 'matched_current_index', 'ciks', 'fetch_cik', 'file_date',
++                 'items', 'documents', 'doc_types', 'phrase_in_8k_body', 'submissions', 'filing_date_submissions', 'sources_consistent',
++                 'acceptance_parseable', 'acceptance_raw', 'acceptance_utc_candidates', 'classes_by_reading', 'timing_basis', 'availability',
++                 'public_availability', 'assumed_available_utc', 'decision_utc', 'entry_proxy_close_utc', 'asof_comparator',
++                 'earlier_resolved_primaries', 'followup')
+ GATE = {'sol_fix_coverage_min': 0.99, 'btc_coverage_min': 0.99, 'eval_valid_frac_min': 0.90}
+ MIN_OLS_ROWS = 300
+ PIVOT_REL_TOL = 1e-10
+ DRIFT_RESOLVED_MIN = 0.99
+-PLACEBO_MIN = 10
++COMPARATOR_MIN = 10
+ COST = {'S1': 0.0010, 'S3': 0.0062, 'kraken_book': 0.00021,
+         'kraken_taker': [[0, 0.0080], [2500, 0.0060], [10000, 0.0038], [25000, 0.0035], [50000, 0.0030],
+                          [100000, 0.0025], [250000, 0.0022], [500000, 0.0020], [1000000, 0.0018]]}
+@@ -56,19 +75,25 @@
+ BOOT_REPS, BOOT_SEED = 10000, 8008
+ C1_MIN_TRADES, C1_MIN_COMPANIES, C1_MIN_MONTHS, HALF_MIN, TOP_DROP, ISSUER_MIN_REST = 15, 5, 6, 5, 3, 5
+ SOL_HEADER = 'hour_start_unix,open,high,low,close,volume'
+-EDGAR_LIMITS = {'reads': 20, 'total_bytes': 5000000, 'body_bytes': 600000, 'seconds': 120.0, 'spacing_s': 1.1, 'page_size': 100}
+-EDGAR_REQUESTS_CANONICAL_SHA256 = '93175148d9231b8bdd1e19e9a98d2d67df6ca59b50529f38036509235df036ed'
+ BTC_LIMITS = {'reads': 6, 'total_bytes': 2000000, 'body_bytes': 400000, 'seconds': 120.0, 'spacing_s': 1.1}
+ BTC_REQUESTS_CANONICAL_SHA256 = 'f15a83a6ab1a89a24078ca5b6a4b0878a14e7dc6fb6edfa6d4b7946693194697'
+ CLOCK_TOL_S = 1.0
+-SUPPORTED = 'PROVISIONALLY SUPPORTED (EXPLORATORY; not alpha)'
+-QUALIFICATION = ('Exploratory test 008 of SOL-treasury capital-raise flow. Events are EDGAR filing metadata (point-in-time filing dates); the '
+-                 'treasury purpose is inferred from a frozen text query, not verified purchase records, and proceeds may buy locked or OTC SOL '
+-                 'with no market flow. SOL and BTC prices were exposed in protocols 001-007a and this is one of several screened hypotheses, '
+-                 'so any positive result is provisional and needs a separately frozen, genuinely unused later window with decision-time '
+-                 'evidence plus executable fee/fill/size/latency/adverse-selection checks before an edge can be claimed. Non-overlapping '
+-                 'trades are not proven independent; momentum controls do not prove reverse causality is absorbed; a positive arithmetic '
+-                 'mean does not guarantee compounded wealth growth. Closes are last-trade proxies.')
++SUPPORTED = 'PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)'
++QUALIFICATION = ('Exploratory association screen 008-O. Events are phrase-matched Item 3.02 8-Ks in the current EDGAR full-text index. Each was '
++                 'accepted in the regular window under every candidate reading of acceptanceDateTime (008-M v1.2). Public availability is '
++                 'ASSUMED at the latest candidate acceptance + 90 min: no per-accession dissemination time exists. Item 3.02 can report '
++                 'a conditional agreement, and the phrase may be unrelated to the issuance. Closing, cash proceeds, SOL allocation, '
++                 'purchases, venue and size are unverified, so this is not a test of mandate-driven market buying. Comparators are '
++                 'as-of same-issuer non-3.02 phrase-matched 8-Ks; they cannot separate attention from capital. Reading-dependent, '
++                 'adjusted, late, missing and out-of-coverage filings are excluded. Their counts are reported, and they may differ '
++                 'systematically. The traded set is not an as-of sample: the EFTS index, item lists and filing dates are current-vintage, '
++                 'and whether a filing lies inside one recent-submissions response depends on how many filings its issuer made later. '
++                 'SOL and BTC prices were exposed in protocols 001-007a, and this is one of several screened '
++                 'hypotheses. Any positive result is therefore provisional: it needs a separately frozen, genuinely unused later '
++                 'window with decision-time evidence, plus executable fee, fill, size, latency and adverse-selection checks, before '
++                 'an edge can be claimed. Non-overlapping trades are not proven independent. Momentum controls do not prove reverse '
++                 'causality is absorbed. A positive arithmetic mean does not guarantee compounded wealth growth. Closes are '
++                 'last-trade proxies.')
+ 
+ 
+ def kday(i):
+@@ -300,16 +325,39 @@
+         if h != ev['sha256']:
+             p.append('sha256 mismatch ' + ev['path'])
+     g['A1_evidence'] = {'pass': not p, 'problems': p}
+-    # A2 EDGAR full-text-search retrieval (root-owned, separate phase)
+-    p, ed = [], cfg['edgar']
+-    man = load_manifest(root, ed['manifest_path'], ed['manifest_sha256'], EDGAR_REQUESTS_CANONICAL_SHA256, EDGAR_LIMITS['reads'], p, 'EDGAR', digests)
+-    if man is not None:
+-        if any(man['limits'].get(k) != v for k, v in EDGAR_LIMITS.items() if k != 'page_size'):
+-            p.append('EDGAR manifest limits differ from the frozen caps')
++    # A2 008-M v1.2 metadata stage: frozen code and plan pinned through its sha256 list; outputs must exist
++    p, md = [], cfg['metadata']
++    lp = os.path.join(root, md['sha256_list_path'])
++    if not os.path.isfile(lp):
++        p.append('008-M v1.2 sha256 list missing')
++    else:
++        h = sha_file(lp)
++        digests[md['sha256_list_path']] = h
++        if h != md['sha256_list_sha256']:
++            p.append('008-M v1.2 sha256 list differs from the pin')
+         else:
+-            info['edgar_reads'] = run_receipts(root, ed['run_dir'], man['requests'], 1, EDGAR_LIMITS['reads'], EDGAR_LIMITS, p, 'EDGAR', digests)
+-            info['edgar_requests'] = man['requests']
+-    g['A2_edgar_retrieval'] = {'pass': not p, 'problems': p}
++            listed = {}
++            for ln in open(lp).read().splitlines():
++                parts = ln.split('  ', 1)
++                if len(parts) == 2:
++                    listed[parts[1]] = parts[0]
++            vdir = os.path.dirname(md['sha256_list_path'])
++            iname = os.path.basename(md['inputs_path'])
++            if os.path.dirname(md['inputs_path']) != vdir or listed.get(iname) != md['inputs_sha256']:
++                p.append('008-M v1.2 inputs pin is not the inputs entry of the pinned sha256 list')
++            for nm, fixed in (('p008m.py', P008M_SHA256), (md['plan_name'], PLAN_SHA256), (iname, md['inputs_sha256'])):
++                fp = os.path.join(root, vdir, nm)
++                if not os.path.isfile(fp) or sha_file(fp) != listed.get(nm) or listed.get(nm) != fixed:
++                    p.append('008-M v1.2 %s missing or differs from its frozen sha256' % nm)
++                else:
++                    digests[vdir + '/' + nm] = fixed
++        for nm in ('metadata-008M.json', 'accessions-008M.csv'):
++            fp = os.path.join(root, md['metadata_dir'], nm)
++            if not os.path.isfile(fp):
++                p.append('008-M v1.2 output %s missing: the metadata stage has not produced accepted outputs' % nm)
++            else:
++                digests[md['metadata_dir'] + '/' + nm] = sha_file(fp)
++    g['A2_metadata_008M'] = {'pass': not p, 'problems': p}
+     # A3 SOL hourly capture
+     p, sol = [], cfg['sol']
+     spath = os.path.join(root, sol['path'])
+@@ -436,92 +484,108 @@
+     return close, report
+ 
+ 
+-def parse_edgar(root, run_dir, reqs, nreads, problems, enum):
+-    """Schema problems -> problems (MEASUREMENT GATE); incomplete enumeration -> enum (DATA GATE)."""
+-    totals, ids, hits_all, page_sizes = [], [], [], []
+-    for n in range(nreads):
+-        try:
+-            data = json.loads(open(os.path.join(root, run_dir, 'raw', '%02d.body' % n), 'rb').read().decode('utf-8'), parse_constant=_reject_constant)
+-            tot = data['hits']['total']
+-            hits = data['hits']['hits']
+-            if not (isinstance(tot, dict) and isinstance(tot.get('value'), int) and not isinstance(tot.get('value'), bool) and isinstance(hits, list)):
+-                raise ValueError('hits.total/hits.hits shape')
+-        except (ValueError, KeyError, TypeError, UnicodeDecodeError) as err:
+-            problems.append('edgar page %d: %s' % (n, str(err)[:120]))
+-            return [], None
+-        if tot.get('relation') != 'eq':
+-            enum.append('edgar page %d: hits.total.relation is %r, not an exact count' % (n, tot.get('relation')))
+-        totals.append(tot['value'])
+-        page_sizes.append(len(hits))
+-        for h in hits:
+-            if not (isinstance(h, dict) and isinstance(h.get('_id'), str) and isinstance(h.get('_source'), dict)):
+-                problems.append('edgar page %d: malformed hit' % n)
++def metadata_events(root, cfg, out_dir, problems, gate):
++    """Re-run the frozen 008-M v1.2 validator on the captured runs. Its outputs must reproduce the stored ones exactly. Then
++    take primaries and comparators from its accession table. Every exclusion is counted (no outcome is involved)."""
++    md = cfg['metadata']
++    mdir = os.path.join(root, md['metadata_dir'])
++    try:
++        stored = json.load(open(os.path.join(mdir, 'metadata-008M.json')))
++    except ValueError as err:
++        problems.append('stored metadata JSON unreadable: %s' % err)
++        return None
++    if not isinstance(stored, dict) or stored.get('protocol') != META_PROTOCOL or stored.get('version') != META_VERSION \
++            or stored.get('command') != 'metadata':
++        problems.append('stored metadata is not a p008m-1.2 metadata output')
++        return None
++    if stored.get('inputs_sha256') != md['inputs_sha256']:
++        problems.append('stored metadata was produced from a different inputs file')
++        return None
++    if stored.get('status') != META_ACCEPTED:
++        gate.append('008-M v1.2 metadata status is %s, not %s: no tradable event set' % (stored.get('status'), META_ACCEPTED))
++        return None
++    vdir = os.path.dirname(md['sha256_list_path'])
++    rd = os.path.join(out_dir, 'metadata-recheck')
++    cfg11_path = os.path.join(root, md['inputs_path'])
++    try:
++        sys.dont_write_bytecode = True                 # never write a cache into the frozen 008-M directory
++        spec = importlib.util.spec_from_file_location('p008m_frozen_v12', os.path.join(root, vdir, 'p008m.py'))
++        mod = importlib.util.module_from_spec(spec)
++        spec.loader.exec_module(mod)
++        os.makedirs(rd)
++        st = mod.cmd_metadata(root, json.load(open(cfg11_path)), cfg11_path, rd)
++    except Exception as err:                           # the frozen validator itself failed: nothing is trusted
++        problems.append('frozen 008-M v1.2 validator failed on the captured runs: %s: %s' % (type(err).__name__, str(err)[:200]))
++        return None
++    stored_csv_path, again_csv_path = os.path.join(mdir, 'accessions-008M.csv'), os.path.join(rd, 'accessions-008M.csv')
++    csv_stored = open(stored_csv_path, 'rb').read()
++    csv_again = open(again_csv_path, 'rb').read() if os.path.isfile(again_csv_path) else None
++    if st.get('status') != stored['status'] or st.get('results_canonical_sha256') != stored.get('results_canonical_sha256') \
++            or csv_again != csv_stored:
++        problems.append('stored 008-M metadata outputs are not reproduced by the frozen validator on the captured runs')
++        return None
++    try:
++        lines = csv_stored.decode('utf-8').split('\n')
++    except UnicodeDecodeError:
++        problems.append('accession table is not UTF-8')
++        return None
++    if lines[-1] != '' or tuple(lines[0].split(',')) != META_CSV_COLS:
++        problems.append('accession table header or line ending differs from the frozen 008-M v1.2 format')
++        return None
++    prim, comp = [], []
++    excl = {'primary_not_traded_by_availability': {}, 'comparator_same_issuer_not_eligible': {}, 'comparator_other_issuer_untimed': 0}
++    for ln in lines[1:-1]:
++        parts = ln.split(',')
++        if len(parts) != len(META_CSV_COLS):
++            problems.append('accession table row with %d fields (expected %d)' % (len(parts), len(META_CSV_COLS)))
++            continue
++        r = dict(zip(META_CSV_COLS, parts))
++        if r['role'] == ROLE_P:
++            if r['availability'] != A_REG:
++                k = r['availability']
++                excl['primary_not_traded_by_availability'][k] = excl['primary_not_traded_by_availability'].get(k, 0) + 1
+                 continue
+-            ids.append(h['_id'])
+-            hits_all.append(h)
+-    total = totals[0] if totals else None
+-    if len(set(totals)) > 1:
+-        enum.append('hits.total.value changed across pages: %s' % sorted(set(totals)))
+-    if total is not None:
+-        size = EDGAR_LIMITS['page_size']
+-        need = max(1, -(-total // size))
+-        if total > size * EDGAR_LIMITS['reads']:
+-            enum.append('%d matching documents exceed the %d-page budget' % (total, EDGAR_LIMITS['reads']))
+-        if not (nreads == need or (nreads == need + 1 and page_sizes[-1] == 0)):
+-            enum.append('pages fetched %d but %d needed for %d documents' % (nreads, need, total))
+-        if any(s != size for s in page_sizes[:need - 1]):
+-            enum.append('a page before the last holds fewer than %d hits' % size)
+-        if len(set(ids)) != len(ids):
+-            enum.append('%d duplicate document _id values across pages' % (len(ids) - len(set(ids))))
+-        if len(set(ids)) != total:
+-            enum.append('unique documents %d != hits.total.value %d' % (len(set(ids)), total))
+-    return hits_all, total
+-
+-
+-def classify_filings(hits, problems):
+-    """Group documents into filings (adsh); keep form exactly 8-K inside the frozen file-date window."""
+-    filings, counts, tokens = {}, {'documents': len(hits), 'other_form_documents': 0, 'outside_window_documents': 0}, {}
+-    for h in hits:
+-        s = h['_source']
+-        form, fd, adsh, ciks, items = s.get('form'), s.get('file_date'), s.get('adsh'), s.get('ciks'), s.get('items')
+-        ok = (isinstance(form, str) and isinstance(adsh, str) and re.fullmatch(r'\d{10}-\d{2}-\d{6}', adsh)
+-              and isinstance(ciks, list) and ciks and all(isinstance(c, str) and c.isdigit() for c in ciks)
+-              and isinstance(items, list) and all(isinstance(x, str) for x in items))
++            dst = prim
++        elif r['role'] == ROLE_CS:
++            if r['asof_comparator'] != Q_ELIG:
++                k = r['asof_comparator'] or r['availability']
++                excl['comparator_same_issuer_not_eligible'][k] = excl['comparator_same_issuer_not_eligible'].get(k, 0) + 1
++                continue
++            dst = comp
++        elif r['role'] == ROLE_CO:
++            excl['comparator_other_issuer_untimed'] += 1
++            continue
++        else:
++            problems.append('accession %s: unknown role %r' % (r['adsh'], r['role']))
++            continue
++        dd = r['decision_utc']
+         try:
+-            day_key(fd)
++            ok_dec = (re.fullmatch(r'\d{4}-\d{2}-\d{2}T00:00:00Z', dd) is not None and day_key(dd[:10]) == day_key(r['file_date']) + DAY
++                      and r['entry_proxy_close_utc'] == dd[:10] + 'T01:00:00Z' and r['availability'] == A_REG
++                      and r['public_availability'] == 'ASSUMED_LAG_UNVERIFIED')
+         except ValueError:
+-            ok = False
+-        if not ok:
+-            problems.append('edgar hit %s: malformed _source' % h.get('_id'))
+-            continue
+-        if form != '8-K':
+-            counts['other_form_documents'] += 1
+-            continue
+-        if not FILE_MIN <= fd <= FILE_MAX:
+-            counts['outside_window_documents'] += 1
+-            continue
+-        norm = tuple(sorted(x.strip() for x in items))
+-        for x in norm:
+-            tokens[x] = tokens.get(x, 0) + 1
+-        key = (fd, tuple(sorted(ciks)), norm)
+-        names = s.get('display_names') if isinstance(s.get('display_names'), list) else []
+-        f = filings.get(adsh)
+-        if f is None:
+-            filings[adsh] = {'adsh': adsh, 'file_date': fd, 'ciks': key[1], 'items': norm, 'documents': 1, 'names': sorted(str(x) for x in names)}
+-        elif (f['file_date'], f['ciks'], f['items']) != key:
+-            problems.append('edgar filing %s: documents disagree on file date, filer or items' % adsh)
+-        else:
+-            f['documents'] += 1
+-    for f in filings.values():
+-        f['primary'] = any(PRIMARY_ITEM.match(x) for x in f['items'])
+-    counts['filings_in_window'] = len(filings)
+-    counts['primary_filings'] = sum(1 for f in filings.values() if f['primary'])
+-    counts['placebo_filings'] = len(filings) - counts['primary_filings']
+-    counts['item_tokens_seen'] = dict(sorted(tokens.items()))
+-    return filings, counts
++            ok_dec = False
++        if not ok_dec:
++            problems.append('accession %s: decision_utc / entry proxy / availability are not the 008-M v1.2 regular-window mapping' % r['adsh'])
++            continue
++        if not EV0 <= day_key(dd[:10]) <= kday(I_L):
++            problems.append('accession %s: decision day outside the evaluation window' % r['adsh'])
++            continue
++        ciks = tuple(r['ciks'].split(';'))
++        if not ciks or any(re.fullmatch(r'\d{10}', c) is None for c in ciks) or list(ciks) != sorted(set(ciks)):
++            problems.append('accession %s: filer CIKs are not sorted 10-digit identifiers' % r['adsh'])
++            continue
++        if not r['documents'].isdigit():
++            problems.append('accession %s: matched-document count is not an integer' % r['adsh'])
++            continue
++        dst.append({'adsh': r['adsh'], 'file_date': r['file_date'], 'decision_day': dd[:10], 'ciks': ciks, 'issuer': ciks[0],
++                    'items': tuple(r['items'].split(';')), 'documents': int(r['documents']), 'primary': dst is prim})
++    return {'primary': prim, 'comparator': comp, 'excluded': excl, 'stored_status': stored['status'],
++            'stored_results_canonical_sha256': stored['results_canonical_sha256'], 'denominators': stored.get('denominators'),
++            'counts': stored.get('counts')}
+ 
+ 
+-def build_table(sol_close, btc_close, filings):
++def build_table(sol_close, btc_close, events):
+     n = NZ + 1
+     T = {'E': [None] * n, 'F': [None] * n, 'B': [None] * n, 'prim': [[] for _ in range(n)], 'plac': [[] for _ in range(n)]}
+     for i in range(n):
+@@ -529,8 +593,8 @@
+         T['E'][i] = sol_close.get(key)
+         T['F'][i] = sol_close.get(key + 23 * HOUR)
+         T['B'][i] = btc_close.get(key)
+-    for f in sorted(filings.values(), key=lambda x: x['adsh']):
+-        i = (day_key(f['file_date']) + DAY - J0) // DAY            # decision day T = file date + 1, 00:00 UTC
++    for f in sorted(events['primary'] + events['comparator'], key=lambda x: x['adsh']):
++        i = (day_key(f['decision_day']) - J0) // DAY               # decision_utc from 008-M v1.2 (00:00 UTC)
+         (T['prim'] if f['primary'] else T['plac'])[i].append(f)
+     return T
+ 
+@@ -715,7 +779,7 @@
+ 
+ 
+ def boot_diff(pm, pv, qm, qv, months, draws):
+-    """Month-cluster bootstrap of mean(primary) - mean(placebo) with the same month draws; replicates lacking either side are dropped."""
++    """Month-cluster bootstrap of mean(primary) - mean(comparator) with the same month draws; replicates lacking either side are dropped."""
+     M = len(months)
+     pos = {m: n for n, m in enumerate(months)}
+     sp, cp, sq, cq = [[] for _ in range(M)], [0] * M, [[] for _ in range(M)], [0] * M
+@@ -753,7 +817,7 @@
+          'C2_incremental_excess': tri(ok['benchmark'], lambda: S['mean_e'] > 0 and S['ci_e']['lo95'] > 0),
+          'C3_economic_S1': tri(ok['primary'], lambda: S['mean_net_S1'] > 0 and S['ci_net_S1']['lo95'] > 0),
+          'C4_beats_drift': tri(ok['primary'] and ok['drift'], lambda: S['mean_r'] > max(0.0, S['drift']['mean_r'])),
+-         'C5_beats_placebo_filings': tri(ok['primary'] and ok['placebo'], lambda: S['minus_placebo'] > 0 and S['ci_minus_placebo']['lo95'] is not None and S['ci_minus_placebo']['lo95'] > 0),
++         'C5_beats_asof_same_issuer_comparator': tri(ok['primary'] and ok['comparator'], lambda: S['minus_comparator'] > 0 and S['ci_minus_comparator']['lo95'] is not None and S['ci_minus_comparator']['lo95'] > 0),
+          'C6_both_halves': tri(ok['benchmark'], lambda: S['n_half1'] >= HALF_MIN and S['n_half2'] >= HALF_MIN and S['mean_e_half1'] > 0 and S['mean_e_half2'] > 0),
+          'C7_delayed_entry_net_S1': tri(ok['delay'], lambda: S['delay_mean_net_S1'] > 0),
+          'C8_not_top3_driven': tri(ok['benchmark'], lambda: S['mean_e_without_top3'] is not None and S['mean_e_without_top3'] > 0),
+@@ -774,12 +838,13 @@
+ def analyze(T, D):
+     R = {}
+     n = NZ + 1
+-    sig = {'primary': [0] * n, 'placebo': [0] * n}
++    sig = {'primary': [0] * n, 'comparator': [0] * n}
+     for i in range(I_E0, I_L + 1):
+         if D['vf'][i]:
+             sig['primary'][i] = int(bool(T['prim'][i]))
+-            sig['placebo'][i] = int(bool(T['plac'][i]) and not T['prim'][i])
+-    rules = {name: schedule(sig[name]) for name in ('primary', 'placebo')}     # fixed before any label exists
++            # comparator days: an eligible comparator decides at T and no resolved primary decided in (T - 14 days, T]
++            sig['comparator'][i] = int(bool(T['plac'][i]) and not any(T['prim'][j] for j in range(i - HOLD + 1, i + 1)))
++    rules = {name: schedule(sig[name]) for name in ('primary', 'comparator')}  # fixed before any label exists
+     labels(T, D)                                                                # outcomes only from here on
+     yhat, nrows, beta_at, why = benchmark(D)
+     months, mo = [], month_of(kday(I_E0))
+@@ -791,7 +856,7 @@
+     draws = [int(rnd() * len(months)) for _ in range(BOOT_REPS * len(months))]
+     P = rules['primary']['scheduled']
+     pm = [month_of(kday(i)) for i in P]
+-    comp = {i: sorted({c for f in T['prim'][i] for c in f['ciks']}) for i in P}
++    comp = {i: sorted({f['issuer'] for f in T['prim'][i]}) for i in P}         # issuer = smallest filer CIK (008-M convention)
+     un_p = [{'decision_day': iso_day(kday(i)), 'missing': mf} for i in P for mf in [missing_fixes(T, i, 0, HOLD)] if mf]
+     un_d = [{'decision_day': iso_day(kday(i)), 'missing': mf} for i in P for mf in [missing_fixes(T, i, DELAY, DELAY + HOLD)] if mf]
+     no_f = [{'decision_day': iso_day(kday(i)), 'reason': why.get(i, 'undefined')} for i in P if i not in yhat]
+@@ -802,7 +867,7 @@
+          'scheduled_per_year': len(P) / ((I_L - I_E0 + 1) / 365.25),
+          'attrition': {'scheduled': len(P), 'primary_unresolved': len(un_p), 'delayed_unresolved': len(un_d), 'forecast_undefined': len(no_f),
+                        'primary_unresolved_list': un_p, 'delayed_unresolved_list': un_d, 'forecast_undefined_list': no_f},
+-         'events_note': 'non-overlapping scheduled trades; not proven independent (raises cluster in time and by issuer)'}
++         'events_note': 'non-overlapping scheduled trades; not proven independent (filings cluster in time and by issuer)'}
+     if ok['primary']:
+         r = [D['r'][i] for i in P]
+         mr = mean(r)
+@@ -835,17 +900,19 @@
+     S['drift'] = {'feature_valid_eval_days': len(ev), 'labelled_days': len(res), 'unlabelled_days': len(ev) - len(res),
+                   'mean_r': mean([D['r'][i] for i in res]) if ok['drift'] else None,
+                   'rule': 'mean 14-day r over labelled feature-valid evaluation days if >= 99% are labelled'}
+-    Q = rules['placebo']['scheduled']
++    Q = rules['comparator']['scheduled']
+     un_q = [{'decision_day': iso_day(kday(i)), 'missing': mf} for i in Q for mf in [missing_fixes(T, i, 0, HOLD)] if mf]
+-    ok['placebo'] = len(Q) >= PLACEBO_MIN and not un_q        # fewer than 10 placebo trades (or any unresolved) leaves C5 unresolved
+-    S['placebo'] = {'n_scheduled': len(Q), 'unresolved': un_q, 'signal_days_eval': rules['placebo']['signal_days'],
+-                    'mean_r': mean([D['r'][i] for i in Q]) if Q and not un_q else None,
+-                    'mean_e': mean([D['r'][i] - yhat[i] for i in Q]) if Q and not un_q and all(i in yhat for i in Q) else None,
+-                    'rule': 'same-universe matching 8-Ks without Item 3.02 on days without a primary filing; C5 needs >= 10 scheduled, all resolved'}
+-    if ok['primary'] and ok['placebo']:
++    ok['comparator'] = len(Q) >= COMPARATOR_MIN and not un_q  # fewer than 10 comparator trades (or any unresolved) leaves C5 unresolved
++    S['comparator'] = {'n_scheduled': len(Q), 'unresolved': un_q, 'signal_days_eval': rules['comparator']['signal_days'],
++                       'mean_r': mean([D['r'][i] for i in Q]) if Q and not un_q else None,
++                       'mean_e': mean([D['r'][i] - yhat[i] for i in Q]) if Q and not un_q and all(i in yhat for i in Q) else None,
++                       'rule': ('008-M v1.2 ELIGIBLE_ASOF same-issuer non-3.02 phrase-matched 8-Ks deciding on days with no resolved '
++                                'primary decision in the preceding 14 days (that day included); C5 needs >= 10 scheduled, all resolved; '
++                                'cannot separate attention from capital; reading-dependent primaries are not excluded from comparator days')}
++    if ok['primary'] and ok['comparator']:
+         qv = [D['r'][i] for i in Q]
+-        S['minus_placebo'] = S['mean_r'] - mean(qv)
+-        S['ci_minus_placebo'] = boot_diff(pm, [D['r'][i] for i in P], [month_of(kday(i)) for i in Q], qv, months, draws)
++        S['minus_comparator'] = S['mean_r'] - mean(qv)
++        S['ci_minus_comparator'] = boot_diff(pm, [D['r'][i] for i in P], [month_of(kday(i)) for i in Q], qv, months, draws)
+     R['stats'] = S
+     R['resolution'] = ok
+     R['bootstrap'] = {'unit': 'calendar month of the decision day', 'months': months, 'reps': BOOT_REPS, 'seed': BOOT_SEED, 'prng': 'mulberry32',
+@@ -861,7 +928,7 @@
+     R['criteria'] = C
+     R['decision'] = decision
+     legs = {'primary': ([(i, i + HOLD) for i in P], not un_p), 'primary_delay': ([(i + DELAY, i + DELAY + HOLD) for i in P], not un_d),
+-            'placebo': ([(i, i + HOLD) for i in Q], not un_q),
++            'comparator': ([(i, i + HOLD) for i in Q], not un_q),
+             'buyhold': ([(I_E0, I_L + HOLD)], T['E'][I_E0] is not None and T['E'][I_L + HOLD] is not None)}
+     flat = lambda c: (lambda hist, t: c)
+     scen = {'S0': flat(0.0), 'S1': flat(COST['S1']), 'S2_kraken_dynamic': kraken_fee, 'S3': flat(COST['S3'])}
+@@ -891,19 +958,17 @@
+     return sha_file(path)
+ 
+ 
+-def events_csv(filings):
+-    cols = ['adsh', 'file_date', 'decision_day', 'class', 'ciks', 'items', 'documents_matched', 'display_names']
++def events_csv(events):
++    cols = ['adsh', 'file_date', 'decision_day', 'class', 'ciks', 'items', 'documents_matched']
+     out = [','.join(cols)]
+-    for f in sorted(filings.values(), key=lambda x: (x['file_date'], x['adsh'])):
+-        dd = iso_day(day_key(f['file_date']) + DAY)
+-        nm = '|'.join(f['names']).replace(',', ' ').replace('"', '')
+-        out.append(','.join([f['adsh'], f['file_date'], dd, 'primary' if f['primary'] else 'placebo', '|'.join(f['ciks']), '|'.join(f['items']),
+-                             str(f['documents']), nm]))
++    for f in sorted(events['primary'] + events['comparator'], key=lambda x: (x['decision_day'], x['adsh'])):
++        out.append(','.join([f['adsh'], f['file_date'], f['decision_day'], 'primary' if f['primary'] else 'comparator', '|'.join(f['ciks']),
++                             '|'.join(f['items']), str(f['documents'])]))
+     return '\n'.join(out) + '\n'
+ 
+ 
+ def table_csv(T):
+-    cols = ['day', 'key', 'sol_E_close_0000', 'sol_F_close_2300', 'btc_close_day', 'primary_filings_deciding_today', 'placebo_filings_deciding_today']
++    cols = ['day', 'key', 'sol_E_close_0000', 'sol_F_close_2300', 'btc_close_day', 'primary_filings_deciding_today', 'comparator_filings_deciding_today']
+     out = [','.join(cols)]
+     for i in range(NZ + 1):
+         out.append(','.join([iso_day(kday(i)), str(kday(i)), fnum(T['E'][i]), fnum(T['F'][i]), fnum(T['B'][i]),
+@@ -912,10 +977,10 @@
+ 
+ 
+ def decisions_csv(D, rows):
+-    cols = ['day', 'phase', 'decision_utc', 'feature_obs_utc', 'sol_mom7', 'btc_mom7', 'feature_valid', 'sig_primary', 'sig_placebo',
+-            'sched_primary', 'sched_placebo', 'entry_utc', 'exit_utc', 'label_mature_utc', 'r14', 'delay_entry_utc', 'delay_exit_utc', 'r14_delay',
++    cols = ['day', 'phase', 'decision_utc', 'feature_obs_utc', 'sol_mom7', 'btc_mom7', 'feature_valid', 'sig_primary', 'sig_comparator',
++            'sched_primary', 'sched_comparator', 'entry_utc', 'exit_utc', 'label_mature_utc', 'r14', 'delay_entry_utc', 'delay_exit_utc', 'r14_delay',
+             'ols_rows', 'yhat_status', 'yhat', 'e']
+-    sch = {nm: set(rows['rules'][nm]['scheduled']) for nm in ('primary', 'placebo')}
++    sch = {nm: set(rows['rules'][nm]['scheduled']) for nm in ('primary', 'comparator')}
+     out = [','.join(cols)]
+     for i in range(I_F0, I_L + 1):
+         ph = 'eval' if i >= I_E0 else 'history'
+@@ -923,8 +988,8 @@
+         e = None if (y is None or D['r'][i] is None) else D['r'][i] - y
+         st = '' if ph != 'eval' else ('defined' if y is not None else rows['why'].get(i, 'undefined'))
+         out.append(','.join([iso_day(kday(i)), ph, iso_t(kday(i)), '%s/%s' % (iso_t(kday(i - WIN)), iso_t(kday(i))), fnum(D['m'][i]), fnum(D['b'][i]),
+-                             str(D['vf'][i]), str(rows['sig']['primary'][i]), str(rows['sig']['placebo'][i]),
+-                             str(int(i in sch['primary'])), str(int(i in sch['placebo'])),
++                             str(D['vf'][i]), str(rows['sig']['primary'][i]), str(rows['sig']['comparator'][i]),
++                             str(int(i in sch['primary'])), str(int(i in sch['comparator'])),
+                              iso_t(kday(i) + HOUR), iso_t(kday(i + HOLD) + HOUR), iso_t(kday(i + HOLD) + HOUR), fnum(D['r'][i]),
+                              iso_t(kday(i + DELAY) + HOUR), iso_t(kday(i + DELAY + HOLD) + HOUR), fnum(D['rd'][i]),
+                              '' if i not in rows['nrows'] else str(rows['nrows'][i]), st, fnum(y), fnum(e)]))
+@@ -935,7 +1000,7 @@
+     cols = ['strategy', 'decision_day', 'status', 'delay_status', 'trigger_ciks', 'trigger_adsh', 'entry_utc', 'entry_price', 'exit_utc', 'exit_price',
+             'r14', 'yhat', 'e', 'month', 'delay_entry_price', 'delay_exit_price', 'r14_delay']
+     out = [','.join(cols)]
+-    for name, src in (('primary', 'prim'), ('placebo', 'plac')):
++    for name, src in (('primary', 'prim'), ('comparator', 'plac')):
+         for i in rows['rules'][name]['scheduled']:
+             y = rows['yhat'].get(i)
+             mp, md = missing_fixes(T, i, 0, HOLD), missing_fixes(T, i, DELAY, DELAY + HOLD)
+@@ -959,11 +1024,13 @@
+ def calendar():
+     return {'table': [iso_day(J0), iso_day(Z)], 'first_feature_decision': iso_day(kday(I_F0)),
+             'eval_decisions': [iso_day(kday(I_E0)), iso_day(kday(I_L))], 'edgar_file_dates': [FILE_MIN, FILE_MAX],
+-            'decision_instant': 'T = EDGAR filing date D + 1 day, 00:00:00 UTC (after any acceptance that can carry filing date D: 5:30 p.m. ET cutoff)',
++            'decision_instant': ('T = decision_utc from 008-M v1.2: 00:00:00 UTC on the acceptance date + 1 for reading-robust regular-window '
++                                 'acceptances; ASSUMED public availability = latest candidate acceptance + 90 min, at or before T (unverified)'),
+             'features_observed': 'SOL close of candle T-1 23:00 and T-8 23:00; BTC daily close of days T-1 and T-8 (observed by T 00:00)',
+             'entry': 'close of SOL candle T 00:00 (observed T 01:00)', 'exit': 'close of SOL candle T+14 00:00 (observed T+14 01:00) = label maturity',
+             'delayed_entry': 'entry T+1 01:00, exit T+15 01:00 (same scheduled decisions)',
+-            'schedule': 'when flat and a primary filing decides at T, a trade is scheduled; next decision T+14 whether or not its prices exist'}
++            'schedule': 'when flat and a primary filing decides at T, a trade is scheduled; next decision T+14 whether or not its prices exist',
++            'comparator_days': 'an ELIGIBLE_ASOF comparator decides at T and no resolved primary decided in (T-14 days, T]; scheduled like primaries'}
+ 
+ 
+ def main():
+@@ -974,9 +1041,10 @@
+     os.makedirs(out, exist_ok=False)
+     started = datetime.datetime.now(UTC).isoformat()
+     cfg = json.load(open(cfg_path))
+-    res = {'protocol': '008', 'version': VERSION, 'code_sha256': sha_file(os.path.abspath(__file__)), 'inputs_config_sha256': sha_file(cfg_path),
++    res = {'protocol': '008O', 'version': VERSION, 'code_sha256': sha_file(os.path.abspath(__file__)), 'inputs_config_sha256': sha_file(cfg_path),
+            'calendar': calendar(), 'qualification': QUALIFICATION, 'query': QUERY,
+-           'event_rule': 'primary = form exactly 8-K with Item 3.02 among its items; placebo = other matching 8-Ks; decided at file date + 1 day'}
++           'event_rule': ('primary = 008-M v1.2 PRIMARY_PROXY_3_02 with availability REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG; comparator = '
++                          'COMPARATOR_SAME_ISSUER_CANDIDATE with asof ELIGIBLE_ASOF; both decided at their decision_utc')}
+     gates, digests, info = stage_a(root, cfg)
+     res['gates'] = {'A': gates}
+     res['inputs_sha256'] = digests
+@@ -995,22 +1063,28 @@
+ 
+     if not gates['pass']:
+         return finish('DATA GATE')
+-    prob, enum = [], []
+-    hits, total = parse_edgar(root, cfg['edgar']['run_dir'], info['edgar_requests'], info['edgar_reads'], prob, enum)
+-    filings, counts = classify_filings(hits, prob)
+-    sol_close, sol_rows = parse_sol(os.path.join(root, cfg['sol']['path']), prob)
+-    btc_close, btc_report = parse_btc(root, cfg['btc']['run_dir'], info['btc_requests'], prob)
+-    gB = {'B0_edgar_enumeration_complete': {'pass': not enum, 'problems': enum, 'documents_total': total, 'pages': info['edgar_reads']},
+-          'B1_schema_parse': {'pass': not prob, 'problems': prob[:50], 'n_problems': len(prob), 'sol_hours': len(sol_close), 'sol_rows': sol_rows,
+-                              'btc_included_days': len(btc_close)},
+-          'edgar_counts': counts, 'btc_boundary_report': btc_report}
++    mprob, gate, prob = [], [], []
++    events = metadata_events(root, cfg, out, mprob, gate)
++    gB = {'B0_metadata_reproduced_and_accepted': {'pass': not gate and not mprob and events is not None, 'data_gate': gate,
++                                                  'problems': mprob[:50], 'n_problems': len(mprob)}}
+     res['gates']['B'] = gB
+-    if enum:
++    if gate:
+         return finish('DATA GATE')
++    if mprob or events is None:
++        return finish('MEASUREMENT GATE')
++    sol_close, sol_rows = parse_sol(os.path.join(root, cfg['sol']['path']), prob)
++    btc_close, btc_report = parse_btc(root, cfg['btc']['run_dir'], info['btc_requests'], prob)
++    gB.update({'B1_schema_parse': {'pass': not prob, 'problems': prob[:50], 'n_problems': len(prob), 'sol_hours': len(sol_close),
++                                   'sol_rows': sol_rows, 'btc_included_days': len(btc_close)},
++               'btc_boundary_report': btc_report})
++    gB['event_counts'] = {'primary_candidates': len(events['primary']), 'primary_issuers': len({f['issuer'] for f in events['primary']}),
++                          'comparator_candidates': len(events['comparator']), 'excluded': events['excluded'],
++                          'metadata_status': events['stored_status'], 'metadata_results_canonical_sha256': events['stored_results_canonical_sha256'],
++                          'metadata_counts': events['counts'], 'metadata_denominators': events['denominators']}
+     if prob:
+         return finish('MEASUREMENT GATE')
+-    outs['events.csv'] = write(os.path.join(out, 'events.csv'), events_csv(filings))
+-    T = build_table(sol_close, btc_close, filings)
++    outs['events.csv'] = write(os.path.join(out, 'events.csv'), events_csv(events))
++    T = build_table(sol_close, btc_close, events)
+     gB.update(coverage_gates(T))
+     outs['aligned_daily_table.csv'] = write(os.path.join(out, 'aligned_daily_table.csv'), table_csv(T))
+     if not (gB['B6_sol_fix_coverage']['pass'] and gB['B7_btc_close_coverage']['pass']):

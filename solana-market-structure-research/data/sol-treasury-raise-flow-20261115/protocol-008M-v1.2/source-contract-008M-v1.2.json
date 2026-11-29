@@ -1,0 +1,115 @@
+{
+  "protocol": "008M v1.2",
+  "what": "Source and measurement contract for the metadata-only 008-M v1.2 stage: the v1.1 contract unchanged, plus the schema and health rules below. Three web searches and five page reads on 2026-11-21 UTC, all on Elasticsearch shard semantics and all inconclusive. Zero target filing or search GETs; no study data, prices or outcomes.",
+  "documentation_reads": [
+    {
+      "url": "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data",
+      "established": [
+        "EDGAR accepts filings each business day, Monday through Friday, 6:00 a.m. to 10:00 p.m. ET",
+        "some submissions that begin after 5:30 p.m. ET are disseminated the next business day and appear in that day's index",
+        "daily indexes are updated nightly starting about 10:00 p.m. ET, usually within a few hours",
+        "fair access: current maximum 10 requests/second; declare a User-Agent such as 'Sample Company Name AdminContact@<sample company domain>.com'"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/submit-filings/filer-support-resources/how-do-i-guides/request-filing-date-adjustment",
+      "established": [
+        "the SEC may adjust a filing date for situations beyond the filer's control (Rule 13(b) of Regulation S-T), to the date of the initial attempted transmission",
+        "the SEC does not adjust the filing time or the acceptance time"
+      ]
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-17/chapter-II/part-232/section-232.13",
+      "read_via": "https://www.law.cornell.edu/cfr/text/17/232.13 (the eCFR page returned a client error to this reader; root's cited eCFR URL stays the primary)",
+      "established": [
+        "(a)(2): a direct transmission COMMENCING on or before 5:30 p.m. ET on a business day is deemed filed that day; one commencing later is deemed filed the next business day",
+        "(a)(3)-(a)(4): a 10 p.m. same-day rule applies to Rule 462(b) registration statements and to Forms 3, 4, 5, Schedule 14N, Form 144 and Schedules 13D/13G (not to Form 8-K)",
+        "(b): a filer delayed in good faith by technical difficulties beyond its control may request a filing-date adjustment"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/files/form8-k.pdf",
+      "established": [
+        "Item 3.02(a): no obligation to disclose until the registrant enters into an agreement enforceable against it, whether or not subject to conditions, under which the equity securities are to be sold; without such an agreement, within four business days after closing or settlement (root cites PDF p. 22; this reader's tool reported PDF page 24 of 40)"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "established": [
+        "submissions API URL pattern https://data.sec.gov/submissions/CIK##########.json (10-digit CIK with leading zeros)",
+        "holds at least one year or 1,000 of the most recent filings (whichever is more) in a compact columnar array; further filings are in additional JSON files listed with their date ranges",
+        "JSON structures are updated throughout the day, in real time, as submissions are disseminated; typical processing delay under a second",
+        "the page names no per-filing field definitions and states no timezone for timestamps"
+      ]
+    },
+    {
+      "url": "https://sec.gov/newsroom/whats-new/edgar-closed-january-9-2025",
+      "established": [
+        "EDGAR closed Thursday 2025-01-09; filings not accepted"
+      ]
+    },
+    {
+      "url": "https://www.gunder.com/en/news-insights/blogs/public-ventures/edgar-closed-december-24-26-2025",
+      "cites": "https://www.sec.gov/newsroom/whats-new/edgar-will-be-closed-december-24-2025-through-december-26-2025",
+      "established": [
+        "EDGAR closed 2025-12-24 through 2025-12-26; filings not accepted (law-firm summary of the SEC notice; the SEC page itself was not read)"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/edgar/search/efts-faq.html",
+      "read_in": "protocol 008 (2026-11-16)",
+      "established": [
+        "quoted exact phrases, capitalised OR, case-insensitive; each filing and its attachments since 2001; relevance-ranked results"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/about/webmaster-frequently-asked-questions",
+      "read_in": "v1.1 (2026-11-20)",
+      "established": [
+        "filings are often available on sec.gov within 1-3 minutes of the EDGAR system timestamp; the lag can increase significantly with high server load",
+        "the SEC does not guarantee and cannot predict this lag, and there is no timestamp indicating when filing content is first available on sec.gov",
+        "acceptance time is described as 'Time (EST) at which the submission was accepted by EDGAR' (no statement on daylight saving)",
+        "FILED AS OF DATE: EDGAR-assigned official filing date, or a post-acceptance new filing date (Post Acceptance Correction)"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/info/edgar/specifications/pds_dissemination_spec.pdf",
+      "read_in": "v1.1 (2026-11-20)",
+      "established": [
+        "PDS control block: Acceptance Date (YYYYMMDD) and Acceptance Time 'Time (EST) at which the submission was accepted by EDGAR' (HHMMSS); no daylight-saving statement",
+        "PDS initiates dissemination to subscribers 'as soon as reasonably feasible'; no delay figure",
+        "<TIMESTAMP> is the EDGAR dissemination date-time for post-acceptance corrections only",
+        "neither document defines the zone or EST/EDT handling of the submissions-API JSON field acceptanceDateTime"
+      ]
+    }
+  ],
+  "observed_or_assumed_schemas": {
+    "efts": "Observed in the protocol-008 schema probe (one GET on unrelated 2001 filings): took, timed_out, _shards, hits{total{value,relation}, hits[{_id, _source{ciks, file_date, form, adsh, items, file_type, ...}}]}, aggregations, query. Not a documented API: any deviation gates.",
+    "submissions": "Author's prior knowledge of the API, not verified by any request in this stage: cik; filings.recent columns accessionNumber, filingDate, acceptanceDateTime ('YYYY-MM-DDTHH:MM:SS.sssZ'), form, items ('3.02,9.01'), primaryDocument; filings.files[{name, filingFrom, filingTo}]. Any absence or malformation gates (DATA_GATE_SUBMISSIONS_SCHEMA). The acceptanceDateTime zone and EST/EDT handling are undocumented: v1.1 carries three candidate readings (Eastern wall clock with DST, fixed EST = UTC-5, true UTC) and classifies a row only where all agree."
+  },
+  "distinct_times": {
+    "transmission_commencement": "decides the deemed filing date under Rule 13(a)(2); not observed",
+    "acceptance": "observed per accession (submissions acceptanceDateTime) but with undocumented zone semantics; the SEC does not adjust it",
+    "filing_date": "observed (EFTS file_date, submissions filingDate); may be adjusted (Rule 13(b)) or changed by a post-acceptance correction; not a timestamp",
+    "public_dissemination": "not observed per accession; the SEC keeps no first-availability timestamp and does not guarantee or predict the lag",
+    "efts_indexing": "not observed; enumeration is of the current index only",
+    "current_vintage": "removals and corrections after the fact are invisible"
+  },
+  "budget": "Phase 1 (<= 20 EFTS pages) + Phase 2 (one submissions GET per distinct primary CIK) together <= 20 GETs, 5,000,000 bytes, 120 s, >= 1.1 s between starts, zero retries/redirects; otherwise DATA_GATE_COMBINED_BUDGET with the exact count.",
+  "author_requests": {
+    "target_filing_or_search_gets": 0,
+    "documentation_fetch_attempts_v1_0": 8,
+    "documentation_reads_successful_v1_0": 7,
+    "documentation_reads_v1_1": 2,
+    "web_searches": 2,
+    "web_searches_v1_2": 3,
+    "documentation_reads_v1_2": 5
+  },
+  "schema_rules_v1_2": {
+    "efts_items": "every in-window 8-K lists at least one item, and every item normalises (lower case, leading \"item\" removed) to N.NN; otherwise DATA_GATE_ENUMERATION_SCHEMA",
+    "efts_file_type": "reduced to printable ASCII with separators replaced by spaces; it is free text and is used only for doc_types",
+    "efts_shards": "health requires failed = 0, no failures, successful = total and 0 <= skipped <= successful. This assumes Elasticsearch counts skipped shards as successful, which no page read here confirms. The rule is safe under either convention: it never accepts an incomplete response. If skipped shards are counted separately, it gates a complete response with skipped > 0 (fails closed). The v1.1 rule (successful + skipped = total) accepted an incomplete response under the Elasticsearch convention.",
+    "submissions_files": "filings.files must be present and a list; entries need a CIK##########-submissions-NNN.json name and filingFrom <= filingTo",
+    "submissions_acceptance": "acceptanceDateTime must match YYYY-MM-DDTHH:MM:SS(.f)Z and be a real instant; otherwise DATA_GATE_SUBMISSIONS_SCHEMA"
+  }
+}

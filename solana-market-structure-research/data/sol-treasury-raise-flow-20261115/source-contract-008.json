@@ -1,0 +1,49 @@
+{
+  "protocol": "008",
+  "what": "Source contract for protocol 008, from exactly three targeted primary-source/metadata checks read 2026-11-16 (no study data retrieved; no market data).",
+  "checks": [
+    {
+      "n": 1,
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22treasury%22&forms=8-K&dateRange=custom&startdt=2001-01-02&enddt=2001-01-03",
+      "kind": "schema-only probe on unrelated 2001 filings",
+      "established": [
+        "top-level keys took, timed_out, _shards, hits, aggregations, query",
+        "hits.total = {value, relation: 'eq'}; page size 100 (query echo)",
+        "_source per document: ciks[], display_names[], file_date 'YYYY-MM-DD', form ('8-K' or '8-K/A' under forms=8-K), root_forms[], adsh, file_type (e.g. EX-99.2), sequence, items[] (present for 8-K documents)",
+        "one hit per document (primary document or exhibit); documents of one filing share adsh"
+      ]
+    },
+    {
+      "n": 2,
+      "url": "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data",
+      "kind": "SEC fair-access policy",
+      "established": [
+        "maximum 10 requests per second; a declared User-Agent of the form 'Sample Company Name AdminContact@<domain>'",
+        "EDGAR operates 6:00 a.m. to 10:00 p.m. ET on business days",
+        "some submissions that begin after 5:30 p.m. ET are disseminated the next business day and appear in that day's index"
+      ]
+    },
+    {
+      "n": 3,
+      "url": "https://www.sec.gov/edgar/search/efts-faq.html",
+      "kind": "EDGAR full-text search FAQ",
+      "established": [
+        "quoted exact phrases; capitalised OR; AND implicit; case-insensitive",
+        "searches each filing and all attachments (exhibits) for filings since 2001",
+        "results ranked by relevance (no other sort); no stated result or page limit"
+      ]
+    }
+  ],
+  "contract": {
+    "events": "8-K filings (form exactly '8-K') with file_date 2025-01-01..2026-10-29 having at least one document matching '\"Solana treasury\" OR \"SOL treasury\"'; primary iff items include 3.02",
+    "timing": "file_date is the official filing date (Eastern). Any acceptance carrying filing date D occurs no later than 5:30 p.m. ET on D (later submissions take the next business day's date), so decision T = D + 1 day 00:00 UTC is at least 1.5 h after it in every season; late-day submissions disseminated next business day are dated that day.",
+    "point_in_time": "Filings are immutable public records with official dates; the frozen query is evaluated on today's index, so membership is text-based, not performance-based. The full-text index's own update lag is undocumented and does not affect historical filing dates.",
+    "completeness": "Ranked pagination is checked for an exact, stable total, full pages and unique document ids equal to the total; otherwise DATA GATE.",
+    "access": "No account, key or login; root supplies its existing declared SEC User-Agent. Query budget at most 20 pages (2,000 documents)."
+  },
+  "unverified": [
+    "whether raise proceeds bought SOL on public markets (vs locked/OTC/in-kind)",
+    "issuer press releases that preceded the 8-K",
+    "raise sizes (not parsed)"
+  ]
+}

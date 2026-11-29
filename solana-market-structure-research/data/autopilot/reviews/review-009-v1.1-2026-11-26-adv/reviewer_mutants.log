@@ -1,0 +1,15 @@
+{"kind": "p009", "mutant": "premium_band_accepts_x12", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "premium_spread_unchecked", "caught": true, "how": "harness error", "where": null, "failed": null}
+{"kind": "p009", "mutant": "premium_annual_cap_removed", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "cde_symbol_unchecked", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "cde_rate_cap_removed", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "kobe_dup_ignored", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "kobe_unreadable_date_ignored", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "binance_dup_ignored", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "binance_rate_cap_removed", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "us_min_months_8", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "fund_gap_edges_ignored", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "p009", "mutant": "phase2_dir_absent_ignored", "caught": false, "how": "failed checks", "where": null, "failed": []}
+{"kind": "capture", "mutant": "retry_after_cap_ignored", "caught": false, "how": "failed checks", "where": "capture tests", "failed": []}
+{"kind": "capture", "mutant": "retry_after_floor_ignored", "caught": false, "how": "failed checks", "where": "capture tests", "failed": []}
+exit 0

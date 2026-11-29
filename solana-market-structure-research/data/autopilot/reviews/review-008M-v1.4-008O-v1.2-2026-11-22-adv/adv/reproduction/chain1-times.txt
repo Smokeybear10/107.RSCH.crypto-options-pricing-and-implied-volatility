@@ -1,0 +1,8 @@
+cap-tests-3.13 rc=0 secs=43.279742706 df=28G
+cap-tests-3.12 rc=0 secs=43.233353982 df=28G
+cap-tests-3.11 rc=0 secs=43.153370442 df=28G
+mut-cap-3.13 rc=0 secs=781.433353740 df=28G
+o-fix-3.13 rc=0 secs=62.122273393 df=28G
+o-fix-3.12 rc=0 secs=63.292003846 df=28G
+o-fix-3.11 rc=0 secs=59.761577971 df=28G
+CHAIN1-DONE

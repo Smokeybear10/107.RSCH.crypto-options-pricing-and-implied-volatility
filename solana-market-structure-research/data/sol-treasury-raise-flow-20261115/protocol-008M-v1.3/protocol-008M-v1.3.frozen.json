@@ -1,0 +1,137 @@
+{
+  "protocol": "008M v1.3",
+  "frozen_utc": "2026-11-21T21:17:30Z",
+  "status": "PROTOCOL_008M_V1_3_METADATA_STAGE_FROZEN_FOR_INDEPENDENT_REVIEW_NO_TARGET_GETS_NO_OUTCOMES",
+  "target_dir": "$HOME/sol-research-staging-20261115/data/sol-treasury-raise-flow-20261115/protocol-008M-v1.3",
+  "answers": "$HOME/sol-research-staging-20261115/data/autopilot/reviews/review-008M-v1.2-008O-2026-11-21.md (sha256 88dfc69d462e692f56fa2b2f283c36387362213867f691d8017129baec6a282c)",
+  "files_sha256": {
+    "protocol-008M-v1.3.md": "5ba7d019f51023cabc53d24e616396c4c8da73be0c921808bb0573b0a5fa22f5",
+    "p008m.py": "312734ee54d37c98ab1ddbedb1a02ce9b37215df8741548fbe02a81b63a2bcbb",
+    "test_p008m.py": "23249f509feed99ef5efc79d695c75349af66aa92192d19edf4b731501814d88",
+    "mutate_p008m.py": "09ea0dc864a2569622bcf7d5ad221b4953b8e8156ba70ed5df9ba5ec7b68de73",
+    "protocol-008M-v1.3-inputs.json": "c3df5986bc28075e6817640d0c28130900ffed5839c14d0dc85bf42e932c9159",
+    "edgar-metadata-plan-008M-v1.3.json": "8d84b4448bd94a735bc32e02cf3f50473b73de1fc706656ef1b502bdbdb67812",
+    "source-contract-008M-v1.3.json": "5274cb361d12492ecff58a6ff6266258634d5977a49b2fff53391bed08603809",
+    "capture_008m.py": "9f2f73c6bd2589fb174848a649626d75eaec0cac18271428b69aba962e41b98d",
+    "run_008m_v13.py": "78ff074e927b121eeb523d5c31b71dcc39d077ea3576e27878462afda2ea2864",
+    "test_capture_008m.py": "ef11f9217fc25a61c3180567b5773b61797707162d4051214120ced47a67a464",
+    "synthetic-tests-008M-v1.3-001.json": "430dbf2d39581c2906a0791e0a12bae0687327ba6a764cdebef66c0056307d4f",
+    "mutation-sensitivity-008M-v1.3-001.json": "84e36b4413ae5864084f018a604e6e81ee45af2e10ac6eb78aff7028743cb45d",
+    "capture-tests-008M-v1.3-001.json": "ce62bddb2ffaad876b7cc7bea7976d5cf075b46a60de74321c656d6272bb7361"
+  },
+  "pins": {
+    "phase1_requests_canonical_sha256": "93175148d9231b8bdd1e19e9a98d2d67df6ca59b50529f38036509235df036ed",
+    "plan_sha256": "8d84b4448bd94a735bc32e02cf3f50473b73de1fc706656ef1b502bdbdb67812",
+    "inputs_sha256": "c3df5986bc28075e6817640d0c28130900ffed5839c14d0dc85bf42e932c9159",
+    "code_sha256": "312734ee54d37c98ab1ddbedb1a02ce9b37215df8741548fbe02a81b63a2bcbb",
+    "capture_sha256": "9f2f73c6bd2589fb174848a649626d75eaec0cac18271428b69aba962e41b98d",
+    "runner_sha256": "78ff074e927b121eeb523d5c31b71dcc39d077ea3576e27878462afda2ea2864"
+  },
+  "preserved_unchanged": {
+    "protocol-008M-v1.2/protocol-008M-v1.2.sha256": "8d1fa5f0f0da3e46f8209c27c3defcf3048cc5388893caefb1c9bc667d9dc654",
+    "protocol-008M-v1.1/protocol-008M-v1.1.sha256": "9f03c507e2b6276924e46115f941521082cf2e5cfeb6037fa23349d9f10230f4",
+    "protocol-008M/protocol-008M.sha256 (v1.0)": "9b52f73c7e11d21c2c84dfefc3bbf5cddd7e0b0eb2ec0ed6b6e0db4f2644d514",
+    "protocol-008.sha256": "6fb0afa9c83846805af9dda0247ad24e6dae7e3638d132c76423692cce38add0"
+  },
+  "changes_from_v1_2": [
+    "R1: watch list and same-issuer role from each primary's KNOWN date (later of EFTS file date and the Eastern date of its latest-candidate acceptance in its own smallest-CIK body); a primary without a readable acceptance there is never known (fails closed)",
+    "R4/R8: item tokens ASCII [1-9].NN; ASCII-only identifier patterns; acceptance years outside 1990-2100 and OverflowError -> DATA_GATE_SUBMISSIONS_SCHEMA",
+    "R5/R6 (capture tool 1.2): privacy stop on a reflected User-Agent or e-mail; error text scrubbed before truncation; watchdog thread ends every request at its deadline and a request still connecting then is never sent; completion condition (every response within 1.2 s) stated",
+    "Note C: run_008m_v13.py writes capture-record-008M.json once after the metadata step; Note D: operator named by role, $HOME paths; Note E: plan2 names the v1.3 receipt contract",
+    "requests, caps, capture rule, timing rule, labels and permanent gates otherwise identical"
+  ],
+  "fixtures": {
+    "checks": 76,
+    "cases": 87,
+    "all_pass": true,
+    "cases_canonical_sha256": "4a46284dc061f91d35d7c49593a5171ce4bf3472c8d7220dad843d73cdca18cd",
+    "runtimes": [
+      {
+        "implementation": "CPython",
+        "libc": "glibc-2.39",
+        "machine": "x86_64",
+        "python": "3.13.18",
+        "system": "Linux",
+        "all_pass": true,
+        "cases_canonical_sha256": "4a46284dc061f91d35d7c49593a5171ce4bf3472c8d7220dad843d73cdca18cd"
+      },
+      {
+        "implementation": "CPython",
+        "libc": "glibc-2.39",
+        "machine": "x86_64",
+        "python": "3.12.3",
+        "system": "Linux",
+        "all_pass": true,
+        "cases_canonical_sha256": "4a46284dc061f91d35d7c49593a5171ce4bf3472c8d7220dad843d73cdca18cd"
+      },
+      {
+        "implementation": "CPython",
+        "libc": "glibc-2.39",
+        "machine": "x86_64",
+        "python": "3.11.18",
+        "system": "Linux",
+        "all_pass": true,
+        "cases_canonical_sha256": "4a46284dc061f91d35d7c49593a5171ce4bf3472c8d7220dad843d73cdca18cd"
+      }
+    ],
+    "identical_case_summaries_across_runtimes": true,
+    "capture_tests": {
+      "checks": 19,
+      "all_pass_by_runtime": {
+        "3.13": true,
+        "3.12": true,
+        "3.11": true
+      }
+    },
+    "note": "Anthropic cloud workspace container, Linux x86_64 glibc 2.39, CPython 3.13.18 / 3.12.3 / 3.11.18 (standard library only). Only the 3.13 results files are stored; the 3.12 and 3.11 case digests are listed above. Mac Linux-VM replay recorded separately at handoff. Not native macOS CPython 3.13.5. Fixture success is not evidence about real data or power."
+  },
+  "mutation_sensitivity": {
+    "mutants": 24,
+    "every_mutant_caught": true,
+    "caught_by_failed_checks": 23,
+    "caught_by_harness_error": 1,
+    "failed_checks_per_mutant": {
+      "acceptance_year_unbounded": 2,
+      "asof_uses_any_primary_of_issuer": 3,
+      "assumed_lag_shortened_to_60_min": 1,
+      "coverage_boundary_ignored": 5,
+      "cutoff_treated_as_22h": 1,
+      "feasibility_v1_1_spacing_only": 1,
+      "file_type_unsanitised": 1,
+      "files_key_optional": 1,
+      "filing_date_consistency_ignored": 7,
+      "impossible_acceptance_crashes": 2,
+      "item_token_regex_v1_2": 3,
+      "item_tokens_unchecked": 6,
+      "phase2_fetches_every_issuer": 5,
+      "receipt_method_optional": 1,
+      "role_from_whole_window": 5,
+      "semantics_gate_disabled": 1,
+      "shard_health_ignored": 5,
+      "shards_v1_1_sum_rule": 2,
+      "single_reading_et_wall_only": 10,
+      "timed_out_ignored": 2,
+      "timing_from_any_fetched_cik": 6,
+      "ua_attestation_ignored": 2,
+      "unmutated": 0,
+      "validator_sha_not_recorded": 1,
+      "watch_list_by_file_date": 3
+    },
+    "generated_world_check_catches_lookahead_mutants": {
+      "watch_list_by_file_date": true,
+      "timing_from_any_fetched_cik": true,
+      "role_from_whole_window": true,
+      "asof_uses_any_primary_of_issuer": true
+    }
+  },
+  "capture_tool_check_without_no_late_send": "a copy of capture_008m.py without the connect-then-check step failed exactly real_watchdog_never_sends_after_deadline (run once by hand while building; not stored)",
+  "author_requests": {
+    "target_filing_or_search_gets": 0,
+    "web_searches_v1_3": 0,
+    "documentation_reads_v1_3": 0,
+    "other_network": "none for v1.3: every capture test uses a server on 127.0.0.1"
+  },
+  "real_outcomes_computed": false,
+  "prices_read": false,
+  "next": "Independent review of v1.3 with protocol-008O v1.1. Then, with the SEC hosts reachable and the operator attending: run_008m_v13.py (Phase 1 -> plan2 -> Phase 2 only if PHASE2_PLAN_READY -> metadata -> capture record). Any DATA GATE stops the stage; no longer collector."
+}

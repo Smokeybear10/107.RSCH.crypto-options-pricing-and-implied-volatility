@@ -1,0 +1,42 @@
+{
+ "SIGHUP": {
+  "STOPPED.json": false,
+  "analysis_decision": "INCOMPLETE (data gate: A provenance/custody)",
+  "capture-record-009.json": false,
+  "capture_dir_exists": true,
+  "child_returncode": -1,
+  "gate_A_problems": [
+   "capture record or plan absent"
+  ],
+  "receipts_written": 36,
+  "second_capture_exit": 2,
+  "second_capture_requests": 0,
+  "signal": "SIGHUP"
+ },
+ "SIGINT_control": {
+  "STOPPED.json": true,
+  "analysis_decision": "INCOMPLETE (data gate: B series)",
+  "capture-record-009.json": true,
+  "capture_dir_exists": true,
+  "child_returncode": -2,
+  "gate_A_problems": [],
+  "receipts_written": 36,
+  "second_capture_exit": 2,
+  "second_capture_requests": 0,
+  "signal": "SIGINT"
+ },
+ "SIGTERM": {
+  "STOPPED.json": false,
+  "analysis_decision": "INCOMPLETE (data gate: A provenance/custody)",
+  "capture-record-009.json": false,
+  "capture_dir_exists": true,
+  "child_returncode": -15,
+  "gate_A_problems": [
+   "capture record or plan absent"
+  ],
+  "receipts_written": 35,
+  "second_capture_exit": 2,
+  "second_capture_requests": 0,
+  "signal": "SIGTERM"
+ }
+}

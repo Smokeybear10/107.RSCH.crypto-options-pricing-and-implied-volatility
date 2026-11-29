@@ -1,0 +1,333 @@
+{
+  "caught_by_failed_checks": 20,
+  "caught_by_harness_error": 1,
+  "every_mutant_caught": true,
+  "protocol_code_sha256": "ae04e4b4deb87aa181a6f0ff646437031e798a87a45fd897238ebdf532a8d9a0",
+  "results": {
+    "asof_uses_any_primary_of_issuer": {
+      "caught_by": "failed_checks",
+      "code_sha256": "bc5d72d800a373d1648ca91cc15f83ce4c156cc129765c3c35fcffefd0a07402",
+      "failed_checks": [
+        "baseline_every_accession_class_and_asof_as_planted",
+        "counts_as_planted"
+      ],
+      "mutation": [
+        {
+          "new": "earlier = [p for p in prim if set(p['ciks'].split(';')) & mine]",
+          "old": "earlier = [p for p in prim if set(p['ciks'].split(';')) & mine and p['_dec'] < r['_dec']]"
+        }
+      ]
+    },
+    "assumed_lag_shortened_to_60_min": {
+      "caught_by": "failed_checks",
+      "code_sha256": "a17a0a77ccc550cb9131fdc9c74b41f8b24911cf18d7378dbd133055174883fc",
+      "failed_checks": [
+        "decision_mapping_edges"
+      ],
+      "mutation": [
+        {
+          "new": "ASSUMED_LAG_S = 3600 ",
+          "old": "ASSUMED_LAG_S = 5400 "
+        }
+      ]
+    },
+    "coverage_boundary_ignored": {
+      "caught_by": "failed_checks",
+      "code_sha256": "374623e481862ce71b229726740ba5b31d91dffed1e8362501e2fc13d98032a5",
+      "failed_checks": [
+        "baseline_every_accession_class_and_asof_as_planted",
+        "denominators_as_planted",
+        "later_primary_cannot_upgrade_earlier_primary_A2",
+        "status_vector_as_planted"
+      ],
+      "mutation": [
+        {
+          "new": "            if True:\n",
+          "old": "            if within:\n"
+        }
+      ]
+    },
+    "cutoff_treated_as_22h": {
+      "caught_by": "harness_error",
+      "code_sha256": "2b480ab24d054e656e3aa655a315248231a017e02473732c9beef3052ebbb11b",
+      "failed_checks": [
+        "TEST_HARNESS_ERROR: AssertionError: reading-robust decision invariant broken at 2025-12-16T17:30:01"
+      ],
+      "mutation": [
+        {
+          "new": "CUTOFF = datetime.time(22, 0, 59)",
+          "old": "CUTOFF = datetime.time(17, 30, 0)"
+        }
+      ]
+    },
+    "feasibility_v1_1_spacing_only": {
+      "caught_by": "failed_checks",
+      "code_sha256": "253240088ed9304976747436cdc999d406e99750eead5e3c26995fa635e57fe4",
+      "failed_checks": [
+        "phase2_feasibility_equals_capture_rule"
+      ],
+      "mutation": [
+        {
+          "new": "    need = BUDGET['spacing_s'] * (n2 - 1) + 1e-9",
+          "old": "    need = CAPTURE_RULE['spacing_s'] * (n2 - 1) + CAPTURE_RULE['request_deadline_s']"
+        }
+      ]
+    },
+    "file_type_unsanitised": {
+      "caught_by": "failed_checks",
+      "code_sha256": "10d0d5196e9f2788fa617a76bd01d6f0e50b9c24edb6489b091add35f5b0ba9b",
+      "failed_checks": [
+        "file_type_newline_cannot_split_table"
+      ],
+      "mutation": [
+        {
+          "new": "        doc = {'id': h['_id'], 'file_type': ft.replace(',', ' ').replace(';', ' ').strip()}",
+          "old": "        doc = {'id': h['_id'], 'file_type': ' '.join(re.sub(r'[^\\x20-\\x7e]|[,;\"]', ' ', ft).split())}"
+        }
+      ]
+    },
+    "files_key_optional": {
+      "caught_by": "failed_checks",
+      "code_sha256": "deb037810b416c1c9306aee22330dd7536724507d4a0856aacb66e5d2953426d",
+      "failed_checks": [
+        "gate_files_key_missing"
+      ],
+      "mutation": [
+        {
+          "new": "    if not isinstance(fil.get('files', []), list):",
+          "old": "    if 'files' not in fil or not isinstance(fil['files'], list):"
+        },
+        {
+          "new": "    files = fil.get('files', [])\n",
+          "old": "    files = fil['files']\n"
+        }
+      ]
+    },
+    "filing_date_consistency_ignored": {
+      "caught_by": "failed_checks",
+      "code_sha256": "c6b8a544c44497116e8c46f086483ff0318a5812afcd2e33b7afc62e1071607d",
+      "failed_checks": [
+        "baseline_every_accession_class_and_asof_as_planted",
+        "classes_by_reading_as_planted",
+        "counts_as_planted",
+        "denominators_as_planted",
+        "oracle_agrees_every_timed_row",
+        "utc_encoding_oracle_agrees_no_reading_chosen"
+      ],
+      "mutation": [
+        {
+          "new": "        return ('REG', decision_for(u))",
+          "old": "        return ('REG', decision_for(u)) if fd == wall.date() else (A_ADJ, None)"
+        }
+      ]
+    },
+    "impossible_acceptance_crashes": {
+      "caught_by": "failed_checks",
+      "code_sha256": "8dc2574ea5e598126ab99492611ec1e1695b6964c76e94173b913952673c803e",
+      "failed_checks": [
+        "gate_acceptance_feb30",
+        "gate_acceptance_hour24"
+      ],
+      "mutation": [
+        {
+          "new": "    except OverflowError:",
+          "old": "    except ValueError:                                  # e.g. 2025-02-30 or 24:00:00: a schema problem, never a crash (F4)"
+        }
+      ]
+    },
+    "item_tokens_unchecked": {
+      "caught_by": "failed_checks",
+      "code_sha256": "41b1aaf24cd0bf7e18d6c6da8f4108702abf775715be1a4fb8fe324eb3b7707d",
+      "failed_checks": [
+        "gate_items_comma_joined",
+        "gate_items_empty",
+        "invariants_all_cases"
+      ],
+      "mutation": [
+        {
+          "new": "        if False:\n",
+          "old": "        if not nitems or any(ITEM_TOKEN_RE.fullmatch(x) is None for x in nitems):\n"
+        }
+      ]
+    },
+    "phase2_fetches_every_issuer": {
+      "caught_by": "failed_checks",
+      "code_sha256": "9fe95623fdafb459274335c8f2193b95cc439ed8c11d0ee591ca9949cdf0de28",
+      "failed_checks": [
+        "coverage_unknown_not_replaced",
+        "event_class_gate_counts_primary_documents",
+        "no_primary_universe_valid",
+        "phase2_plan_exact_allowlisted_min_cik_per_primary",
+        "unplanned_phase2_retrieval_gates"
+      ],
+      "mutation": [
+        {
+          "new": "    fetch = sorted(set(a['ciks'][0] for a in acc.values()))",
+          "old": "    fetch = sorted(set(a['ciks'][0] for a in acc.values() if a['primary']))"
+        }
+      ]
+    },
+    "receipt_method_optional": {
+      "caught_by": "failed_checks",
+      "code_sha256": "1886a2361651c39fd3cc1f39f203b17792e318eb8eb32150411ffe9a7d4a8cb8",
+      "failed_checks": [
+        "gate_receipt_no_method"
+      ],
+      "mutation": [
+        {
+          "new": "    if rec.get('method', 'GET') != 'GET':",
+          "old": "    if rec.get('method') != 'GET':"
+        }
+      ]
+    },
+    "role_from_whole_window": {
+      "caught_by": "failed_checks",
+      "code_sha256": "04cfbeab96bd0001f47eb5399275571fbed1cc8e3133e5f649b3d1d55c0d56e8",
+      "failed_checks": [
+        "baseline_every_accession_class_and_asof_as_planted",
+        "counts_as_planted",
+        "denominators_as_planted"
+      ],
+      "mutation": [
+        {
+          "new": "ROLE_CS if any(c in cik_from for c in a['ciks']) else ROLE_CO",
+          "old": "ROLE_CS if any(cik_from.get(c, NEVER) < fd for c in a['ciks']) else ROLE_CO"
+        }
+      ]
+    },
+    "semantics_gate_disabled": {
+      "caught_by": "failed_checks",
+      "code_sha256": "9c9a5d2b9645ddb40acdc1139805391ca79203d62bb4efeef7d3bf8829c64824",
+      "failed_checks": [
+        "implausible_semantics_gate"
+      ],
+      "mutation": [
+        {
+          "new": "    elif False:",
+          "old": "    elif best * 100 < DIAG['inside_min_pct'] * n:"
+        }
+      ]
+    },
+    "shard_health_ignored": {
+      "caught_by": "failed_checks",
+      "code_sha256": "39575d1ed224f905fa506d68e422c253057738663967007a5431c4e6feeae675",
+      "failed_checks": [
+        "gate_shard_failed",
+        "gate_shard_failures_listed",
+        "gate_shard_sum",
+        "gate_shards_impossible",
+        "gate_shards_missing"
+      ],
+      "mutation": [
+        {
+          "new": "        sp = None\n",
+          "old": "        sp = shards_problem(data.get('_shards'))\n"
+        }
+      ]
+    },
+    "shards_v1_1_sum_rule": {
+      "caught_by": "failed_checks",
+      "code_sha256": "d9fab2f3f281b45171992d4025ffe2eb9481842d275b0856fc46f1f11d6dcba7",
+      "failed_checks": [
+        "gate_shards_impossible",
+        "shards_skipped_counted_as_successful_accepted"
+      ],
+      "mutation": [
+        {
+          "new": "    if sh['successful'] + sk != sh['total']:",
+          "old": "    if sh['successful'] != sh['total'] or not 0 <= sk <= sh['successful']:"
+        }
+      ]
+    },
+    "single_reading_et_wall_only": {
+      "caught_by": "failed_checks",
+      "code_sha256": "fdac7107070b4b2deae25292d3ac6cf2413e7bfe8fbd4dec7bb4a911836ad8bf",
+      "failed_checks": [
+        "ambiguous_world_classified_without_choosing",
+        "baseline_every_accession_class_and_asof_as_planted",
+        "calendar_robust_window_edges_and_margin",
+        "classes_by_reading_as_planted",
+        "counts_as_planted",
+        "decision_mapping_edges",
+        "denominators_as_planted",
+        "oracle_agrees_every_timed_row",
+        "status_vector_as_planted",
+        "utc_encoding_oracle_agrees_no_reading_chosen"
+      ],
+      "mutation": [
+        {
+          "new": "READINGS = (R_ET,)",
+          "old": "READINGS = (R_ET, R_EST, R_UTC)"
+        }
+      ]
+    },
+    "timed_out_ignored": {
+      "caught_by": "failed_checks",
+      "code_sha256": "af975d68e0de841ade23e776aefef6c40185922e706071896e778fe3c650fa75",
+      "failed_checks": [
+        "gate_timed_out",
+        "gate_timed_out_missing"
+      ],
+      "mutation": [
+        {
+          "new": "        if False:\n",
+          "old": "        if to is not False:\n"
+        }
+      ]
+    },
+    "timing_from_any_fetched_cik": {
+      "caught_by": "failed_checks",
+      "code_sha256": "67ab433fa5b42322ae8b5a72429f0511cbbf6e31bbf63f097f70f729da832d81",
+      "failed_checks": [
+        "later_primary_cannot_upgrade_earlier_primary_A2",
+        "later_primary_changes_no_earlier_row_A1",
+        "prefix_invariance_rows_before_cutoff_identical"
+      ],
+      "mutation": [
+        {
+          "new": "        cands = [c for c in a['ciks'] if c in fetched]",
+          "old": "        cands = [c for c in a['ciks'] if c in fetched and (watch_from.get(c, NEVER) < fd or (a['primary'] and c == a['ciks'][0]))]"
+        }
+      ]
+    },
+    "ua_attestation_ignored": {
+      "caught_by": "failed_checks",
+      "code_sha256": "73b05de14e7d862012389e1f5eb52228118495b9d36408bd43a4c722c992f0be",
+      "failed_checks": [
+        "gate_phase1_ua_missing",
+        "gate_phase2_ua_missing"
+      ],
+      "mutation": [
+        {
+          "new": "    if False:",
+          "old": "    if rec.get('user_agent_declared') is not True:"
+        }
+      ]
+    },
+    "unmutated": {
+      "caught_by": null,
+      "code_sha256": "ae04e4b4deb87aa181a6f0ff646437031e798a87a45fd897238ebdf532a8d9a0",
+      "failed_checks": [],
+      "mutation": null
+    },
+    "validator_sha_not_recorded": {
+      "caught_by": "failed_checks",
+      "code_sha256": "f7b306fab9114b8cadc1f62336a9ef6470176fce99ee482a91c6261d6ce98dd5",
+      "failed_checks": [
+        "outputs_record_validator_sha256"
+      ],
+      "mutation": [
+        {
+          "new": "",
+          "old": "'code_sha256': sha_file(os.path.abspath(__file__)),"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "machine": "x86_64",
+    "python": "3.13.18",
+    "system": "Linux"
+  },
+  "what": "Protocol 008-M v1.2 fixture sensitivity: seeded mutants of p008m.py against test_p008m.py"
+}

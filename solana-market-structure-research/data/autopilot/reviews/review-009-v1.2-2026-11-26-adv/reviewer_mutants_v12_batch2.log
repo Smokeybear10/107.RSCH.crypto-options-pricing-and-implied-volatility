@@ -1,0 +1,5 @@
+{"kind": "p009", "mutant": "fred_blank_not_missing", "caught": false, "how": "failed checks", "where": null, "failed": []}
+
+real	3m7.938s
+user	2m51.781s
+sys	0m9.919s

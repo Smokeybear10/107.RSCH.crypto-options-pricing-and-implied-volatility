@@ -1,0 +1,155 @@
+{
+ "W0_without_P": {
+  "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+  "phase2_requests": [
+   "0001900070"
+  ],
+  "plan2": "PHASE2_PLAN_READY",
+  "rows": {
+   "C": {
+    "asof_comparator": "UNRESOLVED_AVAILABILITY",
+    "availability": "UNRESOLVED_NOT_FETCHED",
+    "classes_by_reading": "",
+    "decision_utc": "",
+    "earlier_resolved_primaries": "",
+    "fetch_cik": "",
+    "role": "COMPARATOR_SAME_ISSUER_CANDIDATE",
+    "submissions": "NOT_FETCHED"
+   },
+   "P0": {
+    "asof_comparator": "",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "classes_by_reading": "ET:REG|EST:REG|UTC:REG",
+    "decision_utc": "2025-05-02T00:00:00Z",
+    "earlier_resolved_primaries": "",
+    "fetch_cik": "0001900070",
+    "role": "PRIMARY_PROXY_3_02",
+    "submissions": "FOUND"
+   }
+  }
+ },
+ "W1_with_P": {
+  "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+  "phase2_requests": [
+   "0001900070",
+   "0001900071"
+  ],
+  "plan2": "PHASE2_PLAN_READY",
+  "rows": {
+   "C": {
+    "asof_comparator": "UNRESOLVED_AVAILABILITY",
+    "availability": "UNRESOLVED_NOT_FETCHED",
+    "classes_by_reading": "",
+    "decision_utc": "",
+    "earlier_resolved_primaries": "",
+    "fetch_cik": "",
+    "role": "COMPARATOR_SAME_ISSUER_CANDIDATE",
+    "submissions": "NOT_FETCHED"
+   },
+   "P": {
+    "asof_comparator": "",
+    "availability": "UNRESOLVED_FILING_DATE_ADJUSTED_OR_INCONSISTENT",
+    "classes_by_reading": "ET:ADJ|EST:ADJ|UTC:ADJ",
+    "decision_utc": "",
+    "earlier_resolved_primaries": "",
+    "fetch_cik": "0001900071",
+    "role": "PRIMARY_PROXY_3_02",
+    "submissions": "FOUND"
+   },
+   "P0": {
+    "asof_comparator": "",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "classes_by_reading": "ET:REG|EST:REG|UTC:REG",
+    "decision_utc": "2025-05-02T00:00:00Z",
+    "earlier_resolved_primaries": "",
+    "fetch_cik": "0001900070",
+    "role": "PRIMARY_PROXY_3_02",
+    "submissions": "FOUND"
+   }
+  }
+ },
+ "W2_noP0_without_P": {
+  "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+  "phase2_requests": [
+   "0001900072"
+  ],
+  "plan2": "PHASE2_PLAN_READY",
+  "rows": {
+   "C": {
+    "asof_comparator": "",
+    "availability": "NOT_TIMED_OUT_OF_PHASE2_SCOPE",
+    "classes_by_reading": "",
+    "decision_utc": "",
+    "earlier_resolved_primaries": "",
+    "fetch_cik": "",
+    "role": "COMPARATOR_NO_EARLIER_PRIMARY_UNTIMED",
+    "submissions": "UNTIMED"
+   },
+   "Z": {
+    "asof_comparator": "",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "classes_by_reading": "ET:REG|EST:REG|UTC:REG",
+    "decision_utc": "2025-04-02T00:00:00Z",
+    "earlier_resolved_primaries": "",
+    "fetch_cik": "0001900072",
+    "role": "PRIMARY_PROXY_3_02",
+    "submissions": "FOUND"
+   }
+  }
+ },
+ "W3_noP0_with_P": {
+  "metadata": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+  "phase2_requests": [
+   "0001900071",
+   "0001900072"
+  ],
+  "plan2": "PHASE2_PLAN_READY",
+  "rows": {
+   "C": {
+    "asof_comparator": "",
+    "availability": "NOT_TIMED_OUT_OF_PHASE2_SCOPE",
+    "classes_by_reading": "",
+    "decision_utc": "",
+    "earlier_resolved_primaries": "",
+    "fetch_cik": "",
+    "role": "COMPARATOR_NO_EARLIER_PRIMARY_UNTIMED",
+    "submissions": "UNTIMED"
+   },
+   "P": {
+    "asof_comparator": "",
+    "availability": "UNRESOLVED_FILING_DATE_ADJUSTED_OR_INCONSISTENT",
+    "classes_by_reading": "ET:ADJ|EST:ADJ|UTC:ADJ",
+    "decision_utc": "",
+    "earlier_resolved_primaries": "",
+    "fetch_cik": "0001900071",
+    "role": "PRIMARY_PROXY_3_02",
+    "submissions": "FOUND"
+   },
+   "Z": {
+    "asof_comparator": "",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "classes_by_reading": "ET:REG|EST:REG|UTC:REG",
+    "decision_utc": "2025-04-02T00:00:00Z",
+    "earlier_resolved_primaries": "",
+    "fetch_cik": "0001900072",
+    "role": "PRIMARY_PROXY_3_02",
+    "submissions": "FOUND"
+   }
+  }
+ },
+ "verdict": {
+  "C_changes_when_P_added_W0_to_W1": {},
+  "C_changes_when_P_added_W2_to_W3": {},
+  "P_row_in_W1": {
+   "asof_comparator": "",
+   "availability": "UNRESOLVED_FILING_DATE_ADJUSTED_OR_INCONSISTENT",
+   "classes_by_reading": "ET:ADJ|EST:ADJ|UTC:ADJ",
+   "decision_utc": "",
+   "earlier_resolved_primaries": "",
+   "fetch_cik": "0001900071",
+   "role": "PRIMARY_PROXY_3_02",
+   "submissions": "FOUND"
+  },
+  "note": "C decides 2025-06-04T00:00Z. P is accepted 2025-06-10 12:00 ET (assumed public 2025-06-10 17:30Z), six days after C's decision, yet P's backward-adjusted file date 2025-06-02 < 2025-06-03 puts B on C's watch list."
+ }
+}

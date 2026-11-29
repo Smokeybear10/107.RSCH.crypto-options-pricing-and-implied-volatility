@@ -1,0 +1,127 @@
+--- protocol-008M-v1.3/p008m.py
++++ protocol-008M-v1.4/p008m.py
+@@ -1,7 +1,14 @@
+ #!/usr/bin/env python3
+-"""Protocol 008-M v1.3: metadata-only source/measurement repair of protocol 008 (SOL-treasury Item 3.02 8-K filings).
+-
+-v1.3 answers the independent review of v1.2 (autopilot/reviews/review-008M-v1.2-008O-2026-11-21.md):
++"""Protocol 008-M v1.4: metadata-only source/measurement repair of protocol 008 (SOL-treasury Item 3.02 8-K filings).
++
++v1.4 answers the independent review of v1.3 and 008-O v1.1 (autopilot/reviews/review-008M-v1.3-008O-v1.1-2026-11-21.md):
++  F1  every fetched submissions body of an accession's CIKs must agree about it, whether or not that body may time it. Two
++      bodies holding different rows, or one holding it while another lacks it inside its own coverage, gates the whole stage
++      (DATA_GATE_SUBMISSIONS_DISAGREE) unless the row is already UNRESOLVED_SOURCE_CONFLICT. The check selects no rows. Whether
++      a primary is known still depends on its own CIK's current recent response; that dependence now only fails closed.
++  F8  the body cik must be an integer or an ASCII digit string.
++  F2, F5, F6 and F7 are repaired in capture_008m.py 1.3 and run_008m_v14.py.
++v1.3 answered the independent review of v1.2 (autopilot/reviews/review-008M-v1.2-008O-2026-11-21.md):
+   R1  the prior-only rule no longer trusts filing dates, which Rule 13(b) can move before the acceptance. A primary enters the
+       watch list, and gives the same-issuer role, from its KNOWN date: the later of its EFTS file date and the Eastern date of
+       its latest-candidate acceptance, read from its own smallest-CIK body. A primary whose acceptance cannot be read there
+@@ -25,7 +32,8 @@
+   F6  plan2 uses the capture tool's feasibility rule (1.2 s spacing per request plus one 20 s request deadline).
+ v1.1 answered root's handoff review (root-source-handoff-review-008M-001.json): no acceptance-time zone is chosen or inferred
+ for classification; older accessions outside one recent-submissions response stay UNKNOWN; per-row statuses and full
+-denominators. v1.0, v1.1 and v1.2 are preserved unchanged in protocol-008M/, protocol-008M-v1.1/ and protocol-008M-v1.2/.
++denominators. v1.0-v1.3 are preserved unchanged in protocol-008M/, protocol-008M-v1.1/, protocol-008M-v1.2/ and
++protocol-008M-v1.3/.
+ 
+ Reads no price and computes no feature, threshold, coefficient, return or PnL. It validates root's bounded EDGAR metadata
+ capture and writes either an exact Phase-2 request plan, a per-accession metadata table with explicit statuses, or a precise
+@@ -44,8 +52,8 @@
+ the same filing date and the same decision; it then gets an ASSUMED (unverified) lag. Every other row is UNRESOLVED or UNKNOWN.
+ 
+ usage:
+-  python -B -I p008m.py plan2          --data-root DATA_ROOT --inputs protocol-008M-v1.3-inputs.json --out NEW_DIR
+-  python -B -I p008m.py metadata       --data-root DATA_ROOT --inputs protocol-008M-v1.3-inputs.json --out NEW_DIR
++  python -B -I p008m.py plan2          --data-root DATA_ROOT --inputs protocol-008M-v1.4-inputs.json --out NEW_DIR
++  python -B -I p008m.py metadata       --data-root DATA_ROOT --inputs protocol-008M-v1.4-inputs.json --out NEW_DIR
+   python -B -I p008m.py calendar-check --out NEW_DIR
+ """
+ import datetime
+@@ -56,7 +64,7 @@
+ import re
+ import sys
+ 
+-VERSION = 'p008m-1.3'
++VERSION = 'p008m-1.4'
+ PROTOCOL = '008M'
+ UTC = datetime.timezone.utc
+ TD = datetime.timedelta
+@@ -147,7 +155,16 @@
+                           'is the later of the primary\'s EFTS file date and the Eastern date of its latest-candidate acceptance, '
+                           'read from its own smallest-CIK body; a primary whose acceptance cannot be read there puts no CIK on the '
+                           'watch list. Filing dates alone are never trusted for ordering: Rule 13(b) can move them before the '
+-                          'acceptance. Bodies fetched because of later primaries are never used for earlier rows.'),
++                          'acceptance. Bodies fetched because of later primaries never time an earlier row; only the '
++                          'stage-wide body-agreement check reads every fetched body.'),
++    'known_status_coverage': ('Whether a primary is known depends on whether its own CIK\'s current recent response still holds '
++                              'it, and so on how many filings that CIK made later. When a primary drops out of it, rows that '
++                              'would have used it lose a timing source or a role (fails closed); any disagreement between '
++                              'bodies that it would have revealed gates the stage instead (body_agreement).'),
++    'body_agreement': ('Every fetched submissions body of an accession\'s CIKs must agree about that accession: equal rows, and '
++                       'no body that lacks it inside its own coverage while another holds it. Otherwise the stage stops with '
++                       'DATA_GATE_SUBMISSIONS_DISAGREE, unless the row is already UNRESOLVED_SOURCE_CONFLICT. Stage-wide: it '
++                       'selects no rows.'),
+     'selection_not_as_of': ('Inherent current-vintage selection, disclosed not removed: the EFTS index, item lists and filing dates '
+                             'are as of the capture date, and whether an accession lies inside one recent-submissions response '
+                             'depends on how many filings its issuer made later. The REGULAR subset is therefore not an as-of '
+@@ -662,9 +679,10 @@
+         schema.append('%s: top level is not an object' % tag)
+         return None, None
+     c = data.get('cik')
+-    try:
+-        same = int(str(c)) == int(cik10) and not isinstance(c, bool)
+-    except ValueError:
++    try:                               # an integer, or an ASCII digit string (F8)
++        same = ((isinstance(c, int) and not isinstance(c, bool)) or (isinstance(c, str) and re.fullmatch(r'[0-9]{1,10}', c) is not None)) \
++            and int(c) == int(cik10)
++    except (ValueError, TypeError):
+         same = False
+     if not same:
+         schema.append('%s: body cik %r != requested CIK %s (mismatched issuer)' % (tag, c, cik10))
+@@ -905,6 +923,25 @@
+     for r in table.values():
+         r.pop('_dec', None)
+     return table
++
++
++def body_disagreements(acc, rows_by_cik, cov_by_cik, table):
++    """F1 (v1.4): the fetched bodies of an accession's CIKs must agree about it, whether or not they may time it. A
++    disagreement gates the stage unless the row is already UNRESOLVED_SOURCE_CONFLICT. Stage-wide: no row is selected."""
++    out = []
++    for adsh in sorted(acc):
++        a = acc[adsh]
++        fetched = [c for c in a['ciks'] if c in rows_by_cik]
++        held = {c: rows_by_cik[c][adsh] for c in fetched if adsh in rows_by_cik[c]}
++        if len(fetched) < 2 or not held or table[adsh]['availability'] == A_CONFLICT:
++            continue
++        lacking = [c for c in fetched if c not in held and (cov_by_cik[c]['complete_per_api'] or (
++            cov_by_cik[c]['recent_min_filing_date'] is not None and a['file_date'] > cov_by_cik[c]['recent_min_filing_date']))]
++        if len(set(canonical(x) for x in held.values())) > 1:
++            out.append('%s: the bodies of CIKs %s hold different rows' % (adsh, ';'.join(sorted(held))))
++        elif lacking:
++            out.append('%s: held by CIK %s but missing inside the coverage of CIK %s' % (adsh, ';'.join(sorted(held)), ';'.join(lacking)))
++    return out
+ 
+ 
+ def tally(table):
+@@ -1018,6 +1055,9 @@
+     unsafe = unsafe_cells(table)
+     if unsafe:
+         return gate(st, 'DATA_GATE_ENUMERATION_SCHEMA', 'D3_table_cells', unsafe), None
++    disagree = body_disagreements(acc, rows_by_cik, cov, table)
++    if disagree:
++        return gate(st, 'DATA_GATE_SUBMISSIONS_DISAGREE', 'D4_body_agreement', disagree[:50]), None
+     st['counts'] = tally(table)
+     st['denominators'] = denominators(table, st['enumeration'])
+     st['status'] = ('METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY' if st['counts']['resolved_primary_accessions'] > 0
+@@ -1098,7 +1138,7 @@
+             'requests': reqs, 'requests_canonical_sha256': sha_text(canonical(reqs)),
+             'limits': st.get('residual_caps'), 'run_dir': cfg['phase2_run_dir'],
+             'allowed_origin': 'https://data.sec.gov (path ^/submissions/CIK[0-9]{10}\\.json$)',
+-            'receipt_contract': 'identical to Phase 1 (edgar-metadata-plan-008M-v1.3.json receipt_contract, method required), index restarting at 0',
++            'receipt_contract': 'identical to Phase 1 (edgar-metadata-plan-008M-v1.4.json receipt_contract, method required), index restarting at 0',
+             'derived_from': {k: v for k, v in sorted(digests.items()) if k.startswith(cfg['phase1_run_dir'])}}
+     if 'phase2_requests_beyond_budget_NOT_TO_EXECUTE' in st:
+         plan['requests_beyond_budget_NOT_TO_EXECUTE'] = st['phase2_requests_beyond_budget_NOT_TO_EXECUTE']

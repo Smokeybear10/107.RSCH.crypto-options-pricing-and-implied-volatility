@@ -1,0 +1,383 @@
+{
+  "accepted": true,
+  "baseline_and_primary_means": {
+    "btcmom": {
+      "mean_r": 0.04792403519656512,
+      "scheduled": 31,
+      "signal_days": 113
+    },
+    "primary": {
+      "mean_r": 0.022070527047855427,
+      "scheduled": 78,
+      "signal_days": 351
+    },
+    "solmom": {
+      "mean_r": 0.01949012266643211,
+      "scheduled": 35,
+      "signal_days": 119
+    }
+  },
+  "cash_static_scenarios": {
+    "btcmom.S0.1000": {
+      "exposure_fraction": 0.1715415019762846,
+      "final": 3472.1647524653645,
+      "max_drawdown_daily_marks": -0.28236096102682195,
+      "max_drawdown_trade_closes": -0.2635417558965065,
+      "mean_cost_per_side_bps": 0.0,
+      "round_trips": 31,
+      "round_trips_per_year": 9.000596184419713,
+      "total_return": 2.4721647524653645,
+      "traded_notional": 142986.28384601104
+    },
+    "btcmom.S0.10000": {
+      "exposure_fraction": 0.1715415019762846,
+      "final": 34721.64752465364,
+      "max_drawdown_daily_marks": -0.28236096102682195,
+      "max_drawdown_trade_closes": -0.26354175589650664,
+      "mean_cost_per_side_bps": 0.0,
+      "round_trips": 31,
+      "round_trips_per_year": 9.000596184419713,
+      "total_return": 2.4721647524653645,
+      "traded_notional": 1429862.8384601101
+    },
+    "btcmom.S1.1000": {
+      "exposure_fraction": 0.1715415019762846,
+      "final": 3263.3269987616013,
+      "max_drawdown_daily_marks": -0.2909254228438526,
+      "max_drawdown_trade_closes": -0.2664831730685523,
+      "mean_cost_per_side_bps": 10.0,
+      "round_trips": 31,
+      "round_trips_per_year": 9.000596184419713,
+      "total_return": 2.263326998761601,
+      "traded_notional": 137996.20054334274
+    },
+    "btcmom.S1.10000": {
+      "exposure_fraction": 0.1715415019762846,
+      "final": 32633.26998761601,
+      "max_drawdown_daily_marks": -0.2909254228438527,
+      "max_drawdown_trade_closes": -0.2664831730685524,
+      "mean_cost_per_side_bps": 10.0,
+      "round_trips": 31,
+      "round_trips_per_year": 9.000596184419713,
+      "total_return": 2.263326998761601,
+      "traded_notional": 1379962.0054334274
+    },
+    "btcmom.S3.1000": {
+      "exposure_fraction": 0.1715415019762846,
+      "final": 2361.22761338487,
+      "max_drawdown_daily_marks": -0.3339697342117238,
+      "max_drawdown_trade_closes": -0.28163676460711917,
+      "mean_cost_per_side_bps": 62.0,
+      "round_trips": 31,
+      "round_trips_per_year": 9.000596184419713,
+      "total_return": 1.36122761338487,
+      "traded_notional": 115203.44582177942
+    },
+    "btcmom.S3.10000": {
+      "exposure_fraction": 0.1715415019762846,
+      "final": 23612.27613384873,
+      "max_drawdown_daily_marks": -0.3339697342117234,
+      "max_drawdown_trade_closes": -0.28163676460711917,
+      "mean_cost_per_side_bps": 62.0,
+      "round_trips": 31,
+      "round_trips_per_year": 9.000596184419713,
+      "total_return": 1.361227613384873,
+      "traded_notional": 1152034.4582177952
+    },
+    "buyhold.S0.1000": {
+      "exposure_fraction": 0.9992094861660079,
+      "final": 3909.7888675623803,
+      "max_drawdown_daily_marks": -0.7598189064737066,
+      "max_drawdown_trade_closes": 0.0,
+      "mean_cost_per_side_bps": 0.0,
+      "round_trips": 1,
+      "round_trips_per_year": 0.29034181240063595,
+      "total_return": 2.9097888675623804,
+      "traded_notional": 4909.78886756238
+    },
+    "buyhold.S0.10000": {
+      "exposure_fraction": 0.9992094861660079,
+      "final": 39097.888675623806,
+      "max_drawdown_daily_marks": -0.7598189064737066,
+      "max_drawdown_trade_closes": 0.0,
+      "mean_cost_per_side_bps": 0.0,
+      "round_trips": 1,
+      "round_trips_per_year": 0.29034181240063595,
+      "total_return": 2.9097888675623804,
+      "traded_notional": 49097.888675623806
+    },
+    "buyhold.S1.1000": {
+      "exposure_fraction": 0.9992094861660079,
+      "final": 3901.973199616123,
+      "max_drawdown_daily_marks": -0.7598189064737066,
+      "max_drawdown_trade_closes": 0.0,
+      "mean_cost_per_side_bps": 10.0,
+      "round_trips": 1,
+      "round_trips_per_year": 0.29034181240063595,
+      "total_return": 2.901973199616123,
+      "traded_notional": 4905.8790786948175
+    },
+    "buyhold.S1.10000": {
+      "exposure_fraction": 0.9992094861660079,
+      "final": 39019.73199616123,
+      "max_drawdown_daily_marks": -0.7598189064737066,
+      "max_drawdown_trade_closes": 0.0,
+      "mean_cost_per_side_bps": 10.0,
+      "round_trips": 1,
+      "round_trips_per_year": 0.29034181240063595,
+      "total_return": 2.901973199616123,
+      "traded_notional": 49058.79078694818
+    },
+    "buyhold.S3.1000": {
+      "exposure_fraction": 0.9992094861660079,
+      "final": 3861.4577778886764,
+      "max_drawdown_daily_marks": -0.7598189064737066,
+      "max_drawdown_trade_closes": 0.0,
+      "mean_cost_per_side_bps": 62.0,
+      "round_trips": 1,
+      "round_trips_per_year": 0.29034181240063595,
+      "total_return": 2.8614577778886763,
+      "traded_notional": 4885.548176583494
+    },
+    "buyhold.S3.10000": {
+      "exposure_fraction": 0.9992094861660079,
+      "final": 38614.577778886756,
+      "max_drawdown_daily_marks": -0.7598189064737066,
+      "max_drawdown_trade_closes": 0.0,
+      "mean_cost_per_side_bps": 62.0,
+      "round_trips": 1,
+      "round_trips_per_year": 0.29034181240063595,
+      "total_return": 2.861457777888676,
+      "traded_notional": 48855.481765834935
+    },
+    "primary.S0.1000": {
+      "exposure_fraction": 0.4316205533596838,
+      "final": 2728.3417874144357,
+      "max_drawdown_daily_marks": -0.6588040494347909,
+      "max_drawdown_trade_closes": -0.6545998119299363,
+      "mean_cost_per_side_bps": 0.0,
+      "round_trips": 78,
+      "round_trips_per_year": 22.646661367249603,
+      "total_return": 1.7283417874144358,
+      "traded_notional": 717049.7596510565
+    },
+    "primary.S0.10000": {
+      "exposure_fraction": 0.4316205533596838,
+      "final": 27283.41787414435,
+      "max_drawdown_daily_marks": -0.658804049434791,
+      "max_drawdown_trade_closes": -0.6545998119299364,
+      "mean_cost_per_side_bps": 0.0,
+      "round_trips": 78,
+      "round_trips_per_year": 22.646661367249603,
+      "total_return": 1.728341787414435,
+      "traded_notional": 7170497.596510563
+    },
+    "primary.S1.1000": {
+      "exposure_fraction": 0.4316205533596838,
+      "final": 2334.0757042178257,
+      "max_drawdown_daily_marks": -0.6790047174282099,
+      "max_drawdown_trade_closes": -0.6747241179157187,
+      "mean_cost_per_side_bps": 10.0,
+      "round_trips": 78,
+      "round_trips_per_year": 22.646661367249603,
+      "total_return": 1.3340757042178257,
+      "traded_notional": 661493.5765658102
+    },
+    "primary.S1.10000": {
+      "exposure_fraction": 0.4316205533596838,
+      "final": 23340.757042178222,
+      "max_drawdown_daily_marks": -0.6790047174282101,
+      "max_drawdown_trade_closes": -0.674724117915719,
+      "mean_cost_per_side_bps": 10.0,
+      "round_trips": 78,
+      "round_trips_per_year": 22.646661367249603,
+      "total_return": 1.3340757042178222,
+      "traded_notional": 6614935.765658096
+    },
+    "primary.S3.1000": {
+      "exposure_fraction": 0.4316205533596838,
+      "final": 1034.0501230388566,
+      "max_drawdown_daily_marks": -0.811536862762919,
+      "max_drawdown_trade_closes": -0.8127053342137889,
+      "mean_cost_per_side_bps": 62.0,
+      "round_trips": 78,
+      "round_trips_per_year": 22.646661367249603,
+      "total_return": 0.03405012303885657,
+      "traded_notional": 444334.3447615591
+    },
+    "primary.S3.10000": {
+      "exposure_fraction": 0.4316205533596838,
+      "final": 10340.501230388574,
+      "max_drawdown_daily_marks": -0.811536862762919,
+      "max_drawdown_trade_closes": -0.8127053342137889,
+      "mean_cost_per_side_bps": 62.0,
+      "round_trips": 78,
+      "round_trips_per_year": 22.646661367249603,
+      "total_return": 0.03405012303885746,
+      "traded_notional": 4443343.447615594
+    },
+    "primary_delay.S0.1000": {
+      "exposure_fraction": 0.4316205533596838,
+      "final": 3828.510946495062,
+      "max_drawdown_daily_marks": -0.5488110144814544,
+      "max_drawdown_trade_closes": -0.48117790047922604,
+      "mean_cost_per_side_bps": 0.0,
+      "round_trips": 78,
+      "round_trips_per_year": 22.646661367249603,
+      "total_return": 2.828510946495062,
+      "traded_notional": 620625.6931258496
+    },
+    "primary_delay.S0.10000": {
+      "exposure_fraction": 0.4316205533596838,
+      "final": 38285.109464950554,
+      "max_drawdown_daily_marks": -0.5488110144814546,
+      "max_drawdown_trade_closes": -0.48117790047922626,
+      "mean_cost_per_side_bps": 0.0,
+      "round_trips": 78,
+      "round_trips_per_year": 22.646661367249603,
+      "total_return": 2.8285109464950553,
+      "traded_notional": 6206256.93125849
+    },
+    "primary_delay.S1.1000": {
+      "exposure_fraction": 0.4316205533596838,
+      "final": 3275.2620748496843,
+      "max_drawdown_daily_marks": -0.555976147418124,
+      "max_drawdown_trade_closes": -0.49449999909949915,
+      "mean_cost_per_side_bps": 10.0,
+      "round_trips": 78,
+      "round_trips_per_year": 22.646661367249603,
+      "total_return": 2.2752620748496843,
+      "traded_notional": 568852.2756071897
+    },
+    "primary_delay.S1.10000": {
+      "exposure_fraction": 0.4316205533596838,
+      "final": 32752.620748496818,
+      "max_drawdown_daily_marks": -0.5559761474181242,
+      "max_drawdown_trade_closes": -0.4944999990994995,
+      "mean_cost_per_side_bps": 10.0,
+      "round_trips": 78,
+      "round_trips_per_year": 22.646661367249603,
+      "total_return": 2.2752620748496817,
+      "traded_notional": 5688522.756071897
+    },
+    "primary_delay.S3.1000": {
+      "exposure_fraction": 0.4316205533596838,
+      "final": 1451.0176963680647,
+      "max_drawdown_daily_marks": -0.6154359591915279,
+      "max_drawdown_trade_closes": -0.603014852731734,
+      "mean_cost_per_side_bps": 62.0,
+      "round_trips": 78,
+      "round_trips_per_year": 22.646661367249603,
+      "total_return": 0.45101769636806477,
+      "traded_notional": 370571.19796476356
+    },
+    "primary_delay.S3.10000": {
+      "exposure_fraction": 0.4316205533596838,
+      "final": 14510.176963680657,
+      "max_drawdown_daily_marks": -0.6154359591915277,
+      "max_drawdown_trade_closes": -0.6030148527317339,
+      "mean_cost_per_side_bps": 62.0,
+      "round_trips": 78,
+      "round_trips_per_year": 22.646661367249603,
+      "total_return": 0.45101769636806566,
+      "traded_notional": 3705711.979647637
+    },
+    "solmom.S0.1000": {
+      "exposure_fraction": 0.19367588932806323,
+      "final": 1624.2874556889833,
+      "max_drawdown_daily_marks": -0.3967363026419328,
+      "max_drawdown_trade_closes": -0.3261955067589044,
+      "mean_cost_per_side_bps": 0.0,
+      "round_trips": 35,
+      "round_trips_per_year": 10.161963434022256,
+      "total_return": 0.6242874556889833,
+      "traded_notional": 117429.9484850898
+    },
+    "solmom.S0.10000": {
+      "exposure_fraction": 0.19367588932806323,
+      "final": 16242.874556889832,
+      "max_drawdown_daily_marks": -0.3967363026419326,
+      "max_drawdown_trade_closes": -0.3261955067589041,
+      "mean_cost_per_side_bps": 0.0,
+      "round_trips": 35,
+      "round_trips_per_year": 10.161963434022256,
+      "total_return": 0.6242874556889833,
+      "traded_notional": 1174299.4848508977
+    },
+    "solmom.S1.1000": {
+      "exposure_fraction": 0.19367588932806323,
+      "final": 1514.4225443542302,
+      "max_drawdown_daily_marks": -0.418078011611294,
+      "max_drawdown_trade_closes": -0.35003274321118183,
+      "mean_cost_per_side_bps": 10.0,
+      "round_trips": 35,
+      "round_trips_per_year": 10.161963434022256,
+      "total_return": 0.5144225443542303,
+      "traded_notional": 113188.22626733143
+    },
+    "solmom.S1.10000": {
+      "exposure_fraction": 0.19367588932806323,
+      "final": 15144.22544354229,
+      "max_drawdown_daily_marks": -0.4180780116112943,
+      "max_drawdown_trade_closes": -0.35003274321118216,
+      "mean_cost_per_side_bps": 10.0,
+      "round_trips": 35,
+      "round_trips_per_year": 10.161963434022256,
+      "total_return": 0.514422544354229,
+      "traded_notional": 1131882.262673314
+    },
+    "solmom.S3.1000": {
+      "exposure_fraction": 0.19367588932806323,
+      "final": 1050.9749359894868,
+      "max_drawdown_daily_marks": -0.5213209457698706,
+      "max_drawdown_trade_closes": -0.4613612055176375,
+      "mean_cost_per_side_bps": 62.0,
+      "round_trips": 35,
+      "round_trips_per_year": 10.161963434022256,
+      "total_return": 0.05097493598948666,
+      "traded_notional": 93940.20362561417
+    },
+    "solmom.S3.10000": {
+      "exposure_fraction": 0.19367588932806323,
+      "final": 10509.749359894877,
+      "max_drawdown_daily_marks": -0.5213209457698704,
+      "max_drawdown_trade_closes": -0.46136120551763726,
+      "mean_cost_per_side_bps": 62.0,
+      "round_trips": 35,
+      "round_trips_per_year": 10.161963434022256,
+      "total_return": 0.05097493598948777,
+      "traded_notional": 939402.0362561423
+    }
+  },
+  "checks": 41348,
+  "drift_mean_r": 0.0144472618575492,
+  "limitations": [
+    "Feature construction and signal truth audited separately by root; exported schedules are cross-checked against trade records",
+    "Baseline excess arithmetic uses exported matured forecasts; OLS is not refitted here",
+    "S2 dynamic tiers are outside this static S0/S1/S3 review",
+    "Available daily last-trade marks do not establish intraday executable drawdown",
+    "Current-vintage retrospective replay does not establish point-in-time tradability or alpha"
+  ],
+  "mismatch_count": 0,
+  "mismatches": [],
+  "network_requests": 0,
+  "reported_decision": "NOT SUPPORTED",
+  "schedule_counts": {
+    "btcmom": 31,
+    "buyhold": 1,
+    "primary": 78,
+    "primary_delay": 78,
+    "solmom": 35
+  },
+  "scope": "Independent raw-SOL-close replay conditional on exported causal schedules; no engine import/execution or network",
+  "script_sha256": "4465d6cc7cbbfd31521f1efd2ae6a7a7cc7455afb1c010bb05d4164e76ac0b28",
+  "source_sha256": {
+    "decisions.csv": "e214d5d330ead1449faa27241619f3b1bca099f287a5602bdd1553d43abf5ee7",
+    "equity_daily.csv": "c4117eaf2bf9fcd6763602face1db50aaa99f5bade7d7773d4e075b4810ba188",
+    "inputs_config": "b11ce978b505e3813bc9b9e8cf8ea7bbe318e1d2f663903a832bea40aea045d9",
+    "raw_SOL": "5e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae",
+    "results.json": "4b012953887ccedcb1c0ece7e12286f75dcef6b6cce73e29ab600eb4ed261745",
+    "trades.csv": "498a4fa0f98e60aeb8c9667501fcefb2c3f98b4c29cce6feb246032db460179b"
+  },
+  "tolerance": "Float rel_tol=1e-10, abs_tol=1e-8; dates/counts/nonoverlap exact"
+}

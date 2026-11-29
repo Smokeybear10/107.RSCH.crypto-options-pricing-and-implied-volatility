@@ -1,0 +1,36 @@
+{
+  "accepted": true,
+  "same_frozen_code_fresh_process_replay": true,
+  "files_byte_identical": {
+    "aligned_daily_table.csv": "8d21fe16b3f6300b0e997f8ab7d5af93a0c3787cc8d3e8a02a2599e71761ef6f",
+    "decisions.csv": "e214d5d330ead1449faa27241619f3b1bca099f287a5602bdd1553d43abf5ee7",
+    "trades.csv": "498a4fa0f98e60aeb8c9667501fcefb2c3f98b4c29cce6feb246032db460179b",
+    "equity_daily.csv": "c4117eaf2bf9fcd6763602face1db50aaa99f5bade7d7773d4e075b4810ba188",
+    "results.json": "4b012953887ccedcb1c0ece7e12286f75dcef6b6cce73e29ab600eb4ed261745"
+  },
+  "canonical_sha256": "afa548f428edcc375b784c32dcf081d9520ce961c9316084e3f0a985dd11dbd2",
+  "independent_algorithm_audit": "Pending separately; this alone is deterministic replay, not independent algorithm confirmation.",
+  "decision": "NOT SUPPORTED",
+  "criteria": {
+    "C1_minimum_events": true,
+    "C2_incremental_excess": false,
+    "C3_economic_S1": false,
+    "C4_beats_drift_and_momentum_rules": false,
+    "C5_both_halves": false,
+    "C6_delayed_entry_net_S1": true,
+    "C7_not_top3_driven": false
+  },
+  "n_scheduled": 78,
+  "all_primary_delayed_and_forecasts_resolved": {
+    "delayed_unresolved": 0,
+    "delayed_unresolved_list": [],
+    "forecast_undefined": 0,
+    "forecast_undefined_list": [],
+    "primary_unresolved": 0,
+    "primary_unresolved_list": [],
+    "scheduled": 78
+  },
+  "no_new_GETs_in_replay": true,
+  "no_actual_trades": true,
+  "interpretation": "This frozen exploratory rule failed its prespecified support criteria. Positive gross/conditional cash results do not establish an edge; wide intervals are not proof of absence of all effects or all crypto opportunities."
+}

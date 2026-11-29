@@ -1,0 +1,121 @@
+{
+ "window_hours": 42337,
+ "metrics_rows": 517091,
+ "duplicate_timestamp_conflicts": 0,
+ "days_in_manifest": 1796,
+ "days_ok": 1796,
+ "days_checksum_ok": 1796,
+ "window_hours_missing_OI": 10,
+ "window_hours_missing_price": 15,
+ "window_hours_OI_exact_on_hour": 42325,
+ "signals": 173,
+ "trades": 157,
+ "unvaluable_signals": 0,
+ "B1_signals": 879,
+ "B1_trades": 568,
+ "B3_trades": 631,
+ "trade_months": 53,
+ "trades_by_year": {
+  "2022": 33,
+  "2023": 46,
+  "2024": 28,
+  "2025": 30,
+  "2026": 20
+ },
+ "B2_clock": {
+  "n": 42307,
+  "meanGross_bps": 4.17,
+  "meanNet_bps": -75.83
+ },
+ "meanGross_bps": 35.95,
+ "meanNet_bps": -44.05,
+ "meanNetStress_bps": -144.05,
+ "ci1_bps": [
+  -109.97,
+  20.08
+ ],
+ "B1": {
+  "n": 568,
+  "meanGross_bps": 17.16,
+  "meanNet_bps": -62.84
+ },
+ "B3": {
+  "n": 631,
+  "meanGross_bps": 12.63,
+  "meanNet_bps": -67.37
+ },
+ "diffVsB1_bps": 18.8,
+ "ci2_bps": [
+  -36.76,
+  76.3
+ ],
+ "halves_bps": [
+  -21.06,
+  -66.74
+ ],
+ "without5best_bps": -83.96,
+ "delay1h": {
+  "n": 157,
+  "meanNet_bps": -37.06
+ },
+ "pass": {
+  "c1": false,
+  "c2": false,
+  "c3": false,
+  "c4": false,
+  "c5": false,
+  "c6": true
+ },
+ "decision": "NOT SUPPORTED",
+ "descriptive": {
+  "hold4h_meanNet_bps": -72.73,
+  "hold4h_n": 157,
+  "hold24h_meanNet_bps": 1.84,
+  "hold24h_n": 157,
+  "gross_distribution_bps": {
+   "min": -2808.71,
+   "q25": -101.42,
+   "median": 26.18,
+   "q75": 202.98,
+   "max": 2231.05,
+   "share_positive": 0.561
+  },
+  "breakEvenCostPerSide_bps": 17.98,
+  "account": {
+   "usd1000_base": {
+    "perTrade": -4.4,
+    "perYear": -144,
+    "total": -692,
+    "maxDD": -869
+   },
+   "usd1000_stress": {
+    "perTrade": -14.4,
+    "perYear": -470,
+    "total": -2262,
+    "maxDD": -2262
+   },
+   "usd10000_base": {
+    "perTrade": -44.05,
+    "perYear": -1437,
+    "total": -6915,
+    "maxDD": -8694
+   },
+   "usd10000_stress": {
+    "perTrade": -144.05,
+    "perYear": -4698,
+    "total": -22615,
+    "maxDD": -22615
+   }
+  },
+  "tradesPerYear": 32.6,
+  "activeSpanYears": 4.81,
+  "first_trade_entry": "2022-01-05T19:00:00Z",
+  "last_trade_entry": "2026-10-29T22:00:00Z",
+  "minute_entry_h+15m": {
+   "n": 157,
+   "missing": 0,
+   "meanNet_bps": -33.6
+  }
+ },
+ "files_last_modified_more_than_7_days_after_their_date": 1448
+}

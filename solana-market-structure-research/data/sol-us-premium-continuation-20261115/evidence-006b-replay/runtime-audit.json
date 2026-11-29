@@ -1,0 +1,8 @@
+{
+  "node": "v24.6.0",
+  "executable": "/opt/homebrew/Cellar/node/24.6.0/bin/node",
+  "network_fetch_calls": 0,
+  "source_files_unchanged": true,
+  "digest_checked_before_feature_derivation": true,
+  "decision": "NOT SUPPORTED"
+}

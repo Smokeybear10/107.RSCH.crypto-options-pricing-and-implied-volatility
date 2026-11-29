@@ -1,0 +1,244 @@
+{
+ "all_same": true,
+ "mine": {
+  "all_killed": true,
+  "applied": 22,
+  "control_passes": true,
+  "killed": 22
+ },
+ "mine_wall_s": 745.7,
+ "per_mutant": {
+  "accept_any_metadata_status": {
+   "failed": [
+    "gate_no_resolved_primary"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "benchmark_immature_labels": {
+   "failed": [
+    "causality",
+    "ols_numpy_crosscheck",
+    "ols_rows_strictly_prior_matured"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "c3_interval_on_gross_returns": {
+   "failed": [
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "c5_comparator_side_not_resampled": {
+   "failed": [
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "c9_always_passes": {
+   "failed": [
+    "c9_bites_when_flow_is_one_issuer",
+    "expected_outcomes",
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "c9_interval_on_all_trades": {
+   "failed": [
+    "c9_bites_when_flow_is_one_issuer",
+    "expected_outcomes",
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "capture_record_contents_unchecked": {
+   "failed": [
+    "gate_runs_forged_outputs_regenerated"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "capture_record_not_required": {
+   "failed": [
+    "gate_capture_record_missing"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "comparator_cash_legs_one_day_long": {
+   "failed": [
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "comparator_minimum_5": {
+   "failed": [
+    "c5_unresolved_below_ten_comparators",
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "comparator_same_day_exclusion_only": {
+   "failed": [
+    "c5_unresolved_below_ten_comparators",
+    "signals_exact_with_comparator_clear_window"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "comparator_window_dropped": {
+   "failed": [
+    "c5_unresolved_below_ten_comparators",
+    "signals_exact_with_comparator_clear_window"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "comparators_ignore_asof": {
+   "failed": [
+    "comparator_eligibility_enforced"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "decision_on_file_date": {
+   "failed": [
+    "causality",
+    "comparator_eligibility_enforced",
+    "event_mapping_and_exclusions",
+    "signals_exact_with_comparator_clear_window"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "denominators_from_stored_unverified": {
+   "failed": [
+    "gate_denominators_tampered"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "inputs_pin_unchecked": {
+   "failed": [
+    "gate_inputs_pin_not_listed"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "issuer_key_all_ciks": {
+   "failed": [
+    "co_registrant_with_smaller_cik_joins_its_issuer",
+    "independent_replay_every_case",
+    "issuer_key_cik_components"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "issuer_min_cik": {
+   "failed": [
+    "co_registrant_with_smaller_cik_joins_its_issuer",
+    "independent_replay_every_case",
+    "issuer_key_cik_components"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "no_hardcoded_validator_pin": {
+   "failed": [
+    "gate_p008m_swapped"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "s1_cost_dropped": {
+   "failed": [
+    "cash_and_return_replay",
+    "independent_replay_every_case"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "skip_metadata_reproduction": {
+   "failed": [
+    "gate_csv_tampered",
+    "gate_json_status_tampered",
+    "gate_phase1_body_tampered"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "trade_reading_dependent_primaries": {
+   "failed": [
+    "comparator_eligibility_enforced",
+    "event_mapping_and_exclusions"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "same_failed": true,
+   "same_sha": true
+  },
+  "unmutated": {
+   "failed": [],
+   "how": "failed checks",
+   "killed": false,
+   "same_failed": true,
+   "same_sha": true
+  }
+ },
+ "stored": {
+  "all_killed": true,
+  "applied": 22,
+  "control_passes": true,
+  "killed": 22
+ },
+ "stored_wall_s": 667.2
+}

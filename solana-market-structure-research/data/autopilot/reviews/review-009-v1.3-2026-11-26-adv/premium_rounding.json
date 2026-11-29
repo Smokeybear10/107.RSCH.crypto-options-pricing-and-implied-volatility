@@ -1,0 +1,863 @@
+{
+ "summary": {
+  "cases": 12,
+  "x1": {
+   "PASS": 12,
+   "fail": 0,
+   "unverifiable": 0
+  },
+  "x-1": {
+   "PASS": 0,
+   "fail": 12,
+   "unverifiable": 0
+  },
+  "x2": {
+   "PASS": 2,
+   "fail": 10,
+   "unverifiable": 0
+  },
+  "x0.5": {
+   "PASS": 4,
+   "fail": 8,
+   "unverifiable": 0
+  },
+  "x8": {
+   "PASS": 0,
+   "fail": 12,
+   "unverifiable": 0
+  },
+  "x12": {
+   "PASS": 0,
+   "fail": 12,
+   "unverifiable": 0
+  },
+  "x24": {
+   "PASS": 0,
+   "fail": 12,
+   "unverifiable": 0
+  },
+  "x100": {
+   "PASS": 0,
+   "fail": 12,
+   "unverifiable": 0
+  }
+ },
+ "rows": [
+  {
+   "case": "mean 5.0 bp, sd 0.5 bp, rho 0.97, 3-min noise 2 bp, tick 0.01",
+   "decimals": 6,
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.778,
+    "beta": 0.966,
+    "level_t": 174.5,
+    "level_ratio": 0.997,
+    "ann": 0.1863
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.778,
+    "beta": -0.966,
+    "level_t": 174.5,
+    "level_ratio": -0.997,
+    "ann": -0.1863
+   },
+   "x2": {
+    "verdict": "PASS",
+    "corr": 0.778,
+    "beta": 1.933,
+    "level_t": 174.5,
+    "level_ratio": 1.995,
+    "ann": 0.3727
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.778,
+    "beta": 0.483,
+    "level_t": 174.5,
+    "level_ratio": 0.499,
+    "ann": 0.0932
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.778,
+    "beta": 7.732,
+    "level_t": 174.5,
+    "level_ratio": 7.979,
+    "ann": 1.4907
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.778,
+    "beta": 11.598,
+    "level_t": 174.5,
+    "level_ratio": 11.969,
+    "ann": 2.236
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.778,
+    "beta": 23.195,
+    "level_t": 174.5,
+    "level_ratio": 23.937,
+    "ann": 4.472
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.778,
+    "beta": 96.646,
+    "level_t": 174.5,
+    "level_ratio": 99.739,
+    "ann": 18.6334
+   }
+  },
+  {
+   "case": "mean 5.0 bp, sd 2.0 bp, rho 0.97, 3-min noise 2 bp, tick 0.01",
+   "decimals": 6,
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.971,
+    "beta": 1.022,
+    "level_t": 57.5,
+    "level_ratio": 0.993,
+    "ann": 0.1764
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.971,
+    "beta": -1.022,
+    "level_t": 57.5,
+    "level_ratio": -0.993,
+    "ann": -0.1764
+   },
+   "x2": {
+    "verdict": "fail",
+    "corr": 0.971,
+    "beta": 2.044,
+    "level_t": 57.5,
+    "level_ratio": 1.985,
+    "ann": 0.3527
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.971,
+    "beta": 0.511,
+    "level_t": 57.5,
+    "level_ratio": 0.496,
+    "ann": 0.0882
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.971,
+    "beta": 8.175,
+    "level_t": 57.5,
+    "level_ratio": 7.941,
+    "ann": 1.4108
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.971,
+    "beta": 12.263,
+    "level_t": 57.5,
+    "level_ratio": 11.912,
+    "ann": 2.1163
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.971,
+    "beta": 24.525,
+    "level_t": 57.5,
+    "level_ratio": 23.824,
+    "ann": 4.2325
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.971,
+    "beta": 102.188,
+    "level_t": 57.5,
+    "level_ratio": 99.268,
+    "ann": 17.6356
+   }
+  },
+  {
+   "case": "mean 3.0 bp, sd 0.5 bp, rho 0.97, 3-min noise 2 bp, tick 0.01",
+   "decimals": 6,
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.755,
+    "beta": 1.01,
+    "level_t": 103.5,
+    "level_ratio": 0.996,
+    "ann": 0.1079
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.755,
+    "beta": -1.01,
+    "level_t": 103.5,
+    "level_ratio": -0.996,
+    "ann": -0.1079
+   },
+   "x2": {
+    "verdict": "fail",
+    "corr": 0.755,
+    "beta": 2.021,
+    "level_t": 103.5,
+    "level_ratio": 1.992,
+    "ann": 0.2158
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.755,
+    "beta": 0.505,
+    "level_t": 103.5,
+    "level_ratio": 0.498,
+    "ann": 0.054
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.755,
+    "beta": 8.083,
+    "level_t": 103.5,
+    "level_ratio": 7.968,
+    "ann": 0.8634
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.755,
+    "beta": 12.125,
+    "level_t": 103.5,
+    "level_ratio": 11.952,
+    "ann": 1.2951
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.755,
+    "beta": 24.249,
+    "level_t": 103.5,
+    "level_ratio": 23.905,
+    "ann": 2.5902
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.755,
+    "beta": 101.039,
+    "level_t": 103.5,
+    "level_ratio": 99.603,
+    "ann": 10.7923
+   }
+  },
+  {
+   "case": "mean 3.0 bp, sd 2.0 bp, rho 0.97, 3-min noise 2 bp, tick 0.01",
+   "decimals": 6,
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.982,
+    "beta": 1.009,
+    "level_t": 30.9,
+    "level_ratio": 1.003,
+    "ann": 0.1097
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.982,
+    "beta": -1.009,
+    "level_t": 30.9,
+    "level_ratio": -1.003,
+    "ann": -0.1097
+   },
+   "x2": {
+    "verdict": "fail",
+    "corr": 0.982,
+    "beta": 2.018,
+    "level_t": 30.9,
+    "level_ratio": 2.006,
+    "ann": 0.2195
+   },
+   "x0.5": {
+    "verdict": "PASS",
+    "corr": 0.982,
+    "beta": 0.504,
+    "level_t": 30.9,
+    "level_ratio": 0.501,
+    "ann": 0.0549
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.982,
+    "beta": 8.07,
+    "level_t": 30.9,
+    "level_ratio": 8.023,
+    "ann": 0.8778
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.982,
+    "beta": 12.106,
+    "level_t": 30.9,
+    "level_ratio": 12.035,
+    "ann": 1.3167
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.982,
+    "beta": 24.211,
+    "level_t": 30.9,
+    "level_ratio": 24.07,
+    "ann": 2.6335
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.982,
+    "beta": 100.88,
+    "level_t": 30.9,
+    "level_ratio": 100.293,
+    "ann": 10.9728
+   }
+  },
+  {
+   "case": "mean 1.0 bp, sd 0.5 bp, rho 0.97, 3-min noise 2 bp, tick 0.01",
+   "decimals": 6,
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.728,
+    "beta": 1.07,
+    "level_t": 32.3,
+    "level_ratio": 1.043,
+    "ann": 0.0366
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.728,
+    "beta": -1.07,
+    "level_t": 32.3,
+    "level_ratio": -1.043,
+    "ann": -0.0366
+   },
+   "x2": {
+    "verdict": "fail",
+    "corr": 0.728,
+    "beta": 2.141,
+    "level_t": 32.3,
+    "level_ratio": 2.086,
+    "ann": 0.0733
+   },
+   "x0.5": {
+    "verdict": "PASS",
+    "corr": 0.728,
+    "beta": 0.535,
+    "level_t": 32.3,
+    "level_ratio": 0.522,
+    "ann": 0.0183
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.728,
+    "beta": 8.563,
+    "level_t": 32.3,
+    "level_ratio": 8.345,
+    "ann": 0.2931
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.728,
+    "beta": 12.845,
+    "level_t": 32.3,
+    "level_ratio": 12.517,
+    "ann": 0.4396
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.728,
+    "beta": 25.69,
+    "level_t": 32.3,
+    "level_ratio": 25.035,
+    "ann": 0.8793
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.728,
+    "beta": 107.042,
+    "level_t": 32.3,
+    "level_ratio": 104.312,
+    "ann": 3.6637
+   }
+  },
+  {
+   "case": "mean 1.0 bp, sd 2.0 bp, rho 0.97, 3-min noise 2 bp, tick 0.01",
+   "decimals": 6,
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.97,
+    "beta": 1.006,
+    "level_t": 12.9,
+    "level_ratio": 0.992,
+    "ann": 0.0391
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.97,
+    "beta": -1.006,
+    "level_t": 12.9,
+    "level_ratio": -0.992,
+    "ann": -0.0391
+   },
+   "x2": {
+    "verdict": "fail",
+    "corr": 0.97,
+    "beta": 2.011,
+    "level_t": 12.9,
+    "level_ratio": 1.984,
+    "ann": 0.0781
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.97,
+    "beta": 0.503,
+    "level_t": 12.9,
+    "level_ratio": 0.496,
+    "ann": 0.0195
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.97,
+    "beta": 8.046,
+    "level_t": 12.9,
+    "level_ratio": 7.936,
+    "ann": 0.3125
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.97,
+    "beta": 12.068,
+    "level_t": 12.9,
+    "level_ratio": 11.904,
+    "ann": 0.4687
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.97,
+    "beta": 24.137,
+    "level_t": 12.9,
+    "level_ratio": 23.808,
+    "ann": 0.9374
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.97,
+    "beta": 100.571,
+    "level_t": 12.9,
+    "level_ratio": 99.2,
+    "ann": 3.9057
+   }
+  },
+  {
+   "case": "mean 0.5 bp, sd 0.5 bp, rho 0.97, 3-min noise 2 bp, tick 0.01",
+   "decimals": 6,
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.761,
+    "beta": 1.004,
+    "level_t": 16.8,
+    "level_ratio": 0.993,
+    "ann": 0.0177
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.761,
+    "beta": -1.004,
+    "level_t": 16.8,
+    "level_ratio": -0.993,
+    "ann": -0.0177
+   },
+   "x2": {
+    "verdict": "fail",
+    "corr": 0.761,
+    "beta": 2.009,
+    "level_t": 16.8,
+    "level_ratio": 1.987,
+    "ann": 0.0354
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.761,
+    "beta": 0.502,
+    "level_t": 16.8,
+    "level_ratio": 0.497,
+    "ann": 0.0088
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.761,
+    "beta": 8.034,
+    "level_t": 16.8,
+    "level_ratio": 7.948,
+    "ann": 0.1416
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.761,
+    "beta": 12.051,
+    "level_t": 16.8,
+    "level_ratio": 11.921,
+    "ann": 0.2124
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.761,
+    "beta": 24.103,
+    "level_t": 16.8,
+    "level_ratio": 23.843,
+    "ann": 0.4248
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.761,
+    "beta": 100.429,
+    "level_t": 16.8,
+    "level_ratio": 99.344,
+    "ann": 1.7699
+   }
+  },
+  {
+   "case": "mean 0.5 bp, sd 2.0 bp, rho 0.97, 3-min noise 2 bp, tick 0.01",
+   "decimals": 6,
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.974,
+    "beta": 1.013,
+    "level_t": 6.0,
+    "level_ratio": 0.983,
+    "ann": 0.0187
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.974,
+    "beta": -1.013,
+    "level_t": 6.0,
+    "level_ratio": -0.983,
+    "ann": -0.0187
+   },
+   "x2": {
+    "verdict": "fail",
+    "corr": 0.974,
+    "beta": 2.027,
+    "level_t": 6.0,
+    "level_ratio": 1.965,
+    "ann": 0.0374
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.974,
+    "beta": 0.507,
+    "level_t": 6.0,
+    "level_ratio": 0.491,
+    "ann": 0.0093
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.974,
+    "beta": 8.108,
+    "level_t": 6.0,
+    "level_ratio": 7.86,
+    "ann": 0.1496
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.974,
+    "beta": 12.161,
+    "level_t": 6.0,
+    "level_ratio": 11.791,
+    "ann": 0.2244
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.974,
+    "beta": 24.323,
+    "level_t": 6.0,
+    "level_ratio": 23.581,
+    "ann": 0.4488
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.974,
+    "beta": 101.345,
+    "level_t": 6.0,
+    "level_ratio": 98.255,
+    "ann": 1.8698
+   }
+  },
+  {
+   "case": "mean 0.3 bp, sd 0.5 bp, rho 0.97, 3-min noise 2 bp, tick 0.01",
+   "decimals": 6,
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.764,
+    "beta": 0.972,
+    "level_t": 8.3,
+    "level_ratio": 1.11,
+    "ann": 0.0104
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.764,
+    "beta": -0.972,
+    "level_t": 8.3,
+    "level_ratio": -1.11,
+    "ann": -0.0104
+   },
+   "x2": {
+    "verdict": "fail",
+    "corr": 0.764,
+    "beta": 1.943,
+    "level_t": 8.3,
+    "level_ratio": 2.22,
+    "ann": 0.0208
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.764,
+    "beta": 0.486,
+    "level_t": 8.3,
+    "level_ratio": 0.555,
+    "ann": 0.0052
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.764,
+    "beta": 7.772,
+    "level_t": 8.3,
+    "level_ratio": 8.881,
+    "ann": 0.0833
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.764,
+    "beta": 11.658,
+    "level_t": 8.3,
+    "level_ratio": 13.322,
+    "ann": 0.125
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.764,
+    "beta": 23.316,
+    "level_t": 8.3,
+    "level_ratio": 26.644,
+    "ann": 0.2499
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.764,
+    "beta": 97.151,
+    "level_t": 8.3,
+    "level_ratio": 111.019,
+    "ann": 1.0413
+   }
+  },
+  {
+   "case": "mean 0.3 bp, sd 2.0 bp, rho 0.97, 3-min noise 2 bp, tick 0.01",
+   "decimals": 6,
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.977,
+    "beta": 1.003,
+    "level_t": 0.1,
+    "level_ratio": null,
+    "ann": -0.0005
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.977,
+    "beta": -1.003,
+    "level_t": 0.1,
+    "level_ratio": null,
+    "ann": 0.0005
+   },
+   "x2": {
+    "verdict": "fail",
+    "corr": 0.977,
+    "beta": 2.006,
+    "level_t": 0.1,
+    "level_ratio": null,
+    "ann": -0.001
+   },
+   "x0.5": {
+    "verdict": "PASS",
+    "corr": 0.977,
+    "beta": 0.501,
+    "level_t": 0.1,
+    "level_ratio": null,
+    "ann": -0.0002
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.977,
+    "beta": 8.023,
+    "level_t": 0.1,
+    "level_ratio": null,
+    "ann": -0.0039
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.977,
+    "beta": 12.034,
+    "level_t": 0.1,
+    "level_ratio": null,
+    "ann": -0.0059
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.977,
+    "beta": 24.068,
+    "level_t": 0.1,
+    "level_ratio": null,
+    "ann": -0.0117
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.977,
+    "beta": 100.282,
+    "level_t": 0.1,
+    "level_ratio": null,
+    "ann": -0.0489
+   }
+  },
+  {
+   "case": "zero mean, 2 bp 30-day wave, tick 0.01",
+   "decimals": 6,
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.963,
+    "beta": 1.016,
+    "level_t": -0.4,
+    "level_ratio": null,
+    "ann": -0.0008
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.963,
+    "beta": -1.016,
+    "level_t": -0.4,
+    "level_ratio": null,
+    "ann": 0.0008
+   },
+   "x2": {
+    "verdict": "fail",
+    "corr": 0.963,
+    "beta": 2.032,
+    "level_t": -0.4,
+    "level_ratio": null,
+    "ann": -0.0015
+   },
+   "x0.5": {
+    "verdict": "PASS",
+    "corr": 0.963,
+    "beta": 0.508,
+    "level_t": -0.4,
+    "level_ratio": null,
+    "ann": -0.0004
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.963,
+    "beta": 8.13,
+    "level_t": -0.4,
+    "level_ratio": null,
+    "ann": -0.006
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.963,
+    "beta": 12.195,
+    "level_t": -0.4,
+    "level_ratio": null,
+    "ann": -0.009
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.963,
+    "beta": 24.39,
+    "level_t": -0.4,
+    "level_ratio": null,
+    "ann": -0.018
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.963,
+    "beta": 101.623,
+    "level_t": -0.4,
+    "level_ratio": null,
+    "ann": -0.0751
+   }
+  },
+  {
+   "case": "1 bp mean, 3 bp 60-day wave (negative stretches), tick 0.01",
+   "decimals": 6,
+   "x1": {
+    "verdict": "PASS",
+    "corr": 0.914,
+    "beta": 0.964,
+    "level_t": 9.1,
+    "level_ratio": 0.926,
+    "ann": 0.0277
+   },
+   "x-1": {
+    "verdict": "fail",
+    "corr": -0.914,
+    "beta": -0.964,
+    "level_t": 9.1,
+    "level_ratio": -0.926,
+    "ann": -0.0277
+   },
+   "x2": {
+    "verdict": "PASS",
+    "corr": 0.914,
+    "beta": 1.928,
+    "level_t": 9.1,
+    "level_ratio": 1.853,
+    "ann": 0.0553
+   },
+   "x0.5": {
+    "verdict": "fail",
+    "corr": 0.914,
+    "beta": 0.482,
+    "level_t": 9.1,
+    "level_ratio": 0.463,
+    "ann": 0.0138
+   },
+   "x8": {
+    "verdict": "fail",
+    "corr": 0.914,
+    "beta": 7.713,
+    "level_t": 9.1,
+    "level_ratio": 7.41,
+    "ann": 0.2213
+   },
+   "x12": {
+    "verdict": "fail",
+    "corr": 0.914,
+    "beta": 11.569,
+    "level_t": 9.1,
+    "level_ratio": 11.115,
+    "ann": 0.3319
+   },
+   "x24": {
+    "verdict": "fail",
+    "corr": 0.914,
+    "beta": 23.139,
+    "level_t": 9.1,
+    "level_ratio": 22.23,
+    "ann": 0.6638
+   },
+   "x100": {
+    "verdict": "fail",
+    "corr": 0.914,
+    "beta": 96.411,
+    "level_t": 9.1,
+    "level_ratio": 92.626,
+    "ann": 2.766
+   }
+  }
+ ]
+}

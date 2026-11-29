@@ -1,0 +1,124 @@
+{
+  "command": "plan2",
+  "digests": {
+    "sol-treasury-raise-flow-20261115/edgar-request-manifest-008.json": "b8399425be3bde6fb6eb0203946aef6ef279eb233523547aff91e72f4424976c",
+    "sol-treasury-raise-flow-20261115/independent-synthetic-native-audit-001.json": "4b5dac72c0f2ae23afc1b5edae15afd8fd31815fff31479c9e6aa5ae0671d3e9",
+    "sol-treasury-raise-flow-20261115/protocol-008.frozen.json": "66db0a4d156d1ef95ccd0dbf0df9c8e43755fc5d5f8e54bc36540828153ab3d6",
+    "sol-treasury-raise-flow-20261115/protocol-008M/edgar-metadata-plan-008M.json": "301480837263176f5804c163725ac30a12f76aaa3ebe6667fe8dd0f5f5c5b732",
+    "sol-treasury-raise-flow-20261115/root-preflight-review-008-001.json": "9406ae49c647c0d85956dd5d6a9e4db7e71c0fb009ea4844fe944df9bce37d45"
+  },
+  "event_class_gate": {
+    "documents_needed": null,
+    "reason": "Phase 1 not accepted; documents_needed unknown",
+    "status": "DATA_GATED",
+    "url_rule": "https://www.sec.gov/Archives/edgar/data/{int(cik)}/{adsh without dashes}/{document name after the colon in the EFTS _id}"
+  },
+  "frozen": {
+    "assumed_lag_s": 5400,
+    "budget": {
+      "body_bytes": 600000,
+      "reads": 20,
+      "seconds": 120.0,
+      "spacing_s": 1.1,
+      "total_bytes": 5000000
+    },
+    "cutoff_et": "17:30:00",
+    "edgar_hours_et": [
+      "06:00:00",
+      "22:00:59"
+    ],
+    "entry_proxy_s": 3600,
+    "file_window": [
+      "2025-01-01",
+      "2026-10-29"
+    ],
+    "non_business_days": [
+      "2024-01-01",
+      "2024-01-15",
+      "2024-02-19",
+      "2024-05-27",
+      "2024-06-19",
+      "2024-07-04",
+      "2024-09-02",
+      "2024-10-14",
+      "2024-11-11",
+      "2024-11-28",
+      "2024-12-25",
+      "2025-01-01",
+      "2025-01-09",
+      "2025-01-20",
+      "2025-02-17",
+      "2025-05-26",
+      "2025-06-19",
+      "2025-07-04",
+      "2025-09-01",
+      "2025-10-13",
+      "2025-11-11",
+      "2025-11-27",
+      "2025-12-24",
+      "2025-12-25",
+      "2025-12-26",
+      "2026-01-01",
+      "2026-01-19",
+      "2026-02-16",
+      "2026-05-25",
+      "2026-06-19",
+      "2026-07-03",
+      "2026-09-07",
+      "2026-10-12",
+      "2026-11-11",
+      "2026-11-26",
+      "2026-12-25"
+    ],
+    "phase1_stop_total": 1900,
+    "query": "\"Solana treasury\" OR \"SOL treasury\"",
+    "timezone_test": {
+      "consistency_min_pct": 98,
+      "consistency_rows": 20,
+      "inside_min_pct": 99,
+      "margin_pct": 2,
+      "margin_rows": 5,
+      "min_rows": 50,
+      "since": "2024-01-01",
+      "until": "2026-12-31"
+    }
+  },
+  "inputs_sha256": "b0b56b68f24ce5bbe14883bc20d1239e2262daaac455c3f7a317f308fbe1d91b",
+  "outputs_sha256": {
+    "phase2-request-plan-008M.json": "f7567471ba641ca837ca754141e07a703dd0c7dea04aa2024861ebd533e96639"
+  },
+  "permanent_gates": {
+    "tradable_mechanism": {
+      "reason": "Mandate-driven open-market SOL buying is not observable from filing metadata: closing, cash proceeds, SOL allocation, venue, size and the absence of a speed race are hypotheses.",
+      "status": "DATA_GATED"
+    },
+    "verified_pit_public_availability": {
+      "reason": "No source in this plan gives a per-accession public-dissemination time: EFTS has none; the submissions API gives acceptanceDateTime and filingDate only. Acceptance, dissemination, EFTS indexing and current-vintage corrections/removals stay distinct; acceptance is not treated as dissemination.",
+      "status": "DATA_GATED"
+    }
+  },
+  "prices_read": false,
+  "problems": {
+    "A2_phase1": [
+      "sol-treasury-raise-flow-20261115/protocol-008M/edgar-metadata-008M/phase1-run-001/receipts.ndjson absent: root Phase-1 retrieval not run (prerequisite: root-supplied declared SEC User-Agent)"
+    ]
+  },
+  "protocol": "008M",
+  "real_outcomes_computed": false,
+  "results_canonical_sha256": "bd9cd81846a9fbae00fcd57860ecf40ecbcc38acd71ef9d94086c8f75c55c6bf",
+  "runtime": {
+    "implementation": "CPython",
+    "machine": "aarch64",
+    "python": "3.10.12",
+    "system": "Linux"
+  },
+  "scope": {
+    "comparator": "Same-issuer as-of comparator: later non-3.02 phrase-matched 8-Ks of an issuer that already had a resolved primary with an earlier decision. Comparators of other issuers are counted, not timed. Neither separates attention from capital causally.",
+    "efts": "Observed public-search backend of the EDGAR full-text search page; not a guaranteed or documented schema.",
+    "enumeration": "Completeness of the frozen literal query in the EFTS index on the capture date only: not all SOL-treasury financings, not historical searchability, not filings later removed or corrected (current vintage).",
+    "events": "PHRASE_MATCHED_ITEM_3_02_8K: form 8-K listing Item 3.02 with a document matching the phrase anywhere (8-K body or any exhibit). Item 3.02 can report a conditional enforceable agreement, not only a closing; the phrase may be unrelated to that issuance. Not verified closed cash, SOL allocation or market purchases.",
+    "timing": "REGULAR_WINDOW_ASSUMED_LAG rows only: acceptance 06:00:00-17:30:00 ET on an EDGAR business day with filing date equal to the acceptance date; ASSUMED public availability <= 90 min after acceptance (unverified); decision = next 00:00 UTC at or after acceptance + 90 min; entry proxy = close of the 00:00-01:00 UTC candle (1 h later)."
+  },
+  "status": "DATA_GATE_PHASE1_NOT_RETRIEVED",
+  "version": "p008m-1.0"
+}

@@ -1,0 +1,135 @@
+{
+  "protocol": "008O",
+  "frozen_utc": "2026-11-21T20:20:00Z",
+  "status": "PROTOCOL_008O_OUTCOME_STAGE_PREREGISTERED_FOR_INDEPENDENT_REVIEW_NO_REAL_OUTCOMES",
+  "target_dir": "/Users/thomasou/sol-research-staging-20261115/data/sol-treasury-raise-flow-20261115/protocol-008O",
+  "builds_on": {
+    "protocol-008M-v1.2/protocol-008M-v1.2.sha256": "8d1fa5f0f0da3e46f8209c27c3defcf3048cc5388893caefb1c9bc667d9dc654",
+    "protocol-008M-v1.2/p008m.py": "ae04e4b4deb87aa181a6f0ff646437031e798a87a45fd897238ebdf532a8d9a0",
+    "protocol-008.frozen.json (engine source)": "66db0a4d156d1ef95ccd0dbf0df9c8e43755fc5d5f8e54bc36540828153ab3d6"
+  },
+  "files_sha256": {
+    "protocol-008O.md": "7d07b4315fd173b3a494133fc6c0baa9503dc6b8bfb064df39dab3286aa1ea74",
+    "p008o.py": "712950adf9a4d9a4d6ee53a07a6fe090c9bbea068a98767c562d09d791415f19",
+    "test_p008o.py": "1b6330fd424af5683b686209b16ec819c218ddae06d05959a855d15da2396ca7",
+    "mutate_p008o.py": "2b0726af36dae05f7030ba612a46a7e6ea35fabaa34d35728c82b4fc26bee150",
+    "protocol-008O-inputs.json": "86b7d88cd7dbdd1987d373ad8fab8c375e5f160edd39e2aafe602b51c3e47e7c",
+    "p008-to-p008o.diff": "7224ddccbba4e0d6a17eca00caa832e112021dd00acdb79be8a9a9887f336d9a",
+    "synthetic-tests-008O-001.json": "d37649b0457d521f3686c9514300ab369493fba751a414360db655ffd95cdd02",
+    "mutation-sensitivity-008O-001.json": "7ddcbe6f64de85cf2974348c0dd5da4c45dc140ce4ad3abeb19a8e233b471eca"
+  },
+  "pins": {
+    "code_sha256": "712950adf9a4d9a4d6ee53a07a6fe090c9bbea068a98767c562d09d791415f19",
+    "inputs_sha256": "86b7d88cd7dbdd1987d373ad8fab8c375e5f160edd39e2aafe602b51c3e47e7c",
+    "sol_csv_sha256": "5e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae",
+    "btc_manifest_sha256": "20cf69a66664aa7d9b085c39b1d4700b2c4adef96ad9a2d2bad3553c2b4e1ff4"
+  },
+  "changes_from_protocol_008_engine": [
+    "events and comparators from the 008-M v1.2 accession table, re-validated by re-running the frozen p008m.py on the captured runs (byte-identical outputs required)",
+    "primary = reading-robust REGULAR Item 3.02 rows at decision_utc; comparator = ELIGIBLE_ASOF same-issuer rows on days with no resolved primary decision in the preceding 14 days (protocol 008 excluded only a same-day primary)",
+    "issuer = smallest filer CIK (008-M convention) for C1 and C9",
+    "labels: comparator, C5_beats_asof_same_issuer_comparator, PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)",
+    "calendar, features, entry/exit, delayed stress, schedule, benchmark, costs, bootstrap, cash replay, criteria thresholds and precedence unchanged"
+  ],
+  "fixtures": {
+    "checks": 28,
+    "cases": 24,
+    "all_pass": true,
+    "cases_canonical_sha256": "34849ccea5536d5639d17f6b811f5d477b20012b31df8061ef669d3780ac114d",
+    "runtimes": [
+      {
+        "executable_flags": "-B -I (fresh subprocess per run)",
+        "implementation": "CPython",
+        "machine": "x86_64",
+        "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+        "python": "3.13.18",
+        "suite_wall_seconds": 37.4,
+        "all_pass": true,
+        "cases_canonical_sha256": "34849ccea5536d5639d17f6b811f5d477b20012b31df8061ef669d3780ac114d"
+      },
+      {
+        "executable_flags": "-B -I (fresh subprocess per run)",
+        "implementation": "CPython",
+        "machine": "x86_64",
+        "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+        "python": "3.12.3",
+        "suite_wall_seconds": 37.6,
+        "all_pass": true,
+        "cases_canonical_sha256": "34849ccea5536d5639d17f6b811f5d477b20012b31df8061ef669d3780ac114d"
+      },
+      {
+        "executable_flags": "-B -I (fresh subprocess per run)",
+        "implementation": "CPython",
+        "machine": "x86_64",
+        "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+        "python": "3.11.18",
+        "suite_wall_seconds": 35.6,
+        "all_pass": true,
+        "cases_canonical_sha256": "34849ccea5536d5639d17f6b811f5d477b20012b31df8061ef669d3780ac114d"
+      }
+    ],
+    "identical_case_summaries_across_runtimes": true,
+    "power_size_tally": {
+      "attention_only": [
+        0,
+        0,
+        4
+      ],
+      "null": [
+        0,
+        0,
+        4
+      ],
+      "planted_k0.010": [
+        2,
+        0,
+        2
+      ],
+      "planted_k0.020": [
+        4,
+        0,
+        0
+      ],
+      "reverse_causality": [
+        0,
+        2,
+        2
+      ],
+      "single_issuer": [
+        0,
+        0,
+        4
+      ]
+    },
+    "history": "Seeds 801-804 and the worlds null, planted 0.010, attention-only, single-issuer and reverse causality were fixed before the first run. Run 1 used the draft comparator rule of protocol 008 (comparator days exclude only a same-day primary): planted 0.010 was supported in 1/4 seeds, because comparator trades overlapped the 14 days after primaries. The 14-day clear window for comparator days was adopted before any real data (design change, synthetic evidence only). Run 2: planted 0.010 supported in 2/4 seeds. The planted 0.020 world was added after run 2 as the detection check; planted 0.010 is reported without a pass threshold. On 008-M v1.2 the first freeze attempt found that the mutant ignoring as-of eligibility survived: v1.2 makes comparators filed before an issuer's first primary untimed, so the world cases held no ineligible same-issuer comparator. A dedicated comparator-eligibility case was added. Case digests compared across interpreters exclude the stored 008-M metadata file's sha256, which carries the generating interpreter's runtime stamp.",
+    "note": "Anthropic cloud workspace container, Linux x86_64 glibc 2.39, CPython 3.13.18 / 3.12.3 / 3.11.18; NumPy only for the OLS cross-check. Only the 3.13 results file is stored. Not native macOS CPython 3.13.5. Fixture success is not evidence about real data, power or effect sizes."
+  },
+  "mutation_sensitivity": {
+    "mutants": 12,
+    "killed": 12,
+    "control_passes": true,
+    "all_killed": true,
+    "failed_checks_per_mutant": {
+      "unmutated": 0,
+      "trade_reading_dependent_primaries": 2,
+      "comparators_ignore_asof": 1,
+      "skip_metadata_reproduction": 3,
+      "no_hardcoded_validator_pin": 1,
+      "accept_any_metadata_status": 1,
+      "inputs_pin_unchecked": 1,
+      "comparator_same_day_exclusion_only": 1,
+      "issuer_key_all_ciks": 1,
+      "decision_on_file_date": 4,
+      "benchmark_immature_labels": 3,
+      "s1_cost_dropped": 1,
+      "comparator_from_reading_dependent_days": 1
+    }
+  },
+  "author_requests": {
+    "network": 0,
+    "real_prices_parsed": 0,
+    "note": "SOL/BTC files were hashed by fixtures only as synthetic copies; the real files were never opened by 008-O code"
+  },
+  "real_outcomes_computed": false,
+  "next": "Independent review of 008-M v1.2 and 008-O by a fresh agent (autopilot/reviews/). Then the attended SEC pull with protocol-008M-v1.2/run_008m_v12.py; only if metadata-out-001 is METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY, run p008o.py twice natively and report every number, whatever the decision."
+}

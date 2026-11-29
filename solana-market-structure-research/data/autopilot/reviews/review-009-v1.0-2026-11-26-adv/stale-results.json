@@ -1,0 +1,8 @@
+{
+ "analysis_decision": "INCOMPLETE (data gate: A provenance/custody)",
+ "gate_A_problems": [
+  "capture record: protocol or tool hashes are not the frozen ones"
+ ],
+ "requests_sent": 542,
+ "stale_tool_exit": 0
+}

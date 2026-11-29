@@ -1,0 +1,36 @@
+{
+  "actual_elapsed_mono_s": 65.118,
+  "actual_reads": 18,
+  "full600s": false,
+  "guard_detail": {
+    "dslot": 280,
+    "dt_s": 59.945,
+    "slots_per_s": 4.671
+  },
+  "guard_event_is_not_attribution": "Observed4.671slots/s vsfrozen4.0max;causeunresolved. Do notcallproviderfault orassumeboundwrong beforeindependent calibration.",
+  "http_status_counts": {
+    "200": 18
+  },
+  "independent_receipt_metadata_violations": [],
+  "journal_records": 26,
+  "minimum_deadline_slack_ms": 14973,
+  "minimum_spacing_ms": {
+    "cb": null,
+    "global": 1013,
+    "gt": 4011,
+    "jup": 3011,
+    "rpc": 1015
+  },
+  "no_alpha_test": true,
+  "no_retries_or_restarts": true,
+  "observed_at_utc": "2026-11-15T18:49:46.945132+00:00",
+  "planned_reads": 52,
+  "received_bytes": 427661,
+  "rpc_methods": {
+    "getEpochInfo": 1,
+    "getMultipleAccounts": 2
+  },
+  "stop_file_sha256": "9f41e22cb2ea4a71dde1019972364cb0aa8b8827bd1f468b285398d2fc3ab5ba",
+  "stop_reason": "GUARD_SLOT_RATE_ANOMALY",
+  "verdict": "DATA-QUALITY FAIL"
+}

@@ -1,0 +1,53 @@
+{
+  "automation_id": "continue-crypto-research-with-claude",
+  "checked_utc": "2026-11-16T01:37:44.168492+00:00",
+  "prior_checkpoint": "/Users/thomasou/sol-research-staging-20261115/crypto-claude-loop/20261116-011105-007a-independent-review-predata-repair-running.json",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model": {
+    "selected": "Opus 5.5",
+    "effort": "Max",
+    "verified_before_prompt": true,
+    "Fable": "Previously credit blocked; user-authorized fallback. No credit retry or purchase."
+  },
+  "last_reviewed_result": {
+    "author_report": "v1.1 built and frozen in cloud; 31 cloud fixture checks pass. Mac route went offline while saving. Durable transfer, native verification and inventory update unfinished. No real analysis or market GETs reported.",
+    "claimed_hash_prefixes_unverified_locally": {
+      "freeze": "3f674aa8",
+      "code": "80072678",
+      "inputs": "b11ce978",
+      "btc_manifest": "20cf69a6"
+    },
+    "root_filesystem_observation": "protocol-007a-v1.1 exists but contains zero files. Cloud freeze/tests not locally accepted.",
+    "current_chat_connection": "MacBook Pro (2), Connected, visibly observed before prompt."
+  },
+  "prompt": {
+    "kind": "Finish existing frozen artifact handoff, no duplicate research",
+    "content_summary": "Root online; versioned folder empty and current chat header connected. Materialize already-frozen v1.1 code/protocol/inputs/request-manifest/fixture/checksum/freeze files through existing route, verify all saved bytes by full SHA256 and report complete file list/timestamp. Preserve original freeze, exact six URLs/caps and earlier failures. No rerun/retuning, real values/outcomes or market GETs. Root owns native review/tests/retrieval. Preserve partial failures; if route still fails stop repeated attempts and report exact error. Existing chat downloadable artifact archive is an optional no-new-access fallback; no public sharing, raw licensed data or secrets. Narrow inventory update only after durable verification. All financial/account/access/settings/Git/collector/old-goal/missing-folder boundaries remain.",
+    "exact_text_location": "Latest user message in exact authorized Claude chat. Submission visibly confirmed Claude is responding."
+  },
+  "active_experiment": "007a-v1.1 artifact transfer/verification resumed under Opus 5.5 Max. No real financial result exists.",
+  "parallel_nonduplicate_work": {
+    "agent": "/root/handoff_source_audit",
+    "status": "Preparing bounded native BTC retriever and local mocks only. Agent confirmed exactly two new code files; no config, approval freeze, active claim or network calls.",
+    "target_dir": "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a",
+    "next": "Review proposed retriever/mocks after completion; root supplies approved config/freeze only after v1.1 acceptance. Do not duplicate this preparation."
+  },
+  "source_inventory": {
+    "path": "/Users/thomasou/.codex/context/research-sources.json",
+    "sha256_at_check": "a6e5d4ebaa813f55118bba577c42960bb0881bb4d3b14e30729927e854d4268d",
+    "updated_this_check": false
+  },
+  "data_GETs_this_check": 0,
+  "real_financial_outcomes_this_check": 0,
+  "actual_trades_or_money_movement": 0,
+  "no_new_active_collector": true,
+  "external_access_blocker_consecutive_checks": 1,
+  "blocker_detail": "First observed incomplete export following Claude-reported offline Mac route; current header reconnected and recovery running. Do not increment merely while recovery runs; clear after verified handoff.",
+  "paused_old_goal_resumed": false,
+  "missing_original_folder_restored": false,
+  "notification": {
+    "decision": "DONT_NOTIFY",
+    "reason": "Artifact recovery underway with connected header; no current user action, new economic verdict or validated candidate."
+  },
+  "next_check": "Read newest checkpoint/inventory and inspect chat. If responding, do not interrupt or duplicate. Once idle verify v1.1 files/full hashes/adversarial fixtures. Inspect source-audit agent/proposed BTC retriever before duplicate implementation. This checkpoint approves no BTC retrieval or real financial analysis."
+}

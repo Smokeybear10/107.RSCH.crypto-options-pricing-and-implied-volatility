@@ -1,0 +1,17 @@
+{
+  "protocol": "007a",
+  "status": "AUTHOR_FROZEN_FOR_ROOT_INDEPENDENT_REVIEW",
+  "frozen_utc": "2026-11-16T00:58:00Z",
+  "scope": "Exploratory test of a provider-defined (DefiLlama asset 2) USDC circulation-capacity share. Frozen before any real-data computation: the author computed no real supply level, share, predictor, return, threshold, coefficient or PnL and made zero data requests. Original 007 DATA GATE (native point-in-time target) preserved; 006/006a/006b and earlier negatives untouched.",
+  "files": {
+    "protocol-007a.md": "cbc39fd4140403a24bea78ffa61c9e399ecb9c85be4e3333d2433c0e4501a5a7",
+    "p007a.py": "1e600436bf9d07fad4743a20b805fa5b486b966c06ac48d84ad8a876bfbce4c1",
+    "test_p007a.py": "20cd00f8573661a54cda13e8eef363252598f6c74db3c59b6971654f15f16b23",
+    "protocol-007a-inputs.json": "5fa62c66e7d6cf138b0792acb64f2e0214ea51979e2356e5964cd70d3b233c7e",
+    "btc-request-manifest-007a.json": "1ec5898f333b92d3f54676b968faec4374c0aed267f4104ab3222e4150d45003",
+    "synthetic-tests-007a-001.json": "fd63d4c3fe29f62c34ec2169bdc11120ece6b275596ea448a438123cd901796a"
+  },
+  "real_data_status": "Not run. BTC daily closes not retrieved; until root's separate retrieval exists, p007a.py stops with DATA GATE in stage A (A4) without parsing any input value.",
+  "runtime": "Standard library only. Root native: /Users/thomasou/Github/RSCH/quant-platform/.venv/bin/python (3.13.5); fixtures tested by the author in container Python 3.13.18 (synthetic-tests-007a-001.json).",
+  "change_rule": "Any edit to a frozen file voids this freeze; no design change after any real-data outcome."
+}

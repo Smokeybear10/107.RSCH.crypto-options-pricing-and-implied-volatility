@@ -1,0 +1,53 @@
+{
+  "protocol": "008M v1.2",
+  "what": "Frozen input manifest for p008m.py. Paths are relative to --data-root (root native run: /Users/thomasou/sol-research-staging-20261115/data). Stage A checks every pin before any receipt or body is read.",
+  "evidence": [
+    {
+      "path": "sol-treasury-raise-flow-20261115/protocol-008.frozen.json",
+      "sha256": "66db0a4d156d1ef95ccd0dbf0df9c8e43755fc5d5f8e54bc36540828153ab3d6",
+      "role": "original protocol 008 freeze (preserved unchanged; its timing, control and power claims are withdrawn in protocol-008M.md)"
+    },
+    {
+      "path": "sol-treasury-raise-flow-20261115/edgar-request-manifest-008.json",
+      "sha256": "b8399425be3bde6fb6eb0203946aef6ef279eb233523547aff91e72f4424976c",
+      "role": "source of the 20 Phase-1 requests (identical canonical sha256)"
+    },
+    {
+      "path": "sol-treasury-raise-flow-20261115/root-preflight-review-008-001.json",
+      "sha256": "9406ae49c647c0d85956dd5d6a9e4db7e71c0fb009ea4844fe944df9bce37d45",
+      "role": "root review requiring this metadata repair"
+    },
+    {
+      "path": "sol-treasury-raise-flow-20261115/independent-synthetic-native-audit-001.json",
+      "sha256": "4b5dac72c0f2ae23afc1b5edae15afd8fd31815fff31479c9e6aa5ae0671d3e9",
+      "role": "root's native fixture audit of 008"
+    },
+    {
+      "path": "sol-treasury-raise-flow-20261115/root-source-handoff-review-008M-001.json",
+      "sha256": "947d247ed97c56d03c2dfea7399191815c4102c3140893f8311205d49028e00e",
+      "role": "root's handoff review whose four source prerequisites v1.1 answers"
+    },
+    {
+      "path": "sol-treasury-raise-flow-20261115/protocol-008M/protocol-008M.sha256",
+      "sha256": "9b52f73c7e11d21c2c84dfefc3bbf5cddd7e0b0eb2ec0ed6b6e0db4f2644d514",
+      "role": "008-M v1.0 checksum list (v1.0 preserved unchanged)"
+    },
+    {
+      "path": "sol-treasury-raise-flow-20261115/protocol-008M-v1.1/protocol-008M-v1.1.sha256",
+      "sha256": "9f03c507e2b6276924e46115f941521082cf2e5cfeb6037fa23349d9f10230f4",
+      "role": "008-M v1.1 checksum list (v1.1 preserved unchanged)"
+    },
+    {
+      "path": "autopilot/reviews/review-008M-v1.1-2026-11-21.md",
+      "sha256": "db15402ad5385225f4e991b76f6e3b82a877c692c60be24d8b4e1389fb2612c8",
+      "role": "independent review of v1.1 whose findings v1.2 answers"
+    }
+  ],
+  "plan": {
+    "path": "sol-treasury-raise-flow-20261115/protocol-008M-v1.2/edgar-metadata-plan-008M-v1.2.json",
+    "sha256": "3f4c5eb0fa87972ef662e389cf0b464b09e56c9d06970b00fc2492156631c048"
+  },
+  "phase1_run_dir": "sol-treasury-raise-flow-20261115/protocol-008M-v1.2/edgar-metadata-008M/phase1-run-001",
+  "phase2_run_dir": "sol-treasury-raise-flow-20261115/protocol-008M-v1.2/edgar-metadata-008M/phase2-run-001",
+  "note": "Not yet retrieved. Until Phase 1 is run with a declared SEC User-Agent (Thomas, attended), p008m.py stops at DATA_GATE_PHASE1_NOT_RETRIEVED."
+}

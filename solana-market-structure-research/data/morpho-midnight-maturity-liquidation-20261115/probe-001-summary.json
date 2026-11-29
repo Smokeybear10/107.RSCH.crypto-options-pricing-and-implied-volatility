@@ -1,0 +1,517 @@
+{
+ "capital_constraints": {
+  "caveat": "theoretical incentive only, not executable profit: collateral exit cost, gas actually used, latency, failed attempts, competition and U.S. eligibility unresolved; partial post-maturity repayment is allowed by source HEAD but the concept page says no partial liquidation and deployed bytecode is not verified",
+  "gas_reserve_assumption": {
+   "attempts": 10,
+   "gas_per_attempt": 1000000,
+   "note": "assumption for a reserve only, not a measured liquidation gas cost"
+  },
+  "gas_reserve_eth": 6.002715e-05,
+  "gas_reserve_usd": 0.11035010713544466,
+  "positions": [
+   {
+    "K1000": {
+     "max_repay_usdc": 4.3e-05,
+     "partial": false,
+     "theoretical_gross_bonus_usdc_at_census_lif": 1e-06,
+     "theoretical_gross_bonus_usdc_at_max_lif": 1e-06,
+     "usdc_after_gas_reserve": 999.89
+    },
+    "K10000": {
+     "max_repay_usdc": 4.3e-05,
+     "partial": false,
+     "theoretical_gross_bonus_usdc_at_census_lif": 1e-06,
+     "theoretical_gross_bonus_usdc_at_max_lif": 1e-06,
+     "usdc_after_gas_reserve": 9999.89
+    },
+    "collateral_over_debt": 6153.0324458181585,
+    "collateral_value_usdc_at_oracle": 0.26458039517018084,
+    "debt_usdc": 4.3e-05,
+    "lif_at_census_receipt": 1.026167265264238,
+    "max_lif": 1.026167265264238,
+    "user": "0xA6e73E41C5BD60c998718f243d99DBDac44B8B6a",
+    "weth": 0.000143923802887169
+   }
+  ]
+ },
+ "census": {
+  "focus_matches_browser": true,
+  "markets_with_debt": 1,
+  "matured_positions_with_debt": 1,
+  "positions": [
+   {
+    "census_recv_utc": "2026-11-15T09:18:52.252000Z",
+    "created_at_utc": "2026-10-16T16:43:17Z",
+    "debt_raw": 43,
+    "debt_usdc": 4.3e-05,
+    "k": 2,
+    "last_loss_factor": "0",
+    "loss_factor": "0",
+    "market_id": "0x2e7a025cb626e8b69a1e8ca9de0bc249b2c75a3300339494d39865990eef5435",
+    "maturity": 1793372400,
+    "maturity_utc": "2026-10-30T15:00:00Z",
+    "other_collateral_tokens": [],
+    "seconds_after_maturity_at_receipt": 1361932,
+    "type": "borrow",
+    "user": "0xA6e73E41C5BD60c998718f243d99DBDac44B8B6a",
+    "weth": 0.000143923802887169,
+    "weth_raw": 143923802887169
+   }
+  ],
+  "positions_reads_ok": true,
+  "truncated_markets": []
+ },
+ "chain": {
+  "all_reads_ok": true,
+  "block": 57719814,
+  "block_read_recv_utc": "2026-11-15T09:18:58.179000Z",
+  "block_timestamp_utc": "2026-11-15T09:18:58Z",
+  "chain_id": "0x2105",
+  "chain_id_ok": true,
+  "decimals": {
+   "USDC": 6,
+   "WETH": 18,
+   "ok": true
+  },
+  "gas_price_wei": 6002715,
+  "indexing_lag_blocks": 22,
+  "midnight_code_bytes": 24557,
+  "midnight_code_keccak": "0x94dfc372cddf727c3cb9649ffab79f400260e1f50c380324e4ad0cf5ab29d9a7",
+  "oracle_price_raw_1e36": 1838336604943674122604118478,
+  "receipt_minus_block_timestamp_s": 0.179,
+  "usd_per_weth_from_oracle": 1838.336604943674
+ },
+ "discovery": {
+  "browser_selection_matches_rule": true,
+  "cursor_non_null": true,
+  "items": [
+   {
+    "borrow_depth": null,
+    "chain_id": 8453,
+    "collaterals": [
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "945000000000000000",
+      "oracle": "0xFEa2D58cEfCb9fcb597723c6bAE66fFE4193aFE4",
+      "token": "0x4200000000000000000000000000000000000006"
+     }
+    ],
+    "enter_gate": "0x0000000000000000000000000000000000000000",
+    "lend_depth": null,
+    "liquidator_gate": "0x0000000000000000000000000000000000000000",
+    "listed": false,
+    "loan_token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "market_id": "0xc329dc6bf63e1cdf0f9e6d7a03dcbce3fa1828fb2814b4a1bc74655502fe25b3",
+    "maturity": 1793372400,
+    "maturity_utc": "2026-10-30T15:00:00Z",
+    "rcf_threshold": "7000000000",
+    "selected": true,
+    "total_units": "0"
+   },
+   {
+    "borrow_depth": null,
+    "chain_id": 8453,
+    "collaterals": [
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "860000000000000000",
+      "oracle": "0xFEa2D58cEfCb9fcb597723c6bAE66fFE4193aFE4",
+      "token": "0x4200000000000000000000000000000000000006"
+     },
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "860000000000000000",
+      "oracle": "0x663BECd10daE6C4A3Dcd89F1d76c1174199639B9",
+      "token": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+     }
+    ],
+    "enter_gate": "0x0000000000000000000000000000000000000000",
+    "lend_depth": null,
+    "liquidator_gate": "0x0000000000000000000000000000000000000000",
+    "listed": false,
+    "loan_token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "market_id": "0xb0e46ce2729eb0318e07ae32738b54e19e23553e3179a4a5783d69d42e8b0c89",
+    "maturity": 1793372400,
+    "maturity_utc": "2026-10-30T15:00:00Z",
+    "rcf_threshold": "3000000000",
+    "selected": false,
+    "total_units": "0"
+   },
+   {
+    "borrow_depth": null,
+    "chain_id": 8453,
+    "collaterals": [
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "770000000000000000",
+      "oracle": "0xFEa2D58cEfCb9fcb597723c6bAE66fFE4193aFE4",
+      "token": "0x4200000000000000000000000000000000000006"
+     }
+    ],
+    "enter_gate": "0x0000000000000000000000000000000000000000",
+    "lend_depth": null,
+    "liquidator_gate": "0x0000000000000000000000000000000000000000",
+    "listed": false,
+    "loan_token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "market_id": "0x63cfd76067b30fe5ce4a78edf0d0c78bff7b9418cf636b5a67d3577043b27b34",
+    "maturity": 1793372400,
+    "maturity_utc": "2026-10-30T15:00:00Z",
+    "rcf_threshold": "2000000000",
+    "selected": true,
+    "total_units": "399665"
+   },
+   {
+    "borrow_depth": null,
+    "chain_id": 8453,
+    "collaterals": [
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "860000000000000000",
+      "oracle": "0xFEa2D58cEfCb9fcb597723c6bAE66fFE4193aFE4",
+      "token": "0x4200000000000000000000000000000000000006"
+     },
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "980000000000000000",
+      "oracle": "0x784519B1b59A1e1498f077066bB9336672bcc3EE",
+      "token": "0xe690a58EF52854513462745237F6A213a0d54dF1"
+     }
+    ],
+    "enter_gate": "0x0000000000000000000000000000000000000000",
+    "lend_depth": null,
+    "liquidator_gate": "0x0000000000000000000000000000000000000000",
+    "listed": false,
+    "loan_token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "market_id": "0x379ae30c5fcb8988c4aac92ddabb13e15c247dd0104157257e6ecf686b7a69dd",
+    "maturity": 1793372400,
+    "maturity_utc": "2026-10-30T15:00:00Z",
+    "rcf_threshold": "3000000000",
+    "selected": false,
+    "total_units": "454102658"
+   },
+   {
+    "borrow_depth": null,
+    "chain_id": 8453,
+    "collaterals": [
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "915000000000000000",
+      "oracle": "0xFEa2D58cEfCb9fcb597723c6bAE66fFE4193aFE4",
+      "token": "0x4200000000000000000000000000000000000006"
+     }
+    ],
+    "enter_gate": "0x0000000000000000000000000000000000000000",
+    "lend_depth": null,
+    "liquidator_gate": "0x0000000000000000000000000000000000000000",
+    "listed": false,
+    "loan_token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "market_id": "0x2e7a025cb626e8b69a1e8ca9de0bc249b2c75a3300339494d39865990eef5435",
+    "maturity": 1793372400,
+    "maturity_utc": "2026-10-30T15:00:00Z",
+    "rcf_threshold": "5000000000",
+    "selected": true,
+    "total_units": "3504664"
+   },
+   {
+    "borrow_depth": null,
+    "chain_id": 8453,
+    "collaterals": [
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "860000000000000000",
+      "oracle": "0xFEa2D58cEfCb9fcb597723c6bAE66fFE4193aFE4",
+      "token": "0x4200000000000000000000000000000000000006"
+     },
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "980000000000000000",
+      "oracle": "0x4429112b3C00b40Cf295db81cfcdE39d7d5ADC1d",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+     }
+    ],
+    "enter_gate": "0x0000000000000000000000000000000000000000",
+    "lend_depth": null,
+    "liquidator_gate": "0x0000000000000000000000000000000000000000",
+    "listed": true,
+    "loan_token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "market_id": "0x24c79f39854ce0e9c6030006459a86ce00f1d32f3820254e67c27b08212234db",
+    "maturity": 1793372400,
+    "maturity_utc": "2026-10-30T15:00:00Z",
+    "rcf_threshold": "3000000000",
+    "selected": false,
+    "total_units": "77860"
+   },
+   {
+    "borrow_depth": null,
+    "chain_id": 8453,
+    "collaterals": [
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "860000000000000000",
+      "oracle": "0xFEa2D58cEfCb9fcb597723c6bAE66fFE4193aFE4",
+      "token": "0x4200000000000000000000000000000000000006"
+     },
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "980000000000000000",
+      "oracle": "0x784519B1b59A1e1498f077066bB9336672bcc3EE",
+      "token": "0xe690a58EF52854513462745237F6A213a0d54dF1"
+     }
+    ],
+    "enter_gate": "0x0000000000000000000000000000000000000000",
+    "lend_depth": null,
+    "liquidator_gate": "0x0000000000000000000000000000000000000000",
+    "listed": false,
+    "loan_token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "market_id": "0xfc2562129c7d538fcb6b2490d07aa5c69971d9d0b75e2f9bbf054ef99a311474",
+    "maturity": 1792627200,
+    "maturity_utc": "2026-10-22T00:00:00Z",
+    "rcf_threshold": "3000000000",
+    "selected": false,
+    "total_units": "2018340"
+   },
+   {
+    "borrow_depth": null,
+    "chain_id": 8453,
+    "collaterals": [
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "915000000000000000",
+      "oracle": "0xFEa2D58cEfCb9fcb597723c6bAE66fFE4193aFE4",
+      "token": "0x4200000000000000000000000000000000000006"
+     }
+    ],
+    "enter_gate": "0x0000000000000000000000000000000000000000",
+    "lend_depth": null,
+    "liquidator_gate": "0x0000000000000000000000000000000000000000",
+    "listed": false,
+    "loan_token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "market_id": "0x08172e37a5a191429ac20dbbb2583914bfa108f509830c024a2876dd2b032a05",
+    "maturity": 1790953200,
+    "maturity_utc": "2026-10-02T15:00:00Z",
+    "rcf_threshold": "0",
+    "selected": true,
+    "total_units": "1004311"
+   },
+   {
+    "borrow_depth": null,
+    "chain_id": 8453,
+    "collaterals": [
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "860000000000000000",
+      "oracle": "0xFEa2D58cEfCb9fcb597723c6bAE66fFE4193aFE4",
+      "token": "0x4200000000000000000000000000000000000006"
+     },
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "980000000000000000",
+      "oracle": "0x4429112b3C00b40Cf295db81cfcdE39d7d5ADC1d",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+     }
+    ],
+    "enter_gate": "0x0000000000000000000000000000000000000000",
+    "lend_depth": null,
+    "liquidator_gate": "0x0000000000000000000000000000000000000000",
+    "listed": true,
+    "loan_token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "market_id": "0xbaee1733b9287b3b25e94f792d23097ae3b54f15d01dfbe8ee47fd5e9a4a9f83",
+    "maturity": 1790780400,
+    "maturity_utc": "2026-09-30T15:00:00Z",
+    "rcf_threshold": "3000000000",
+    "selected": false,
+    "total_units": "0"
+   },
+   {
+    "borrow_depth": null,
+    "chain_id": 8453,
+    "collaterals": [
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "860000000000000000",
+      "oracle": "0xFEa2D58cEfCb9fcb597723c6bAE66fFE4193aFE4",
+      "token": "0x4200000000000000000000000000000000000006"
+     },
+     {
+      "liquidation_cursor": "300000000000000000",
+      "lltv": "980000000000000000",
+      "oracle": "0x4429112b3C00b40Cf295db81cfcdE39d7d5ADC1d",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+     }
+    ],
+    "enter_gate": "0x0000000000000000000000000000000000000000",
+    "lend_depth": null,
+    "liquidator_gate": "0x0000000000000000000000000000000000000000",
+    "listed": true,
+    "loan_token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "market_id": "0x5fa5df81fc38dc1b8970cfdb5125c9e9b84a7e5f75ce25dbdfc1ab98ef009730",
+    "maturity": 1790694000,
+    "maturity_utc": "2026-09-29T15:00:00Z",
+    "rcf_threshold": "3000000000",
+    "selected": false,
+    "total_units": "0"
+   }
+  ],
+  "ok": true,
+  "page_items": 10,
+  "selected": 4
+ },
+ "focus_onchain": {
+  "api_debt_raw": 43,
+  "api_last_indexed_block": "57719792",
+  "api_weth_raw": 143923802887169,
+  "block": 57719814,
+  "collateral_match": true,
+  "debt_match": true,
+  "market_id": "0x2e7a025cb626e8b69a1e8ca9de0bc249b2c75a3300339494d39865990eef5435",
+  "onchain_collateral0_raw_at_block": 143923802887169,
+  "onchain_debt_raw_at_block": 43,
+  "user": "0xA6e73E41C5BD60c998718f243d99DBDac44B8B6a"
+ },
+ "hashes": {
+  "launcher_sha256": "f823bd0749f152673f9e097f9e0e81d62dbf63ef2550ff45aaa0803f5e7376a5",
+  "lst_instance": "rec24-20261115T0518Z",
+  "worker_sha256": "289e4a7ecbcbfb247910cc4d3c4c46db2a7e7847dae71bc9c51df6bdc28a6d80"
+ },
+ "labels": {
+  "ACCESS": {
+   "api_anonymous": "ACCESSIBLE",
+   "base_rpc": "ACCESSIBLE",
+   "liquidator_gate_in_sample": "ZERO (contract-level ungated)",
+   "us_trading_eligibility": "UNVERIFIED (API access and an ungated contract are not eligibility; no legal conclusion)"
+  },
+  "COMPLETENESS": "COMPLETE for the frozen sample",
+  "PRESENCE": "CURRENT EVENTS PRESENT (1 matured positions with debt >= 1 unit in 1 markets at census)",
+  "SCHEMA": "PASS"
+ },
+ "liquidation_events_focus_market": {
+  "full_liquidation": {
+   "created_at_utc": [],
+   "cursor_non_null": false,
+   "events": 0,
+   "examples": [],
+   "item_keys": [],
+   "payload_keys": []
+  },
+  "partial_liquidation": {
+   "created_at_utc": [
+    "2026-10-30T15:33:37Z"
+   ],
+   "cursor_non_null": false,
+   "events": 1,
+   "examples": [
+    {
+     "chain_id": 8453,
+     "created_at": 1793374417,
+     "data": {
+      "account": "0xA6e73E41C5BD60c998718f243d99DBDac44B8B6a",
+      "bad_debt": "0",
+      "borrower": "0xA6e73E41C5BD60c998718f243d99DBDac44B8B6a",
+      "caller": "0x5AC9bC14376BF2727C6211960Cf3cEC1e2f295bd",
+      "collateral": "0x4200000000000000000000000000000000000006",
+      "latest_continuous_fee_credit": "0",
+      "latest_loss_factor": "0",
+      "payer": "0x5AC9bC14376BF2727C6211960Cf3cEC1e2f295bd",
+      "post_maturity_mode": true,
+      "pure_bad_debt_realization": false,
+      "receiver": "0x5AC9bC14376BF2727C6211960Cf3cEC1e2f295bd",
+      "repaid_units": "1001899",
+      "seized_assets": "456076197112831"
+     },
+     "event_type": "partial_liquidation",
+     "id": "0053292535-9f772-000076:1",
+     "market_id": "0x2e7a025cb626e8b69a1e8ca9de0bc249b2c75a3300339494d39865990eef5435",
+     "tx_hash": "0x173440c1574f21d0b133c2f11d26179c0e0660a2901d1366aebbe7c71b472a0b"
+    }
+   ],
+   "item_keys": [
+    "chain_id",
+    "created_at",
+    "data",
+    "event_type",
+    "id",
+    "market_id",
+    "tx_hash"
+   ],
+   "payload_keys": [
+    "account",
+    "bad_debt",
+    "borrower",
+    "caller",
+    "collateral",
+    "latest_continuous_fee_credit",
+    "latest_loss_factor",
+    "payer",
+    "post_maturity_mode",
+    "pure_bad_debt_realization",
+    "receiver",
+    "repaid_units",
+    "seized_assets"
+   ]
+  }
+ },
+ "market_verification": {
+  "all_ok": true,
+  "checks": {
+   "canonical_reencoding": true,
+   "chain_id_8453": true,
+   "collateral_token": true,
+   "cursor": true,
+   "enter_gate": true,
+   "id_recomputed_equals_api": true,
+   "liquidator_gate_zero": true,
+   "lltv": true,
+   "loan_token": true,
+   "maturity": true,
+   "midnight_is_sdk_base": true,
+   "oracle": true,
+   "rcf_threshold": true,
+   "single_collateral": true
+  },
+  "decoded": {
+   "chain_id": 8453,
+   "collaterals": [
+    {
+     "liquidation_cursor": 300000000000000000,
+     "lltv": 915000000000000000,
+     "oracle": "0xfea2d58cefcb9fcb597723c6bae66ffe4193afe4",
+     "token": "0x4200000000000000000000000000000000000006"
+    }
+   ],
+   "enter_gate": "0x0000000000000000000000000000000000000000",
+   "liquidator_gate": "0x0000000000000000000000000000000000000000",
+   "loan_token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+   "maturity": 1793372400,
+   "midnight": "0xadedd8ab6de832766fedf0fac4992e5c4d3ea18a",
+   "rcf_threshold": 5000000000
+  },
+  "liquidation_cursor": 0.3,
+  "lltv": 0.915,
+  "market_id": "0x2e7a025cb626e8b69a1e8ca9de0bc249b2c75a3300339494d39865990eef5435",
+  "max_lif": 1.026167265264238
+ },
+ "protocol": "morpho-midnight-probe-001",
+ "raw_file_sha256": "eb1466dbfae01ab7ca43ead617d9940159f6a67ae0a69a3368629cd59e89b6de",
+ "raw_json_sha256": "084dfa26c8038bcc4480d7ea0305e0de64e7671e098d2f530abc33abe188bc0f",
+ "run": {
+  "api_reads": 8,
+  "bounds_ok": true,
+  "bytes_received": 68462,
+  "errors": [],
+  "first_send_utc": "2026-11-15T09:18:49.004000Z",
+  "http_status_counts": {
+   "200": 18
+  },
+  "last_recv_utc": "2026-11-15T09:19:06.307000Z",
+  "min_start_gap_ms": 1010,
+  "reads": 18,
+  "rpc_reads": 10,
+  "wall_s": 17.3
+ },
+ "state": {
+  "last_indexed_block": "57719792",
+  "ok": true,
+  "total_units_raw_units_not_debt": "3504664"
+ },
+ "stopped": null
+}

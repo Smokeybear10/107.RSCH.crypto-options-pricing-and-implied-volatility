@@ -1,0 +1,6 @@
+inputs_swap exit 0
+missing_days_bias exit 0
+gateA_crash_v12 exit 0
+/bin/bash: line 26: 13158 Hangup                  python3.13 -B -I rerun_v12_$f.py /home/claude/work/review009v13/runs/wk_$f /home/claude/work/review009v13/demos/rerun_v12_$f.json > rerun_v12_$f.log 2>&1
+phase2_setup_interrupt exit 129
+proxy exit 0

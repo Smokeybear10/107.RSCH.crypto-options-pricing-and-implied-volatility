@@ -17,3 +17,7 @@ The proposed first version maintains market state, reprices an option chain as t
 The pitch leaves the target platform and performance goals open. Pricing correctness, latency, and throughput need measured checks on specified data and hardware before making performance claims. A difference between a model price and a market quote would also need evaluation before being treated as a trading signal.
 
 There are no reproduction commands at this stage. The pitch records intended work rather than completed findings.
+
+## Solana market-structure research
+
+`solana-market-structure-research/` is a separate study: pre-registered tests of Solana trading mechanisms for a small US account (protocols 001-009, independent reviews, raw public market data and results). None found an edge. Start with [the no-edge summary](solana-market-structure-research/NO-EDGE-SUMMARY-2026-11-27.md). The options proposal above is unchanged.

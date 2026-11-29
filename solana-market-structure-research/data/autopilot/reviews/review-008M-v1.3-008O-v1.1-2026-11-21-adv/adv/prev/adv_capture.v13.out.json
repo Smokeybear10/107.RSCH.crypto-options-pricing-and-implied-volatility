@@ -1,0 +1,44 @@
+{
+ "K1_header_drip": {
+  "body_len": 0,
+  "deadline_exceeded_by_s": 0.0,
+  "deadline_s": 2.0,
+  "elapsed_s": 2.0,
+  "eof": false,
+  "error": "TimeoutError: request deadline reached (watchdog)",
+  "status": null
+ },
+ "K2_chunk_size_drip": {
+  "body_len": 0,
+  "deadline_exceeded_by_s": 0.0,
+  "deadline_s": 2.0,
+  "elapsed_s": 2.0,
+  "eof": false,
+  "error": "TimeoutError: request deadline reached (watchdog)",
+  "status": null
+ },
+ "K3_body_drip_control": {
+  "body_len": 0,
+  "deadline_exceeded_by_s": 0.0,
+  "deadline_s": 2.0,
+  "elapsed_s": 2.0,
+  "eof": false,
+  "error": "TimeoutError: request deadline reached (watchdog)",
+  "status": null
+ },
+ "K4_ua_echo_in_200_header": {
+  "files_containing_user_agent": [],
+  "stopped": "FAILED: privacy: the response echoed the declared User-Agent; neither body nor headers saved"
+ },
+ "K5_ua_echo_in_403_body": {
+  "files_containing_user_agent": [],
+  "stopped": "FAILED: privacy: the response echoed the declared User-Agent; neither body nor headers saved"
+ },
+ "K6_feasible_plan_slow_responses": {
+  "capture_reason": "TIME_CAP_BEFORE_NEXT_REQUEST",
+  "gets_spent": 10,
+  "plan2_ready": true,
+  "requests": 12,
+  "residual_s": 34.3
+ }
+}

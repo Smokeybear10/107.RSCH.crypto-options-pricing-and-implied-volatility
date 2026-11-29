@@ -1,0 +1,23 @@
+{
+ "a_nan_in_instruments": {
+  "analyze": "CRASHED",
+  "capture_exit": 0,
+  "exception": "ValueError: Out of range float values are not JSON compliant: nan",
+  "plan2_contains_NaN": true
+ },
+ "b_venue_margin": {
+  "'0.4'": 0.4,
+  "100": 1.0,
+  "2500": null,
+  "50": 0.5,
+  "5000": null,
+  "documented_unit": "basis points (docs.cdp.coinbase.com ... get-instrument-details: \"Initial margin requirement for short positions in basis points\", example 5000)"
+ },
+ "c_kobe_history_from_2022_11_29": {
+  "capture_exit": 0,
+  "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail fri",
+  "first_entry": "2022-11-29T22:55:00Z",
+  "gate_B": true,
+  "gate_B_problems": []
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "reviewed_utc": "2026-11-16T02:08:02.157420+00:00",
+  "accepted_for": "One labelled exploratory analysis after sole bounded six-request BTC capture. No live trading or validated alpha.",
+  "original_and_revised_pins_match": true,
+  "source_input_review": "All 8 inventory hashes, 7 checksum entries, 6 freeze pins, 3 retained-original and 10 evidence/input pins verified. Six exact request objects/limits unchanged.",
+  "causality_review": "Schedules fixed before labels; missing future fixes cannot skip/reallocate; complete benchmark coverage required for incremental criteria.",
+  "native_fixtures": {
+    "checks_pass": 31,
+    "cases": 25,
+    "all_case_summaries_match": true,
+    "report_sha256": "a116e77dc69d54f1bddec6dbb9c6287bf2c9ac7eca0816cfea0d61e34ba20bd2"
+  },
+  "retriever_review": "Root read complete script; independent preparation review plus 15 mocked checks passed on native 3.10.21 and 3.13.5. Root config fixes scientific manifest, transitive freeze pins, 6 reads/2MB/120s/1.1s/no retry/no redirect and finite disk caps. No claim/run existed at this review.",
+  "qualifications": [
+    "Current-vintage reconstruction and assumed lag are not historical point-in-time evidence.",
+    "Reused SOL outcomes are not untouched holdout.",
+    "Proxy prices and cost sensitivities are not executable fills.",
+    "Cross-month dependence, multiple tested hypotheses and compounded cash risk remain.",
+    "Frozen protocol runtime paragraph mentions a VM replay not confirmed by final handoff; actual author runtime was cloud 3.13.18. This independent native audit verifies 3.13.5; original text preserved."
+  ],
+  "financial_outcomes_computed_before_review": false,
+  "data_GETs_before_approval_this_check": 0
+}

@@ -1,0 +1,51 @@
+{
+ "P1_status_line_echo_upper_case": {
+  "on_disk_case_insensitive": [],
+  "privacy_stop": true,
+  "stopped": "FAILED: privacy: the response echoed the declared User-Agent; neither body nor headers saved",
+  "ua_ok": true
+ },
+ "P2_status_line_echo_same_case": {
+  "on_disk_case_insensitive": [],
+  "privacy_stop": true,
+  "stopped": "FAILED: privacy: the response echoed the declared User-Agent; neither body nor headers saved",
+  "ua_ok": true
+ },
+ "P3_bracketed_email_403_html_escaped": {
+  "on_disk_case_insensitive": [],
+  "privacy_stop": false,
+  "stopped": "FAILED: HTTP 403",
+  "ua_ok": false
+ },
+ "P4_bracketed_email_bare_in_header": {
+  "on_disk_case_insensitive": [
+   [
+    "receipts.ndjson",
+    "probe.person@example.invalid"
+   ]
+  ],
+  "privacy_stop": false,
+  "stopped": "COMPLETED",
+  "ua_ok": false
+ },
+ "P5_echo_across_byte_cap": {
+  "full_email_on_disk": false,
+  "name_on_disk": false,
+  "saved_bytes": 0,
+  "saved_tail": "",
+  "stopped": "FAILED: body over cap"
+ },
+ "P6_bad_content_length": {
+  "exit_code": 0,
+  "receipts_lines": 1,
+  "requests_seen_by_server": 1,
+  "stderr_last_lines": [],
+  "stopped_json_written": true,
+  "ua_in_stderr": false
+ },
+ "P7_no_late_send_with_late_watchdog": {
+  "fetch_error": "TimeoutError: request deadline reached while connecting; nothing sent",
+  "received_seconds_after_deadline": [],
+  "request_received_by_server": false
+ }
+}

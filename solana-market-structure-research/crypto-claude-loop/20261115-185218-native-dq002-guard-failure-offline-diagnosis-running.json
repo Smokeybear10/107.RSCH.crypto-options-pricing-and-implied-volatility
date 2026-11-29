@@ -1,0 +1,67 @@
+{
+  "observed_at_utc": "2026-11-15T18:52:18.469520+00:00",
+  "status": "OLD_REC24_TERMINAL_NATIVE_DQ002_FAILED_CLEANLY_TIMING_DIAGNOSTIC_RUNNING",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model": "Opus 5.5",
+  "effort": "Max",
+  "model_verified_before_prompt": true,
+  "last_reviewed_results": {
+    "old_rec24": "Independently verified terminal STOP-DATA at18:01:03Z;25gzip/rawsegment hashes and1974contiguous records match. Noalphaoutcomes;no restart/extension.",
+    "native_route": "NativeDarwin25.6.0arm64existingCPython3.10.21;managedforegroundlocalpreflight survived210.037s with0networkcalls. Claude180sbridge limitation was tool-specific. No newaccount/install/power/securitychange.",
+    "original_dq001": "NOTRUN;all9frozenfilesunchanged. No firstpilotrequests occurred.",
+    "v201": "New separate recorder/test files fix freshdeadline checks,disable redirects andhold600s;34offline/mock/localhost checks passed;focusedreview no criticalblocker. Nooriginalfrozen filesmodified.",
+    "dq002": {
+      "run_id": "pilot-dq-002-native",
+      "freeze_utc": "2026-11-15T18:44:19.714250+00:00",
+      "actual_start_utc": "2026-11-15T18:44:29.134795Z",
+      "actual_elapsed_mono_s": 65.118,
+      "verdict": "DATA-QUALITY FAIL",
+      "stop_reason": "GUARD_SLOT_RATE_ANOMALY",
+      "detail": {
+        "dslot": 280,
+        "dt_s": 59.945,
+        "observed_slots_per_s": 4.671,
+        "frozen_max": 4.0
+      },
+      "actual_reads": 18,
+      "planned_reads": 52,
+      "received_bytes": 427661,
+      "HTTP_status": "18/18HTTP200",
+      "independent_integrity": "All7freezehashes;26recordhashchain;receipt/filehashes/bytecounts/terminalcounters match.",
+      "independent_deadlines": "No violations;firstsend5.003s,last65.027s,minslack14.973s.",
+      "minimum_spacing_ms": {
+        "global": 1013,
+        "rpc": 1015,
+        "jup": 3011,
+        "gt": 4011
+      },
+      "RPC_methods": {
+        "getMultipleAccounts": 2,
+        "getEpochInfo": 1
+      },
+      "approved_hosts_only": true,
+      "minimum_free_bytes": 24760819712,
+      "max_checkpointed_study_bytes": 647399,
+      "STOPPED_sha256": "9f41e22cb2ea4a71dde1019972364cb0aa8b8827bd1f468b285398d2fc3ab5ba",
+      "no_retries_or_replacements": true,
+      "scope": "No600squalitypass,semanticfeedguarantee,providerfaultattribution oralpha/income. Nativebootclockunavailable."
+    }
+  },
+  "active_experiments": {
+    "collectors": "NONE: rootexecpilot49716ended;preflight90879ended;oldrec24terminal;RAYterminal;Midnightproposalsnotstarted.",
+    "current_claude_job": "One focused read-only timing diagnostic over existingmetadata+officialdocs;no newAPIrequests orcollectorauthorized."
+  },
+  "last_prompt": {
+    "sent_this_turn": true,
+    "delivery_verified": "Submittedvisible;StopresponseandClaudeisrespondingunderOpus5.5Max.",
+    "summary": "ManualTerminalstepunnecessary;loadnative002evidenceandfailedresult. IndependentlydiagnoseslotratecheckfromnativeGMA/epochandoldCLOCK/PERF/STATEmetadata,chainvsreceiptclock,providerlag/cache/commitment,currentofficialsemantics. No pricestargets/forecasts,newAPIrequests,collectors,thresholdwideningorretry. Preservefailed001/002 andallpriorfailures. Propose separatelyversionedprospectivecalibrationruleonlyifevidencejustifies;otherwiseUNKNOWN. Narrowlyupdatesourceinventoryverifiednativeaccess/failure. No financial/access/power/task/othermessages/commits/pushes/originalfolderrestore actions."
+  },
+  "previous_manual_action_resolved_for_current_task": "Oldstop/exportcompleted andnativeCLIrouteperformedapprovedattempt;no manualaction needednow. NativeUIlockitselfwasnotbypassedorretested.",
+  "consecutive_external_blocker_checks": 0,
+  "approval_pending": false,
+  "verified_alpha": false,
+  "root_actions": "Reviewedexistingv2code/tests andoldterminalarchive;delegatednarrowversionedguardfixes;keptoriginalpins;ranone210spreflightandonefrozenliveattempt;independentlysavedverifier/receiptacceptance;sentoneClaudeofflinefollow-up. No paid/financial/security/taskactions.",
+  "notification_decision": "NOTIFY",
+  "notification_reason": "Manualactionnolongerneeded;oldstopconfirmedandnativeattemptcompletedasdataqualityfailure. Reportonce,notasprofitablecandidate.",
+  "next_step": "LetClaudefinishofflineclockdiagnosis. Verifyallreferencedrawtimingmetadata/replaybeforeanynewtest;donotwidenthefailedguardorlaunchreplacementwithoutnewprospectiveplan. No activecollector torestart."
+}

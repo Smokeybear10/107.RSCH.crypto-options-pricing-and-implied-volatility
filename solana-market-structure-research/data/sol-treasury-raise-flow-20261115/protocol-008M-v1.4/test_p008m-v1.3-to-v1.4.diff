@@ -1,0 +1,126 @@
+--- protocol-008M-v1.3/test_p008m.py
++++ protocol-008M-v1.4/test_p008m.py
+@@ -1,5 +1,12 @@
+ #!/usr/bin/env python3
+-"""Protocol 008-M v1.3 synthetic metadata-gate fixtures (no network, no real data, no prices).
++"""Protocol 008-M v1.4 synthetic metadata-gate fixtures (no network, no real data, no prices).
++
++v1.4 adds, for the independent review of v1.3 and 008-O v1.1:
++  - F1: the reviewer's coverage worlds S1-S4. Losing a primary from its own recent response only fails closed (S1); a source
++    conflict that the loss would hide (S2, S3) and a body that lacks an accession another body holds (S4) gate the stage;
++  - F3: a primary without a readable acceptance in its own body (no acceptance, or not held) changes no other row;
++  - F8: a body cik with underscores or non-ASCII digits is a schema gate;
++  - the plan2 output names the v1.4 receipt contract.
+ 
+ v1.3 adds, for the independent review of v1.2 and 008-O:
+   - R1: a primary with a backward-adjusted filing date, accepted after an earlier row, changes neither an earlier primary (the
+@@ -51,7 +58,7 @@
+ UTC = datetime.timezone.utc
+ NY = zoneinfo.ZoneInfo('America/New_York')
+ S8 = 'sol-treasury-raise-flow-20261115'
+-CODE, INPUTS, PLAN = 'p008m.py', 'protocol-008M-v1.3-inputs.json', 'edgar-metadata-plan-008M-v1.3.json'
++CODE, INPUTS, PLAN = 'p008m.py', 'protocol-008M-v1.4-inputs.json', 'edgar-metadata-plan-008M-v1.4.json'
+ LABEL_P, EVENT_CLASS = 'PHRASE_MATCHED_ITEM_3_02_8K', 'UNVERIFIED_DATA_GATED'
+ P, CS, CO = 'PRIMARY_PROXY_3_02', 'COMPARATOR_SAME_ISSUER_CANDIDATE', 'COMPARATOR_NO_EARLIER_PRIMARY_UNTIMED'
+ REG, LATE, ADJ, HOURS = 'REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG', 'UNRESOLVED_AFTER_1730_DISSEMINATION_AMBIGUOUS', 'UNRESOLVED_FILING_DATE_ADJUSTED_OR_INCONSISTENT', 'UNRESOLVED_OUTSIDE_EDGAR_HOURS'
+@@ -369,6 +376,10 @@
+     cik_field = str(int(c))
+     if mods.get('cik_mismatch') and c == w['fetch'][1]:
+         cik_field = str(int(c) + 1)
++    if mods.get('cik_underscored') and c == w['fetch'][1]:
++        cik_field = '{:_}'.format(int(c))                                  # int() accepts it; an ASCII digit rule does not
++    if mods.get('cik_arabic_indic') and c == w['fetch'][1]:
++        cik_field = ''.join(chr(0x660 + int(d)) for d in str(int(c)))
+     if c == A and cols['acceptanceDateTime']:
+         if mods.get('acceptance_feb30'):
+             cols['acceptanceDateTime'][-1] = '2025-02-30T12:00:00.000Z'
+@@ -920,7 +931,7 @@
+         r = safe('schema_' + mname, 'baseline', {mname: True})
+         C('gate_' + mname, st_(r, 'plan2') == 'PHASE2_PLAN_READY' and st_(r, 'meta') == 'DATA_GATE_SUBMISSIONS_SCHEMA' and r['table'] is None)
+     p2b = json.load(open(os.path.join(work, 'baseline', 'plan2-out', 'phase2-request-plan-008M.json')))
+-    C('plan2_receipt_contract_names_v1_3', 'edgar-metadata-plan-008M-v1.3.json' in p2b['receipt_contract'] and 'method' in p2b['receipt_contract'])
++    C('plan2_receipt_contract_names_this_version', 'edgar-metadata-plan-008M-v1.4.json' in p2b['receipt_contract'] and 'method' in p2b['receipt_contract'])
+ 
+     class Stream:                                       # interpreter-independent draws (sha256 of a counter): same cases digest everywhere
+         def __init__(self, tag):
+@@ -967,6 +978,71 @@
+             if full is None or part is None or fa != pa or len(pa) != sum(1 for x in kept if x['fd'] < cut):
+                 prop_bad.append((wi, cut))
+     C('r1_known_date_invariance_generated_worlds', not prop_bad and prop_cuts == 18 and prop_rows > 40)
++    # 11. v1.4: body agreement (review F1), the never-known branch (F3), an ASCII body cik (F8). The coverage worlds are the
++    # reviewer's S1-S4: world B differs from world A only in that CIK c's recent response starts after P, as after many later
++    # filings by c.
++    a8, c8, z8 = cik(610), cik(611), cik(612)
++
++    def cov_specs(name):
++        s = [spec('Z', [z8], '2025-02-10', P_ITEMS, '2025-02-10 12:00:00')]           # keeps the stage accepted in every world
++        p_c = spec('P', [c8], '2025-03-03', P_ITEMS, '2025-03-03 12:00:00')
++        if name == 'S1':
++            s += [p_c, spec('Cc', [c8], '2025-06-03', C_ITEMS, '2025-06-03 12:00:00')]
++        elif name == 'S2':
++            s += [p_c, spec('X', [a8, c8], '2025-06-02', P_ITEMS, '2025-06-02 12:00:00', sub={'conflict_cik': c8, 'conflict_acc': '2025-06-02 12:00:05'})]
++        elif name == 'S3':
++            s += [spec('P1', [a8], '2025-02-03', P_ITEMS, '2025-02-03 12:00:00'), p_c,
++                  spec('Cx', [a8, c8], '2025-06-03', C_ITEMS, '2025-06-03 12:00:00', sub={'conflict_cik': c8, 'conflict_acc': '2025-06-03 12:00:05'})]
++        else:
++            s += [p_c, spec('Q', [a8, c8], '2025-06-02', P_ITEMS, '2025-06-02 12:00:00', sub={'where_by_cik': {a8: 'none'}})]
++        return s
++    covw = {}
++    for name in ('S1', 'S2', 'S3', 'S4'):
++        for wn in ('A', 'B'):
++            sp = [dict(x) for x in cov_specs(name)]
++            wv = {'name': 'f1_' + name, 'encoding': 'ET', 'specs': sp, 'extra': [], 'calib_per': 40, 'times': TIMES}
++            if wn == 'B':
++                for x in sp:
++                    if x['key'] == 'P':
++                        x['sub'] = {'where_by_cik': {c8: 'files'}}
++                wv['calib_start'] = {c8: datetime.date(2025, 4, 1)}
++            res_w = safe('f1_coverage_%s_%s' % (name, wn), None, None, assign_adsh(wv))
++            covw[(name, wn)] = (res_w, {x['key']: x['adsh'] for x in sp})
++
++    def cov_row(name, wn, key):
++        res_w, ad = covw[(name, wn)]
++        x = {r['adsh']: r for r in ((res_w or {}).get('table') or [])}.get(ad[key]) or {}
++        return (x.get('role'), x.get('availability'), x.get('asof_comparator'))
++    ACC, DIS = 'METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY', 'DATA_GATE_SUBMISSIONS_DISAGREE'
++    cst = lambda name, wn: st_(covw[(name, wn)][0], 'meta')
++    C('f1_coverage_loss_only_fails_closed_S1', cst('S1', 'A') == ACC == cst('S1', 'B')
++      and cov_row('S1', 'A', 'Cc') == (CS, REG, ELIG) and cov_row('S1', 'B', 'Cc') == (CO, UNTIMED, ''))
++    C('f1_conflict_hidden_by_coverage_loss_gates_S2_S3', cst('S2', 'A') == ACC and cov_row('S2', 'A', 'X')[1] == CONFLICT
++      and cst('S2', 'B') == DIS and cst('S3', 'A') == ACC and cov_row('S3', 'A', 'Cx')[1:] == (CONFLICT, UNRES) and cst('S3', 'B') == DIS)
++    C('f1_body_lacking_a_held_accession_gates_S4', cst('S4', 'A') == DIS == cst('S4', 'B'))
++    A9, B9 = cik(70), cik(71)
++
++    def nk_specs(variant):
++        s = [spec('P0', [A9, B9], '2025-05-01', P_ITEMS, '2025-05-01 12:00:00'), spec('C', [B9], '2025-06-03', C_ITEMS, '2025-06-03 12:00:00')]
++        if variant == 'missing':
++            s.append(spec('P', [B9], '2025-06-02', P_ITEMS, ''))                                     # no acceptance in its own body
++        elif variant == 'absent':
++            s.append(spec('P', [B9], '2025-06-02', P_ITEMS, '2025-06-10 12:00:00', sub={'where_by_cik': {B9: 'none'}}))  # not in its body
++        return s
++    nkr = {}
++    for v in ('without_P', 'missing', 'absent'):
++        sp = nk_specs(v)
++        res_w = safe('f3_never_known_' + v, None, None, assign_adsh({'name': 'f3_' + v, 'encoding': 'ET', 'specs': sp, 'extra': [],
++                                                                    'calib_per': 40, 'times': TIMES}))
++        ad = {x['key']: x['adsh'] for x in sp}
++        t = {r['adsh']: r for r in ((res_w or {}).get('table') or [])}
++        nkr[v] = (st_(res_w, 'meta'), tuple(t.get(ad['C'], {}).get(f) for f in ('role', 'availability', 'asof_comparator', 'decision_utc')))
++    C('f3_never_known_primary_changes_no_other_row', all(x[0] == ACC for x in nkr.values())
++      and nkr['without_P'][1] == nkr['missing'][1] == nkr['absent'][1] == (CS, NFETCH, UNRES, ''))
++    for mname in ('cik_underscored', 'cik_arabic_indic'):
++        r = safe('schema_' + mname, 'baseline', {mname: True})
++        C('gate_' + mname, st_(r, 'plan2') == 'PHASE2_PLAN_READY' and st_(r, 'meta') == 'DATA_GATE_SUBMISSIONS_SCHEMA'
++          and (r or {}).get('table') is None)
+     need = lambda n: 1.2 * (n - 1) + 20.0
+     C('phase2_feasibility_equals_capture_rule', mod12.CAPTURE_RULE == {'spacing_s': 1.2, 'request_deadline_s': 20.0}
+       and all(mod12.budget_problem(n, resq(need(n)), 1) is None and mod12.budget_problem(n, resq(need(n) - 0.01), 1) is not None
+@@ -986,7 +1062,7 @@
+     C('et_conversion_matches_zoneinfo', tzbad == 0 and tzn > 3000)
+     C('no_network_code_in_validator', not any(x in src for x in (b'import urllib', b'from urllib', b'import http', b'from http', b'import socket',
+                                                                     b'import requests', b'import subprocess', b'import ssl')))
+-    res = {'what': 'Protocol 008-M v1.3 synthetic metadata-gate fixtures (no network, no real data, no prices)',
++    res = {'what': 'Protocol 008-M v1.4 synthetic metadata-gate fixtures (no network, no real data, no prices)',
+            'runtime': {'python': platform.python_version(), 'implementation': platform.python_implementation(), 'system': platform.system(),
+                        'machine': platform.machine(), 'libc': '-'.join(platform.libc_ver()) or None},
+            'code_sha256': sha(src), 'plan_sha256': sha(plan_bytes), 'inputs_sha256': sha_file(os.path.join(pdir, INPUTS)),

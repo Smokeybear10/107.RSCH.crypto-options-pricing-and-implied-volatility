@@ -1,0 +1,45 @@
+{
+  "automation_id": "continue-crypto-research-with-claude",
+  "checked_utc": "2026-11-16T03:33:30.012543+00:00",
+  "prior_checkpoint": "/Users/thomasou/sol-research-staging-20261115/crypto-claude-loop/20261116-031241-008-source-gate-metadata-repair-running.json",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "current_observation": {
+    "running": true,
+    "proof": "Fresh tab accessibility state shows Currently streaming message, Stop response and Claude is responding.",
+    "model": "Opus5.5 Max",
+    "new_completed_result": false
+  },
+  "last_reviewed_result": {
+    "protocol": "008 preparation",
+    "status": "UNTESTED_SOURCE_CONTRACT_REPAIR_REQUIRED",
+    "root_review": "/Users/thomasou/sol-research-staging-20261115/data/sol-treasury-raise-flow-20261115/root-preflight-review-008-001.json",
+    "sha256": "9406ae49c647c0d85956dd5d6a9e4db7e71c0fb009ea4844fe944df9bce37d45",
+    "native_fixture_checks_passed": 22,
+    "cases": 24,
+    "qualifications": "Fixture arithmetic passed; filing-time, financing labels, comparator and search-health contracts remain under repair. No target-data or financial outcome test."
+  },
+  "prompt": {
+    "new_prompt_sent": false,
+    "active_prompt": "Unchanged prior focused008-M metadata-only source-contract repair: verify acceptance/publication or gate it, distinguish agreement/cash/in-kind/unknown intent without future filtering, fix control labels and timeout/shard-health checks, freeze bounded root-owned metadata capture. No target GETs or real features/outcomes during preparation.",
+    "exact_text_location": "Latest user message in authorized Claude chat; prior checkpoint contains detailed prompt summary."
+  },
+  "active_experiment": "008-M source/metadata repair remains running under Opus5.5 Max. Root did not interrupt, duplicate its work or start any retrieval/test.",
+  "source_inventory": {
+    "path": "/Users/thomasou/.codex/context/research-sources.json",
+    "sha256": "8fcff7877aaa9bea8a5a5dc0d3b65f54667f96527c2ba0dfb24d9e77244dac0c",
+    "updated_this_check": false
+  },
+  "external_access_blocker_consecutive_checks": 0,
+  "target_EDGAR_requests_this_check": 0,
+  "market_data_GETs_this_check": 0,
+  "real_financial_outcomes_this_check": 0,
+  "new_active_collector": false,
+  "actual_trades_or_money_movement": 0,
+  "paused_old_goal_resumed": false,
+  "missing_original_folder_restored": false,
+  "notification": {
+    "decision": "DONT_NOTIFY",
+    "reason": "Previously authorized metadata repair is still running with no new completed result or actionable blocker."
+  },
+  "next_check": "Load latest checkpoint/inventory, inspect exact chat running/model state. Do not interrupt or duplicate while responding. Once idle review008-M source/timing/event definitions, bounded request/capture identity and adverse fixtures before any target retrieval. Preserve original008/007a and all earlier failures; no alpha or economic rejection from a source gate."
+}

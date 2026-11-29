@@ -1,0 +1,5 @@
+mut-o-yhat-3.12 rc=0 secs=238.527235285 df=27G
+mut-o-yhat-3.11 rc=0 secs=175.455077189 df=27G
+adv-mut-008o rc=0 secs=333.909451300 df=27G
+adv-record rc=0 secs=4.389617840 df=28G
+CHAIN4-DONE

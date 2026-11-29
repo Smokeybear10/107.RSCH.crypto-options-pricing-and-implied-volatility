@@ -1,0 +1,102 @@
+{
+ "python": "3.13.18",
+ "results": {
+  "REPAIR_failed_response_headers_dropped": {
+   "caught_by": null,
+   "caught_by_intended_check": false,
+   "failed_checks": [],
+   "intended": [],
+   "mutated_sha256": "21bbef15f490c905969261aeb8a5d4bbb0afe5b0d0b62512daeebbaba081d3dd",
+   "mutation": [
+    {
+     "new": "        if failed:\n            body = b''                                   # the body of a failed response is never saved (F2)\n            headers = {}\n",
+     "old": "        if failed:\n            body = b''                                   # the body of a failed response is never saved (F2)\n"
+    }
+   ],
+   "target": "capture_008m.py"
+  },
+  "REPAIR_runner_record_on_any_exit": {
+   "caught_by": null,
+   "caught_by_intended_check": false,
+   "failed_checks": [],
+   "intended": [],
+   "mutated_sha256": "c90c320e710f896c44d113bce4f7833b8abc198ad9b81cd7579eb7735f0a1162",
+   "mutation": [
+    {
+     "new": "    except BaseException as err:                      # also Ctrl-C (KeyboardInterrupt) and SystemExit",
+     "old": "    except Exception as err:                          # a crash still leaves a record of what was captured"
+    }
+   ],
+   "target": "run_008m_v14.py"
+  },
+  "echoes_ignores_headers": {
+   "caught_by": "failed_checks",
+   "caught_by_intended_check": true,
+   "failed_checks": [
+    "echoes_uses_the_bare_address_any_case_and_error_text",
+    "real_echoed_user_agent_never_written",
+    "real_upper_case_echoes_stopped"
+   ],
+   "intended": [
+    "real_echoed_user_agent_never_written",
+    "real_upper_case_echoes_stopped"
+   ],
+   "mutated_sha256": "10dd1b980d7a3362533ff42159b81ee17426b888f003d6368c7a352d59a2afb0",
+   "mutation": [
+    {
+     "new": "    hay = ([body.decode('latin-1').lower()] + []",
+     "old": "    hay = ([body.decode('latin-1').lower()] + ['%s: %s' % (str(k).lower(), str(v).lower()) for k, v in headers.items()]"
+    }
+   ],
+   "target": "capture_008m.py"
+  },
+  "runner_list_checks_required_only": {
+   "caught_by": null,
+   "caught_by_intended_check": false,
+   "failed_checks": [],
+   "intended": [
+    "runner_list_check_refuses_before_any_step"
+   ],
+   "mutated_sha256": "5057e7f6e60884fb8c0b511d0ebef267f5ccb646fc7d96aac415f4e8e867d8fe",
+   "mutation": [
+    {
+     "new": "        if nm in REQUIRED and (not os.path.isfile(fp) or sha_file(fp) != h):",
+     "old": "        if not os.path.isfile(fp) or sha_file(fp) != h:"
+    }
+   ],
+   "target": "run_008m_v14.py"
+  },
+  "runner_record_on_runtimeerror_only": {
+   "caught_by": null,
+   "caught_by_intended_check": false,
+   "failed_checks": [],
+   "intended": [
+    "runner_crash_in_a_step_still_writes_the_record"
+   ],
+   "mutated_sha256": "30bd81c78251f5b2c4c677b4f3ed3f9223fa81aa59b1d401f4500cd3741e580a",
+   "mutation": [
+    {
+     "new": "    except RuntimeError as err:",
+     "old": "    except Exception as err:                          # a crash still leaves a record of what was captured"
+    }
+   ],
+   "target": "run_008m_v14.py"
+  },
+  "ua_line_allows_tab": {
+   "caught_by": null,
+   "caught_by_intended_check": false,
+   "failed_checks": [],
+   "intended": [
+    "refuses_reused_run_dir_and_invalid_user_agents"
+   ],
+   "mutated_sha256": "5301f3cc3993c58a21d7c19bc0ff14cb83145b0d89f2e27e585b9cb4db5b7551",
+   "mutation": [
+    {
+     "new": "UA_LINE_RE = re.compile(r'[\\x21-\\x7e](?:[\\x09\\x20-\\x7e]*[\\x21-\\x7e])?')",
+     "old": "UA_LINE_RE = re.compile(r'[\\x21-\\x7e](?:[\\x20-\\x7e]*[\\x21-\\x7e])?')"
+    }
+   ],
+   "target": "capture_008m.py"
+  }
+ }
+}

@@ -1,0 +1,261 @@
+--- p008o.py (008-O v1.1, frozen)
++++ p008o.py (008-O v1.2)
+@@ -1,21 +1,28 @@
+ #!/usr/bin/env python3
+-"""Protocol 008-O v1.1 (exploratory association screen): SOL 14-day return after phase-matched SOL-treasury Item 3.02 8-Ks.
++"""Protocol 008-O v1.2 (exploratory association screen): SOL 14-day return after phase-matched SOL-treasury Item 3.02 8-Ks.
+ 
+-v1.1 answers the independent review of v1.0 (autopilot/reviews/review-008M-v1.2-008O-2026-11-21.md) and moves to 008-M v1.3:
++v1.2 answers the independent review of 008-M v1.3 and 008-O v1.1 (autopilot/reviews/review-008M-v1.3-008O-v1.1-2026-11-21.md)
++and moves to 008-M v1.4:
++  F6  the capture record written by run_008m_v14.py must name the pinned 008-M v1.4 sha256 list and the frozen p008m.py,
++      capture_008m.py and run_008m_v14.py, and must have stopped at the metadata step; the pinned list must pin the capture
++      tool and the runner with their frozen sha256;
++  F1  QUALIFICATION states that whether a primary is known depends on its own coverage, and so on later filings;
++  F4  the fixtures replay the schedule, the forecast and every exclusion count independently (the engine is unchanged).
++v1.1 answered the review of v1.0 (autopilot/reviews/review-008M-v1.2-008O-2026-11-21.md):
+   R2  008-M counts and denominators come from the validator's own re-run, and the stored metadata must match its own canonical
+       digest, so no stored field can be edited unnoticed;
+   R7  an issuer is a connected component of filer CIKs over the whole accession table (co-registrants join their issuers), keyed
+       by its smallest CIK; C1 and C9 are end-of-sample criteria, so this uses no future information for any trade;
+-  C   the capture record written by run_008m_v13.py must exist and every file it lists must still match.
++  C   the capture record must exist and every file it lists must still match.
+ 
+-Outcome stage on top of the frozen metadata stage 008-M v1.3. The analysis engine is protocol 008's. That covers:
++Outcome stage on top of the frozen metadata stage 008-M v1.4. The analysis engine is protocol 008's. That covers:
+   - stage-A provenance before any value is parsed;
+   - boundary-checked Coinbase BTC bodies;
+   - the causal attempted schedule, with explicit UNRESOLVED trades;
+   - the prior-matured expanding OLS benchmark;
+   - tri-state criteria, the month-cluster bootstrap and the finite-cash replay.
+ What changes:
+-  - events and comparators come from 008-M v1.3. The frozen p008m.py is re-run on the captured runs and must reproduce the
++  - events and comparators come from 008-M v1.4. The frozen p008m.py is re-run on the captured runs and must reproduce the
+     stored metadata outputs byte for byte;
+   - primary = PHRASE_MATCHED_ITEM_3_02_8K with availability REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG, traded at its decision_utc;
+   - comparator = COMPARATOR_SAME_ISSUER_CANDIDATE with asof_comparator ELIGIBLE_ASOF, deciding on a day with no resolved
+@@ -27,7 +34,7 @@
+ 
+ Standard library only. Every reported number uses IEEE-754 + - * /, square root, comparisons and math.fsum (no log/exp/pow).
+ 
+-usage: python -B -I p008o.py --data-root DATA_ROOT --inputs protocol-008O-v1.1-inputs.json --out NEW_OUTPUT_DIR
++usage: python -B -I p008o.py --data-root DATA_ROOT --inputs protocol-008O-v1.2-inputs.json --out NEW_OUTPUT_DIR
+ """
+ import datetime
+ import hashlib
+@@ -39,7 +46,7 @@
+ import re
+ import sys
+ 
+-VERSION = 'p008o-1.1'
++VERSION = 'p008o-1.2'
+ DAY, HOUR = 86400, 3600
+ UTC = datetime.timezone.utc
+ 
+@@ -59,10 +66,14 @@
+ I_E0 = (EV0 - J0) // DAY
+ I_L = NZ - (HOLD + DELAY)         # last decision whose delayed exit fix is day Z (2026-11-14 - 15 days = 2026-10-30)
+ QUERY = '"Solana treasury" OR "SOL treasury"'
+-META_VERSION, META_PROTOCOL = 'p008m-1.3', '008M'
++META_VERSION, META_PROTOCOL = 'p008m-1.4', '008M'
+ META_ACCEPTED = 'METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY'
+-P008M_SHA256 = '312734ee54d37c98ab1ddbedb1a02ce9b37215df8741548fbe02a81b63a2bcbb'          # frozen 008-M v1.3 validator
+-PLAN_SHA256 = '8d84b4448bd94a735bc32e02cf3f50473b73de1fc706656ef1b502bdbdb67812'           # frozen 008-M v1.3 request plan
++P008M_SHA256 = 'a77716f6ee404eeed70eca7469f2ee83d6be3aca176dbf9074e3ed390440879a'          # frozen 008-M v1.4 validator
++PLAN_SHA256 = '136b5096d291a3ed85861a85533ac246d618287b68f2eb3a9695843de85f9b88'           # frozen 008-M v1.4 request plan
++CAPTURE_SHA256 = '2758a57bbc94d32d0991fa7241b77ceee5568e3ba710ac49a95a5292b74bd23e'        # frozen 008-M v1.4 capture tool
++RUNNER_NAME = 'run_008m_v14.py'
++RUNNER_SHA256 = 'ee850132e5f437cbdd6f3080cb14a27ea132c3bf8601960dc0ca3207ef18ad4c'         # frozen 008-M v1.4 runner
++META_RECORD = '008M v1.4'                                                                         # capture record 'protocol'
+ ROLE_P, ROLE_CS, ROLE_CO = 'PRIMARY_PROXY_3_02', 'COMPARATOR_SAME_ISSUER_CANDIDATE', 'COMPARATOR_NO_EARLIER_PRIMARY_UNTIMED'
+ A_REG, Q_ELIG = 'REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG', 'ELIGIBLE_ASOF'
+ META_CSV_COLS = ('adsh', 'role', 'event_label', 'event_class', 'financing', 'matched_current_index', 'ciks', 'fetch_cik', 'file_date',
+@@ -88,7 +99,7 @@
+ CLOCK_TOL_S = 1.0
+ SUPPORTED = 'PROVISIONALLY SUPPORTED (EXPLORATORY ASSOCIATION SCREEN; assumed lag; not alpha)'
+ QUALIFICATION = ('Exploratory association screen 008-O. Events are phrase-matched Item 3.02 8-Ks in the current EDGAR full-text index. Each was '
+-                 'accepted in the regular window under every candidate reading of acceptanceDateTime (008-M v1.3). Public availability is '
++                 'accepted in the regular window under every candidate reading of acceptanceDateTime (008-M v1.4). Public availability is '
+                  'ASSUMED at the latest candidate acceptance + 90 min: no per-accession dissemination time exists. Item 3.02 can report '
+                  'a conditional agreement, and the phrase may be unrelated to the issuance. Closing, cash proceeds, SOL allocation, '
+                  'purchases, venue and size are unverified, so this is not a test of mandate-driven market buying. Comparators are '
+@@ -99,6 +110,9 @@
+                  'adjusted, late, missing and out-of-coverage filings are excluded. Their counts are reported, and they may differ '
+                  'systematically. The traded set is not an as-of sample: the EFTS index, item lists and filing dates are current-vintage, '
+                  'and whether a filing lies inside one recent-submissions response depends on how many filings its issuer made later. '
++                 'The same coverage decides whether a primary is known, so later filings can remove the timing sources or the '
++                 'same-issuer roles of other rows; 008-M v1.4 gates the whole stage when co-registrant bodies disagree, so that '
++                 'can only fail closed, and a primary outside its own coverage is never traded and blocks no comparator day. '
+                  'SOL and BTC prices were exposed in protocols 001-007a, and this is one of several screened '
+                  'hypotheses. Any positive result is therefore provisional: it needs a separately frozen, genuinely unused later '
+                  'window with decision-time evidence, plus executable fee, fill, size, latency and adverse-selection checks, before '
+@@ -336,16 +350,16 @@
+         if h != ev['sha256']:
+             p.append('sha256 mismatch ' + ev['path'])
+     g['A1_evidence'] = {'pass': not p, 'problems': p}
+-    # A2 008-M v1.3 metadata stage: frozen code and plan pinned through its sha256 list; outputs and capture record must exist
++    # A2 008-M v1.4 metadata stage: frozen code and plan pinned through its sha256 list; outputs and capture record must exist
+     p, md = [], cfg['metadata']
+     lp = os.path.join(root, md['sha256_list_path'])
+     if not os.path.isfile(lp):
+-        p.append('008-M v1.3 sha256 list missing')
++        p.append('008-M v1.4 sha256 list missing')
+     else:
+         h = sha_file(lp)
+         digests[md['sha256_list_path']] = h
+         if h != md['sha256_list_sha256']:
+-            p.append('008-M v1.3 sha256 list differs from the pin')
++            p.append('008-M v1.4 sha256 list differs from the pin')
+         else:
+             listed = {}
+             for ln in open(lp).read().splitlines():
+@@ -355,22 +369,23 @@
+             vdir = os.path.dirname(md['sha256_list_path'])
+             iname = os.path.basename(md['inputs_path'])
+             if os.path.dirname(md['inputs_path']) != vdir or listed.get(iname) != md['inputs_sha256']:
+-                p.append('008-M v1.3 inputs pin is not the inputs entry of the pinned sha256 list')
+-            for nm, fixed in (('p008m.py', P008M_SHA256), (md['plan_name'], PLAN_SHA256), (iname, md['inputs_sha256'])):
++                p.append('008-M v1.4 inputs pin is not the inputs entry of the pinned sha256 list')
++            for nm, fixed in (('p008m.py', P008M_SHA256), (md['plan_name'], PLAN_SHA256), (iname, md['inputs_sha256']),
++                              ('capture_008m.py', CAPTURE_SHA256), (RUNNER_NAME, RUNNER_SHA256)):
+                 fp = os.path.join(root, vdir, nm)
+                 if not os.path.isfile(fp) or sha_file(fp) != listed.get(nm) or listed.get(nm) != fixed:
+-                    p.append('008-M v1.3 %s missing or differs from its frozen sha256' % nm)
++                    p.append('008-M v1.4 %s missing or differs from its frozen sha256' % nm)
+                 else:
+                     digests[vdir + '/' + nm] = fixed
+         for nm in ('metadata-008M.json', 'accessions-008M.csv'):
+             fp = os.path.join(root, md['metadata_dir'], nm)
+             if not os.path.isfile(fp):
+-                p.append('008-M v1.3 output %s missing: the metadata stage has not produced accepted outputs' % nm)
++                p.append('008-M v1.4 output %s missing: the metadata stage has not produced accepted outputs' % nm)
+             else:
+                 digests[md['metadata_dir'] + '/' + nm] = sha_file(fp)
+         cr = os.path.join(root, md['capture_record_path'])
+         if not os.path.isfile(cr):
+-            p.append('008-M v1.3 capture record missing: the stage was not captured by run_008m_v13.py')
++            p.append('008-M v1.4 capture record missing: the stage was not captured by run_008m_v14.py')
+         else:
+             digests[md['capture_record_path']] = sha_file(cr)
+     g['A2_metadata_008M'] = {'pass': not p, 'problems': p}
+@@ -501,7 +516,7 @@
+ 
+ 
+ def metadata_events(root, cfg, out_dir, problems, gate):
+-    """Re-run the frozen 008-M v1.3 validator on the captured runs. Its outputs must reproduce the stored ones exactly, the stored
++    """Re-run the frozen 008-M v1.4 validator on the captured runs. Its outputs must reproduce the stored ones exactly, the stored
+     metadata must match its own canonical digest, and every file in the capture record must still match. Then take primaries and
+     comparators from its accession table. Every exclusion is counted (no outcome is involved)."""
+     md = cfg['metadata']
+@@ -513,7 +528,7 @@
+         return None
+     if not isinstance(stored, dict) or stored.get('protocol') != META_PROTOCOL or stored.get('version') != META_VERSION \
+             or stored.get('command') != 'metadata':
+-        problems.append('stored metadata is not a p008m-1.3 metadata output')
++        problems.append('stored metadata is not a p008m-1.4 metadata output')
+         return None
+     body = {k: v for k, v in stored.items() if k not in ('runtime', 'results_canonical_sha256')}
+     if sha_text(canonical(body)) != stored.get('results_canonical_sha256'):
+@@ -522,6 +537,11 @@
+     try:
+         rec = json.load(open(os.path.join(root, md['capture_record_path'])))
+         listed = rec['files_sha256']
++        tools = {'p008m.py': P008M_SHA256, 'capture_008m.py': CAPTURE_SHA256, RUNNER_NAME: RUNNER_SHA256}
++        if rec.get('protocol') != META_RECORD or rec.get('stopped_at') != 'metadata' or rec.get('tools_sha256') != tools \
++                or rec.get('sha256_list') != md['sha256_list_sha256']:
++            problems.append('capture record does not name the pinned 008-M v1.4 list and the frozen tools, or did not stop at the metadata step')
++            return None
+         bad = sorted(rel for rel, h in listed.items() if not os.path.isfile(os.path.join(root, rel)) or sha_file(os.path.join(root, rel)) != h)
+         need = [md['metadata_dir'] + '/metadata-008M.json', md['metadata_dir'] + '/accessions-008M.csv']
+         if bad or any(n not in listed for n in need) or rec.get('metadata_results_canonical_sha256') != stored.get('results_canonical_sha256'):
+@@ -534,20 +554,20 @@
+         problems.append('stored metadata was produced from a different inputs file')
+         return None
+     if stored.get('status') != META_ACCEPTED:
+-        gate.append('008-M v1.3 metadata status is %s, not %s: no tradable event set' % (stored.get('status'), META_ACCEPTED))
++        gate.append('008-M v1.4 metadata status is %s, not %s: no tradable event set' % (stored.get('status'), META_ACCEPTED))
+         return None
+     vdir = os.path.dirname(md['sha256_list_path'])
+     rd = os.path.join(out_dir, 'metadata-recheck')
+     cfg11_path = os.path.join(root, md['inputs_path'])
+     try:
+         sys.dont_write_bytecode = True                 # never write a cache into the frozen 008-M directory
+-        spec = importlib.util.spec_from_file_location('p008m_frozen_v13', os.path.join(root, vdir, 'p008m.py'))
++        spec = importlib.util.spec_from_file_location('p008m_frozen_v14', os.path.join(root, vdir, 'p008m.py'))
+         mod = importlib.util.module_from_spec(spec)
+         spec.loader.exec_module(mod)
+         os.makedirs(rd)
+         st = mod.cmd_metadata(root, json.load(open(cfg11_path)), cfg11_path, rd)
+     except Exception as err:                           # the frozen validator itself failed: nothing is trusted
+-        problems.append('frozen 008-M v1.3 validator failed on the captured runs: %s: %s' % (type(err).__name__, str(err)[:200]))
++        problems.append('frozen 008-M v1.4 validator failed on the captured runs: %s: %s' % (type(err).__name__, str(err)[:200]))
+         return None
+     stored_csv_path, again_csv_path = os.path.join(mdir, 'accessions-008M.csv'), os.path.join(rd, 'accessions-008M.csv')
+     csv_stored = open(stored_csv_path, 'rb').read()
+@@ -562,7 +582,7 @@
+         problems.append('accession table is not UTF-8')
+         return None
+     if lines[-1] != '' or tuple(lines[0].split(',')) != META_CSV_COLS:
+-        problems.append('accession table header or line ending differs from the frozen 008-M v1.3 format')
++        problems.append('accession table header or line ending differs from the frozen 008-M v1.4 format')
+         return None
+     prim, comp = [], []
+     excl = {'primary_not_traded_by_availability': {}, 'comparator_same_issuer_not_eligible': {}, 'comparator_other_issuer_untimed': 0}
+@@ -613,7 +633,7 @@
+         except ValueError:
+             ok_dec = False
+         if not ok_dec:
+-            problems.append('accession %s: decision_utc / entry proxy / availability are not the 008-M v1.3 regular-window mapping' % r['adsh'])
++            problems.append('accession %s: decision_utc / entry proxy / availability are not the 008-M v1.4 regular-window mapping' % r['adsh'])
+             continue
+         if not EV0 <= day_key(dd[:10]) <= kday(I_L):
+             problems.append('accession %s: decision day outside the evaluation window' % r['adsh'])
+@@ -630,7 +650,8 @@
+     return {'primary': prim, 'comparator': comp, 'excluded': excl, 'stored_status': stored['status'],
+             'stored_results_canonical_sha256': stored['results_canonical_sha256'], 'denominators': st.get('denominators'),
+             'counts': st.get('counts'),
+-            'capture_record': {'utc': rec.get('utc'), 'sha256': sha_file(os.path.join(root, md['capture_record_path'])), 'files': len(listed)}}
++            'capture_record': {'utc': rec.get('utc'), 'sha256': sha_file(os.path.join(root, md['capture_record_path'])), 'files': len(listed),
++                               'stopped_at': rec.get('stopped_at'), 'sha256_list': rec.get('sha256_list')}}
+ 
+ 
+ def build_table(sol_close, btc_close, events):
+@@ -642,7 +663,7 @@
+         T['F'][i] = sol_close.get(key + 23 * HOUR)
+         T['B'][i] = btc_close.get(key)
+     for f in sorted(events['primary'] + events['comparator'], key=lambda x: x['adsh']):
+-        i = (day_key(f['decision_day']) - J0) // DAY               # decision_utc from 008-M v1.3 (00:00 UTC)
++        i = (day_key(f['decision_day']) - J0) // DAY               # decision_utc from 008-M v1.4 (00:00 UTC)
+         (T['prim'] if f['primary'] else T['plac'])[i].append(f)
+     return T
+ 
+@@ -954,7 +975,7 @@
+     S['comparator'] = {'n_scheduled': len(Q), 'unresolved': un_q, 'signal_days_eval': rules['comparator']['signal_days'],
+                        'mean_r': mean([D['r'][i] for i in Q]) if Q and not un_q else None,
+                        'mean_e': mean([D['r'][i] - yhat[i] for i in Q]) if Q and not un_q and all(i in yhat for i in Q) else None,
+-                       'rule': ('008-M v1.3 ELIGIBLE_ASOF same-issuer non-3.02 phrase-matched 8-Ks deciding on days with no resolved '
++                       'rule': ('008-M v1.4 ELIGIBLE_ASOF same-issuer non-3.02 phrase-matched 8-Ks deciding on days with no resolved '
+                                 'primary decision in the preceding 14 days (that day included); C5 needs >= 10 scheduled, all resolved; '
+                                 'cannot separate attention from capital; no unresolved primary (reading-dependent, adjusted, late, '
+                                 'outside hours, missing, outside coverage, not found, not fetched, conflict) blocks a comparator day, and a '
+@@ -1074,7 +1095,7 @@
+ def calendar():
+     return {'table': [iso_day(J0), iso_day(Z)], 'first_feature_decision': iso_day(kday(I_F0)),
+             'eval_decisions': [iso_day(kday(I_E0)), iso_day(kday(I_L))], 'edgar_file_dates': [FILE_MIN, FILE_MAX],
+-            'decision_instant': ('T = decision_utc from 008-M v1.3: 00:00:00 UTC on the acceptance date + 1 for reading-robust regular-window '
++            'decision_instant': ('T = decision_utc from 008-M v1.4: 00:00:00 UTC on the acceptance date + 1 for reading-robust regular-window '
+                                  'acceptances; ASSUMED public availability = latest candidate acceptance + 90 min, at or before T (unverified)'),
+             'features_observed': 'SOL close of candle T-1 23:00 and T-8 23:00; BTC daily close of days T-1 and T-8 (observed by T 00:00)',
+             'entry': 'close of SOL candle T 00:00 (observed T 01:00)', 'exit': 'close of SOL candle T+14 00:00 (observed T+14 01:00) = label maturity',
+@@ -1091,9 +1112,9 @@
+     os.makedirs(out, exist_ok=False)
+     started = datetime.datetime.now(UTC).isoformat()
+     cfg = json.load(open(cfg_path))
+-    res = {'protocol': '008O v1.1', 'version': VERSION, 'code_sha256': sha_file(os.path.abspath(__file__)), 'inputs_config_sha256': sha_file(cfg_path),
++    res = {'protocol': '008O v1.2', 'version': VERSION, 'code_sha256': sha_file(os.path.abspath(__file__)), 'inputs_config_sha256': sha_file(cfg_path),
+            'calendar': calendar(), 'qualification': QUALIFICATION, 'query': QUERY,
+-           'event_rule': ('primary = 008-M v1.3 PRIMARY_PROXY_3_02 with availability REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG; comparator = '
++           'event_rule': ('primary = 008-M v1.4 PRIMARY_PROXY_3_02 with availability REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG; comparator = '
+                           'COMPARATOR_SAME_ISSUER_CANDIDATE with asof ELIGIBLE_ASOF; both decided at their decision_utc')}
+     gates, digests, info = stage_a(root, cfg)
+     res['gates'] = {'A': gates}

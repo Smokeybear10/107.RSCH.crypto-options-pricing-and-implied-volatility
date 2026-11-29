@@ -1,0 +1,55 @@
+zero-OI handling: literal
+{
+ "window_hours_missing_OI": 10,
+ "window_hours_missing_price": 15,
+ "signals": 171,
+ "trades": 155,
+ "B1_trades": 568,
+ "trade_months": 53,
+ "meanGross_bps": 26.79,
+ "meanNet_bps": -53.21,
+ "ci1_bps": [
+  -116.31,
+  6.45
+ ],
+ "diffVsB1_bps": 9.63,
+ "ci2_bps": [
+  -44.14,
+  63.64
+ ],
+ "halves_bps": [
+  -25.42,
+  -80.64
+ ],
+ "without5best_bps": -92.94,
+ "meanNetStress_bps": -153.21,
+ "delay1h_meanNet_bps": -40.15,
+ "pass": {
+  "c1": false,
+  "c2": false,
+  "c3": false,
+  "c4": false,
+  "c5": false,
+  "c6": true
+ },
+ "decision": "NOT SUPPORTED"
+}
+OK   window_hours_missing_OI 10 
+OK   window_hours_missing_price 15 
+DIFF signals 171 primary=173
+DIFF trades 155 primary=157
+OK   B1_trades 568 
+OK   trade_months 53 
+DIFF meanGross_bps 26.79 primary=35.95
+DIFF meanNet_bps -53.21 primary=-44.05
+DIFF ci1_bps [-116.31, 6.45] primary=[-109.97, 20.08]
+DIFF diffVsB1_bps 9.63 primary=18.8
+DIFF ci2_bps [-44.14, 63.64] primary=[-36.76, 76.3]
+DIFF halves_bps [-25.42, -80.64] primary=[-21.06, -66.74]
+DIFF without5best_bps -92.94 primary=-83.96
+DIFF meanNetStress_bps -153.21 primary=-144.05
+OK   pass {"c1": false, "c2": false, "c3": false, "c4": false, "c5": false, "c6": true} 
+OK   decision "NOT SUPPORTED" 
+DIFF delay1h_meanNet_bps -40.15
+DIFF trade list (155 signal hours)
+MISMATCHES 12

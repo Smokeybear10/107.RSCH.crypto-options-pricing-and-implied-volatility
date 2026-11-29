@@ -1,0 +1,64 @@
+{
+  "automation_id": "continue-crypto-research-with-claude",
+  "checked_utc": "2026-11-16T03:12:41.533680+00:00",
+  "prior_checkpoint": "/Users/thomasou/sol-research-staging-20261115/crypto-claude-loop/20261116-023330-008-preparation-still-running.json",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model": {
+    "selected": "Opus 5.5",
+    "effort": "Max",
+    "verified_before_prompt": "Fresh tab AX and native Chrome AX both explicitly showed Opus5.5 Max; idle before sending.",
+    "Fable": "Previously credit blocked; authorized fallback, no credit retry/purchase."
+  },
+  "last_reviewed_result": {
+    "protocol": "008 SOL-treasury filing-flow preparation",
+    "financial_status": "UNTESTED_SOURCE_CONTRACT_REPAIR_REQUIRED",
+    "local_handoff": "Nine inventory hashes, eight checksum entries, seven freeze pins and evidence/input pins match.",
+    "native_fixtures": {
+      "checks_passed": 22,
+      "cases": 24,
+      "all_case_summaries_match": true,
+      "report_sha256": "4b5dac72c0f2ae23afc1b5edae15afd8fd31815fff31479c9e6aa5ae0671d3e9"
+    },
+    "root_source_review": "/Users/thomasou/sol-research-staging-20261115/data/sol-treasury-raise-flow-20261115/root-preflight-review-008-001.json",
+    "root_source_review_sha256": "9406ae49c647c0d85956dd5d6a9e4db7e71c0fb009ea4844fe944df9bce37d45",
+    "blocking_findings": [
+      "Filing date can be adjusted;17:30ET concerns transmission commencement, not a universal acceptance/dissemination bound. Date-only EFTS record does not prove claimed next00UTC decision/01UTC entry availability.",
+      "Item3.02 may represent conditional agreement rather than closed cash financing; phrase elsewhere need not identify cash proceeds or SOL open-market buying.",
+      "Code uses all query-matched non3.02filings, not same-issuer controls. Future-primary issuer filtering would create future selection.",
+      "Search parser ignores timed_out and shard failures; stable exact counts do not certify a healthy complete current-index search."
+    ],
+    "interpretation": "Fixture success validates arithmetic under assumptions, not source assumptions. No target financing/price association test has run and this is not an economic rejection."
+  },
+  "prompt": {
+    "new_prompt_sent": true,
+    "kind": "One focused versioned source/metadata-only008-M repair before financial outcomes",
+    "content_summary": "Load updated inventory/root_review_008 and root source review. Preserve008 and all older studies. Prepare separate008-M metadata-only source contract/capture-validation manifest/extractor and decisive synthetic gates, not another full trading engine. Obtain deterministic acceptance/publication evidence per accession or explicitly gate unknown timing; no arbitrary lag labelled PIT. Distinguish conditional agreement, disclosed cash closing, in-kind/OTC/locked and unknown proceeds using decision-time evidence; no selection on future purchases/closings. Relabel broad-query control or implement causal as-of issuer controls without future primary selection. Add timeout/shard-health checks, retain dedup/count/zero-hit handling and qualify current-index completeness. Freeze exact/deterministic allowed accession/CIK requests under combined proposed20GET/5MB/120s/1.1s/no retry/redirect; root owns future capture, zero target GETs or financial features/outcomes now. Identifying SEC User-Agent is unverified; do not invent/transmit contact details. Correct power/unused-window overclaims. Preserve crypto-only/SOL traded asset and all financial/access/account/settings/Git/old-goal/missing-folder boundaries; narrow versioned inventory update only; stop for root review or precise DATA GATE.",
+    "exact_text_location": "Latest user message in exact authorized Claude chat, visibly submitted via native Chrome; AX showed You said and Currently streaming message/Claude is responding."
+  },
+  "active_experiment": "008-M source/metadata repair running under Opus5.5 Max; original008 not approved for target retrieval or price analysis.",
+  "browser_recovery": {
+    "issue": "Selected-tab Playwright/CDP interactions timed out; composer fill succeeded but click and targeted key preparation sent no input.",
+    "resolution": "Used documented cua native Google Chrome tab search, selected matching chat and verified exact authorized URL/model/full prepared composer, then native Send. One message submitted, no reload/newtab or duplicate. Restored previously active Finance and Research window.",
+    "reuse_note": "Keep selected browser1 and cryptoWorkTab tab207799887. If CDP still stalls, use documented native Chrome fallback with fresh AX; never message another same-title chat without exact URL verification."
+  },
+  "source_inventory": {
+    "path": "/Users/thomasou/.codex/context/research-sources.json",
+    "sha256": "8fcff7877aaa9bea8a5a5dc0d3b65f54667f96527c2ba0dfb24d9e77244dac0c",
+    "updated_this_check": true,
+    "new_key": "research_state.parallel_studies.sol_treasury_raise_flow.root_review_008"
+  },
+  "external_access_blocker_consecutive_checks": 0,
+  "transient_UI_blocker_resolved": true,
+  "target_EDGAR_requests_this_check": 0,
+  "market_data_GETs_this_check": 0,
+  "real_financial_outcomes_this_check": 0,
+  "new_active_collector": false,
+  "actual_trades_or_money_movement": 0,
+  "paused_old_goal_resumed": false,
+  "missing_original_folder_restored": false,
+  "notification": {
+    "decision": "DONT_NOTIFY",
+    "reason": "Pre-outcome source/metadata repair is underway; no new completed economic result or required user action. Prior007a rejection already notified."
+  },
+  "next_check": "Load newest checkpoint/inventory and inspect exact chat state/model. If responding do not interrupt or duplicate. Once idle review008-M source/timing/event definitions, metadata request caps/identity and adversarial fixtures before any target retrieval. Source gate is not economic rejection; preserve original008/007a/earlier artifacts. No live trading or alpha claims."
+}

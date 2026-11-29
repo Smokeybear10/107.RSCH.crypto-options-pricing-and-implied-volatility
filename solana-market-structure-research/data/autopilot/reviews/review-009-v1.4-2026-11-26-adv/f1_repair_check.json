@@ -1,0 +1,64 @@
+{
+ "control_pass": {
+  "bad_entries": 0,
+  "capture_exit": 0,
+  "days_below_min_hours": [],
+  "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, ",
+  "gate_A": true,
+  "us_gate": true,
+  "us_problems": []
+ },
+ "nontrading_200_null": {
+  "bad_entries": 0,
+  "capture_exit": 0,
+  "days_below_min_hours": [],
+  "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, ",
+  "gate_A": true,
+  "us_gate": true,
+  "us_problems": []
+ },
+ "nontrading_200_object": {
+  "bad_entries": 0,
+  "capture_exit": 0,
+  "days_below_min_hours": [],
+  "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, ",
+  "gate_A": true,
+  "us_gate": true,
+  "us_problems": []
+ },
+ "nontrading_204": {
+  "bad_entries": 0,
+  "capture_exit": 3,
+  "days_below_min_hours": [],
+  "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, ",
+  "gate_A": true,
+  "us_gate": true,
+  "us_problems": []
+ },
+ "trading_date_2026-03-04_200_null": {
+  "bad_entries": 0,
+  "capture_exit": 0,
+  "days_below_min_hours": [
+   "2026-03-04"
+  ],
+  "decision": "INCOMPLETE (US venue unverified: 1 UTC days have fewer than 12 hours with funding (first 2026-03-04))",
+  "gate_A": true,
+  "us_gate": false,
+  "us_problems": [
+   "1 UTC days have fewer than 12 hours with funding (first 2026-03-04)"
+  ]
+ },
+ "trading_date_2026-03-04_503_twice": {
+  "bad_entries": 0,
+  "capture_exit": 3,
+  "days_below_min_hours": [
+   "2026-03-04"
+  ],
+  "decision": "INCOMPLETE (US venue unverified: 1 UTC days have fewer than 12 hours with funding (first 2026-03-04))",
+  "gate_A": true,
+  "us_gate": false,
+  "us_problems": [
+   "1 UTC days have fewer than 12 hours with funding (first 2026-03-04)"
+  ]
+ }
+}

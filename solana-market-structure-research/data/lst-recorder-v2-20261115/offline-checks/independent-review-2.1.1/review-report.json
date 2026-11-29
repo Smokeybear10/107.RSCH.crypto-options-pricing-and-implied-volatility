@@ -1,0 +1,72 @@
+{
+  "created_utc": "2026-11-15T21:35:35.836362+00:00",
+  "previous_2_1_0_source_pins_unchanged": true,
+  "prior_fixture_replays": [
+    {
+      "case": "missing_clock_source",
+      "false_checks": [],
+      "problems": [
+        "clock source differs: recorded seq -1 slot 469901994, recomputed seq 68 slot 469901994 (seq 70)"
+      ],
+      "run_dir": "/Users/thomasou/sol-research-staging-20261115/data/lst-recorder-v2-20261115/offline-checks/independent-review-2.1.0/fixtures/missing_clock_source/runs/r1",
+      "verdict": "DATA-QUALITY FAIL (1 semantic problem(s))"
+    },
+    {
+      "case": "slow_calibration_sync",
+      "false_checks": [
+        "total_time_within_budget",
+        "preflight_elapsed_within_budget"
+      ],
+      "problems": [],
+      "run_dir": "/Users/thomasou/sol-research-staging-20261115/data/lst-recorder-v2-20261115/offline-checks/independent-review-2.1.0/fixtures/slow_calibration_sync/runs/r1",
+      "verdict": "DATA-QUALITY FAIL (total_time_within_budget, preflight_elapsed_within_budget)"
+    }
+  ],
+  "scope": "Independent code review plus read-only old-fixture replay and one temporary, rechained mock-receipt mutation. No public network, collectors, production source edits, real sleep or LST outcomes; full native suite belongs to root.",
+  "source_dir": "/Users/thomasou/sol-research-staging-20261115/data/lst-recorder-v2-20261115",
+  "source_sha256": {
+    "clock-coverage-calibration-rule-v2-addendum-a.md": "e89fe7de915f4f40666139f37032ce5625df59c593dd129b42aa5ab94883e112",
+    "clock-coverage-calibration-rule-v2.json": "7e7b92010a14a61ffb061088f1e66a75cb538b383aa41ebad4f32a2ef78f84ae",
+    "clock-coverage-calibration-rule-v2.md": "532e220942acd7a9d63cab30eca16ce319ce8728623b4191d348b4e2e54196b5",
+    "lst_recorder_v2_1_1.py": "079d1e34b7ff5e4ba7568a58d1da39d0d334fae02744a2c3d7e9d8b37df94e20",
+    "pilot-dq-003-native.PROPOSED-r2.config.json": "dc33fff23ad962f2bd7e46dd9c1cdf1d32c85c5c892f2671cd0ec266a56dd012",
+    "pilot-dq-003-native.PROPOSED-r2.md": "315c8d8bf1a789935c486b029e86ce747a7163ba93b97970f3815dc588a57bba",
+    "test_recorder_v2_1_1.py": "9211c00908748a05f742f73aa86b457031e194a7a474d91d1ac6368906304242",
+    "verify_run_v2_1_1.py": "5c26439694252234ef2884a80c5ed0f0bac2b3b9f2717fb7ab7bb0e8d718e8cb"
+  },
+  "stream_dispatch_qualification": {
+    "archived_verifier_report": "/Users/thomasou/sol-research-staging-20261115/data/lst-recorder-v2-20261115/offline-checks/independent-review-2.1.1/stream-dispatch-verifier-report.json",
+    "false_checks": [],
+    "fixture_config": "/Users/thomasou/sol-research-staging-20261115/data/lst-recorder-v2-20261115/pilot-dq-003-native.PROPOSED.config.json",
+    "fixture_sha256": {
+      "runs/r1/RUN.lock": "9f2604cadacb342790f844eff42359066fbd9ca890d5196aee5c2999a951b263",
+      "runs/r1/STOPPED.json": "81e1c9be703b6953847e23ecb9ee2307357765a3f148344149c5a5b5a837e607",
+      "runs/r1/checkpoints.ndjson": "1e8fe8a0ef6b0b0692cfbb941bc314a8febcc6858ded364c226a7947a8b2cd72",
+      "runs/r1/journal-000.ndjson": "d12b65853d3552f0978db18d77d420d6441fe570f856ef8ce4417c674842fef5",
+      "verifier-report.json": "cd62c31cfc5ef692bd1cec47f5573e7cecf6b5392e44ad938498b1f8838fb2c8"
+    },
+    "mutation": "First collection receipt labelled jup:JitoSOL:buy:1: stream becomes gt, slot becomes null, body becomes {\"data\":[]} padded with ASCII spaces to preserve its original byte count. Update body hash and journal/checkpoint/STOPPED hashes. Exact request, counters and timing retained.",
+    "problems": [],
+    "prospective_acceptance_requirement": "Root must independently derive the stream from the frozen scheduled label and expected host/method, require equality to the recorded stream, and use the derived stream for reply shape, header and spacing checks. Standalone verifier PASS is insufficient.",
+    "recorder_code_evidence": [
+      {
+        "line": 324,
+        "text": "t = {'id': n, 'series': s['name'], 'occ': occ, 'idx': idx, 'label': label, 'stream': self.stream_of(label),"
+      },
+      {
+        "line": 345,
+        "text": "def stream_of(label):"
+      },
+      {
+        "line": 347,
+        "text": "if label.startswith('jup:'): return 'jup'"
+      }
+    ],
+    "recorder_path_assessment": "Independent-verifier interpretation gap. The ordinary recorder derives task stream from the scheduled label and does not populate it from an HTTP reply. No ordinary API response path to the fabricated stream mismatch was found in this review.",
+    "replay_command": "/Users/thomasou/.local/share/uv/python/cpython-3.10.21-macos-aarch64-none/bin/python3.10 -B -I /Users/thomasou/sol-research-staging-20261115/data/lst-recorder-v2-20261115/verify_run_v2_1_1.py /var/folders/7m/h1nq0h550zz0syygmyfq4xh40000gn/T/lst-v2-1-1-stream-review-ozksvsiu/jupiter_recorded_as_gt/runs/r1 --config /Users/thomasou/sol-research-staging-20261115/data/lst-recorder-v2-20261115/pilot-dq-003-native.PROPOSED.config.json",
+    "temporary_fixture_run_dir": "/var/folders/7m/h1nq0h550zz0syygmyfq4xh40000gn/T/lst-v2-1-1-stream-review-ozksvsiu/jupiter_recorded_as_gt/runs/r1",
+    "temporary_verifier_report": "/var/folders/7m/h1nq0h550zz0syygmyfq4xh40000gn/T/lst-v2-1-1-stream-review-ozksvsiu/jupiter_recorded_as_gt/verifier-report.json",
+    "verdict": "DATA-QUALITY PASS (frozen config matched; facts recomputed from raw bodies; every expected sample valid; no guard, miss or problem; budgets and full window held)"
+  },
+  "timing_review": "The durable calibration record is followed by window_fit_check before t0. Completed-task idle tail checks the total cap, and the verifier includes STOPPED.json elapsed/overrun fields. Documented blocking-I/O limitations remain; no hard-kill or empirical native suspend guarantee is established."
+}

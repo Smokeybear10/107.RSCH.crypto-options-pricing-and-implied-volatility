@@ -1,0 +1,227 @@
+{
+ "summary": {
+  "cases": 24,
+  "correct_unit_passes": 23,
+  "correct_unit_fails": 0,
+  "correct_unit_unverifiable": 1,
+  "wrong_unit_passes": 0
+ },
+ "rows": [
+  {
+   "rho_per_h": 0.9,
+   "hourly_premium_sd_bps": 1.0,
+   "three_min_noise_bps": 0.0,
+   "x1": "PASS beta 1.00 corr 1.00",
+   "x8": "fail beta 7.99 corr 1.00",
+   "x12": "fail beta 11.99 corr 1.00",
+   "x24": "fail beta 23.97 corr 1.00"
+  },
+  {
+   "rho_per_h": 0.9,
+   "hourly_premium_sd_bps": 1.0,
+   "three_min_noise_bps": 2.0,
+   "x1": "PASS beta 0.96 corr 0.89",
+   "x8": "fail beta 7.68 corr 0.89",
+   "x12": "fail beta 11.52 corr 0.89",
+   "x24": "fail beta 23.03 corr 0.89"
+  },
+  {
+   "rho_per_h": 0.9,
+   "hourly_premium_sd_bps": 1.0,
+   "three_min_noise_bps": 4.0,
+   "x1": "PASS beta 0.95 corr 0.72",
+   "x8": "fail beta 7.60 corr 0.72",
+   "x12": "fail beta 11.39 corr 0.72",
+   "x24": "fail beta 22.79 corr 0.72"
+  },
+  {
+   "rho_per_h": 0.9,
+   "hourly_premium_sd_bps": 1.0,
+   "three_min_noise_bps": 8.0,
+   "x1": "unverifiable beta 0.98 corr 0.44",
+   "x8": "unverifiable beta 7.82 corr 0.44",
+   "x12": "unverifiable beta 11.74 corr 0.44",
+   "x24": "unverifiable beta 23.47 corr 0.44"
+  },
+  {
+   "rho_per_h": 0.9,
+   "hourly_premium_sd_bps": 2.0,
+   "three_min_noise_bps": 0.0,
+   "x1": "PASS beta 1.00 corr 1.00",
+   "x8": "fail beta 7.99 corr 1.00",
+   "x12": "fail beta 11.99 corr 1.00",
+   "x24": "fail beta 23.98 corr 1.00"
+  },
+  {
+   "rho_per_h": 0.9,
+   "hourly_premium_sd_bps": 2.0,
+   "three_min_noise_bps": 2.0,
+   "x1": "PASS beta 1.03 corr 0.96",
+   "x8": "fail beta 8.20 corr 0.96",
+   "x12": "fail beta 12.30 corr 0.96",
+   "x24": "fail beta 24.61 corr 0.96"
+  },
+  {
+   "rho_per_h": 0.9,
+   "hourly_premium_sd_bps": 2.0,
+   "three_min_noise_bps": 4.0,
+   "x1": "PASS beta 0.98 corr 0.89",
+   "x8": "fail beta 7.85 corr 0.89",
+   "x12": "fail beta 11.78 corr 0.89",
+   "x24": "fail beta 23.56 corr 0.89"
+  },
+  {
+   "rho_per_h": 0.9,
+   "hourly_premium_sd_bps": 2.0,
+   "three_min_noise_bps": 8.0,
+   "x1": "PASS beta 1.03 corr 0.67",
+   "x8": "fail beta 8.25 corr 0.67",
+   "x12": "fail beta 12.38 corr 0.67",
+   "x24": "fail beta 24.76 corr 0.67"
+  },
+  {
+   "rho_per_h": 0.9,
+   "hourly_premium_sd_bps": 4.0,
+   "three_min_noise_bps": 0.0,
+   "x1": "PASS beta 1.00 corr 1.00",
+   "x8": "fail beta 7.99 corr 1.00",
+   "x12": "fail beta 11.99 corr 1.00",
+   "x24": "fail beta 23.97 corr 1.00"
+  },
+  {
+   "rho_per_h": 0.9,
+   "hourly_premium_sd_bps": 4.0,
+   "three_min_noise_bps": 2.0,
+   "x1": "PASS beta 1.00 corr 0.99",
+   "x8": "fail beta 8.04 corr 0.99",
+   "x12": "fail beta 12.06 corr 0.99",
+   "x24": "fail beta 24.11 corr 0.99"
+  },
+  {
+   "rho_per_h": 0.9,
+   "hourly_premium_sd_bps": 4.0,
+   "three_min_noise_bps": 4.0,
+   "x1": "PASS beta 1.02 corr 0.96",
+   "x8": "fail beta 8.16 corr 0.96",
+   "x12": "fail beta 12.24 corr 0.96",
+   "x24": "fail beta 24.49 corr 0.96"
+  },
+  {
+   "rho_per_h": 0.9,
+   "hourly_premium_sd_bps": 4.0,
+   "three_min_noise_bps": 8.0,
+   "x1": "PASS beta 1.02 corr 0.86",
+   "x8": "fail beta 8.17 corr 0.86",
+   "x12": "fail beta 12.25 corr 0.86",
+   "x24": "fail beta 24.50 corr 0.86"
+  },
+  {
+   "rho_per_h": 0.97,
+   "hourly_premium_sd_bps": 1.0,
+   "three_min_noise_bps": 0.0,
+   "x1": "PASS beta 1.00 corr 1.00",
+   "x8": "fail beta 8.00 corr 1.00",
+   "x12": "fail beta 12.00 corr 1.00",
+   "x24": "fail beta 23.99 corr 1.00"
+  },
+  {
+   "rho_per_h": 0.97,
+   "hourly_premium_sd_bps": 1.0,
+   "three_min_noise_bps": 2.0,
+   "x1": "PASS beta 1.00 corr 0.92",
+   "x8": "fail beta 8.00 corr 0.92",
+   "x12": "fail beta 11.99 corr 0.92",
+   "x24": "fail beta 23.99 corr 0.92"
+  },
+  {
+   "rho_per_h": 0.97,
+   "hourly_premium_sd_bps": 1.0,
+   "three_min_noise_bps": 4.0,
+   "x1": "PASS beta 0.93 corr 0.75",
+   "x8": "fail beta 7.44 corr 0.75",
+   "x12": "fail beta 11.15 corr 0.75",
+   "x24": "fail beta 22.31 corr 0.75"
+  },
+  {
+   "rho_per_h": 0.97,
+   "hourly_premium_sd_bps": 1.0,
+   "three_min_noise_bps": 8.0,
+   "x1": "PASS beta 0.98 corr 0.50",
+   "x8": "fail beta 7.86 corr 0.50",
+   "x12": "fail beta 11.79 corr 0.50",
+   "x24": "fail beta 23.57 corr 0.50"
+  },
+  {
+   "rho_per_h": 0.97,
+   "hourly_premium_sd_bps": 2.0,
+   "three_min_noise_bps": 0.0,
+   "x1": "PASS beta 1.00 corr 1.00",
+   "x8": "fail beta 8.00 corr 1.00",
+   "x12": "fail beta 12.00 corr 1.00",
+   "x24": "fail beta 24.00 corr 1.00"
+  },
+  {
+   "rho_per_h": 0.97,
+   "hourly_premium_sd_bps": 2.0,
+   "three_min_noise_bps": 2.0,
+   "x1": "PASS beta 1.00 corr 0.97",
+   "x8": "fail beta 8.02 corr 0.97",
+   "x12": "fail beta 12.03 corr 0.97",
+   "x24": "fail beta 24.06 corr 0.97"
+  },
+  {
+   "rho_per_h": 0.97,
+   "hourly_premium_sd_bps": 2.0,
+   "three_min_noise_bps": 4.0,
+   "x1": "PASS beta 0.98 corr 0.91",
+   "x8": "fail beta 7.88 corr 0.91",
+   "x12": "fail beta 11.82 corr 0.91",
+   "x24": "fail beta 23.64 corr 0.91"
+  },
+  {
+   "rho_per_h": 0.97,
+   "hourly_premium_sd_bps": 2.0,
+   "three_min_noise_bps": 8.0,
+   "x1": "PASS beta 1.01 corr 0.77",
+   "x8": "fail beta 8.06 corr 0.77",
+   "x12": "fail beta 12.10 corr 0.77",
+   "x24": "fail beta 24.19 corr 0.77"
+  },
+  {
+   "rho_per_h": 0.97,
+   "hourly_premium_sd_bps": 4.0,
+   "three_min_noise_bps": 0.0,
+   "x1": "PASS beta 1.00 corr 1.00",
+   "x8": "fail beta 8.00 corr 1.00",
+   "x12": "fail beta 12.00 corr 1.00",
+   "x24": "fail beta 24.00 corr 1.00"
+  },
+  {
+   "rho_per_h": 0.97,
+   "hourly_premium_sd_bps": 4.0,
+   "three_min_noise_bps": 2.0,
+   "x1": "PASS beta 1.00 corr 0.99",
+   "x8": "fail beta 8.01 corr 0.99",
+   "x12": "fail beta 12.01 corr 0.99",
+   "x24": "fail beta 24.03 corr 0.99"
+  },
+  {
+   "rho_per_h": 0.97,
+   "hourly_premium_sd_bps": 4.0,
+   "three_min_noise_bps": 4.0,
+   "x1": "PASS beta 1.00 corr 0.98",
+   "x8": "fail beta 7.97 corr 0.98",
+   "x12": "fail beta 11.96 corr 0.98",
+   "x24": "fail beta 23.92 corr 0.98"
+  },
+  {
+   "rho_per_h": 0.97,
+   "hourly_premium_sd_bps": 4.0,
+   "three_min_noise_bps": 8.0,
+   "x1": "PASS beta 0.98 corr 0.91",
+   "x8": "fail beta 7.88 corr 0.91",
+   "x12": "fail beta 11.82 corr 0.91",
+   "x24": "fail beta 23.64 corr 0.91"
+  }
+ ]
+}

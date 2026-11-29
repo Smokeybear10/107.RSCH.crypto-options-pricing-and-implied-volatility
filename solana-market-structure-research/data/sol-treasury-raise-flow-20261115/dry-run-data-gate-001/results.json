@@ -1,0 +1,74 @@
+{
+ "calendar": {
+  "decision_instant": "T = EDGAR filing date D + 1 day, 00:00:00 UTC (after any acceptance that can carry filing date D: 5:30 p.m. ET cutoff)",
+  "delayed_entry": "entry T+1 01:00, exit T+15 01:00 (same scheduled decisions)",
+  "edgar_file_dates": [
+   "2025-01-01",
+   "2026-10-29"
+  ],
+  "entry": "close of SOL candle T 00:00 (observed T 01:00)",
+  "eval_decisions": [
+   "2025-01-02",
+   "2026-10-30"
+  ],
+  "exit": "close of SOL candle T+14 00:00 (observed T+14 01:00) = label maturity",
+  "features_observed": "SOL close of candle T-1 23:00 and T-8 23:00; BTC daily close of days T-1 and T-8 (observed by T 00:00)",
+  "first_feature_decision": "2022-05-09",
+  "schedule": "when flat and a primary filing decides at T, a trade is scheduled; next decision T+14 whether or not its prices exist",
+  "table": [
+   "2022-05-01",
+   "2026-11-14"
+  ]
+ },
+ "code_sha256": "5ba3a840bdd555f733ac7b923e829fe2edd1e4f1c4714a830282084055075d64",
+ "decision": "DATA GATE",
+ "event_rule": "primary = form exactly 8-K with Item 3.02 among its items; placebo = other matching 8-Ks; decided at file date + 1 day",
+ "gates": {
+  "A": {
+   "A1_evidence": {
+    "pass": true,
+    "problems": []
+   },
+   "A2_edgar_retrieval": {
+    "pass": false,
+    "problems": [
+     "EDGAR retrieval not present (expected sol-treasury-raise-flow-20261115/edgar-efts-008/run-001/receipts.ndjson): root retrieval phase not run"
+    ]
+   },
+   "A3_sol_capture": {
+    "pass": true,
+    "problems": []
+   },
+   "A4_btc_capture": {
+    "pass": true,
+    "problems": []
+   },
+   "pass": false
+  }
+ },
+ "inputs_config_sha256": "6dc432c2db6fdbb91dfc6165dd4d0c0983558a3501d283f3b16a1a1ddfc9410f",
+ "inputs_sha256": {
+  "shared-coinbase-SOL-USD-1h/coinbase-SOL-USD-1h-2021-12-01_2026-11-15.csv": "5e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae",
+  "sol-treasury-raise-flow-20261115/edgar-request-manifest-008.json": "b8399425be3bde6fb6eb0203946aef6ef279eb233523547aff91e72f4424976c",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/capture.root-approved.frozen.json": "28bcb73e91f641424079407be8042209852c72b330fa1726f7b9fbed88660005",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/CAPTURE_ACCEPTANCE.json": "32c307455be6d502b0dadcad9d6c8a9e29e7142fa9d8e7932636b03e2cbd9619",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/INDEPENDENT_ROOT_ACCEPTANCE.json": "5314f30377fa17937c888318fb97138ab700c191e15b3f129114758ebbdba57a",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/STOPPED.json": "422a9024a4130ec6fad26fe189146533c85eb501185103d7b4aaa1e3849503bc",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/00.body": "1b252672cc098d9989f7389be202c42bb5685543019f9397b54611eea32e3986",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/01.body": "4239475cabf6995e45c3ca6546dad609c7a701be95cad9b353ea067644bf1ee3",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/02.body": "531a8352cc0374cdbf4425eeb79ca8169f261fc8c8b0ebc70b0df276ae5e8013",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/03.body": "45b0a1b175b4fbea56e60648f43e4c8d2698a24e9e605202cffcbc8115823f37",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/04.body": "df676ce981f587a386cd9e30db0177b3045969f55dd24035150cded7b3fdcb74",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/raw/05.body": "10a250349b7caf4028cee323808d27be4ba9ddd8458f790c5ed5220dba6a3674",
+  "sol-usdc-share-capital-allocation-20261115/btc-coinbase-daily-007a/run-001/receipts.ndjson": "d3a2e222476a7f24b57fbfcc2f478649e76082b8bd892b350c2acdf9fb62b0ce",
+  "sol-usdc-share-capital-allocation-20261115/native-verdict-007a-v1.1.json": "bbd61eb03437c761770441a4ab094f426b8801d715c3e53794a2fab8d6247247",
+  "sol-usdc-share-capital-allocation-20261115/protocol-007a-v1.1/btc-request-manifest-007a-v1.1.json": "20cf69a66664aa7d9b085c39b1d4700b2c4adef96ad9a2d2bad3553c2b4e1ff4",
+  "sol-usdc-share-capital-allocation-20261115/protocol-007a-v1.1/protocol-007a-v1.1.frozen.json": "3f674aa8b2a364832a18c67892fbd7c0daa30613156b273bef51744605d4f54a"
+ },
+ "outputs_sha256": {},
+ "protocol": "008",
+ "qualification": "Exploratory test 008 of SOL-treasury capital-raise flow. Events are EDGAR filing metadata (point-in-time filing dates); the treasury purpose is inferred from a frozen text query, not verified purchase records, and proceeds may buy locked or OTC SOL with no market flow. SOL and BTC prices were exposed in protocols 001-007a and this is one of several screened hypotheses, so any positive result is provisional and needs a separately frozen, genuinely unused later window with decision-time evidence plus executable fee/fill/size/latency/adverse-selection checks before an edge can be claimed. Non-overlapping trades are not proven independent; momentum controls do not prove reverse causality is absorbed; a positive arithmetic mean does not guarantee compounded wealth growth. Closes are last-trade proxies.",
+ "query": "\"Solana treasury\" OR \"SOL treasury\"",
+ "results_canonical_sha256": "9d4eb781cd0ccbd44dd0fc10a6e9bf962ccd2f9a0b64f39fc3453eda098521d1",
+ "version": "p008-1.0"
+}

@@ -1,0 +1,13 @@
+{
+ "accessions_sha256": "664362b05784b95ac74e83a8bdf1c553ac46adafa2fa5fb40fd055e799ced9e8",
+ "code_sha256": "c056ba31ab5ea3a77032c0aab4285058f957d4dae6179ad735856a168eb916c3",
+ "fetched_ciks": 7,
+ "listed": [],
+ "metadata_sha256": "07c149c80d5f3821f2a6c4078ebc5878ab88ce39c970218a6530280ea5d99c39",
+ "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+ "p008m_sha256": "a77716f6ee404eeed70eca7469f2ee83d6be3aca176dbf9074e3ed390440879a",
+ "rows": 81,
+ "rule": "pre-pull R2 (review N1): co-filed primary issuers",
+ "status": "N1_NOT_APPLICABLE",
+ "version": "check-cofiled-008m-1.0"
+}

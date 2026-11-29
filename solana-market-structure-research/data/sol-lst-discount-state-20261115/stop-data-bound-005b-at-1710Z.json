@@ -1,0 +1,103 @@
+{
+ "instance": "rec24-20261115T0518Z",
+ "segments_read": 23,
+ "records_metadata_only": 1775,
+ "seq_contiguous": true,
+ "seq_range": [
+  1,
+  1775
+ ],
+ "prefix_last_recv_utc": "2026-11-15T17:10:10Z",
+ "horizon_utc": "2026-11-15T17:10:10Z",
+ "horizon_basis": "end of exported prefix (generous)",
+ "T_b_utc": "2026-11-15T05:38:08Z",
+ "end_utc": "2026-11-16T05:18:29Z",
+ "quote": {
+  "denominator_cycles_after_T_b": 284,
+  "required_pairs": 256,
+  "closed_cycles_at_horizon": 139,
+  "remaining_cycles_after_horizon": 145,
+  "per_lst": {
+   "JitoSOL": {
+    "closed_cycles_with_both_1k_legs_any_status": 71,
+    "closed_cycles_with_both_1k_legs_http200": 71,
+    "missing_closed_cycles": 68,
+    "longest_missing_run_cycles": 6,
+    "longest_missing_run_utc": [
+     "2026-11-15T12:05:10Z",
+     "2026-11-15T12:30:10Z"
+    ],
+    "missing_runs_of_6_or_more_cycles (gap over 30 min)": [
+     [
+      "2026-11-15T12:05:10Z",
+      "2026-11-15T12:30:10Z",
+      6
+     ]
+    ],
+    "generous_max_final_pairs": 216,
+    "max_final_fraction": 0.7606,
+    "can_still_reach_required": false,
+    "gap_rule_already_violated": true
+   },
+   "JupSOL": {
+    "closed_cycles_with_both_1k_legs_any_status": 71,
+    "closed_cycles_with_both_1k_legs_http200": 71,
+    "missing_closed_cycles": 68,
+    "longest_missing_run_cycles": 6,
+    "longest_missing_run_utc": [
+     "2026-11-15T12:05:10Z",
+     "2026-11-15T12:30:10Z"
+    ],
+    "missing_runs_of_6_or_more_cycles (gap over 30 min)": [
+     [
+      "2026-11-15T12:05:10Z",
+      "2026-11-15T12:30:10Z",
+      6
+     ]
+    ],
+    "generous_max_final_pairs": 216,
+    "max_final_fraction": 0.7606,
+    "can_still_reach_required": false,
+    "gap_rule_already_violated": true
+   },
+   "bbSOL": {
+    "closed_cycles_with_both_1k_legs_any_status": 71,
+    "closed_cycles_with_both_1k_legs_http200": 71,
+    "missing_closed_cycles": 68,
+    "longest_missing_run_cycles": 6,
+    "longest_missing_run_utc": [
+     "2026-11-15T12:05:10Z",
+     "2026-11-15T12:30:10Z"
+    ],
+    "missing_runs_of_6_or_more_cycles (gap over 30 min)": [
+     [
+      "2026-11-15T12:05:10Z",
+      "2026-11-15T12:30:10Z",
+      6
+     ]
+    ],
+    "generous_max_final_pairs": 216,
+    "max_final_fraction": 0.7606,
+    "can_still_reach_required": false,
+    "gap_rule_already_violated": true
+   }
+  }
+ },
+ "state": {
+  "denominator_slots_after_T_b": 1420,
+  "required_valid": 1349,
+  "closed_slots_at_horizon": 692,
+  "remaining_slots_after_horizon": 728,
+  "closed_slots_with_state_record_any_status": 323,
+  "closed_slots_with_http200_state_record": 322,
+  "missing_closed_slots": 369,
+  "longest_missing_run_min": 15,
+  "generous_max_final_valid": 1051,
+  "max_final_fraction": 0.7401,
+  "can_still_reach_required": false
+ },
+ "reads": "metadata only (seq, stream, label, times, HTTP status, meta.cyc/lst/dir/sz/kind); no body, url, amount, price, target or forecast was read",
+ "lsts_that_could_still_be_complete": [],
+ "decision": "IRRECOVERABLE STOP-DATA: fewer than 2 LSTs can still be complete under the frozen 005b rule (generous bound; recording/data-completeness failure, not an economic result)",
+ "loop_evidence": "recorder_005_worker.js: quotesLoop due = nextAligned(now); stateLoop sleepUntil(nextAligned(now)); missed past cycles are skipped, never backfilled"
+}

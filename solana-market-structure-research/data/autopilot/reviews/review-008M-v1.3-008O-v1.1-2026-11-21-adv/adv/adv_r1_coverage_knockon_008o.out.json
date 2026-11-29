@@ -1,0 +1,62 @@
+{
+ "A_P_in_recent": {
+  "C5": false,
+  "Cx_in_events": false,
+  "comparator_n_scheduled": 16,
+  "comparator_trade_on_2025-07-02": [],
+  "decision": "NOT SUPPORTED",
+  "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+  "rows": {
+   "Cx": {
+    "asof_comparator": "UNRESOLVED_AVAILABILITY",
+    "availability": "UNRESOLVED_SOURCE_CONFLICT",
+    "decision_utc": "",
+    "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+   },
+   "P": {
+    "asof_comparator": "",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "decision_utc": "2025-05-16T00:00:00Z",
+    "role": "PRIMARY_PROXY_3_02"
+   },
+   "P1": {
+    "asof_comparator": "",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "decision_utc": "2025-05-02T00:00:00Z",
+    "role": "PRIMARY_PROXY_3_02"
+   }
+  },
+  "sig_comparator_2025-07-02": "0"
+ },
+ "B_P_in_older_page": {
+  "C5": false,
+  "Cx_in_events": true,
+  "comparator_n_scheduled": 18,
+  "comparator_trade_on_2025-07-02": [
+   "0001900610-25-000002"
+  ],
+  "decision": "NOT SUPPORTED",
+  "metadata_status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+  "rows": {
+   "Cx": {
+    "asof_comparator": "ELIGIBLE_ASOF",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "decision_utc": "2025-07-02T00:00:00Z",
+    "role": "COMPARATOR_SAME_ISSUER_CANDIDATE"
+   },
+   "P": {
+    "asof_comparator": "",
+    "availability": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "decision_utc": "",
+    "role": "PRIMARY_PROXY_3_02"
+   },
+   "P1": {
+    "asof_comparator": "",
+    "availability": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "decision_utc": "2025-05-02T00:00:00Z",
+    "role": "PRIMARY_PROXY_3_02"
+   }
+  },
+  "sig_comparator_2025-07-02": "1"
+ }
+}

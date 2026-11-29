@@ -1,0 +1,13 @@
+{
+  "approved_one_shot": true,
+  "frozen_utc": "2026-11-16T00:13:35.565332+00:00",
+  "scope": "Two anonymous source-schema GETs only; no supply summaries, ratios, predictors, prices, outcomes or financial protocol. Original007 measurement gate preserved.",
+  "files": {
+    "probe_schema.py": "ec7d94e4bfc6bdb467abd20a609714ad68d0897a2fd20d8cdeac15c899fec196",
+    "probe.manifest.json": "ef05ca0ab21c6911721858941ad697823fd9ad30abf44a37a43eed0a41bed354",
+    "probe.config.json": "bf72f46fb5c63fa64dad5ef210fedf48a1af0c01db100e1ee913cc64b402733d",
+    "mock-write-check-002.json": "56d130c57269cc03ec87ca16511d83fad139819d8006916077b2a5165e3a69fb",
+    "source-contract-review.json": "663b12f38390c5f658de05884c2ac4be62eec19000493c49a460f9d92e722d4b"
+  },
+  "failure": "Stop on first failure; preserve all evidence; no retry, resume or automatic replacement."
+}

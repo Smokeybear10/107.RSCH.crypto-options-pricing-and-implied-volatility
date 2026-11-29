@@ -1,0 +1,304 @@
+{
+ "protocol": "protocol-006",
+ "freeze_record_sha256": "827092d18dc0607b",
+ "frozen_utc": "2026-11-15T22:32:11Z",
+ "code_sha256_injected_in_browser": "ff5e9aae9e061d10fb156be77bb6f9125f8d6e33f709f52918222edfa97a201c",
+ "retrieval": {
+  "route": "built-in browser pane on the Mac, tab origin https://kalshi.com (already-allowed site, robots.txt page); anonymous public GETs only",
+  "first_request_utc": "2026-11-15T22:35:03.090Z",
+  "last_response_utc": "2026-11-15T22:37:50.747Z",
+  "elapsed_s": 167.657,
+  "requests": 119,
+  "http_200": 119,
+  "bytes": 2741031,
+  "binance_bytes": 1371330,
+  "coinbase_bytes": 1369701,
+  "retries": 0,
+  "receipts": "run/receipts-001.txt (sha256 dcc19c4d4463d579073d999b111b2ee81604b52052f5aabda6d71b35cfe5eee4)",
+  "raw_bodies_saved": false
+ },
+ "gates": {
+  "G1_all_200": true,
+  "G2_alignment_crc_no_conflicts": true,
+  "G2_discarded_outside_grid_unread": {
+   "C": 468
+  },
+  "G3_eval_defined": [
+   8730,
+   8735
+  ],
+  "G3_train_defined": [
+   3498,
+   3504
+  ],
+  "G4_usdt_in_range": [
+   12421,
+   12421
+  ],
+  "G5_abs_p_over_300bps": [
+   0,
+   12421
+  ],
+  "G6_coinbase_sol_usd_hash_matches_local_capture": [
+   43,
+   43
+  ],
+  "missing_hours_in_grid": {
+   "C": 10,
+   "B": 0,
+   "U": 11,
+   "X": 0
+  },
+  "all_pass": true
+ },
+ "input_digest_sha256": "0942f5a2dce444e7742ee80b6212cb1d016e4e5df5e13a44edbc51d028a906ae",
+ "signal_side_descriptives_bps": {
+  "premium_q01_05_25_50_75_95_99": {
+   "train": [
+    -3.0,
+    -1.99,
+    -0.69,
+    0.18,
+    1.03,
+    2.41,
+    3.86
+   ],
+   "eval": [
+    -4.1,
+    -2.68,
+    -1.09,
+    -0.03,
+    1.0,
+    2.59,
+    3.83
+   ]
+  },
+  "abnormal_premium_q01_05_25_50_75_95_99": {
+   "train": [
+    -3.16,
+    -2.1,
+    -0.88,
+    -0.02,
+    0.83,
+    2.18,
+    3.65
+   ],
+   "eval": [
+    -3.87,
+    -2.49,
+    -0.95,
+    0.0,
+    0.96,
+    2.53,
+    3.8
+   ]
+  },
+  "share_premium_positive": {
+   "train": 0.55,
+   "eval": 0.49
+  },
+  "post_hoc_descriptive_usdt": {
+   "note": "computed after the frozen run as a data-quality description, not a criterion",
+   "ln_usdt_usd_q01_50_99": {
+    "train": [
+     -4.0,
+     2.8,
+     9.7
+    ],
+    "eval": [
+     -16.61,
+     -4.9,
+     4.2
+    ]
+   },
+   "raw_unadjusted_sol_usd_minus_sol_usdt_q01_50_99": {
+    "train": [
+     -4.33,
+     2.86,
+     11.25
+    ],
+    "eval": [
+     -18.0,
+     -5.18,
+     4.72
+    ]
+   },
+   "share_hours_sign_differs_raw_vs_adjusted": {
+    "train": 0.403,
+    "eval": 0.458
+   }
+  }
+ },
+ "training": {
+  "n_a": 3498,
+  "tau_bps": 2.1770327968084757,
+  "a_median_bps": -0.013852090352539648,
+  "a_robust_scale_bps": 1.2679035690592237,
+  "q95_m24_bps": 607.6095761925515,
+  "q95_b24_bps": 277.52466900764716,
+  "n_m24": 3492,
+  "n_b24": 3492
+ },
+ "benchmark": {
+  "n_hours": 8718,
+  "beta": [
+   -0.001972325128682814,
+   -0.05709180830801987,
+   0.021763905040949636,
+   0.07096104311170748,
+   -0.0666121060313324,
+   5.454364275595634e-05,
+   0.00013221825115164378,
+   0.00012121888897820194
+  ],
+  "names": [
+   "const",
+   "m1",
+   "m24",
+   "b1",
+   "b24",
+   "tod06_11",
+   "tod12_17",
+   "tod18_23"
+  ]
+ },
+ "stats": {
+  "n_trades": 192,
+  "signals_fired": 192,
+  "signals_skipped_missing_data": 0,
+  "n_e": 192,
+  "mean_rc_bps": -24.170382921822885,
+  "mean_rk_bps": -24.340335353000654,
+  "mean_e_bps": -5.17173431582724,
+  "mean_netS1_bps": -44.35034202467106,
+  "mean_netS3_bps": -148.7263316313365,
+  "ci_e_bps": [
+   -48.89952996173823,
+   39.99236075845568
+  ],
+  "ci_netS1_bps": [
+   -87.24560098310138,
+   -0.017079080649501626
+  ],
+  "ci_rc_bps": [
+   -66.93947791394693,
+   20.21959917915443
+  ],
+  "ci_rk_bps": [
+   -67.23559431143072,
+   19.992927591021186
+  ],
+  "boot_dropped": 0,
+  "mean_e_half1_bps": -34.122644770525824,
+  "mean_e_half2_bps": 25.011129775241482,
+  "n_half1": 98,
+  "n_half2": 94,
+  "mean_e_without_top5_bps": -25.834070045681738,
+  "mean_b3_bps": -18.534993938112716,
+  "delay": {
+   "n_trades": 187,
+   "mean_netS1_bps": -49.424636692541824,
+   "mean_rc_bps": -29.388884307618206
+  },
+  "B1_momentum": {
+   "n_trades": 34,
+   "mean_rc_bps": 12.19654415776382,
+   "mean_rk_bps": 12.228218916276882
+  },
+  "B2_btc": {
+   "n_trades": 59,
+   "mean_rc_bps": -38.65999544726599,
+   "mean_rk_bps": -38.79797217764304
+  },
+  "trades_per_month": 16,
+  "breakeven_cost_per_side_bps": -12.170167676500327
+ },
+ "criteria": {
+  "C1_sample": true,
+  "C2_incremental": false,
+  "C3_economic_S1": false,
+  "C4_beats_naive": false,
+  "C5_both_halves": false,
+  "C6_delay": false,
+  "C7_not_outlier": false
+ },
+ "decision": "NOT SUPPORTED",
+ "cash_conditional_pnl": {
+  "usd_1000": {
+   "S0": {
+    "final": 626.670472455371,
+    "total_return": -0.3733295275446289,
+    "max_drawdown": -0.5235755320963524,
+    "trades": 192,
+    "notional": 251149.77097521594,
+    "mean_cost_per_side_bps": 0
+   },
+   "S1": {
+    "final": 426.76295224421807,
+    "total_return": -0.573237047755782,
+    "max_drawdown": -0.6417198795147193,
+    "trades": 192,
+    "notional": 212428.1487753239,
+    "mean_cost_per_side_bps": 10.000000000000007
+   },
+   "S2_kraken": {
+    "final": 83.85449233609847,
+    "total_return": -0.9161455076639016,
+    "max_drawdown": -0.9161455076639016,
+    "trades": 192,
+    "notional": 129511.51750936761,
+    "mean_cost_per_side_bps": 52.23281250000016
+   },
+   "S3": {
+    "final": 57.524429109720764,
+    "total_return": -0.9424755708902792,
+    "max_drawdown": -0.9424755708902792,
+    "trades": 192,
+    "notional": 107347.64057640641,
+    "mean_cost_per_side_bps": 62.00000000000021
+   }
+  },
+  "usd_10000": {
+   "S0": {
+    "final": 6266.704724553711,
+    "total_return": -0.3733295275446289,
+    "max_drawdown": -0.5235755320963529,
+    "trades": 192,
+    "notional": 2511497.7097521573,
+    "mean_cost_per_side_bps": 0
+   },
+   "S1": {
+    "final": 4267.629522442182,
+    "total_return": -0.5732370477557818,
+    "max_drawdown": -0.6417198795147193,
+    "trades": 192,
+    "notional": 2124281.487753238,
+    "mean_cost_per_side_bps": 10.000000000000007
+   },
+   "S2_kraken": {
+    "final": 2076.931155749376,
+    "total_return": -0.7923068844250624,
+    "max_drawdown": -0.7982505011282945,
+    "trades": 192,
+    "notional": 1621270.9971088667,
+    "mean_cost_per_side_bps": 28.717187500000037
+   },
+   "S3": {
+    "final": 575.2442910972056,
+    "total_return": -0.9424755708902794,
+    "max_drawdown": -0.9424755708902794,
+    "trades": 192,
+    "notional": 1073476.4057640631,
+    "mean_cost_per_side_bps": 62.00000000000021
+   }
+  }
+ },
+ "verification": {
+  "synthetic_js_vs_python_mismatches": 0,
+  "real_trade_table_python_recheck_problems": 0,
+  "real_trade_table_python_vs_js_mismatches": 0,
+  "export": "run/p006-export-001.json (sha256 19d59536a9a9cb6b5e09297318b998c1b05b426418ab9f31502252d72e16904b)"
+ },
+ "financial_actions": 0,
+ "accounts_keys_orders": 0
+}

@@ -1,0 +1,263 @@
+{
+  "protocol": "008M v1.4",
+  "status": "PROPOSED_FOR_NATIVE_EXECUTION_AFTER_INDEPENDENT_REVIEW; not executed; the 008-M author made zero target filing/search GETs. The operator runs it attended.",
+  "supersedes_for_execution": "sol-treasury-raise-flow-20261115/protocol-008M-v1.3/edgar-metadata-plan-008M-v1.3.json (v1.3, preserved unchanged; sha256 8d84b4448bd94a735bc32e02cf3f50473b73de1fc706656ef1b502bdbdb67812). Phase-1 requests, caps, allowlist and the shared capture rule are identical. The receipt contract adds received_bytes, because the body of a failed response is no longer saved. v1.4 makes the privacy stop and the no-late-send check stricter, has the runner check the frozen list and record the tool hashes, writes the capture record on every exit after Phase 1 starts, and moves the run directories into protocol-008M-v1.4/.",
+  "v1_1_notes": [
+    "No acceptance-time zone is chosen or inferred for classification (root handoff review finding 1).",
+    "Older accessions outside one recent-submissions response stay UNKNOWN; older pages are named, never fetched (finding 3).",
+    "Every row carries separate matched / submissions / parseable / timing-basis / public-availability / financing statuses with full denominators (finding 4).",
+    "Acceptance + 90 min remains an ASSUMED, unverified lag (finding 2)."
+  ],
+  "purpose": "Metadata only. Phase 1 re-uses the exact protocol-008 EDGAR full-text-search query and its 20 page requests; Phase 2 reads SEC acceptance times per accession from the documented submissions API. No price, document text, feature, return or PnL is requested or computed.",
+  "prerequisites": [
+    {
+      "id": "P0_user_agent",
+      "status": "DECIDED_BY_THE_OPERATOR_FOR_ATTENDED_RUNS",
+      "rule": "SEC fair access requires a declared User-Agent naming the requester and a contact. The operator decided the text on 2026-11-21 for runs they attend. It is supplied only at run time in the SEC_UA environment variable, as one line of printable ASCII, and never written to a receipt, a log or a research file: each receipt records only user_agent_declared: true."
+    },
+    {
+      "id": "P1_review",
+      "status": "PENDING",
+      "rule": "An independent review of v1.4 (plan, p008m.py, capture tool, runner, fixtures) before any call."
+    }
+  ],
+  "combined_budget": {
+    "reads": 20,
+    "total_bytes": 5000000,
+    "body_bytes": 600000,
+    "seconds": 120.0,
+    "spacing_s": 1.1,
+    "retries": 0,
+    "redirects": "not followed; any 3xx, or response_url != url, is a failure",
+    "scope": "Phase 1 + Phase 2 together. Reads and bytes are summed; seconds = sum over both phases of max(first send to last receive, STOPPED elapsed_s); spacing >= 1.1 s between every two request starts, including the last Phase-1 start and the first Phase-2 start.",
+    "capture_rule": {
+      "spacing_s": 1.2,
+      "request_deadline_s": 20.0,
+      "next_request_allowed_if": "seconds since the phase's first send + request_deadline_s <= the phase's seconds cap",
+      "request_deadline": "a watchdog ends each request at min(its start + request_deadline_s, the phase's first send + the phase's seconds cap): DNS, connect, TLS, proxy CONNECT, status line, headers, chunk framing and body; a request that has not finished by then is a failure, and after connecting a request is sent only if its deadline has not passed by the clock",
+      "phase2_feasible_if": "spacing_s x (requests - 1) + request_deadline_s <= residual seconds (p008m plan2; otherwise DATA_GATE_COMBINED_BUDGET before any Phase-2 request)",
+      "completion_guaranteed_if": "every response finishes within spacing_s (1.2 s). Slower responses can stop a feasible plan with TIME_CAP_BEFORE_NEXT_REQUEST after some GETs were spent; that fails closed."
+    }
+  },
+  "allowed_origins": [
+    {
+      "phase": 1,
+      "origin": "https://efts.sec.gov",
+      "path": "/LATEST/search-index",
+      "urls": "exactly phase1.requests[*].url"
+    },
+    {
+      "phase": 2,
+      "origin": "https://data.sec.gov",
+      "path_regex": "^/submissions/CIK[0-9]{10}\\.json$",
+      "urls": "exactly the requests of the plan2 output file"
+    }
+  ],
+  "phase1": {
+    "source": "EDGAR full-text search (efts.sec.gov), the observed public backend of the EDGAR full-text search page (https://www.sec.gov/edgar/search/efts-faq.html): not a documented or guaranteed schema. Schema contract observed in the protocol-008 probe; any deviation gates.",
+    "query": {
+      "q": "\"Solana treasury\" OR \"SOL treasury\"",
+      "dateRange": "custom",
+      "startdt": "2025-01-01",
+      "enddt": "2026-10-29",
+      "forms": "8-K",
+      "semantics": "EDGAR full-text search: quoted exact phrases, capitalised OR, case-insensitive, covers each filing and all attachments since 2001; results ranked by relevance; page size 100 (EFTS FAQ and a schema-only 2001 probe read 2026-11-16)"
+    },
+    "requests": [
+      {
+        "id": "efts-sol-treasury-8k-p00",
+        "method": "GET",
+        "from": 0,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=0"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p01",
+        "method": "GET",
+        "from": 100,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=100"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p02",
+        "method": "GET",
+        "from": 200,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=200"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p03",
+        "method": "GET",
+        "from": 300,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=300"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p04",
+        "method": "GET",
+        "from": 400,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=400"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p05",
+        "method": "GET",
+        "from": 500,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=500"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p06",
+        "method": "GET",
+        "from": 600,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=600"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p07",
+        "method": "GET",
+        "from": 700,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=700"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p08",
+        "method": "GET",
+        "from": 800,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=800"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p09",
+        "method": "GET",
+        "from": 900,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=900"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p10",
+        "method": "GET",
+        "from": 1000,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1000"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p11",
+        "method": "GET",
+        "from": 1100,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1100"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p12",
+        "method": "GET",
+        "from": 1200,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1200"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p13",
+        "method": "GET",
+        "from": 1300,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1300"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p14",
+        "method": "GET",
+        "from": 1400,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1400"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p15",
+        "method": "GET",
+        "from": 1500,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1500"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p16",
+        "method": "GET",
+        "from": 1600,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1600"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p17",
+        "method": "GET",
+        "from": 1700,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1700"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p18",
+        "method": "GET",
+        "from": 1800,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1800"
+      },
+      {
+        "id": "efts-sol-treasury-8k-p19",
+        "method": "GET",
+        "from": 1900,
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Solana%20treasury%22%20OR%20%22SOL%20treasury%22&dateRange=custom&startdt=2025-01-01&enddt=2026-10-29&forms=8-K&from=1900"
+      }
+    ],
+    "requests_canonical_sha256": "93175148d9231b8bdd1e19e9a98d2d67df6ca59b50529f38036509235df036ed",
+    "identical_to": "sol-treasury-raise-flow-20261115/edgar-request-manifest-008.json requests (sha256 b8399425be3bde6fb6eb0203946aef6ef279eb233523547aff91e72f4424976c)",
+    "stop_rule": "Sequential in manifest order, one request at a time, >= 1.1 s between starts. After page 0: if hits.total.value > 1900 stop (Phase 1 alone would need >= 20 of the 20 combined GETs; p008m gates). After each page: stop when it holds fewer than 100 hits or when 100 x pages fetched >= page-0 hits.total.value. Any non-200, transport error, redirect, byte/time cap or JSON parse failure stops all retrieval: no retry, resume or replacement.",
+    "run_dir": "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase1-run-001"
+  },
+  "phase2": {
+    "source": "data.sec.gov submissions API (https://www.sec.gov/search-filings/edgar-application-programming-interfaces): CIK##########.json holds at least one year or 1,000 of the most recent filings (whichever is more) in columnar arrays, updated in real time as submissions are disseminated; older filings are listed in filings.files.",
+    "selection_rule": "From the accepted Phase-1 bodies only: keep documents with form exactly \"8-K\" and file_date 2025-01-01..2026-10-29; group by adsh; PRIMARY iff an item normalizes to 3.02; for each PRIMARY accession take the smallest 10-digit CIK in its ciks; request each distinct CIK once, ascending: id \"sec-submissions-CIK##########\", url \"https://data.sec.gov/submissions/CIK##########.json\". Accessions are timed only from these same bodies, and a row is timed only from the bodies of CIKs that were the smallest CIK of a primary KNOWN before the row's file date (the later of the primary's file date and the Eastern date of its latest-candidate acceptance, from its own smallest-CIK body); a primary may also use its own. No other CIK, page, document or index is requested.",
+    "generated_by": "p008m.py plan2 writes OUT/phase2-request-plan-008M.json with the exact requests, their canonical sha256 and the residual caps. Root executes only that file, all of its requests, in order, and only when its status is PHASE2_PLAN_READY; otherwise there is no Phase 2.",
+    "residual_caps": "reads 20 - Phase-1 reads; bytes 5,000,000 - Phase-1 bytes; seconds 120 - Phase-1 duration; body cap 600,000 bytes; feasible only under combined_budget.capture_rule.phase2_feasible_if",
+    "stop_rule": "Sequential; no early stop except on failure; any failure stops all retrieval with no retry.",
+    "run_dir": "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001"
+  },
+  "not_requested_in_008M": [
+    "filing documents or exhibits (event-class codebook; counted as DATA GATE documents_needed)",
+    "older submissions pages filings.files (rows outside filings.recent stay UNKNOWN_OUTSIDE_RECENT_COVERAGE with the follow-up URL listed)",
+    "filing index pages, daily/full indexes, Feed archives, bulk submissions.zip, RSS",
+    "any price, market, on-chain or news source"
+  ],
+  "receipt_contract": {
+    "files": "RUN_DIR/receipts.ndjson (one JSON object per request, in order), RUN_DIR/raw/NN.body (whole body, fsynced before the next request), RUN_DIR/STOPPED.json",
+    "receipt_fields": {
+      "index": "position in the request list (0-based)",
+      "id": "request id",
+      "url": "request url",
+      "method": "GET (required)",
+      "status": 200,
+      "response_url": "must equal url",
+      "eof": true,
+      "error": null,
+      "json_parse_success": true,
+      "body_file": "raw/NN.body",
+      "bytes": "body bytes saved (0 for a failed response: its body is never saved)",
+      "saved_bytes": "bytes written (must equal bytes and the file size)",
+      "raw_response_sha256": "sha256 of the saved body",
+      "send_utc": "ISO-8601 with offset",
+      "recv_utc": "ISO-8601 with offset",
+      "send_mono": "monotonic seconds",
+      "recv_mono": "monotonic seconds",
+      "gap_start_s": "null for the first request, else send_mono - previous send_mono (>= 1.1)",
+      "user_agent_declared": "true: root sent its own declared SEC User-Agent (text not recorded)",
+      "received_bytes": "body bytes received, whether or not they were saved (v1.4)"
+    },
+    "STOPPED.json": {
+      "reason": "COMPLETED",
+      "reads": "receipt count",
+      "bytes": "sum of body bytes",
+      "no_retry": true,
+      "elapsed_s": "<= 120"
+    }
+  },
+  "validator_commands": [
+    "PY=$HOME/Github/RSCH/quant-platform/.venv/bin/python; D=$HOME/sol-research-staging-20261115/data; M=$D/sol-treasury-raise-flow-20261115/protocol-008M-v1.4",
+    "SEC_UA='<one line: requester name, then a bare e-mail address>' $PY -B -I $M/run_008m_v14.py --data-root $D",
+    "# the runner: frozen-list check -> capture phase1 -> p008m plan2 -> capture phase2 (only if PHASE2_PLAN_READY) -> p008m metadata -> capture-record-008M.json"
+  ],
+  "privacy": "Never write the User-Agent text or an e-mail address into receipts, logs or research files. Research files refer to the operator by role and to folders by $HOME-relative paths.",
+  "preflight": "Before the first GET of each phase the capture tool opens one TCP connection to the phase host, through the configured HTTPS proxy if there is one, and completes a TLS handshake. It sends no HTTP request. If this fails, nothing is written and no request is made.",
+  "v1_3_notes": [
+    "Answers autopilot/reviews/review-008M-v1.2-008O-2026-11-21.md (REPAIR REQUIRED, minor).",
+    "R1: the watch list and the same-issuer role use each primary's KNOWN date (later of file date and the Eastern date of its latest-candidate acceptance, from its own smallest-CIK body), not its filing date, which Rule 13(b) can move before the acceptance.",
+    "R4/R8: item tokens must be ASCII [1-9].NN; identifiers are ASCII-only; acceptance years outside 1990-2100 gate.",
+    "R5: a response whose headers or body contain the declared User-Agent or its e-mail address is not saved; the capture stops with a privacy failure.",
+    "R6: a watchdog ends every request at its deadline, including DNS, connect, TLS, headers and chunk framing; a request still connecting at its deadline is never sent.",
+    "Note C: the runner writes capture-record-008M.json (sha256 of every captured file and output) once, at capture time."
+  ],
+  "privacy_stop": "The User-Agent must hold exactly one e-mail address, as a bare token (no brackets, quotes or trailing punctuation), and at least one other word. If any response header, the body or the error text contains the declared User-Agent or that address (case-insensitive), the capture saves neither body nor headers, records a privacy failure and stops all retrieval. Error text has the User-Agent, the address and each User-Agent word removed (case-insensitive) before it is shortened. The body of any failed response is not saved.",
+  "capture_record": "Before Phase 1, run_008m_v14.py checks every file listed in protocol-008M-v1.4.sha256 and refuses to run on any mismatch. After the last step that ran (also after a refusal or a failure once Phase 1 has started) it writes protocol-008M-v1.4/capture-record-008M.json once (never overwritten): the UTC time, the step it stopped at, the sha256 of the frozen list and of p008m.py, capture_008m.py and the runner, the sha256 of every captured receipt, body and STOPPED file, of the plan2 outputs and of the metadata outputs that exist, and the metadata status and results_canonical_sha256 if the metadata step ran. It prints the record sha256 so that it can be pinned outside the operator folder.",
+  "v1_4_notes": [
+    "Answers autopilot/reviews/review-008M-v1.3-008O-v1.1-2026-11-21.md (PASS WITH NOTES; F1-F8).",
+    "F1: p008m.py gates the stage (DATA_GATE_SUBMISSIONS_DISAGREE) when the fetched bodies of an accession's CIKs disagree about it, whether or not they may time it.",
+    "F2: the User-Agent must hold exactly one bare e-mail address; the privacy needles are the User-Agent and that address, matched case-insensitively in headers, body and error text; the body of a failed response is never saved.",
+    "F5/F6: the runner checks the frozen sha256 list before Phase 1, records the sha256 of the list and of p008m.py, capture_008m.py and itself, and writes the capture record on every exit after Phase 1 starts; it prints the record sha256 for pinning outside the operator folder.",
+    "F7: after connecting, a request is sent only if its deadline has not passed by the clock; a malformed Content-Length or a worker without a result is a failure, never a crash."
+  ]
+}

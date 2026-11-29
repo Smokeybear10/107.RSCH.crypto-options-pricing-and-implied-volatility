@@ -1,0 +1,134 @@
+{
+ "all_ok": true,
+ "expectations_met": {
+  "budget": true,
+  "http429": true,
+  "mismatch": true,
+  "normal": true,
+  "nosizable": true,
+  "rpcerror": true
+ },
+ "variants": {
+  "budget": {
+   "bounds_ok": true,
+   "budget_skips": [
+    "A4_budget_at_market_3",
+    "A5_budget_at_market_3",
+    "R3_spot_1_budget",
+    "R6_block_budget",
+    "R7_l1_budget",
+    "R7_op_budget"
+   ],
+   "labels": {
+    "CENSUS": "INCOMPLETE (3:TRUNCATED, 4:TRUNCATED, 5:TRUNCATED, 6:TRUNCATED, 7:TRUNCATED, 8:TRUNCATED, 9:TRUNCATED, 10:TRUNCATED, 11:TRUNCATED, 12:TRUNCATED)",
+    "COVERAGE_30D": "30-DAY COVERAGE INCOMPLETE (discovery page boundary inside the window)",
+    "MATURED_LISTED_PRESENCE": "NO SIZABLE CURRENT EVENTS (listed matured sample; 1 positions with debt >= 1 unit; not global unprofitability)",
+    "NEXT_FOUR_MATURITIES": [
+     "2026-11-25T17:00:00Z",
+     "2026-11-26T17:00:00Z",
+     "2026-11-27T17:00:00Z",
+     "2026-11-28T17:00:00Z"
+    ],
+    "QUOTE_SOURCE": "QUOTE SOURCE VERIFIED (INDICATIVE): official addresses, pool tier exists (CREATE2 recomputed), eth_call at block 38000025; a quote is not a fill",
+    "RECEIPT": "MISMATCH OR PARTIAL (see receipt)",
+    "RUN": "COMPLETE (no stop); budget skips: A4_budget_at_market_3, A5_budget_at_market_3, R3_spot_1_budget, R6_block_budget, R7_l1_budget, R7_op_budget",
+    "SPOT_CHECKS": "1 positions at block 38000025: 1 equal to API, 0 differ (API indexed 38000000..38000020; qualify as different blocks)",
+    "UPCOMING_30D": "INCOMPLETE (stop or upcoming census not complete) BELOW SIZE GATE: NO SIZABLE CURRENT EVENTS / INCOMPLETE for this sample (10 sizable positions, 10 borrowers, 10 maturities within 30 d; gate 20/20/3)"
+   },
+   "quotes_read": 3,
+   "reads": 40,
+   "stopped": null
+  },
+  "http429": {
+   "bounds_ok": true,
+   "budget_skips": [],
+   "labels": {
+    "CENSUS": "INCOMPLETE (3:NOT_READ, 4:NOT_READ, 5:NOT_READ, 6:NOT_READ)",
+    "COVERAGE_30D": "page covers the window or no further markets",
+    "MATURED_LISTED_PRESENCE": "NO SIZABLE CURRENT EVENTS (listed matured sample; 1 positions with debt >= 1 unit; not global unprofitability)",
+    "NEXT_FOUR_MATURITIES": "FEWER THAN FOUR on the single page: ['2026-11-17T17:00:00Z', '2026-11-24T17:00:00Z', '2026-12-25T17:00:00Z']",
+    "QUOTE_SOURCE": "NOT RUN (NOT_REACHED); executable economics stays UNKNOWN",
+    "RECEIPT": "NOT READ",
+    "RUN": "INCOMPLETE (stopped: HTTP_429)",
+    "SPOT_CHECKS": "NONE (no census position with debt >= 100 USDC)",
+    "UPCOMING_30D": "INCOMPLETE (stop or upcoming census not complete) BELOW SIZE GATE: NO SIZABLE CURRENT EVENTS / INCOMPLETE for this sample (0 sizable positions, 0 borrowers, 0 maturities within 30 d; gate 20/20/3)"
+   },
+   "quotes_read": 0,
+   "reads": 6,
+   "stopped": "HTTP_429"
+  },
+  "mismatch": {
+   "bounds_ok": true,
+   "budget_skips": [],
+   "labels": {
+    "CENSUS": "COMPLETE",
+    "COVERAGE_30D": "page covers the window or no further markets",
+    "MATURED_LISTED_PRESENCE": "NO SIZABLE CURRENT EVENTS (listed matured sample; 1 positions with debt >= 1 unit; not global unprofitability)",
+    "NEXT_FOUR_MATURITIES": "FEWER THAN FOUR on the single page: ['2026-11-17T17:00:00Z', '2026-11-24T17:00:00Z', '2026-12-25T17:00:00Z']",
+    "QUOTE_SOURCE": "QUOTE SOURCE VERIFIED (INDICATIVE): official addresses, pool tier exists (CREATE2 recomputed), eth_call at block 38000025; a quote is not a fill",
+    "RECEIPT": "ON-CHAIN LOG MATCHES API PAYLOAD",
+    "RUN": "COMPLETE (no stop)",
+    "SPOT_CHECKS": "3 positions at block 38000025: 2 equal to API, 1 differ (API indexed 38000000..38000020; qualify as different blocks)",
+    "UPCOMING_30D": "BELOW SIZE GATE: NO SIZABLE CURRENT EVENTS / INCOMPLETE for this sample (6 sizable positions, 6 borrowers, 1 maturities within 30 d; gate 20/20/3)"
+   },
+   "quotes_read": 4,
+   "reads": 38,
+   "stopped": null
+  },
+  "normal": {
+   "bounds_ok": true,
+   "budget_skips": [],
+   "labels": {
+    "CENSUS": "COMPLETE",
+    "COVERAGE_30D": "page covers the window or no further markets",
+    "MATURED_LISTED_PRESENCE": "NO SIZABLE CURRENT EVENTS (listed matured sample; 1 positions with debt >= 1 unit; not global unprofitability)",
+    "NEXT_FOUR_MATURITIES": "FEWER THAN FOUR on the single page: ['2026-11-17T17:00:00Z', '2026-11-24T17:00:00Z', '2026-12-25T17:00:00Z']",
+    "QUOTE_SOURCE": "QUOTE SOURCE VERIFIED (INDICATIVE): official addresses, pool tier exists (CREATE2 recomputed), eth_call at block 38000025; a quote is not a fill",
+    "RECEIPT": "ON-CHAIN LOG MATCHES API PAYLOAD",
+    "RUN": "COMPLETE (no stop)",
+    "SPOT_CHECKS": "3 positions at block 38000025: 3 equal to API, 0 differ (API indexed 38000000..38000020; qualify as different blocks)",
+    "UPCOMING_30D": "BELOW SIZE GATE: NO SIZABLE CURRENT EVENTS / INCOMPLETE for this sample (6 sizable positions, 6 borrowers, 1 maturities within 30 d; gate 20/20/3)"
+   },
+   "quotes_read": 4,
+   "reads": 38,
+   "stopped": null
+  },
+  "nosizable": {
+   "bounds_ok": true,
+   "budget_skips": [],
+   "labels": {
+    "CENSUS": "COMPLETE",
+    "COVERAGE_30D": "page covers the window or no further markets",
+    "MATURED_LISTED_PRESENCE": "NO SIZABLE CURRENT EVENTS (listed matured sample; 1 positions with debt >= 1 unit; not global unprofitability)",
+    "NEXT_FOUR_MATURITIES": "FEWER THAN FOUR on the single page: ['2026-11-17T17:00:00Z', '2026-11-24T17:00:00Z', '2026-12-25T17:00:00Z']",
+    "QUOTE_SOURCE": "NOT RUN (NO_SIZABLE_WETH_COLLATERAL); executable economics stays UNKNOWN",
+    "RECEIPT": "ON-CHAIN LOG MATCHES API PAYLOAD",
+    "RUN": "COMPLETE (no stop)",
+    "SPOT_CHECKS": "NONE (no census position with debt >= 100 USDC)",
+    "UPCOMING_30D": "BELOW SIZE GATE: NO SIZABLE CURRENT EVENTS / INCOMPLETE for this sample (0 sizable positions, 0 borrowers, 0 maturities within 30 d; gate 20/20/3)"
+   },
+   "quotes_read": 0,
+   "reads": 17,
+   "stopped": null
+  },
+  "rpcerror": {
+   "bounds_ok": true,
+   "budget_skips": [],
+   "labels": {
+    "CENSUS": "COMPLETE",
+    "COVERAGE_30D": "page covers the window or no further markets",
+    "MATURED_LISTED_PRESENCE": "NO SIZABLE CURRENT EVENTS (listed matured sample; 1 positions with debt >= 1 unit; not global unprofitability)",
+    "NEXT_FOUR_MATURITIES": "FEWER THAN FOUR on the single page: ['2026-11-17T17:00:00Z', '2026-11-24T17:00:00Z', '2026-12-25T17:00:00Z']",
+    "QUOTE_SOURCE": "NOT RUN (NOT_REACHED); executable economics stays UNKNOWN",
+    "RECEIPT": "NOT READ",
+    "RUN": "INCOMPLETE (stopped: RPC_ERROR)",
+    "SPOT_CHECKS": "3 positions at block 38000025: 3 equal to API, 0 differ (API indexed 38000000..38000020; qualify as different blocks)",
+    "UPCOMING_30D": "INCOMPLETE (stop or upcoming census not complete) BELOW SIZE GATE: NO SIZABLE CURRENT EVENTS / INCOMPLETE for this sample (6 sizable positions, 6 borrowers, 1 maturities within 30 d; gate 20/20/3)"
+   },
+   "quotes_read": 0,
+   "reads": 31,
+   "stopped": "RPC_ERROR"
+  }
+ },
+ "what": "synthetic self-test of the frozen probe-002 worker and decoder (no network); worker run in a Node vm with a virtual clock and mocked API/RPC"
+}

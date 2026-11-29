@@ -1,0 +1,4 @@
+mut-m-3.13 rc=0 secs=1029.530751990 df=22G
+mut-m-3.12 rc=0 secs=449.859453371 df=28G
+mut-m-3.11 rc=0 secs=362.827685238 df=26G
+CHAIN3-DONE

@@ -1,0 +1,190 @@
+{
+ "F1_truncated_phase2": [
+  {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "cash_source": "FRED DGS3MO",
+   "decision": "NOT SUPPORTED",
+   "gate_A": true,
+   "gate_B": true,
+   "primary_S1_annualized_excess": 0.05871902447784534,
+   "us_S1_annualized_excess": 0.008218780778634978,
+   "us_beta": 0.9999999980977924,
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_level_ratio": 1.0000000017858388,
+   "us_phase2_stopped": "COMPLETED",
+   "us_problems": [],
+   "world": "B1_complete"
+  },
+  {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "cash_source": "FRED DGS3MO",
+   "decision": "NOT SUPPORTED",
+   "gate_A": true,
+   "gate_B": true,
+   "primary_S1_annualized_excess": 0.05871902447784534,
+   "us_S1_annualized_excess": 0.008218780778634978,
+   "us_beta": 0.9999999980977924,
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_level_ratio": 1.0000000017858388,
+   "us_phase2_stopped": "COMPLETED",
+   "us_problems": [],
+   "world": "B2_slow_gateway_3.6s"
+  },
+  {
+   "capture_exception": null,
+   "capture_exit": 3,
+   "cash_source": "FRED DGS3MO",
+   "decision": "INCOMPLETE (US venue unverified: Phase 2 did not complete (STOPPED reason 'TIME_CAP'); Phase 2 has 422 receipts for 441 planned requests; US funding is missing for 434 consecutive hours (max 72))",
+   "gate_A": true,
+   "gate_B": true,
+   "primary_S1_annualized_excess": 0.05871902447784534,
+   "us_S1_annualized_excess": null,
+   "us_beta": 0.9999999970594657,
+   "us_coverage": 0.9575467084026216,
+   "us_gate": false,
+   "us_level_ratio": 1.0000000005899436,
+   "us_phase2_stopped": "TIME_CAP",
+   "us_problems": [
+    "Phase 2 did not complete (STOPPED reason 'TIME_CAP')",
+    "Phase 2 has 422 receipts for 441 planned requests",
+    "US funding is missing for 434 consecutive hours (max 72)"
+   ],
+   "world": "B2b_slow_gateway_8.5s_time_cap"
+  },
+  {
+   "capture_exception": "KeyboardInterrupt",
+   "capture_exit": null,
+   "cash_source": "FRED DGS3MO",
+   "decision": "INCOMPLETE (US venue unverified: Phase 2 did not complete (STOPPED reason 'INTERRUPTED'); Phase 2 has 411 receipts for 441 planned requests; US funding is missing for 698 consecutive hours (max 72))",
+   "gate_A": true,
+   "gate_B": true,
+   "primary_S1_annualized_excess": 0.05871902447784534,
+   "us_S1_annualized_excess": null,
+   "us_beta": 1.0000002670614534,
+   "us_coverage": 0.9317225863249535,
+   "us_gate": false,
+   "us_level_ratio": 0.9999999998313129,
+   "us_phase2_stopped": "INTERRUPTED",
+   "us_problems": [
+    "Phase 2 did not complete (STOPPED reason 'INTERRUPTED')",
+    "Phase 2 has 411 receipts for 441 planned requests",
+    "US funding is missing for 698 consecutive hours (max 72)"
+   ],
+   "world": "B3_ctrl_c_at_412"
+  }
+ ],
+ "F2_wrong_units": [
+  {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "cash_source": "FRED DGS3MO",
+   "decision": "NOT SUPPORTED",
+   "gate_A": true,
+   "gate_B": true,
+   "primary_S1_annualized_excess": 0.05871902447784534,
+   "us_S1_annualized_excess": -0.002403086307701141,
+   "us_beta": null,
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_level_ratio": 0.9758326331709375,
+   "us_phase2_stopped": "COMPLETED",
+   "us_problems": [],
+   "world": "C_noisy_marks_reported_x1"
+  },
+  {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "cash_source": "FRED DGS3MO",
+   "decision": "INCOMPLETE (US venue unverified: US funding sign or unit check failed: corr 0.122, noise-corrected slope None (band [0.5, 2.0]), level ratio 11.71 (band [0.5, 2.0]))",
+   "gate_A": true,
+   "gate_B": true,
+   "primary_S1_annualized_excess": 0.05871902447784534,
+   "us_S1_annualized_excess": null,
+   "us_beta": null,
+   "us_coverage": 1.0,
+   "us_gate": false,
+   "us_level_ratio": 11.709991598051252,
+   "us_phase2_stopped": "COMPLETED",
+   "us_problems": [
+    "US funding sign or unit check failed: corr 0.122, noise-corrected slope None (band [0.5, 2.0]), level ratio 11.71 (band [0.5, 2.0])"
+   ],
+   "world": "C_noisy_marks_reported_x12"
+  }
+ ],
+ "F3_fred_fallback": [
+  {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "cash_source": "FRED DGS3MO",
+   "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, margin and eligibility checks and a later unused window)",
+   "gate_A": true,
+   "gate_B": true,
+   "primary_S1_annualized_excess": 0.05871902447784534,
+   "us_S1_annualized_excess": 0.02480457427573584,
+   "us_beta": 1.0000004064371955,
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_level_ratio": 0.9999999986940187,
+   "us_phase2_stopped": "COMPLETED",
+   "us_problems": [],
+   "world": "A1_fred_ok"
+  },
+  {
+   "capture_exception": null,
+   "capture_exit": 3,
+   "cash_source": "fallback constant 5.60% a year (the FRED DGS3MO CSV was not retrieved)",
+   "decision": "INCOMPLETE (cash series not retrieved: C8, C9 differ between 5.60% and 0.00% cash)",
+   "gate_A": true,
+   "gate_B": true,
+   "primary_S1_annualized_excess": 0.042640984300238556,
+   "us_S1_annualized_excess": 0.008736203004877843,
+   "us_beta": 1.0000004064371955,
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_level_ratio": 0.9999999986940187,
+   "us_phase2_stopped": "COMPLETED",
+   "us_problems": [],
+   "world": "A2_fred_403"
+  }
+ ],
+ "F4_phase1_time_cap": [
+  {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "cash_source": "FRED DGS3MO",
+   "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, margin and eligibility checks and a later unused window)",
+   "gate_A": true,
+   "gate_B": true,
+   "primary_S1_annualized_excess": 0.05871902447784534,
+   "us_S1_annualized_excess": 0.0594207238449488,
+   "us_beta": 0.9999998576279152,
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_level_ratio": 1.0000000002270135,
+   "us_phase2_stopped": "COMPLETED",
+   "us_problems": [],
+   "world": "D2_8_recovered_timeouts"
+  },
+  {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "cash_source": "FRED DGS3MO",
+   "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, margin and eligibility checks and a later unused window)",
+   "gate_A": true,
+   "gate_B": true,
+   "primary_S1_annualized_excess": 0.05871902447784534,
+   "us_S1_annualized_excess": 0.0594207238449488,
+   "us_beta": 0.9999998576279152,
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_level_ratio": 1.0000000002270135,
+   "us_phase2_stopped": "COMPLETED",
+   "us_problems": [],
+   "world": "D3_30_recovered_timeouts"
+  }
+ ]
+}

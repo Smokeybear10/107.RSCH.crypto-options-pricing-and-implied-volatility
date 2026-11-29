@@ -1,0 +1,10 @@
+{
+ "append_fsync": "ok 27 bytes",
+ "dir_fsync": "ok",
+ "flock_first": "held",
+ "flock_second": "refused (EWOULDBLOCK)",
+ "free_bytes": 25151442944,
+ "o_excl_create": "ok",
+ "o_excl_second": "refused (FileExistsError)",
+ "rename": "allowed (recorder does not use it)"
+}

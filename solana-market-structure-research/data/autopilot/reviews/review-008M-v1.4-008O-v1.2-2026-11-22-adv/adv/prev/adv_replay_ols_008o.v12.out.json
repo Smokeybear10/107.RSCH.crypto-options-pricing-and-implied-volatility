@@ -1,0 +1,24 @@
+{
+ "feature_rows": 3272,
+ "max_rel_diff_yhat": 4.445891629944365e-13,
+ "mismatches": 0,
+ "outputs": 2,
+ "per_output": {
+  "null-s801": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 36,
+   "yhat_days": 667
+  },
+  "planted_k0.020-s801": {
+   "feature_rows": 1636,
+   "mismatches": [],
+   "n_bad": 0,
+   "trades": 36,
+   "yhat_days": 667
+  }
+ },
+ "trades": 72,
+ "yhat_days": 1334
+}

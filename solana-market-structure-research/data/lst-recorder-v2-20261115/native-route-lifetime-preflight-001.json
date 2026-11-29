@@ -1,0 +1,26 @@
+{
+  "completed_at_utc": "2026-11-15T18:41:35.039597+00:00",
+  "purpose": "Network-free root execution-tool lifetime preflight; no collector and no public requests.",
+  "route": "Managed foreground exec_command session; no detach/nohup/caffeinate.",
+  "python": "/Users/thomasou/.local/share/uv/python/cpython-3.10.21-macos-aarch64-none/bin/python3.10",
+  "python_version": "3.10.21",
+  "platform": "Darwin25.6.0 arm64",
+  "observed_tick_elapsed_seconds": [
+    0.0,
+    30.008,
+    60.009,
+    90.009,
+    120.017,
+    150.022,
+    180.028,
+    210.037
+  ],
+  "exit_code": 0,
+  "survived_beyond_180_seconds": true,
+  "public_requests": 0,
+  "tls_context_offline_check": {
+    "loaded_CA_certificates": 128,
+    "os_ca_bundle_exists": true
+  },
+  "interpretation": "Root tool maintained this process beyond Claude bridge180seconds. Endpoint access and a full600secondpilot remain untested. No security or power settings changed."
+}

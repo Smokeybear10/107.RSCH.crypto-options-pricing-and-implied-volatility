@@ -1,0 +1,13 @@
+{
+  "files": {
+    "manifest.json": "379a9a1285019a387f4a4693b66c006d5e9ac3750e422c9841c0a6317707dfa9",
+    "recover-v2.py": "161600d72e46e04d18b35b6b4afafb7bd7946cbf776f32c83fbe482ae2a3a63f"
+  },
+  "frozen_utc": "2026-11-15T23:38:10.837334+00:00",
+  "preuse_changes": [
+    "fsync receipt parent directory before next GET",
+    "subtract launch overhead from external300s timeout"
+  ],
+  "prior_preuse_freeze_sha256": "762d5180b161dfefbe904c6cb2f4f0ae219b6b9fcc8d9c429edf22dab7d7f0e2",
+  "public_attempts_before_this_freeze": 0
+}

@@ -1,0 +1,54 @@
+{
+  "recorded_at_utc": "2026-11-15T03:02:45.395178+00:00",
+  "automation_id": "continue-crypto-research-with-claude",
+  "claude_chat": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model": "Opus 5.5",
+  "effort": "Max",
+  "model_verified_before_prompt": true,
+  "status": "FUNDING_TEST_REJECTED_NEXT_PROTOCOL_RUNNING_WORKSPACE_MISSING",
+  "last_completed_result": "/Users/thomasou/sol-research-staging-20261115/data/sol-funding-settlement-rebound-20261115/results-002.md",
+  "independent_review": {
+    "agent": "handoff_state_audit",
+    "replay": "replay_002.py, stdlib, no output-writing option",
+    "compared_items": 24,
+    "matches": 24,
+    "events": 5370,
+    "trades": 170,
+    "gross_mean_bps": -3.32,
+    "net_mean_bps": -13.32,
+    "month_block95_bps": [
+      -34.89,
+      3.51
+    ],
+    "gates_passed": 0,
+    "timing": "previous settlement rate, all selected trades eight hours after prior settlement",
+    "limits": [
+      "Original frozen protocol path is now missing; asserted pin survives in provenance.",
+      "Headline bps omit $0.04 fixed round trip, which account dollars include.",
+      "Annual trade frequency uses active trade span rather than full window.",
+      "Prices/fee venue not executable-fill proof."
+    ]
+  },
+  "next_protocol": "/Users/thomasou/sol-research-staging-20261115/data/sol-perp-deleveraging-rebound-20261115/protocol-003.md",
+  "next_protocol_freeze": "2026-11-15T02:31:36Z, SHA1e65d32065cd91f368956de4baf24f0f9d029bdb578661f637824631fb9bac32",
+  "next_mechanism": "Buy SOL after simultaneous unusually large negative price and open-interest changes; original frozen rule, costs and baselines preserved.",
+  "followup_sent_and_visible": true,
+  "followup_summary": "Continue frozen003 now under OpusMax in staging with bounded resumable public data, complete timestamped inputs, OI availability/prior-exposure qualifications, primary fee sources and original no-spending/no-trading limits.",
+  "ui_after_send": "Claude is responding.",
+  "ui_recovery": "Old chat tab selectors timed out; a fresh same-URL Chrome tab worked. Failed input calls explicitly sent no text. Sent one prompt, verified responding, then closed old duplicate view.",
+  "workspace_incident": {
+    "missing_expected_path": "/Users/thomasou/Documents/Codex/2026-11-01",
+    "confirmed_by_root": true,
+    "canonical_source_record_present": true,
+    "staging_present": true,
+    "restore_or_recreate_performed": false,
+    "cause": "UNKNOWN; could have been moved or removed. No deletion claim.",
+    "correction": "Prior checkpoint assumption that exec host changed was not established. Explicit workdir=/ and shell=/bin/sh restores execution; original cwd is missing.",
+    "user_action": "Check whether original folder was moved or is in Trash; preserve it until reviewed."
+  },
+  "checkpoint_location_changed": "Original checkpoint path is missing; saved under existing staging root. Automation updated to use this path and avoid recreating old tree.",
+  "verified_alpha": false,
+  "financial_actions": 0,
+  "paid_services": 0,
+  "notification_decision": "NOTIFY: missing original research directory requires user attention; latest funded-paper hypothesis also rejected."
+}

@@ -1,0 +1,68 @@
+{
+ "mutants": [
+  {
+   "applied": true,
+   "failed_checks": [],
+   "how": "failed checks",
+   "killed": false,
+   "mutant_sha256": "17a224d49e8c111331e8267f790a92c3b63b46e0be35207783498197658e3691",
+   "name": "schedule_next_decision_T15",
+   "what": "next decision T+15"
+  },
+  {
+   "applied": true,
+   "failed_checks": [],
+   "how": "failed checks",
+   "killed": false,
+   "mutant_sha256": "be63c231ee2d7205b4a855523f288321daf62229ddd9c44e6d662fdae1dfa5ff",
+   "name": "schedule_overlap_one_day",
+   "what": "next decision T+13 (overlapping legs)"
+  },
+  {
+   "applied": true,
+   "failed_checks": [],
+   "how": "failed checks",
+   "killed": false,
+   "mutant_sha256": "a3ab4e1260472730b12f03c51a97cbcd69d4370016316a5d7f8b44413ca4c0d3",
+   "name": "issuer_components_primaries_only",
+   "what": "components from primary rows only"
+  },
+  {
+   "applied": true,
+   "failed_checks": [],
+   "how": "failed checks",
+   "killed": false,
+   "mutant_sha256": "764e469e23d36ccae6f9e42fd045ab7a2edf62e7c0ebadaa2428cb8025f52a97",
+   "name": "comparator_exclusions_misreported",
+   "what": "untimed comparators counted twice"
+  },
+  {
+   "applied": true,
+   "failed_checks": [],
+   "how": "failed checks",
+   "killed": false,
+   "mutant_sha256": "2df80481e8ef9e8303928fa37eb8f42cfd41a383f2471c23013448a02435a71e",
+   "name": "capture_record_digest_field_unchecked",
+   "what": "record metadata digest not compared"
+  },
+  {
+   "applied": true,
+   "failed_checks": [
+    "ols_numpy_crosscheck"
+   ],
+   "how": "failed checks",
+   "killed": true,
+   "mutant_sha256": "aa76c089cae5313c601ea5de1273ddf9bf7fa1b35f14184e7794287a27e85d64",
+   "name": "yhat_without_btc_term",
+   "what": "OLS forecast without the BTC term"
+  }
+ ],
+ "python": "3.13.18",
+ "survivors": [
+  "schedule_next_decision_T15",
+  "schedule_overlap_one_day",
+  "issuer_components_primaries_only",
+  "comparator_exclusions_misreported",
+  "capture_record_digest_field_unchecked"
+ ]
+}

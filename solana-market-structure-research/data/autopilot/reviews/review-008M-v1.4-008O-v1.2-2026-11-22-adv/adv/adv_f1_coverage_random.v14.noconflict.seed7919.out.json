@@ -1,0 +1,176 @@
+{
+ "code_sha256": "a77716f6ee404eeed70eca7469f2ee83d6be3aca176dbf9074e3ed390440879a",
+ "examples": {
+  "EXEMPTION_OPENED_ROWS": [],
+  "FAIL_OPEN_BLOCKER": [
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950501": "2026-03-25"
+    },
+    "cik": "0001950503",
+    "ciks": [
+     "0001950501",
+     "0001950503"
+    ],
+    "cut": "2026-02-05",
+    "fetch_cik_A": "0001950501",
+    "own_body_holds_A": false,
+    "row": "0001950501-26-000001",
+    "world": 50
+   },
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950501": "2026-03-25"
+    },
+    "cik": "0001950503",
+    "ciks": [
+     "0001950501",
+     "0001950503"
+    ],
+    "cut": "2026-03-20",
+    "fetch_cik_A": "0001950501",
+    "own_body_holds_A": false,
+    "row": "0001950501-26-000001",
+    "world": 50
+   },
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950501": "2026-03-25"
+    },
+    "cik": "0001950503",
+    "ciks": [
+     "0001950501",
+     "0001950503"
+    ],
+    "cut": "2026-04-01",
+    "fetch_cik_A": "0001950501",
+    "own_body_holds_A": false,
+    "row": "0001950501-26-000001",
+    "world": 50
+   },
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950590": "2025-05-08",
+     "0001950591": "2025-04-16",
+     "0001950593": "2025-03-21"
+    },
+    "cik": "0001950592",
+    "ciks": [
+     "0001950591",
+     "0001950592"
+    ],
+    "cut": "2025-03-01",
+    "fetch_cik_A": "0001950591",
+    "own_body_holds_A": false,
+    "row": "0001950591-25-000002",
+    "world": 59
+   },
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950590": "2025-05-08",
+     "0001950591": "2025-04-16",
+     "0001950593": "2025-03-21"
+    },
+    "cik": "0001950592",
+    "ciks": [
+     "0001950591",
+     "0001950592"
+    ],
+    "cut": "2025-03-21",
+    "fetch_cik_A": "0001950591",
+    "own_body_holds_A": false,
+    "row": "0001950591-25-000002",
+    "world": 59
+   },
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950590": "2025-05-08",
+     "0001950591": "2025-04-16",
+     "0001950593": "2025-03-21"
+    },
+    "cik": "0001950592",
+    "ciks": [
+     "0001950591",
+     "0001950592"
+    ],
+    "cut": "2025-04-05",
+    "fetch_cik_A": "0001950591",
+    "own_body_holds_A": false,
+    "row": "0001950591-25-000002",
+    "world": 59
+   },
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950590": "2025-05-08",
+     "0001950591": "2025-04-16",
+     "0001950593": "2025-03-21"
+    },
+    "cik": "0001950592",
+    "ciks": [
+     "0001950591",
+     "0001950592"
+    ],
+    "cut": "2025-04-08",
+    "fetch_cik_A": "0001950591",
+    "own_body_holds_A": false,
+    "row": "0001950591-25-000002",
+    "world": 59
+   },
+   {
+    "A": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG",
+    "B": "UNKNOWN_OUTSIDE_RECENT_COVERAGE",
+    "base_cuts": {
+     "0001950850": "2026-07-06",
+     "0001950851": "2026-07-08",
+     "0001950852": "2026-07-07"
+    },
+    "cik": "0001950853",
+    "ciks": [
+     "0001950851",
+     "0001950853"
+    ],
+    "cut": "2026-05-21",
+    "fetch_cik_A": "0001950851",
+    "own_body_holds_A": false,
+    "row": "0001950851-26-000001",
+    "world": 85
+   }
+  ],
+  "FAIL_OPEN_TRADE": [],
+  "FAIL_OPEN_TRADE_bodies_unchanged": [],
+  "GATE_LIFTED": []
+ },
+ "p_conflict": 0.0,
+ "p_lacking": 0.0,
+ "seed": 7919,
+ "totals": {
+  "B_gated_while_A_accepted": 0,
+  "B_variants": 3964,
+  "EXEMPTION_OPENED_ROWS": 0,
+  "FAIL_OPEN_BLOCKER": 98,
+  "FAIL_OPEN_TRADE": 0,
+  "FAIL_OPEN_TRADE_bodies_unchanged": 0,
+  "FAIL_OPEN_TRADE_row_left_a_body": 0,
+  "GATE_LIFTED": 0,
+  "disclosed_own": 2849,
+  "exemption_worlds": 0,
+  "fail_closed": 4532,
+  "row_comparisons": 52252,
+  "worlds": 300,
+  "worlds_A_accepted": 293
+ }
+}

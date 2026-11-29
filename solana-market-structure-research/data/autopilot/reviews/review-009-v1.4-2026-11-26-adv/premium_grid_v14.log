@@ -1,0 +1,169 @@
+{"case": "mean 0.0 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp", "ann": 0.00142, "x1": "unverifiable c=0.236 b=None t=1.2 r=None", "x-1": "unverifiable c=-0.236 b=None t=1.2 r=None", "x2": "unverifiable c=0.236 b=None t=1.2 r=None", "x0.5": "unverifiable c=0.236 b=None t=1.2 r=None", "x3": "unverifiable c=0.236 b=None t=1.2 r=None", "x12": "unverifiable c=0.236 b=None t=1.2 r=None", "x100": "unverifiable c=0.236 b=None t=1.2 r=None"}
+{"case": "mean 0.0 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp", "ann": 0.00171, "x1": "unverifiable c=0.234 b=None t=1.5 r=None", "x-1": "unverifiable c=-0.234 b=None t=1.5 r=None", "x2": "unverifiable c=0.234 b=None t=1.5 r=None", "x0.5": "unverifiable c=0.234 b=None t=1.5 r=None", "x3": "unverifiable c=0.234 b=None t=1.5 r=None", "x12": "unverifiable c=0.234 b=None t=1.5 r=None", "x100": "unverifiable c=0.234 b=None t=1.5 r=None"}
+{"case": "mean 0.0 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp", "ann": -0.00539, "x1": "unverifiable c=0.232 b=None t=-1.2 r=None", "x-1": "unverifiable c=-0.232 b=None t=-1.2 r=None", "x2": "unverifiable c=0.232 b=None t=-1.2 r=None", "x0.5": "unverifiable c=0.232 b=None t=-1.2 r=None", "x3": "unverifiable c=0.232 b=None t=-1.2 r=None", "x12": "unverifiable c=0.232 b=None t=-1.2 r=None", "x100": "unverifiable c=0.232 b=None t=-1.2 r=None"}
+{"case": "mean 0.0 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp", "ann": 0.00505, "x1": "unverifiable c=0.295 b=None t=0.0 r=None", "x-1": "unverifiable c=-0.295 b=None t=0.0 r=None", "x2": "unverifiable c=0.295 b=None t=0.0 r=None", "x0.5": "unverifiable c=0.295 b=None t=0.0 r=None", "x3": "unverifiable c=0.295 b=None t=0.0 r=None", "x12": "unverifiable c=0.295 b=None t=0.0 r=None", "x100": "unverifiable c=0.295 b=None t=0.0 r=None"}
+{"case": "mean 0.1 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp", "ann": 0.00379, "x1": "unverifiable c=0.281 b=None t=1.6 r=None", "x-1": "unverifiable c=-0.281 b=None t=1.6 r=None", "x2": "unverifiable c=0.281 b=None t=1.6 r=None", "x0.5": "unverifiable c=0.281 b=None t=1.6 r=None", "x3": "unverifiable c=0.281 b=None t=1.6 r=None", "x12": "unverifiable c=0.281 b=None t=1.6 r=None", "x100": "unverifiable c=0.281 b=None t=1.6 r=None"}
+{"case": "mean 0.1 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp", "ann": 0.00173, "x1": "unverifiable c=0.264 b=None t=0.5 r=None", "x-1": "unverifiable c=-0.264 b=None t=0.5 r=None", "x2": "unverifiable c=0.264 b=None t=0.5 r=None", "x0.5": "unverifiable c=0.264 b=None t=0.5 r=None", "x3": "unverifiable c=0.264 b=None t=0.5 r=None", "x12": "unverifiable c=0.264 b=None t=0.5 r=None", "x100": "unverifiable c=0.264 b=None t=0.5 r=None"}
+{"case": "mean 0.1 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp", "ann": 0.00269, "x1": "unverifiable c=0.257 b=None t=0.5 r=None", "x-1": "unverifiable c=-0.257 b=None t=0.5 r=None", "x2": "unverifiable c=0.257 b=None t=0.5 r=None", "x0.5": "unverifiable c=0.257 b=None t=0.5 r=None", "x3": "unverifiable c=0.257 b=None t=0.5 r=None", "x12": "unverifiable c=0.257 b=None t=0.5 r=None", "x100": "unverifiable c=0.257 b=None t=0.5 r=None"}
+{"case": "mean 0.1 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp", "ann": -0.00257, "x1": "unverifiable c=0.309 b=None t=-0.1 r=None", "x-1": "unverifiable c=-0.309 b=None t=-0.1 r=None", "x2": "unverifiable c=0.309 b=None t=-0.1 r=None", "x0.5": "unverifiable c=0.309 b=None t=-0.1 r=None", "x3": "unverifiable c=0.309 b=None t=-0.1 r=None", "x12": "unverifiable c=0.309 b=None t=-0.1 r=None", "x100": "unverifiable c=0.309 b=None t=-0.1 r=None"}
+{"case": "mean 0.2 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp", "ann": 0.00903, "x1": "unverifiable c=0.37 b=None t=3.2 r=None", "x-1": "unverifiable c=-0.37 b=None t=3.2 r=None", "x2": "unverifiable c=0.37 b=None t=3.2 r=None", "x0.5": "unverifiable c=0.37 b=None t=3.2 r=None", "x3": "unverifiable c=0.37 b=None t=3.2 r=None", "x12": "unverifiable c=0.37 b=None t=3.2 r=None", "x100": "unverifiable c=0.37 b=None t=3.2 r=None"}
+{"case": "mean 0.2 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp", "ann": 0.00913, "x1": "unverifiable c=0.274 b=None t=3.3 r=None", "x-1": "unverifiable c=-0.274 b=None t=3.3 r=None", "x2": "unverifiable c=0.274 b=None t=3.3 r=None", "x0.5": "unverifiable c=0.274 b=None t=3.3 r=None", "x3": "unverifiable c=0.274 b=None t=3.3 r=None", "x12": "unverifiable c=0.274 b=None t=3.3 r=None", "x100": "unverifiable c=0.274 b=None t=3.3 r=None"}
+{"case": "mean 0.2 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp", "ann": 0.01256, "x1": "unverifiable c=0.288 b=None t=2.0 r=None", "x-1": "unverifiable c=-0.288 b=None t=2.0 r=None", "x2": "unverifiable c=0.288 b=None t=2.0 r=None", "x0.5": "unverifiable c=0.288 b=None t=2.0 r=None", "x3": "unverifiable c=0.288 b=None t=2.0 r=None", "x12": "unverifiable c=0.288 b=None t=2.0 r=None", "x100": "unverifiable c=0.288 b=None t=2.0 r=None"}
+{"case": "mean 0.2 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp", "ann": 0.01462, "x1": "unverifiable c=0.398 b=None t=0.9 r=None", "x-1": "unverifiable c=-0.398 b=None t=0.9 r=None", "x2": "unverifiable c=0.398 b=None t=0.9 r=None", "x0.5": "unverifiable c=0.398 b=None t=0.9 r=None", "x3": "unverifiable c=0.398 b=None t=0.9 r=None", "x12": "unverifiable c=0.398 b=None t=0.9 r=None", "x100": "unverifiable c=0.398 b=None t=0.9 r=None"}
+{"case": "mean 0.3 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp", "ann": 0.01099, "x1": "PASS c=0.335 b=None t=5.0 r=0.726", "x-1": "fail c=-0.335 b=None t=5.0 r=-0.726", "x2": "PASS c=0.335 b=None t=5.0 r=1.451", "x0.5": "fail c=0.335 b=None t=5.0 r=0.363", "x3": "fail c=0.335 b=None t=5.0 r=2.177", "x12": "fail c=0.335 b=None t=5.0 r=8.709", "x100": "fail c=0.335 b=None t=5.0 r=72.572"}
+{"case": "mean 0.3 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp", "ann": 0.01105, "x1": "unverifiable c=0.258 b=None t=1.4 r=None", "x-1": "unverifiable c=-0.258 b=None t=1.4 r=None", "x2": "unverifiable c=0.258 b=None t=1.4 r=None", "x0.5": "unverifiable c=0.258 b=None t=1.4 r=None", "x3": "unverifiable c=0.258 b=None t=1.4 r=None", "x12": "unverifiable c=0.258 b=None t=1.4 r=None", "x100": "unverifiable c=0.258 b=None t=1.4 r=None"}
+{"case": "mean 0.3 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp", "ann": 0.00995, "x1": "unverifiable c=0.257 b=None t=2.1 r=None", "x-1": "unverifiable c=-0.257 b=None t=2.1 r=None", "x2": "unverifiable c=0.257 b=None t=2.1 r=None", "x0.5": "unverifiable c=0.257 b=None t=2.1 r=None", "x3": "unverifiable c=0.257 b=None t=2.1 r=None", "x12": "unverifiable c=0.257 b=None t=2.1 r=None", "x100": "unverifiable c=0.257 b=None t=2.1 r=None"}
+{"case": "mean 0.3 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp", "ann": 0.01874, "x1": "unverifiable c=0.32 b=None t=2.9 r=None", "x-1": "unverifiable c=-0.32 b=None t=2.9 r=None", "x2": "unverifiable c=0.32 b=None t=2.9 r=None", "x0.5": "unverifiable c=0.32 b=None t=2.9 r=None", "x3": "unverifiable c=0.32 b=None t=2.9 r=None", "x12": "unverifiable c=0.32 b=None t=2.9 r=None", "x100": "unverifiable c=0.32 b=None t=2.9 r=None"}
+{"case": "mean 0.5 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp", "ann": 0.01891, "x1": "unverifiable c=0.253 b=None t=4.9 r=None", "x-1": "unverifiable c=-0.253 b=None t=4.9 r=None", "x2": "unverifiable c=0.253 b=None t=4.9 r=None", "x0.5": "unverifiable c=0.253 b=None t=4.9 r=None", "x3": "unverifiable c=0.253 b=None t=4.9 r=None", "x12": "unverifiable c=0.253 b=None t=4.9 r=None", "x100": "unverifiable c=0.253 b=None t=4.9 r=None"}
+{"case": "mean 0.5 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp", "ann": 0.01669, "x1": "PASS c=0.216 b=None t=5.3 r=0.748", "x-1": "fail c=-0.216 b=None t=5.3 r=-0.748", "x2": "PASS c=0.216 b=None t=5.3 r=1.497", "x0.5": "fail c=0.216 b=None t=5.3 r=0.374", "x3": "fail c=0.216 b=None t=5.3 r=2.245", "x12": "fail c=0.216 b=None t=5.3 r=8.98", "x100": "fail c=0.216 b=None t=5.3 r=74.835"}
+{"case": "mean 0.5 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp", "ann": 0.02168, "x1": "unverifiable c=0.31 b=None t=3.3 r=None", "x-1": "unverifiable c=-0.31 b=None t=3.3 r=None", "x2": "unverifiable c=0.31 b=None t=3.3 r=None", "x0.5": "unverifiable c=0.31 b=None t=3.3 r=None", "x3": "unverifiable c=0.31 b=None t=3.3 r=None", "x12": "unverifiable c=0.31 b=None t=3.3 r=None", "x100": "unverifiable c=0.31 b=None t=3.3 r=None"}
+{"case": "mean 0.5 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp", "ann": 0.01248, "x1": "unverifiable c=0.438 b=None t=3.6 r=None", "x-1": "unverifiable c=-0.438 b=None t=3.6 r=None", "x2": "unverifiable c=0.438 b=None t=3.6 r=None", "x0.5": "unverifiable c=0.438 b=None t=3.6 r=None", "x3": "unverifiable c=0.438 b=None t=3.6 r=None", "x12": "unverifiable c=0.438 b=None t=3.6 r=None", "x100": "unverifiable c=0.438 b=None t=3.6 r=None"}
+{"case": "mean 1.0 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp", "ann": 0.03609, "x1": "PASS c=0.281 b=None t=13.7 r=0.951", "x-1": "fail c=-0.281 b=None t=13.7 r=-0.951", "x2": "PASS c=0.281 b=None t=13.7 r=1.901", "x0.5": "fail c=0.281 b=None t=13.7 r=0.475", "x3": "fail c=0.281 b=None t=13.7 r=2.852", "x12": "fail c=0.281 b=None t=13.7 r=11.409", "x100": "fail c=0.281 b=None t=13.7 r=95.073"}
+{"case": "mean 1.0 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp", "ann": 0.03762, "x1": "PASS c=0.214 b=None t=7.6 r=1.138", "x-1": "fail c=-0.214 b=None t=7.6 r=-1.138", "x2": "fail c=0.214 b=None t=7.6 r=2.276", "x0.5": "PASS c=0.214 b=None t=7.6 r=0.569", "x3": "fail c=0.214 b=None t=7.6 r=3.414", "x12": "fail c=0.214 b=None t=7.6 r=13.654", "x100": "fail c=0.214 b=None t=7.6 r=113.787"}
+{"case": "mean 1.0 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp", "ann": 0.03611, "x1": "PASS c=0.198 b=None t=7.6 r=0.825", "x-1": "fail c=-0.198 b=None t=7.6 r=-0.825", "x2": "PASS c=0.198 b=None t=7.6 r=1.65", "x0.5": "fail c=0.198 b=None t=7.6 r=0.412", "x3": "fail c=0.198 b=None t=7.6 r=2.475", "x12": "fail c=0.198 b=None t=7.6 r=9.898", "x100": "fail c=0.198 b=None t=7.6 r=82.487"}
+{"case": "mean 1.0 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp", "ann": 0.03182, "x1": "PASS c=0.392 b=None t=5.5 r=0.962", "x-1": "fail c=-0.392 b=None t=5.5 r=-0.962", "x2": "PASS c=0.392 b=None t=5.5 r=1.925", "x0.5": "fail c=0.392 b=None t=5.5 r=0.481", "x3": "fail c=0.392 b=None t=5.5 r=2.887", "x12": "fail c=0.392 b=None t=5.5 r=11.55", "x100": "fail c=0.392 b=None t=5.5 r=96.249"}
+{"case": "mean 3.0 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp", "ann": 0.10971, "x1": "PASS c=0.213 b=None t=39.0 r=0.973", "x-1": "fail c=-0.213 b=None t=39.0 r=-0.973", "x2": "PASS c=0.213 b=None t=39.0 r=1.945", "x0.5": "fail c=0.213 b=None t=39.0 r=0.486", "x3": "fail c=0.213 b=None t=39.0 r=2.918", "x12": "fail c=0.213 b=None t=39.0 r=11.673", "x100": "fail c=0.213 b=None t=39.0 r=97.272"}
+{"case": "mean 3.0 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp", "ann": 0.11013, "x1": "PASS c=0.25 b=None t=24.0 r=1.025", "x-1": "fail c=-0.25 b=None t=24.0 r=-1.025", "x2": "fail c=0.25 b=None t=24.0 r=2.051", "x0.5": "PASS c=0.25 b=None t=24.0 r=0.513", "x3": "fail c=0.25 b=None t=24.0 r=3.076", "x12": "fail c=0.25 b=None t=24.0 r=12.303", "x100": "fail c=0.25 b=None t=24.0 r=102.527"}
+{"case": "mean 3.0 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp", "ann": 0.10403, "x1": "PASS c=0.175 b=None t=18.1 r=0.977", "x-1": "fail c=-0.175 b=None t=18.1 r=-0.977", "x2": "PASS c=0.175 b=None t=18.1 r=1.953", "x0.5": "fail c=0.175 b=None t=18.1 r=0.488", "x3": "fail c=0.175 b=None t=18.1 r=2.93", "x12": "fail c=0.175 b=None t=18.1 r=11.719", "x100": "fail c=0.175 b=None t=18.1 r=97.659"}
+{"case": "mean 3.0 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp", "ann": 0.11536, "x1": "PASS c=0.342 b=None t=19.7 r=0.975", "x-1": "fail c=-0.342 b=None t=19.7 r=-0.975", "x2": "PASS c=0.342 b=None t=19.7 r=1.949", "x0.5": "fail c=0.342 b=None t=19.7 r=0.487", "x3": "fail c=0.342 b=None t=19.7 r=2.924", "x12": "fail c=0.342 b=None t=19.7 r=11.695", "x100": "fail c=0.342 b=None t=19.7 r=97.456"}
+{
+ "cases": 28,
+ "x1": {
+  "PASS": 10,
+  "fail": 0,
+  "unverifiable": 18
+ },
+ "x-1": {
+  "PASS": 0,
+  "fail": 10,
+  "unverifiable": 18
+ },
+ "x2": {
+  "PASS": 8,
+  "fail": 2,
+  "unverifiable": 18
+ },
+ "x0.5": {
+  "PASS": 2,
+  "fail": 8,
+  "unverifiable": 18
+ },
+ "x3": {
+  "PASS": 0,
+  "fail": 10,
+  "unverifiable": 18
+ },
+ "x8": {
+  "PASS": 0,
+  "fail": 10,
+  "unverifiable": 18
+ },
+ "x12": {
+  "PASS": 0,
+  "fail": 10,
+  "unverifiable": 18
+ },
+ "x24": {
+  "PASS": 0,
+  "fail": 10,
+  "unverifiable": 18
+ },
+ "x100": {
+  "PASS": 0,
+  "fail": 10,
+  "unverifiable": 18
+ },
+ "x1_unverifiable_cases": [
+  [
+   "mean 0.0 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+   0.00142,
+   0.00089
+  ],
+  [
+   "mean 0.0 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+   0.00171,
+   0.00107
+  ],
+  [
+   "mean 0.0 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+   -0.00539,
+   0.00337
+  ],
+  [
+   "mean 0.0 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+   0.00505,
+   0.00316
+  ],
+  [
+   "mean 0.1 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+   0.00379,
+   0.00237
+  ],
+  [
+   "mean 0.1 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+   0.00173,
+   0.00108
+  ],
+  [
+   "mean 0.1 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+   0.00269,
+   0.00168
+  ],
+  [
+   "mean 0.1 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+   -0.00257,
+   0.0016
+  ],
+  [
+   "mean 0.2 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+   0.00903,
+   0.00564
+  ],
+  [
+   "mean 0.2 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+   0.00913,
+   0.00571
+  ],
+  [
+   "mean 0.2 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+   0.01256,
+   0.00785
+  ],
+  [
+   "mean 0.2 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+   0.01462,
+   0.00914
+  ],
+  [
+   "mean 0.3 bp, hourly sd 0.3 bp, rho 0.99, snapshot noise 12 bp",
+   0.01105,
+   0.0069
+  ],
+  [
+   "mean 0.3 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+   0.00995,
+   0.00622
+  ],
+  [
+   "mean 0.3 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+   0.01874,
+   0.01171
+  ],
+  [
+   "mean 0.5 bp, hourly sd 0.2 bp, rho 0.99, snapshot noise 8 bp",
+   0.01891,
+   0.01182
+  ],
+  [
+   "mean 0.5 bp, hourly sd 0.5 bp, rho 0.99, snapshot noise 16 bp",
+   0.02168,
+   0.01355
+  ],
+  [
+   "mean 0.5 bp, hourly sd 1.0 bp, rho 0.99, snapshot noise 16 bp",
+   0.01248,
+   0.0078
+  ]
+ ],
+ "x1_unverifiable_with_funding_on_capital_below_2pct_under_every_reading": 18
+}

@@ -1,0 +1,2 @@
+mismatches: 0
+decision NOT SUPPORTED n_trades 192 mean_e -5.17 ci_e [-48.9, 39.99] tau 2.177

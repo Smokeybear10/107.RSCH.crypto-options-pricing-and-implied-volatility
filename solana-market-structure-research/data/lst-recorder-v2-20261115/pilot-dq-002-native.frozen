@@ -1,0 +1,10 @@
+Pilot dq-002-native frozen before any public pilot request
+frozen_utc 2026-11-15T18:44:19.714250+00:00
+Only one live600second data-quality attempt; originals001preserved; no power/securitychanges.
+f93aca5fcd11ad02cb5cbda8aee7a33b90cc0764bf8829d1dbc3d7e3ed6a7b8a  pilot-dq-002-native.md
+cf0264a863deea1c89b8999f62cb7313846413e4c5a4b3cadbfd679c3e3052b4  pilot-dq-002-native.config.json
+e636a97d3b0639f08a552e68c6be17764c59d92b508641866784daa7a86719b2  lst_recorder_v2_0_1.py
+84be8b4b535096d2df7c5b3e9597c2a525ad1343c7dfe6fdebe6160135592d35  test_recorder_v2_0_1.py
+ba55b097d478c3cf9e3becdabeba78976f81be3d49179869c587b4411cfec9bd  verify_run_v2.py
+e88e0613cccc565161d60d1e2061bcfe36aa52faf75c614a903dd9b43be509ed  native-route-lifetime-preflight-001.json
+4abfb1c1687668a0b6710888d2afa56fe8ca6f05179681426cf70f4af8cdb67d  offline-2.0.1-preflight.json

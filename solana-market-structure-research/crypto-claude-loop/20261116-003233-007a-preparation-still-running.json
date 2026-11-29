@@ -1,0 +1,88 @@
+{
+  "observed_at_utc": "2026-11-16T00:32:33.301720+00:00",
+  "previous_checkpoint": "20261116-002318-007a-source-schema-captured-frozen-test-preparation.json",
+  "status": "CLAUDE_007A_PROTOCOL_AND_REPLAYABLE_CODE_PREPARATION_STILL_RUNNING",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model_visible": "Opus 5.5",
+  "effort_visible": "Max",
+  "ui_evidence": [
+    "Claude is responding, approximately10m03s elapsed.",
+    "Opus5.5 Max remains selected.",
+    "Current text says it loaded inventory/source review/schema receipts only and is fixing training-window, purge and price-fix conventions. No completed protocol/code result yet."
+  ],
+  "last_reviewed_result": {
+    "original_007": "Native-only historical point-in-time target remains gated; original files preserved. This is not an economic rejection.",
+    "independent_source_review": "Official definitions, SDK and pinned backend code supply partial methodology. They support a provider-defined circulation proxy, not certified native Circle supply or historical as-of knowledge. Universal undocumented/history-recomputed/no-source claims were narrowed.",
+    "source_review_path": "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/source-review-007a-001.json",
+    "source_review_sha256": "663b12f38390c5f658de05884c2ac4be62eec19000493c49a460f9d92e722d4b",
+    "verified_contract": "USDC id2; dedicated stablecoins.llama.fi chart routes; totalCirculating.peggedUSD normalized supply differs from price-multiplied totalCirculatingUSD. Tracked native/bridged/reserve/export accounting and fallback assumptions apply.",
+    "history_limits": "Newest daily points can use later hourly samples; trailing missing dates can be filled by provider code. Publication timing, per-row revisions, historical constituents and deployed-code correspondence remain unverified.",
+    "native_probe": {
+      "scope": "Schemas, types, row counts and timestamp coverage only; no amount summaries, ratios, predictors, prices or outcomes computed.",
+      "frozen_utc": "2026-11-16T00:13:35.565332+00:00",
+      "freeze_sha256": "08701e5296409ca6ff598d81ffabb51352828832fd4fb635124fd30ef1ce1318",
+      "reads": 2,
+      "response_bytes": 793263,
+      "elapsed_s": 1.3865762500208803,
+      "start_gap_s": 1.1036978329648264,
+      "http_statuses": [
+        200,
+        200
+      ],
+      "all5pins_and_raw_hashes_match": true,
+      "solana": {
+        "rows": 1649,
+        "unique_daily_keys": 1649,
+        "start": "2022-05-12",
+        "end": "2026-11-15"
+      },
+      "global": {
+        "rows": 2988,
+        "unique_daily_keys": 2988,
+        "start": "2018-09-11",
+        "end": "2026-11-15"
+      },
+      "source_fields_present": true,
+      "script_note": "Root caught worker argv len6/len5 dispatch bug before freeze; proposed code fixed and local exact-argv refusal check passed before any GET.",
+      "evidence": {
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/probe.frozen.json": "08701e5296409ca6ff598d81ffabb51352828832fd4fb635124fd30ef1ce1318",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/probe_schema.py": "ec7d94e4bfc6bdb467abd20a609714ad68d0897a2fd20d8cdeac15c899fec196",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/acceptance.json": "f3c68ee21099621e678e119f616b6360704fafe87f725f9742fa69162c4b3d21",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/STOPPED.json": "8277f34b0e6e5d53061147d588bbe42d3c58a60ec1fa663d7f14896f145cde63",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/receipts.ndjson": "14772be17c64eedc2c4d83deee4452d4a46dabe4fe6a0d1d43cabb2262dc322c",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/raw/00.body": "021e11f8c8b2d0fab6f5be5597b077eac821dce2a037e56bacbb632029c2a83c",
+        "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/native-schema-probe-001/run-001/raw/01.body": "33251f608ba9e1a89d18cc7b704cfa8f03e920891b61211ed75765b9ba50838a"
+      }
+    }
+  },
+  "last_prompt": {
+    "sent_this_check": false,
+    "scope": "One separately labelled007a exploratory provider-circulation-share test preparation. Claude must freeze scientific protocol, parsers/analysis, input/source manifests, meaningful synthetic/causality/cash checks and exact native commands. ROOT owns real-data execution after review; no real predictors, thresholds, returns, coefficients or PnL yet.",
+    "measure": "q=Solana.totalCirculating.peggedUSD/global.totalCirculating.peggedUSD on exact provider dates, USDC2. Explicitly different from original native-only/PIT007; no retroactive pass or rescue.",
+    "fixed_starting_rule": "Trailing7day share growth,2day signal lag,positive direction,7day SOL horizon,long/cash. One training-only trigger; fixed chronological coverage/training/evaluation, label-maturity purging, prior-trained benchmarks, nonoverlap, delay stress, event/uncertainty/cost/capital/rejection criteria before outcomes.",
+    "data_gates": "Check finite nonnegative quantities, positive denominator, share bounds, unique joins and coverage before fitting. Prespecify provider-tail/missing-data treatment; no new filling or return-based exclusions.",
+    "available_inputs": "Two durable chart bodies and receipts in native-schema-probe-001/run-001; SOL1h CSV at data/shared-coinbase-SOL-USD-1h/coinbase-SOL-USD-1h-2021-12-01_2026-11-15.csv SHA2565e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae.006b BTCUSDT17months andUSDT normalization also local.",
+    "additional_price_plan": "If full overlap needs BTC history, provide exact proposed Coinbase BTC-USD daily manifest <=6GETs,<=300buckets each,2MB/120s/1.1s spacing,no retries/redirects. Separate future ROOT-owned retrieval after freeze; no new data GETs by Claude now.",
+    "economic_limits": "1000/10000USD total cash, fixed position policy,no leverage/shorting/doubleallocation. Conditional close-price diagnostics only; positives require genuinely untouched validation and realistic executable size/fees/fills/latency/slippage/adverse selection before alpha.",
+    "preservation": "Original007 gate and006 fully reproduced NOTSUPPORTED remain. All prior negatives retained. Complete raw-to-table-to-all-decisions-to-trades-to-stat/cash replay required; no browser-memory-only evidence.",
+    "restrictions": "No collectors, paid/keyed APIs, accounts/logins/agreements/access/settings/power/tasks, financial actions, other messages, commits/pushes, README churn, broad checksum regeneration, paused goal restart or folder restoration."
+  },
+  "active_experiments": {
+    "collectors": "NONE; the two-request schema probe remains terminal.",
+    "claude_work": "Still preparing007a protocol, parsers/analysis, meaningful synthetic checks and native execution commands; no outcome reviewed.",
+    "root_next_owner": "Review before execution. Do not fetch additional prices or run real-data analysis before the scientific freeze.",
+    "old_runs": "dq003 accepted narrowly;dq002 FAIL;rec24 STOP-DATA;005b unavailable;006 fully replayed NOTSUPPORTED. Old goal paused."
+  },
+  "inventory_at_prompt": {
+    "path": "/Users/thomasou/.codex/context/research-sources.json",
+    "updated_utc": "2026-11-16T00:19:35.281708+00:00",
+    "sha256": "709ae670d264f2a6bc27ec6f4efff924342fa508ecefb0a0f99c45339ad87cd9",
+    "scope": "Verified007a source/schema facts plus new anonymous-source entry; original007 status and earlier outcomes preserved. Explicitly loaded by prompt, not automatic cross-chat sync."
+  },
+  "verified_alpha": false,
+  "new_completed_financial_result": false,
+  "new_prompt_sent": false,
+  "consecutive_external_blocker_checks": 0,
+  "notification_decision": "DONT_NOTIFY",
+  "next_step": "Let the existing007a preparation finish without interruption or duplication. Then independently review its freeze, code, causality/cash checks and exact optional BTC request manifest before root-owned native financial execution."
+}

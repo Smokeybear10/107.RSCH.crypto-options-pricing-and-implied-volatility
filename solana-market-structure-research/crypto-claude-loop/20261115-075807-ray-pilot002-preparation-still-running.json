@@ -1,0 +1,33 @@
+{
+  "observed_at_utc": "2026-11-15T07:58:07.739481+00:00",
+  "status": "CLAUDE_STILL_RUNNING_BUILDING_RAY_PILOT002",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "previous_checkpoint": "20261115-073132-ray-field-pilot-reviewed-link-pilot-running.json",
+  "model_visible": "Opus 5.5",
+  "effort_visible": "Max",
+  "ui_evidence": [
+    "Claude is responding",
+    "Creating ray_pilot_002_launcher.js",
+    "Setting the bounds and gates for the timed run",
+    "Thinking elapsed26m48s"
+  ],
+  "last_reviewed_result": "Pilot001 fee-state data feasible at pilot scale; no collection link or profitable edge established. LST005b/c remains an unfinished prospective experiment.",
+  "last_prompt": "07:31 follow-up requests one frozen20-minute RAY collection-link/identified-purchase-target measurement pilot,250read/30MB/5GBfree/<100MB/<=1requestsecond caps, no restart/long continuation. Preserve LST and old negative results; no financial/paid/access/task actions.",
+  "active_experiments": {
+    "ray_pilot002": "Implementation/preparation visibly in progress. Actual freeze/start or collection completion not yet verified;20-minute collection limit must not be confused with model thinking time.",
+    "lst": {
+      "instance": "rec24-20261115T0518Z",
+      "original_end_utc": "2026-11-16T05:18:29Z",
+      "next_existing_checkpoint_utc": "2026-11-15T08:30:00Z",
+      "live_health_not_rechecked_this_turn": true,
+      "no_duplicate_restart_extension": true
+    }
+  },
+  "new_completed_result": false,
+  "new_prompt_sent": false,
+  "verified_alpha": false,
+  "consecutive_external_blocker_checks": 0,
+  "root_actions": "Read prior checkpoint and current Claude UI; append-only checkpoint only. Did not interrupt, send prompt, start collector or compute outcomes.",
+  "notification_decision": "DONT_NOTIFY",
+  "next_step": "Let Claude finish. On next check inspect actual frozen pilot start/end/request/byte guards and outputs before any further prompt. Preserve final LST acceptance requirements from prior checkpoints."
+}

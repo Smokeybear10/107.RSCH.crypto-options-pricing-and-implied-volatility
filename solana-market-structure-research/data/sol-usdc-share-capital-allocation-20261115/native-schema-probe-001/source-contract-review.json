@@ -1,0 +1,54 @@
+{
+  "reviewed_at_utc": "2026-11-16T00:12:51.027453+00:00",
+  "scope": "Primary documentation and pinned-source review; zero market-data requests and outcomes.",
+  "original_007": "The native-only historical point-in-time measurement gate remains.",
+  "finding": "A provider-defined, current-vintage circulating-share proxy is specified well enough for a separately frozen two-request schema probe. This establishes neither profitability nor point-in-time validity.",
+  "requests": [
+    {
+      "id": "solana-usdc2",
+      "url": "https://stablecoins.llama.fi/stablecoincharts/Solana?stablecoin=2"
+    },
+    {
+      "id": "global-usdc2",
+      "url": "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=2"
+    }
+  ],
+  "sdk_commit": "5afce71ff77424e64e3c71537549daaf435137a8",
+  "server_commit": "3a9df0a8c19b0cae0a5bbfbbc466de7aef32bd9d",
+  "primary_references": [
+    "https://github.com/DefiLlama/api-sdk/blob/5afce71ff77424e64e3c71537549daaf435137a8/src/client.ts#L27-L33",
+    "https://github.com/DefiLlama/api-sdk/blob/5afce71ff77424e64e3c71537549daaf435137a8/src/modules/stablecoins.ts#L58-L80",
+    "https://github.com/DefiLlama/peggedassets-server/blob/3a9df0a8c19b0cae0a5bbfbbc466de7aef32bd9d/src/peggedData/peggedData.ts#L46-L50",
+    "https://github.com/DefiLlama/peggedassets-server/blob/3a9df0a8c19b0cae0a5bbfbbc466de7aef32bd9d/api2/routes/index.ts#L80-L104",
+    "https://github.com/DefiLlama/peggedassets-server/blob/3a9df0a8c19b0cae0a5bbfbbc466de7aef32bd9d/api2/cron-task/storeCharts.ts#L205-L368",
+    "https://github.com/DefiLlama/peggedassets-server/blob/3a9df0a8c19b0cae0a5bbfbbc466de7aef32bd9d/src/peggedAssets/storePeggedAssets/getAndStorePeggedAssets.ts#L198-L300",
+    "https://github.com/DefiLlama/peggedassets-server/blob/3a9df0a8c19b0cae0a5bbfbbc466de7aef32bd9d/src/utils/date.ts#L82-L96",
+    "https://docs.llama.fi/analysts/data-definitions",
+    "https://docs.llama.fi/faqs/frequently-asked-questions",
+    "https://api-docs.defillama.com/llms-free.txt"
+  ],
+  "contract": {
+    "host": "The official SDK uses stablecoins.llama.fi without requiresAuth. General free docs give api.llama.fi; preserve this discrepancy.",
+    "asset": "The pinned registry identifies USD Coin / USDC as asset 2.",
+    "measure": "Match dates and divide Solana.totalCirculating.peggedUSD by all.totalCirculating.peggedUSD. These are normalized supply buckets; totalCirculatingUSD is a distinct price-multiplied quantity.",
+    "accounting": "Core normally adds native minted and incoming bridged balances, subtracts tracked unreleased balances and exports, then sums chain circulation globally. Coverage and fallback assumptions remain. This is not pure native issuance or certified Circle circulation.",
+    "history": "The newest daily row can be replaced by hourly data within 25 hours; trailing missing days can be extended with the last balance. Dates are serialized Unix-second day keys rounded toward the closest UTC day, not publication timestamps.",
+    "unknowns": "Complete backfill scope, historical constituent versions, per-row revision lineage and deployed-code correspondence remain unknown."
+  },
+  "corrections": [
+    "Some methodology is documented; the blanket undocumented claim is too strong.",
+    "Adapter timestamp arguments do not prove universal recomputation or backfilling with current code.",
+    "No qualified point-in-time source found does not prove none exists.",
+    "The native Mac can save large bodies durably, and 17 BTC spot monthly archives plus USDT normalization are now local."
+  ],
+  "probe_limits": {
+    "GETs": 2,
+    "total_bytes": 5000000,
+    "body_bytes": 3000000,
+    "seconds": 120,
+    "minimum_start_gap_s": 1.1,
+    "minimum_free_bytes": 5000000000,
+    "study_max_bytes": 15000000
+  },
+  "probe_output": "Schema, key/type shapes, row counts and timestamp coverage only. No supply summaries, ratios, predictors, prices or outcomes. Freeze a separate scientific test before financial analysis."
+}

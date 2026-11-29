@@ -1,0 +1,203 @@
+{
+ "bytes_rx": 427661,
+ "config_sha256": "a664c8c80c25fea64cd04da15371aa8eba5d8cb1db9c4e803d6a452aee3c1d07",
+ "detail": {
+  "dslot": 280,
+  "dt_s": 59.945,
+  "slots_per_s": 4.671
+ },
+ "elapsed_mono_s": 65.118,
+ "files": [
+  {
+   "bytes": 489753,
+   "file": "journal-000.ndjson",
+   "sha256": "6bc706ee31ad354f99d5e5b01c851d6abb95297999fa7623d64e3e6ab4ab245c"
+  },
+  {
+   "bytes": 4165,
+   "file": "checkpoints.ndjson",
+   "sha256": "ab42519d4c1fa3c8b47413fedaa18862787b586c775fc410339ba6b196eb49d1"
+  }
+ ],
+ "flock": "held",
+ "guards": [
+  {
+   "detail": {
+    "dslot": 280,
+    "dt_s": 59.945,
+    "slots_per_s": 4.671
+   },
+   "guard": "SLOT_RATE_ANOMALY"
+  }
+ ],
+ "journal_head_sha256": "62b7efd5c3caf66a67f58122ee530b7fd6de1268427ca44ac3fbb50f751910ae",
+ "journal_last_seq": 26,
+ "metrics": {
+  "cb": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 1,
+   "max_achievable": 1,
+   "missed": 0,
+   "not_run": 1,
+   "outcomes": [
+    "valid",
+    "not_run"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 1
+  },
+  "clock": {
+   "expected": 1,
+   "invalid": 0,
+   "longest_failed_run": 1,
+   "max_achievable": 0,
+   "missed": 0,
+   "not_run": 1,
+   "outcomes": [
+    "not_run"
+   ],
+   "pending": 0,
+   "required": 1,
+   "valid": 0
+  },
+  "dex": {
+   "expected": 5,
+   "invalid": 0,
+   "longest_failed_run": 3,
+   "max_achievable": 2,
+   "missed": 0,
+   "not_run": 3,
+   "outcomes": [
+    "valid",
+    "valid",
+    "not_run",
+    "not_run",
+    "not_run"
+   ],
+   "pending": 0,
+   "required": 5,
+   "valid": 2
+  },
+  "pair_JitoSOL_10k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 1,
+   "max_achievable": 1,
+   "missed": 0,
+   "not_run": 1,
+   "outcomes": [
+    "valid",
+    "not_run"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 1
+  },
+  "pair_JitoSOL_1k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 1,
+   "max_achievable": 1,
+   "missed": 0,
+   "not_run": 1,
+   "outcomes": [
+    "valid",
+    "not_run"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 1
+  },
+  "pair_JupSOL_10k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 1,
+   "max_achievable": 1,
+   "missed": 0,
+   "not_run": 1,
+   "outcomes": [
+    "valid",
+    "not_run"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 1
+  },
+  "pair_JupSOL_1k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 1,
+   "max_achievable": 1,
+   "missed": 0,
+   "not_run": 1,
+   "outcomes": [
+    "valid",
+    "not_run"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 1
+  },
+  "pair_bbSOL_10k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 1,
+   "max_achievable": 1,
+   "missed": 0,
+   "not_run": 1,
+   "outcomes": [
+    "valid",
+    "not_run"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 1
+  },
+  "pair_bbSOL_1k": {
+   "expected": 2,
+   "invalid": 0,
+   "longest_failed_run": 1,
+   "max_achievable": 1,
+   "missed": 0,
+   "not_run": 1,
+   "outcomes": [
+    "valid",
+    "not_run"
+   ],
+   "pending": 0,
+   "required": 2,
+   "valid": 1
+  },
+  "state": {
+   "expected": 10,
+   "invalid": 0,
+   "longest_failed_run": 9,
+   "max_achievable": 1,
+   "missed": 0,
+   "not_run": 9,
+   "outcomes": [
+    "valid",
+    "not_run",
+    "not_run",
+    "not_run",
+    "not_run",
+    "not_run",
+    "not_run",
+    "not_run",
+    "not_run",
+    "not_run"
+   ],
+   "pending": 0,
+   "required": 10,
+   "valid": 1
+  }
+ },
+ "reads": 18,
+ "reason": "GUARD_SLOT_RATE_ANOMALY",
+ "run_id": "pilot-dq-002-native",
+ "stop_wall_ms": 1794768334277,
+ "t0_wall_ms": 1794768269135,
+ "version": "2.0.1"
+}

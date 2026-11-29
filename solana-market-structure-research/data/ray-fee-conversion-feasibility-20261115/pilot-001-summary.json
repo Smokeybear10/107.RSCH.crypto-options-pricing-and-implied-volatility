@@ -1,0 +1,895 @@
+{
+ "bytes_received": 356631,
+ "first_to_last_request_s": 165.3,
+ "gates": {
+  "G1_access": {
+   "detail": {
+    "status": 200,
+    "success": true
+   },
+   "pass": true
+  },
+  "G2_discovery": {
+   "detail": {
+    "browser_selection_matches_rule": true,
+    "clmm": 16,
+    "cpmm": 4,
+    "item_fields": [
+     "burnPercent",
+     "config",
+     "day",
+     "farmFinishedCount",
+     "farmOngoingCount",
+     "farmUpcomingCount",
+     "feeOn",
+     "feeRate",
+     "hasDynamicFee",
+     "id",
+     "launchMigratePool",
+     "mintA",
+     "mintAmountA",
+     "mintAmountB",
+     "mintB",
+     "month",
+     "openTime",
+     "pooltype",
+     "price",
+     "programId",
+     "rewardDefaultInfos",
+     "rewardDefaultPoolInfos",
+     "tips",
+     "tvl",
+     "type",
+     "week"
+    ],
+    "page_items": 100,
+    "page_keys": [
+     "data",
+     "nextPageId"
+    ],
+    "selected": 20,
+    "success": true
+   },
+   "pass": true
+  },
+  "G3_layout": {
+   "detail": {
+    "discriminators": {
+     "CLMM": [
+      "f7ede3f5d7c3de46"
+     ],
+     "CPMM": [
+      "f7ede3f5d7c3de46"
+     ]
+    },
+    "failures": {},
+    "needed": 15,
+    "of": 20,
+    "passed": 20
+   },
+   "pass": true
+  },
+  "G4_coherence": {
+   "detail": {
+    "coherent": [
+     1,
+     2,
+     3
+    ],
+    "slots": [
+     [
+      469640443,
+      469640444
+     ],
+     [
+      469640810,
+      469640810
+     ],
+     [
+      469641164,
+      469641165
+     ]
+    ],
+    "snapshots": 3
+   },
+   "pass": true
+  },
+  "G5_fee_stock_units": {
+   "detail": {
+    "note": "raw integer units per mint; decreases imply collections, increases do not exclude them",
+    "pairs_decrease": 0,
+    "pairs_increase": 4,
+    "pairs_unchanged": 172
+   },
+   "pass": true
+  },
+  "G6_collection_authority": {
+   "detail": {
+    "3XCQJQryqpDvvZBfGxR7CLAw5dpGJ9aa7kt1jRLdyxuZ": {
+     "fund_owner": "FundHfY8oo8J9KYGyfXFFuQCHe7Z1VBNmsj84eMcdYs4",
+     "fund_owner_matches_doc": true,
+     "protocol_owner": "projjosVCPQH49d5em7VYS7fJZzaqKixqKtus7yk416",
+     "protocol_owner_matches_doc": true,
+     "type": "CLMM"
+    },
+    "6tBc3ABLaYTTWu94DiRD5PWi92HML34UpAQ8pPTYgudw": {
+     "fund_owner": "FundHfY8oo8J9KYGyfXFFuQCHe7Z1VBNmsj84eMcdYs4",
+     "fund_owner_matches_doc": true,
+     "protocol_owner": "projjosVCPQH49d5em7VYS7fJZzaqKixqKtus7yk416",
+     "protocol_owner_matches_doc": true,
+     "type": "CLMM"
+    },
+    "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x": {
+     "fund_owner": "FundHfY8oo8J9KYGyfXFFuQCHe7Z1VBNmsj84eMcdYs4",
+     "fund_owner_matches_doc": true,
+     "protocol_owner": "projjosVCPQH49d5em7VYS7fJZzaqKixqKtus7yk416",
+     "protocol_owner_matches_doc": true,
+     "type": "CLMM"
+    },
+    "BgxH5ifebqHDuiADWKhLjXGP5hWZeZLoCdmeWJLkRqLP": {
+     "fund_owner": "FUNDduJTA7XcckKHKfAoEnnhuSud2JUCUZv6opWEjrBU",
+     "fund_owner_matches_doc": true,
+     "protocol_owner": "ProCXqRcXJjoUd1RNoo28bSizAA6EEqt9wURZYPDc5u",
+     "protocol_owner_matches_doc": true,
+     "type": "CPMM"
+    },
+    "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2": {
+     "fund_owner": "FUNDduJTA7XcckKHKfAoEnnhuSud2JUCUZv6opWEjrBU",
+     "fund_owner_matches_doc": true,
+     "protocol_owner": "ProCXqRcXJjoUd1RNoo28bSizAA6EEqt9wURZYPDc5u",
+     "protocol_owner_matches_doc": true,
+     "type": "CPMM"
+    },
+    "E64NGkDLLCdQ2yFNPcavaKptrEgmiQaNykUuLC1Qgwyp": {
+     "fund_owner": "FundHfY8oo8J9KYGyfXFFuQCHe7Z1VBNmsj84eMcdYs4",
+     "fund_owner_matches_doc": true,
+     "protocol_owner": "projjosVCPQH49d5em7VYS7fJZzaqKixqKtus7yk416",
+     "protocol_owner_matches_doc": true,
+     "type": "CLMM"
+    }
+   },
+   "pass": true
+  },
+  "G7_target_evidence": {
+   "detail": {
+    "signature_lists": {
+     "clmm_collection": {
+      "returned": 10,
+      "span_s": 75
+     },
+     "cpmm_collection": {
+      "returned": 10,
+      "span_s": 33
+     },
+     "ray_buyback_holding": {
+      "returned": 10,
+      "span_s": 36248
+     }
+    },
+    "transactions": {
+     "clmm_collection": {
+      "blockTime": 1794726314,
+      "classification": [
+       "swap_into_RAY"
+      ],
+      "fetched": true,
+      "instruction_logs": [
+       "SwapV2"
+      ],
+      "slot": 469639320,
+      "token_balance_changes": 4,
+      "touches_documented_wallets": [
+       "clmm_collection"
+      ]
+     },
+     "cpmm_collection": {
+      "fetched": false
+     },
+     "ray_buyback_holding": {
+      "blockTime": 1794725266,
+      "classification": [
+       "RAY_into_buyback_holding"
+      ],
+      "fetched": true,
+      "instruction_logs": [],
+      "slot": 469634449,
+      "token_balance_changes": 2,
+      "touches_documented_wallets": [
+       "ray_buyback_holding"
+      ]
+     }
+    }
+   },
+   "pass": true
+  }
+ },
+ "http_status_counts": {
+  "200": 14
+ },
+ "panel": [
+  {
+   "config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+   "counters": {
+    "fund_A": [
+     12904440416,
+     12904440416,
+     12904440416
+    ],
+    "fund_B": [
+     1025340,
+     1025340,
+     1025340
+    ],
+    "protocol_A": [
+     27233161876,
+     27233161876,
+     27233161876
+    ],
+    "protocol_B": [
+     2252848,
+     2252848,
+     2252848
+    ]
+   },
+   "decA": 9,
+   "decB": 6,
+   "mintA": "AHyKLHgodnahePddu4eQysxFuz2JkDVdpXqMu9x6Yw1P",
+   "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "pool": "5mfjy2Ns9MWuVB6z3N1oFGJKSd6RyG2PAdyH2wDKDaMY",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "E64NGkDLLCdQ2yFNPcavaKptrEgmiQaNykUuLC1Qgwyp",
+   "counters": {
+    "fund_A": [
+     2846,
+     2846,
+     2846
+    ],
+    "fund_B": [
+     944851,
+     944851,
+     944851
+    ],
+    "protocol_A": [
+     8603,
+     8603,
+     8603
+    ],
+    "protocol_B": [
+     2834604,
+     2834604,
+     2834604
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "XYLshjkCk15dWNYrmA8zUUEugejrGMhm69jXzXacYej",
+   "mintB": "xrHsg8SwxrD4opmLjdgBqXE2kEsbjeQdH3fSksHd6CG",
+   "pool": "7LvpRn17sxFxeouxoQPjdmG8EqbfffA9wrVgUXwaedz8",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+   "counters": {
+    "fund_A": [
+     1775919,
+     1775919,
+     1775919
+    ],
+    "fund_B": [
+     489383,
+     489383,
+     489383
+    ],
+    "protocol_A": [
+     5327758,
+     5327758,
+     5327758
+    ],
+    "protocol_B": [
+     1468167,
+     1468167,
+     1468167
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "753oXzpLsPa3fXS5GBwZAoz6Se3Dy1uXxZBwJ8qGrHY3",
+   "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "pool": "CMXyniJsiaXztUWxSfw8pSJa8V8P9cFy4q8GceQbBvjn",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+   "counters": {
+    "fund_A": [
+     0,
+     0,
+     0
+    ],
+    "fund_B": [
+     9919124,
+     9919124,
+     9919124
+    ],
+    "protocol_A": [
+     0,
+     0,
+     0
+    ],
+    "protocol_B": [
+     8731655,
+     8731655,
+     8731655
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "XudBmECwbYbA312V354eHisho2DWw4B2qkdjUE7ELVt",
+   "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "pool": "5tFBJjP6dUpFBuzu9Zq7bzyijL74TFdnQpTZz3dThWP5",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+   "counters": {
+    "fund_A": [
+     104098542,
+     104098542,
+     104098542
+    ],
+    "fund_B": [
+     3392417,
+     3392417,
+     3392417
+    ],
+    "protocol_A": [
+     150365605,
+     150365605,
+     150365605
+    ],
+    "protocol_B": [
+     4836000,
+     4836000,
+     4836000
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "6nrotPHM7To6WZE7dvoVrxa4JwPBPkKRRYpKKgCzMUxA",
+   "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "pool": "A7CghWAv6mjM7odbj3q7THpHVMvnx8F1D8z81FmSd7pM",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+   "counters": {
+    "fund_A": [
+     77115541,
+     77115541,
+     77115541
+    ],
+    "fund_B": [
+     2524652,
+     2524652,
+     2524652
+    ],
+    "protocol_A": [
+     69400538,
+     69400538,
+     69400538
+    ],
+    "protocol_B": [
+     2232000,
+     2232000,
+     2232000
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "DyBFgmAbcNn4rUMGgjxSr6EwH5wEkprh8XmcWEBRfhpR",
+   "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "pool": "EKyUMRipKW7iorYqmA3NJvttrGSGQGixSQHM9v4r2V9q",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+   "counters": {
+    "fund_A": [
+     50121187,
+     50121187,
+     50121187
+    ],
+    "fund_B": [
+     1656571,
+     1656571,
+     1656571
+    ],
+    "protocol_A": [
+     150363574,
+     150363574,
+     150363574
+    ],
+    "protocol_B": [
+     4970738,
+     4970738,
+     4970738
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "24f5e3LQMJcZJUN81dh9UftN7UGhRYu97FvpmoYX9jvr",
+   "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "pool": "2947S8urosfEypvCN1bQAV3nBhjx7r8mXGmzFD7HC9F3",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+   "counters": {
+    "fund_A": [
+     1656422,
+     1656422,
+     1656422
+    ],
+    "fund_B": [
+     50121250,
+     50121250,
+     50121250
+    ],
+    "protocol_A": [
+     4970306,
+     4970306,
+     4970306
+    ],
+    "protocol_B": [
+     150363758,
+     150363758,
+     150363758
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "mintB": "GJJv3FxMVknHHtGP4cSc2VSzeHHbaEcYaKQjvAVA3zoL",
+   "pool": "7K3DsmJKW2gfKN9sLH6RQa7nKP11xFi7gCBqByBfcxtV",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+   "counters": {
+    "fund_A": [
+     34699408,
+     34699408,
+     34699408
+    ],
+    "fund_B": [
+     1160592,
+     1160592,
+     1160592
+    ],
+    "protocol_A": [
+     104098235,
+     104098235,
+     104098235
+    ],
+    "protocol_B": [
+     3482843,
+     3482843,
+     3482843
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "5dQQSqzbRJXE4FZuR2RxDGefwMsc7DbTyqQ2jXqhSCkU",
+   "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "pool": "D2MZqbeq6sdBgwFi723fWNKxMC9ozPb5LP71jjmHG5FL",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+   "counters": {
+    "fund_A": [
+     34699293,
+     34699293,
+     34699293
+    ],
+    "fund_B": [
+     1160420,
+     1160420,
+     1160420
+    ],
+    "protocol_A": [
+     104097889,
+     104097889,
+     104097889
+    ],
+    "protocol_B": [
+     3482355,
+     3482355,
+     3482355
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "9qXtLAGXMvLHYNtFSkjJ1MvCf1hwmbzSbHtFNWzWA1Kt",
+   "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "pool": "58wbyA5FfSV9jrepce3W3vGukxNhmpYgaW4ZcMGQSADx",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+   "counters": {
+    "fund_A": [
+     34699392,
+     34699392,
+     34699392
+    ],
+    "fund_B": [
+     1160391,
+     1160391,
+     1160391
+    ],
+    "protocol_A": [
+     104098189,
+     104098189,
+     104098189
+    ],
+    "protocol_B": [
+     3482311,
+     3482311,
+     3482311
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "36C2CWTBv4Y4NUnNXCpmwbh3e5RkPruHgN62exBqXGz5",
+   "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "pool": "BMdRis9jSPqmzVf1zUKW8SFCgFqPPLRaXaMwd97kzzRp",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+   "counters": {
+    "creator_A": [
+     0,
+     0,
+     0
+    ],
+    "creator_B": [
+     0,
+     0,
+     0
+    ],
+    "fund_A": [
+     2867,
+     2867,
+     2867
+    ],
+    "fund_B": [
+     404640,
+     404640,
+     404640
+    ],
+    "protocol_A": [
+     8699,
+     8699,
+     8699
+    ],
+    "protocol_B": [
+     1213967,
+     1213967,
+     1213967
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "XYLshjkCk15dWNYrmA8zUUEugejrGMhm69jXzXacYej",
+   "mintB": "xrHsg8SwxrD4opmLjdgBqXE2kEsbjeQdH3fSksHd6CG",
+   "pool": "BqPC5X4d3DM7JyQBRQnA5D6HbGDque4C6r3451S7ciVN",
+   "status": 0,
+   "type": "CPMM"
+  },
+  {
+   "config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+   "counters": {
+    "creator_A": [
+     0,
+     0,
+     0
+    ],
+    "creator_B": [
+     0,
+     0,
+     0
+    ],
+    "fund_A": [
+     2594,
+     2594,
+     2594
+    ],
+    "fund_B": [
+     1945762,
+     1945762,
+     1945762
+    ],
+    "protocol_A": [
+     7880,
+     7880,
+     7880
+    ],
+    "protocol_B": [
+     5837399,
+     5837399,
+     5837399
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "XYLshjkCk15dWNYrmA8zUUEugejrGMhm69jXzXacYej",
+   "mintB": "XptdvMzYQmDqxGr8cneyy7sxSPecNrG6w9d6av6t1Fg",
+   "pool": "53nHvrfyjmtQ1R1kiBZExGxxLTyv6w1FHUhXcAU6R1vW",
+   "status": 0,
+   "type": "CPMM"
+  },
+  {
+   "config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+   "counters": {
+    "fund_A": [
+     0,
+     0,
+     0
+    ],
+    "fund_B": [
+     89279,
+     89279,
+     89279
+    ],
+    "protocol_A": [
+     0,
+     0,
+     0
+    ],
+    "protocol_B": [
+     267850,
+     267850,
+     267850
+    ]
+   },
+   "decA": 2,
+   "decB": 6,
+   "mintA": "BmnXDM9yC7zv1jV396RnPpgCCq753ryaEZrMzgzwADgB",
+   "mintB": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+   "pool": "C8zRJVPZdPQSNuAStWpGbNYAkcVR6WpQCtHZmN55x1v8",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "6tBc3ABLaYTTWu94DiRD5PWi92HML34UpAQ8pPTYgudw",
+   "counters": {
+    "fund_A": [
+     803306713,
+     803306713,
+     803306713
+    ],
+    "fund_B": [
+     4809043,
+     4809043,
+     4809043
+    ],
+    "protocol_A": [
+     736152375,
+     736152375,
+     736152375
+    ],
+    "protocol_B": [
+     3021951,
+     3021951,
+     3021951
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "FhqFPYiSVWyuUeh6j6RzLDXgkF1Lbt8ihi5hpj4aPuoi",
+   "mintB": "Fu7SNdg5wSwXRYu2LP1F4Ym9qMy6kU2WPByLd7QkDAjo",
+   "pool": "De8ckf1ReEnZRzzqTpyBmhGvoUwzLsgk1JjqnsyifUVF",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "3XCQJQryqpDvvZBfGxR7CLAw5dpGJ9aa7kt1jRLdyxuZ",
+   "counters": {
+    "fund_A": [
+     663119,
+     663119,
+     663119
+    ],
+    "fund_B": [
+     1225431,
+     1225431,
+     1225431
+    ],
+    "protocol_A": [
+     1598372,
+     1598372,
+     1598372
+    ],
+    "protocol_B": [
+     3088516,
+     3088516,
+     3088516
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "mintB": "GbbesPbaYh5uiAZSYNXTc7w9jty1rpg3P9L4JeN4LkKc",
+   "pool": "HpgV2jnzgrGfrZjeZGkHgTnEgRFAhtzCVuk3BRFTFJwk",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+   "counters": {
+    "fund_A": [
+     4094390,
+     4094404,
+     4094404
+    ],
+    "fund_B": [
+     4090354,
+     4090354,
+     4090355
+    ],
+    "protocol_A": [
+     243873,
+     243915,
+     243915
+    ],
+    "protocol_B": [
+     243463,
+     243463,
+     243468
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+   "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "pool": "BCDdHonby65iduz3Ev3c9v5XjNkzyu5e56KRFHpBM4T9",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+   "counters": {
+    "creator_A": [
+     0,
+     0,
+     0
+    ],
+    "creator_B": [
+     0,
+     0,
+     0
+    ],
+    "fund_A": [
+     16570,
+     16570,
+     16570
+    ],
+    "fund_B": [
+     2303894,
+     2303894,
+     2303894
+    ],
+    "protocol_A": [
+     6359,
+     6359,
+     6359
+    ],
+    "protocol_B": [
+     967682,
+     967682,
+     967682
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "XYLshjkCk15dWNYrmA8zUUEugejrGMhm69jXzXacYej",
+   "mintB": "usdnk5FJUhovHCok7F5XpoPzWpmVufsqvasWNLjjrG7",
+   "pool": "2dnDuuXXXH9fMcgpB1mTxrxW5aeN6ahKxhwdSeV17FMM",
+   "status": 0,
+   "type": "CPMM"
+  },
+  {
+   "config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+   "counters": {
+    "fund_A": [
+     709992213311,
+     709992213311,
+     709992213311
+    ],
+    "fund_B": [
+     4369143,
+     4369143,
+     4369143
+    ],
+    "protocol_A": [
+     310746369182,
+     310746369182,
+     310746369182
+    ],
+    "protocol_B": [
+     1898014,
+     1898014,
+     1898014
+    ]
+   },
+   "decA": 9,
+   "decB": 6,
+   "mintA": "D7mKSLsmNBhZf48yUYpmxf71cFXREvbRHXcN7fd8mVNL",
+   "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "pool": "34a1MavYdHqhXwvP64TtHenhEUYYB7SHPPUDo5ufVvFs",
+   "status": 0,
+   "type": "CLMM"
+  },
+  {
+   "config": "BgxH5ifebqHDuiADWKhLjXGP5hWZeZLoCdmeWJLkRqLP",
+   "counters": {
+    "creator_A": [
+     0,
+     0,
+     0
+    ],
+    "creator_B": [
+     0,
+     0,
+     0
+    ],
+    "fund_A": [
+     49889,
+     49889,
+     49889
+    ],
+    "fund_B": [
+     828212,
+     828212,
+     828212
+    ],
+    "protocol_A": [
+     149673,
+     149673,
+     149673
+    ],
+    "protocol_B": [
+     2484644,
+     2484644,
+     2484644
+    ]
+   },
+   "decA": 6,
+   "decB": 6,
+   "mintA": "usdnk5FJUhovHCok7F5XpoPzWpmVufsqvasWNLjjrG7",
+   "mintB": "xrHsg8SwxrD4opmLjdgBqXE2kEsbjeQdH3fSksHd6CG",
+   "pool": "68QmpW7N5Rf9vgKtBAjeNegztxNpUF2D7rWxp4eoKena",
+   "status": 0,
+   "type": "CPMM"
+  }
+ ],
+ "raw_file_sha256": "8062b5f0078f254da12022a34f964faab5434e229c8c7f93e382edc2477e5112",
+ "requests": 14,
+ "stopped": null,
+ "verdict": "FEASIBLE (pilot scale; provider-conditional; no prices, PnL or alpha)"
+}

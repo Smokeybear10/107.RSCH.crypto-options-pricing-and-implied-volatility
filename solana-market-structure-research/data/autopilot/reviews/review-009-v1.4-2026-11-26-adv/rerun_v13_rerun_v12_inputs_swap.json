@@ -1,0 +1,48 @@
+{
+ "1_frozen_manifest": {
+  "decision": "NOT SUPPORTED",
+  "gate_A": true,
+  "gate_A_problems": [],
+  "inputs": "sol-staked-carry-20261126/protocol-009-v1.4/protocol-009-v1.4-inputs.json",
+  "inputs_config_sha256": "8280befc549097d685801ae6928e3c07e8fedb14251ad4bcd204904bc0011400",
+  "primary_S1_liquidations": 1
+ },
+ "2_frozen_manifest_edited_in_place": {
+  "decision": "INCOMPLETE (data gate: A provenance/custody)",
+  "gate_A": false,
+  "gate_A_problems": [
+   "frozen list: protocol-009-v1.4-inputs.json does not match",
+   "the inputs manifest is not the frozen protocol-009-v1.4-inputs.json named in the frozen list"
+  ],
+  "inputs": "sol-staked-carry-20261126/protocol-009-v1.4/protocol-009-v1.4-inputs.json",
+  "inputs_config_sha256": "a6d2ae0c16520d386b347e0d37cf81c2365e4b22b619bbcff7dfd4d7a7d525c3",
+  "primary_S1_liquidations": null
+ },
+ "3_second_manifest_in_frozen_folder": {
+  "decision": "INCOMPLETE (data gate: A provenance/custody)",
+  "gate_A": false,
+  "gate_A_problems": [
+   "the inputs manifest is not the frozen protocol-009-v1.4-inputs.json named in the frozen list"
+  ],
+  "inputs": "sol-staked-carry-20261126/protocol-009-v1.4/protocol-009-v1.4-inputs-alt.json",
+  "inputs_config_sha256": "a6d2ae0c16520d386b347e0d37cf81c2365e4b22b619bbcff7dfd4d7a7d525c3",
+  "primary_S1_liquidations": null
+ },
+ "4_second_manifest_in_a_copy": {
+  "decision": "INCOMPLETE (data gate: A provenance/custody)",
+  "gate_A": false,
+  "gate_A_problems": [
+   "the inputs manifest is not the frozen protocol-009-v1.4-inputs.json named in the frozen list"
+  ],
+  "inputs": "elsewhere/protocol-009-v1.4/my-inputs.json",
+  "inputs_config_sha256": "a6d2ae0c16520d386b347e0d37cf81c2365e4b22b619bbcff7dfd4d7a7d525c3",
+  "primary_S1_liquidations": null
+ },
+ "frozen_folder_listing_after": [
+  "capture-plan-009.json",
+  "capture_009.py",
+  "p009.py",
+  "protocol-009-v1.4-inputs.json",
+  "protocol-009-v1.4.sha256"
+ ]
+}

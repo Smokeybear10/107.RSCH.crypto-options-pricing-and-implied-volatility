@@ -1,0 +1,439 @@
+{
+  "acceptance_reading_diagnostic": {
+    "candidate_set_check": "PASS",
+    "conflicting_accessions_excluded": 0,
+    "filing_date_consistency": {
+      "EST_FIXED_UTC_MINUS_5": {
+        "filing_date_equals_wall_date": 269,
+        "rows": 270
+      },
+      "ET_WALL_DST": {
+        "filing_date_equals_wall_date": 283,
+        "rows": 284
+      },
+      "TRUE_UTC": {
+        "filing_date_equals_wall_date": 1000,
+        "rows": 1001
+      }
+    },
+    "inside_share": {
+      "EST_FIXED_UTC_MINUS_5": 0.7387543252595156,
+      "ET_WALL_DST": 0.8546712802768166,
+      "TRUE_UTC": 1.0
+    },
+    "inside_window": {
+      "EST_FIXED_UTC_MINUS_5": 854,
+      "ET_WALL_DST": 988,
+      "TRUE_UTC": 1156
+    },
+    "midnight_placeholders_excluded": 0,
+    "most_plausible_reading_INFERENCE_ONLY": "TRUE_UTC",
+    "problem": null,
+    "rows": 1156,
+    "used_for_classification": false
+  },
+  "admissible_next_target": "Current-vintage association screen (different exploratory target; not verified point in time): PHRASE_MATCHED_ITEM_3_02_8K rows with availability REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG, decision_utc and entry_proxy_close_utc as listed, against ELIGIBLE_ASOF same-issuer comparators, reported with the full denominators; public availability is an unverified assumption and financing is unverified, so it would not test verified mandate-driven market buying. Requires a separately frozen, root-approved outcome stage.",
+  "capture_rule": {
+    "request_deadline_s": 20.0,
+    "spacing_s": 1.2
+  },
+  "code_sha256": "a77716f6ee404eeed70eca7469f2ee83d6be3aca176dbf9074e3ed390440879a",
+  "command": "metadata",
+  "counts": {
+    "availability_by_role": {
+      "COMPARATOR_NO_EARLIER_PRIMARY_UNTIMED": {
+        "NOT_TIMED_OUT_OF_PHASE2_SCOPE": 5
+      },
+      "COMPARATOR_SAME_ISSUER_CANDIDATE": {
+        "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG": 23,
+        "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 39
+      },
+      "PRIMARY_PROXY_3_02": {
+        "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG": 8,
+        "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+      }
+    },
+    "comparator_asof": {
+      "ELIGIBLE_ASOF": 21,
+      "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 2,
+      "UNRESOLVED_AVAILABILITY": 39
+    },
+    "resolved_primary_accessions": 8,
+    "resolved_primary_decision_days": 8,
+    "resolved_primary_issuers_min_cik": 6
+  },
+  "coverage_by_cik": {
+    "0000038264": {
+      "complete_per_api": false,
+      "files_pages": 1,
+      "recent_min_filing_date": "2004-04-27",
+      "recent_rows": 1000
+    },
+    "0001610853": {
+      "complete_per_api": true,
+      "files_pages": 0,
+      "recent_min_filing_date": "2014-06-16",
+      "recent_rows": 734
+    },
+    "0001621221": {
+      "complete_per_api": true,
+      "files_pages": 0,
+      "recent_min_filing_date": "2014-10-08",
+      "recent_rows": 466
+    },
+    "0001737995": {
+      "complete_per_api": true,
+      "files_pages": 0,
+      "recent_min_filing_date": "2018-05-02",
+      "recent_rows": 363
+    },
+    "0001775194": {
+      "complete_per_api": true,
+      "files_pages": 0,
+      "recent_min_filing_date": "2019-04-30",
+      "recent_rows": 401
+    },
+    "0001805526": {
+      "complete_per_api": true,
+      "files_pages": 0,
+      "recent_min_filing_date": "2020-05-26",
+      "recent_rows": 342
+    },
+    "0002022308": {
+      "complete_per_api": true,
+      "files_pages": 0,
+      "recent_min_filing_date": "2024-05-13",
+      "recent_rows": 181
+    }
+  },
+  "denominators": {
+    "COMPARATOR_NO_EARLIER_PRIMARY_UNTIMED": {
+      "acceptance_parseable": {
+        "": 5
+      },
+      "accessions": 5,
+      "availability": {
+        "NOT_TIMED_OUT_OF_PHASE2_SCOPE": 5
+      },
+      "issuers_min_cik": 5,
+      "public_availability": {
+        "UNKNOWN": 5
+      },
+      "sources_consistent": {
+        "": 5
+      },
+      "submissions": {
+        "UNTIMED": 5
+      },
+      "timing_basis": {
+        "": 5
+      }
+    },
+    "COMPARATOR_SAME_ISSUER_CANDIDATE": {
+      "acceptance_parseable": {
+        "1": 62
+      },
+      "accessions": 62,
+      "asof_comparator": {
+        "ELIGIBLE_ASOF": 21,
+        "INELIGIBLE_NO_EARLIER_RESOLVED_PRIMARY": 2,
+        "UNRESOLVED_AVAILABILITY": 39
+      },
+      "availability": {
+        "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG": 23,
+        "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 39
+      },
+      "issuers_min_cik": 6,
+      "public_availability": {
+        "ASSUMED_LAG_UNVERIFIED": 23,
+        "UNKNOWN": 39
+      },
+      "sources_consistent": {
+        "1": 62
+      },
+      "submissions": {
+        "FOUND": 62
+      },
+      "timing_basis": {
+        "READING_DEPENDENT": 39,
+        "READING_ROBUST": 23
+      }
+    },
+    "PRIMARY_PROXY_3_02": {
+      "acceptance_parseable": {
+        "1": 14
+      },
+      "accessions": 14,
+      "availability": {
+        "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG": 8,
+        "UNRESOLVED_TIMEZONE_READING_DEPENDENT": 6
+      },
+      "decision_days": 8,
+      "financing": {
+        "UNVERIFIED": 14
+      },
+      "issuers_min_cik": 7,
+      "public_availability": {
+        "ASSUMED_LAG_UNVERIFIED": 8,
+        "UNKNOWN": 6
+      },
+      "sources_consistent": {
+        "1": 14
+      },
+      "submissions": {
+        "FOUND": 14
+      },
+      "timing_basis": {
+        "READING_DEPENDENT": 6,
+        "READING_ROBUST": 8
+      }
+    },
+    "accessions_in_window": 81,
+    "efts_documents": 104,
+    "excluded_other_form_documents": 1,
+    "excluded_outside_window_documents": 0
+  },
+  "digests": {
+    "autopilot/reviews/review-008M-v1.1-2026-11-21.md": "db15402ad5385225f4e991b76f6e3b82a877c692c60be24d8b4e1389fb2612c8",
+    "autopilot/reviews/review-008M-v1.2-008O-2026-11-21.md": "88dfc69d462e692f56fa2b2f283c36387362213867f691d8017129baec6a282c",
+    "autopilot/reviews/review-008M-v1.3-008O-v1.1-2026-11-21.md": "c18ae53733e5e1b4d465adf35f74ca2a143970f8e60f425a2fbcd391d0185830",
+    "sol-treasury-raise-flow-20261115/edgar-request-manifest-008.json": "b8399425be3bde6fb6eb0203946aef6ef279eb233523547aff91e72f4424976c",
+    "sol-treasury-raise-flow-20261115/independent-synthetic-native-audit-001.json": "4b5dac72c0f2ae23afc1b5edae15afd8fd31815fff31479c9e6aa5ae0671d3e9",
+    "sol-treasury-raise-flow-20261115/protocol-008.frozen.json": "66db0a4d156d1ef95ccd0dbf0df9c8e43755fc5d5f8e54bc36540828153ab3d6",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.1/protocol-008M-v1.1.sha256": "9f03c507e2b6276924e46115f941521082cf2e5cfeb6037fa23349d9f10230f4",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.2/protocol-008M-v1.2.sha256": "8d1fa5f0f0da3e46f8209c27c3defcf3048cc5388893caefb1c9bc667d9dc654",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.3/protocol-008M-v1.3.sha256": "ef780d9b5e6b25f5080f2e1866f1b0fe8306b2036856069f1433bb0eb03611a1",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase1-run-001/STOPPED.json": "02a18dcce848b2bee903db23070ef6c5b17396ad0ad59ed39440140256d384fd",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase1-run-001/raw/00.body": "5458be4b0cda6bece6c37ecf8be330906a3c2f55a219746fe472107591d996bc",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase1-run-001/raw/01.body": "0d00404ddee18edc3c689b29785259dc8203c6fea5bc94b2292c3925cbf4bd2a",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase1-run-001/receipts.ndjson": "a8f32bbbdbe8fb40bb644b456a601dc8efae8938731ad43f021976eec76fbdbc",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/STOPPED.json": "a2a67f081b1b0e62a25e886056c0bff9f12bff38d6d08f1e6e781ce2ac7a1ff6",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/raw/00.body": "69322fb68d1454907ddf581089c3058465f2d6c33aa88bc6eb5e2c0aa6ff1d5b",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/raw/01.body": "6af7fb4c0bba5368d93ce7bf9958cb49a25ae53a58110db2a8efec81f987d8be",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/raw/02.body": "5e92b5600513db8da8c88dfc4791f151d00d8d5df1cacb0a92955d0047f2a5d8",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/raw/03.body": "5a9eccaa740f4ba9bf3a7c433563e49171642dbd27bbe12c76bddd7e1a968789",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/raw/04.body": "33ab06a755a6df545f9d14681b1739a1faf3dc5242490bb5e02b153e48504ff5",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/raw/05.body": "5dcb00dfb8318b6c62ae4f6208a867a6a1fdf1d446a195b0971464aa0f2f465d",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/raw/06.body": "8145f846405e13282e076e1b27319d70b807d0d21d5eaccc0025df2251da57bb",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-008M/phase2-run-001/receipts.ndjson": "8d7b0d0a966959260bef48d58fbb6a96129e6b73563980d50d4dd49be6e7fe2d",
+    "sol-treasury-raise-flow-20261115/protocol-008M-v1.4/edgar-metadata-plan-008M-v1.4.json": "136b5096d291a3ed85861a85533ac246d618287b68f2eb3a9695843de85f9b88",
+    "sol-treasury-raise-flow-20261115/protocol-008M/protocol-008M.sha256": "9b52f73c7e11d21c2c84dfefc3bbf5cddd7e0b0eb2ec0ed6b6e0db4f2644d514",
+    "sol-treasury-raise-flow-20261115/root-preflight-review-008-001.json": "9406ae49c647c0d85956dd5d6a9e4db7e71c0fb009ea4844fe944df9bce37d45",
+    "sol-treasury-raise-flow-20261115/root-source-handoff-review-008M-001.json": "947d247ed97c56d03c2dfea7399191815c4102c3140893f8311205d49028e00e"
+  },
+  "enumeration": {
+    "accessions_in_window": 81,
+    "comparator_accessions": 67,
+    "documents": 104,
+    "item_tokens_per_accession": {
+      "1.01": 19,
+      "1.02": 1,
+      "2.01": 1,
+      "2.02": 13,
+      "2.03": 5,
+      "3.01": 1,
+      "3.02": 14,
+      "3.03": 1,
+      "5.01": 1,
+      "5.02": 6,
+      "5.03": 5,
+      "5.07": 1,
+      "7.01": 35,
+      "8.01": 51,
+      "9.01": 81
+    },
+    "other_form_documents": 1,
+    "outside_window_documents": 0,
+    "page_sizes": [
+      100,
+      4
+    ],
+    "pages": 2,
+    "pages_needed": 2,
+    "primary_accessions": 14,
+    "primary_issuers_min_cik": 7,
+    "query_echo_identical_across_pages_without_from": true,
+    "query_echo_sha256_page0_without_from": "0067e067e5529e93bfa0906191305a8df54943b7fa46682475049315e35f0bca",
+    "total": 104
+  },
+  "event_class_gate": {
+    "document_urls_derivable_from_efts_ids": 28,
+    "documents_needed": 28,
+    "reads_left_after_phase2": 11,
+    "reason": "Agreement / closed cash / in-kind-OTC-locked / unknown-use classes need the matched documents of each primary accession (frozen codebook, protocol-008M.md section 6); metadata-only 008-M requests no document. Phase-1 items and file descriptions are never used to infer a closing, cash proceeds or a SOL purchase.",
+    "status": "DATA_GATED",
+    "url_rule": "https://www.sec.gov/Archives/edgar/data/{int(cik)}/{adsh without dashes}/{document name after the colon in the EFTS _id}"
+  },
+  "frozen": {
+    "acceptance_readings": [
+      "ET_WALL_DST",
+      "EST_FIXED_UTC_MINUS_5",
+      "TRUE_UTC"
+    ],
+    "assumed_lag_s": 5400,
+    "budget": {
+      "body_bytes": 600000,
+      "reads": 20,
+      "seconds": 120.0,
+      "spacing_s": 1.1,
+      "total_bytes": 5000000
+    },
+    "cutoff_et": "17:30:00",
+    "edgar_hours_et": [
+      "06:00:00",
+      "22:00:59"
+    ],
+    "entry_proxy_s": 3600,
+    "file_window": [
+      "2025-01-01",
+      "2026-10-29"
+    ],
+    "non_business_days": [
+      "2024-01-01",
+      "2024-01-15",
+      "2024-02-19",
+      "2024-05-27",
+      "2024-06-19",
+      "2024-07-04",
+      "2024-09-02",
+      "2024-10-14",
+      "2024-11-11",
+      "2024-11-28",
+      "2024-12-25",
+      "2025-01-01",
+      "2025-01-09",
+      "2025-01-20",
+      "2025-02-17",
+      "2025-05-26",
+      "2025-06-19",
+      "2025-07-04",
+      "2025-09-01",
+      "2025-10-13",
+      "2025-11-11",
+      "2025-11-27",
+      "2025-12-24",
+      "2025-12-25",
+      "2025-12-26",
+      "2026-01-01",
+      "2026-01-19",
+      "2026-02-16",
+      "2026-05-25",
+      "2026-06-19",
+      "2026-07-03",
+      "2026-09-07",
+      "2026-10-12",
+      "2026-11-11",
+      "2026-11-26",
+      "2026-12-25"
+    ],
+    "phase1_stop_total": 1900,
+    "query": "\"Solana treasury\" OR \"SOL treasury\"",
+    "reading_diagnostic": {
+      "inside_min_pct": 99,
+      "min_rows": 50,
+      "since": "2024-01-01",
+      "until": "2026-12-31"
+    }
+  },
+  "inputs_sha256": "c2ce7d9071c884ffbc9cf25b7aec89f82b1ffdbdfc2f2ddc66f079119b1b9250",
+  "outputs_sha256": {
+    "accessions-008M.csv": "664362b05784b95ac74e83a8bdf1c553ac46adafa2fa5fb40fd055e799ced9e8"
+  },
+  "permanent_gates": {
+    "tradable_mechanism": {
+      "reason": "Mandate-driven open-market SOL buying is not observable from filing metadata: closing, cash proceeds, SOL allocation, venue, size and the absence of a speed race are hypotheses.",
+      "status": "DATA_GATED"
+    },
+    "verified_pit_public_availability": {
+      "reason": "No source in this plan gives a per-accession public-dissemination time: EFTS has none; the submissions API gives acceptanceDateTime and filingDate only. Acceptance, dissemination, EFTS indexing and current-vintage corrections/removals stay distinct; acceptance is not treated as dissemination.",
+      "status": "DATA_GATED"
+    }
+  },
+  "phase1": {
+    "bytes": 65423,
+    "elapsed_mono": 1.9681912080268376,
+    "reads": 2,
+    "stopped_elapsed": 1.968191,
+    "used_s": 1.9681912080268376
+  },
+  "phase2": {
+    "bytes": 571655,
+    "elapsed_mono": 7.322114666982088,
+    "reads": 7,
+    "stopped_elapsed": 7.322115,
+    "used_s": 7.322115
+  },
+  "phase2_requests": [
+    {
+      "id": "sec-submissions-CIK0000038264",
+      "method": "GET",
+      "url": "https://data.sec.gov/submissions/CIK0000038264.json"
+    },
+    {
+      "id": "sec-submissions-CIK0001610853",
+      "method": "GET",
+      "url": "https://data.sec.gov/submissions/CIK0001610853.json"
+    },
+    {
+      "id": "sec-submissions-CIK0001621221",
+      "method": "GET",
+      "url": "https://data.sec.gov/submissions/CIK0001621221.json"
+    },
+    {
+      "id": "sec-submissions-CIK0001737995",
+      "method": "GET",
+      "url": "https://data.sec.gov/submissions/CIK0001737995.json"
+    },
+    {
+      "id": "sec-submissions-CIK0001775194",
+      "method": "GET",
+      "url": "https://data.sec.gov/submissions/CIK0001775194.json"
+    },
+    {
+      "id": "sec-submissions-CIK0001805526",
+      "method": "GET",
+      "url": "https://data.sec.gov/submissions/CIK0001805526.json"
+    },
+    {
+      "id": "sec-submissions-CIK0002022308",
+      "method": "GET",
+      "url": "https://data.sec.gov/submissions/CIK0002022308.json"
+    }
+  ],
+  "phase2_requests_canonical_sha256": "437e0bf30e4adcb30c99d3236d8ad54cfde9e7d1901e6d4217c9da076d0a20db",
+  "prices_read": false,
+  "problems": {},
+  "protocol": "008M",
+  "real_outcomes_computed": false,
+  "residual_caps": {
+    "body_bytes": 600000,
+    "reads": 18,
+    "redirects": "not followed; a redirect or response_url != url is a failure",
+    "retries": 0,
+    "seconds": 118.031809,
+    "spacing_s": 1.1,
+    "total_bytes": 4934577
+  },
+  "results_canonical_sha256": "1cb589bf7b69c1e44156243ad4e79e2f4fcde09f71da48452df375b8a59bfb84",
+  "runtime": {
+    "implementation": "CPython",
+    "machine": "arm64",
+    "python": "3.13.5",
+    "system": "Darwin"
+  },
+  "scope": {
+    "acceptance_time_semantics": "UNVERIFIED: the SEC documents neither the zone of the JSON acceptanceDateTime nor EST/EDT handling (the PDS spec and webmaster FAQ say \"EST\"). The reading diagnostic is descriptive inference and is never used to classify; it gates only if no candidate reading is plausible.",
+    "body_agreement": "Every fetched submissions body of an accession's CIKs must agree about that accession: equal rows, and no body that lacks it inside its own coverage while another holds it. Otherwise the stage stops with DATA_GATE_SUBMISSIONS_DISAGREE, unless the row is already UNRESOLVED_SOURCE_CONFLICT. Stage-wide: it selects no rows.",
+    "comparator": "Same-issuer as-of comparator: a non-3.02 phrase-matched 8-K sharing a CIK with a primary KNOWN on a strictly earlier date (see prior_only_timing); ELIGIBLE_ASOF when one of those primaries is a reading-robust REGULAR primary with a strictly earlier decision (prior metadata only). Non-3.02 8-Ks with no earlier known primary of a shared CIK are counted, not timed. Neither separates attention from capital causally.",
+    "coverage": "One recent-submissions response per CIK covers at least one year or 1,000 filings. When filings.files lists older pages, an accession dated on or before the earliest filing date in filings.recent is UNKNOWN_OUTSIDE_RECENT_COVERAGE (older pages named, not fetched); no replacement request is made.",
+    "efts": "Observed public-search backend of the EDGAR full-text search page; not a guaranteed or documented schema.",
+    "enumeration": "Completeness of the frozen literal query in the EFTS index on the capture date only: not all SOL-treasury financings, not historical searchability, not filings later removed or corrected (current vintage).",
+    "events": "PHRASE_MATCHED_ITEM_3_02_8K: form 8-K listing Item 3.02 with a document matching the phrase anywhere (8-K body or any exhibit). Item 3.02 can report a conditional enforceable agreement, not only a closing; the phrase may be unrelated to that issuance. Not verified closed cash, SOL allocation or market purchases.",
+    "known_status_coverage": "Whether a primary is known depends on whether its own CIK's current recent response still holds it, and so on how many filings that CIK made later. When a primary drops out of it, rows that would have used it lose a timing source or a role (fails closed); any disagreement between bodies that it would have revealed gates the stage instead (body_agreement).",
+    "prior_only_timing": "A row with EFTS file date d is timed only from the submissions bodies of CIKs that were the smallest CIK of a primary whose KNOWN date is before d (a primary may also use its own smallest CIK). The known date is the later of the primary's EFTS file date and the Eastern date of its latest-candidate acceptance, read from its own smallest-CIK body; a primary whose acceptance cannot be read there puts no CIK on the watch list. Filing dates alone are never trusted for ordering: Rule 13(b) can move them before the acceptance. Bodies fetched because of later primaries never time an earlier row; only the stage-wide body-agreement check reads every fetched body.",
+    "selection_not_as_of": "Inherent current-vintage selection, disclosed not removed: the EFTS index, item lists and filing dates are as of the capture date, and whether an accession lies inside one recent-submissions response depends on how many filings its issuer made later. The REGULAR subset is therefore not an as-of sample.",
+    "timing": "REGULAR_WINDOW_READING_ROBUST_ASSUMED_LAG rows only: under every candidate reading of acceptanceDateTime (Eastern wall clock with DST, fixed EST = UTC-5, true UTC) the acceptance is 06:00:00-17:30:00 Eastern wall clock on an EDGAR business day, the filing date equals that date and the decision is the same. No reading is chosen or inferred. ASSUMED public availability = latest candidate acceptance + 90 min (unverified: the SEC says filings are often on sec.gov within 1-3 minutes, does not guarantee or predict the lag and keeps no first-availability timestamp); decision = next 00:00 UTC at or after it; entry proxy = close of the 00:00-01:00 UTC candle (1 h later)."
+  },
+  "status": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+  "version": "p008m-1.4"
+}

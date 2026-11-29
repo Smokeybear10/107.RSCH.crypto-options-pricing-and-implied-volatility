@@ -1,0 +1,16 @@
+{
+ "started_utc": "2026-11-16T00:59:00.941544+00:00",
+ "finished_utc": "2026-11-16T00:59:00.988017+00:00",
+ "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+ "platform": "Linux-6.8.0-138-generic-aarch64-with-glibc2.35",
+ "argv": [
+  "p007a.py",
+  "--data-root",
+  "/sessions/rcw-01ujecng2hnv4htug7avu6qn/mnt/thomasou/sol-research-staging-20261115/data",
+  "--inputs",
+  "/sessions/rcw-01ujecng2hnv4htug7avu6qn/mnt/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/protocol-007a/protocol-007a-inputs.json",
+  "--out",
+  "/sessions/rcw-01ujecng2hnv4htug7avu6qn/mnt/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115/protocol-007a/dry-run-data-gate-001"
+ ],
+ "excluded_from_digests": true
+}

@@ -1,0 +1,70 @@
+{
+  "observed_at_utc": "2026-11-15T17:05:29.489079+00:00",
+  "status": "LST005B_IRRECOVERABLE_COVERAGE_FAILURE_CONFIRMED_CLAUDE_STILL_ACTIVE",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model_visible": "Opus 5.5",
+  "effort_visible": "Max",
+  "last_reviewed_result": {
+    "type": "Independent timestamp/count audit only; no amounts, discounts, targets, forecasts or LST alpha outcomes computed.",
+    "scope": "Protocol005b frozenpostTb2026-11-15T05:38:08Z to originalend2026-11-16T05:18:29Z.",
+    "result": "STOP-DATA is mathematically unavoidable even if every remaining aligned sample succeeds. This is a recording/data-completeness failure, NOT an economic rejection of LSTmechanism.",
+    "quote_denominator": 284,
+    "required_valid_quote_pairs": 256,
+    "max_final_quote_pairs": {
+      "JitoSOL": 222,
+      "JupSOL": 221,
+      "bbSOL": 221
+    },
+    "max_final_quote_fraction": {
+      "JitoSOL": 0.7817,
+      "JupSOL": 0.7782,
+      "bbSOL": 0.7782
+    },
+    "irrecoverably_missing_closed_cycles": {
+      "JitoSOL": 62,
+      "JupSOL": 63,
+      "bbSOL": 63
+    },
+    "state_denominator": 1420,
+    "required_state_samples": 1349,
+    "state_generous_upper_bound": {
+      "all_observed_postcutoff_pairs_including_failed": 273,
+      "all_remaining_aligned": 788,
+      "extra_in_flight_allowed": 1,
+      "max_final": 1062,
+      "max_final_fraction": 0.7479
+    },
+    "existing_gap": "bbSOL already has11missingquote cycles (55minutes) between10:05and11:05UTC, exceeding30minlimit.",
+    "worker_skip_verification": "Root inspected stateLoop/quotesLoop: each next iteration calls nextAligned(currenttime); missed past cycles are not backfilled. Serialized quote loop already advanced to15:55 in savedraw.",
+    "integrity": "21/21segments match gzip/raw hashes;1540records with contiguousseq1-1540, through16:10:07.503UTC."
+  },
+  "active_experiments": {
+    "lst": {
+      "instance": "rec24-20261115T0518Z",
+      "operational_status": "Lastsaved16:35:38Zworker running; NOT stopped byCodex.",
+      "last_saved_records": 1618,
+      "reported_rpc_failures": 1,
+      "http429": 0,
+      "original_end_utc": "2026-11-16T05:18:29Z",
+      "new_coverage_eligibility": "Irrecoverably failsfrozengates for all3LSTs. Continuing cannot repair that.",
+      "no_restart_extension_duplicate": true
+    },
+    "midnight002": "Claude currently finishing bounded expandedprobe. UI:runonce/decodeDone;proposaladdendumInprogress;results/registry/hashchecksNotstarted. No finalresult reviewed.",
+    "ray": "Pilots terminal,72hproposalunready/notstarted."
+  },
+  "last_prompt": "Prior16:27expandedMidnightpresence/quote-source follow-up remainslatest. No newprompt whileClaudeactive.",
+  "ui_evidence": [
+    "Claude is responding",
+    "Thinking36m55s",
+    "Rechecking a claimed result against reported figures",
+    "Midnight probe002once/decodeDone;addendumInprogress"
+  ],
+  "new_prompt_sent": false,
+  "verified_alpha": false,
+  "consecutive_external_blocker_checks": 0,
+  "root_actions": "Read current UI/status, delegated read-only metadata audit and inspected worker skip logic. No interruption, collector control, newAPIcollection, outcome computation, taskchanges or financialactions.",
+  "notification_decision": "NOTIFY",
+  "notification_reason": "New independently confirmed recording failure makes the frozen LSTexperiment unable to pass. Notifyonce; do not repeat unlessnewaction/evidence.",
+  "failure_notification_sent_this_check": true,
+  "next_step": "PRIORITY onceClaudeidle: share this timestamp-only bound, independently confirm it, export/verifyremainingsegments and close the failed recording underdataqualitystop (preserveoriginalend/config, no restart/extension/backfill). Save scopedSTOP-DATA report/registryfact without price/alphaoutcomes or economicrejection. Do not interrupt currentlyrunningMidnightwork. Inspect its finalresult before nextfocusedresearchstep. Preserve allpriorfailures and original005b/cfrozenfiles."
+}

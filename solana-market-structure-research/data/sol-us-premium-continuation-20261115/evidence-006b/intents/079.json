@@ -1,0 +1,15 @@
+{
+  "body_file": "raw/079-cb-USDT-USD-2025-06-26T00:00:00Z.body",
+  "expected_bytes": 16439,
+  "expected_sha256": "80b6fb7e3ab36659bed161fec04ceac0deac7dfa643dc5ccd2d682703b38102b",
+  "id": "cb-USDT-USD-2025-06-26T00:00:00Z",
+  "new_retrieval": true,
+  "original_index": 79,
+  "original_retrieval_timing_restored": false,
+  "send_mono": 302917.501460041,
+  "send_utc": "2026-11-15T23:39:22.608407+00:00",
+  "send_wall": 1794785962.6084402,
+  "series": "U",
+  "source": "coinbase",
+  "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=3600&start=2025-06-26T00:00:00Z&end=2025-07-08T11:00:00Z"
+}

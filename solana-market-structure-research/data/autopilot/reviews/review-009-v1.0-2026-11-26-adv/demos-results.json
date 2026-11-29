@@ -1,0 +1,518 @@
+{
+ "binance_out_of_window": {
+  "one_rate_-1.25pct_on_2022-11-09": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [],
+   "decision": "INCOMPLETE (data gate: B series)",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": false,
+   "gate_B_problems": [
+    "binance SOLUSDT-fundingRate-2022-11.csv line 28: rate or interval"
+   ],
+   "primary_S1_annualized_x": null,
+   "primary_S1_liquidations": null,
+   "us_S1_annualized_x": null,
+   "us_S1_components": null,
+   "us_coverage": null,
+   "us_gate": null,
+   "us_months": null,
+   "us_problems": [],
+   "us_window": null
+  },
+  "one_settlement_2min_off_in_2021-12": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [],
+   "decision": "INCOMPLETE (data gate: B series)",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": false,
+   "gate_B_problems": [
+    "binance SOLUSDT-fundingRate-2021-12.csv line 2: settlement 2021-12-01T00:02:00Z is not within 60 s of an hour"
+   ],
+   "primary_S1_annualized_x": null,
+   "primary_S1_liquidations": null,
+   "us_S1_annualized_x": null,
+   "us_S1_components": null,
+   "us_coverage": null,
+   "us_gate": null,
+   "us_months": null,
+   "us_problems": [],
+   "us_window": null
+  }
+ },
+ "c8_weak": {
+  "cde_rate_minus_1.3pct_per_year": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [
+    "C8_us_venue_positive"
+   ],
+   "decision": "NOT SUPPORTED",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": true,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": 0.07434819645390014,
+   "primary_S1_liquidations": 0,
+   "us_S1_annualized_x": -0.006278573037943706,
+   "us_S1_components": {
+    "costs": 0.006004689928878796,
+    "funding": -0.010405183361203949,
+    "hedge_and_price_residual": 0.002732751267595087,
+    "liquidation_penalties": 0.0,
+    "staking": 0.05383721259588974
+   },
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_months": 14,
+   "us_problems": [],
+   "us_window": [
+    "2025-09-01T00:00:00Z",
+    "2026-11-01T00:00:00Z"
+   ]
+  },
+  "cde_rate_zero": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [],
+   "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; n",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": true,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": 0.07434819645390014,
+   "primary_S1_liquidations": 0,
+   "us_S1_annualized_x": 0.0024664554456745235,
+   "us_S1_components": {
+    "costs": 0.006026006659960453,
+    "funding": 0.0,
+    "hedge_and_price_residual": 0.002738804641046413,
+    "liquidation_penalties": 0.0,
+    "staking": 0.05407995326005595
+   },
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_months": 14,
+   "us_problems": [],
+   "us_window": [
+    "2025-09-01T00:00:00Z",
+    "2026-11-01T00:00:00Z"
+   ]
+  }
+ },
+ "cde_one_null": {
+  "one_null_rate_2026-01-15": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [
+    "C8_us_venue_positive"
+   ],
+   "decision": "INCOMPLETE (US venue unverified: cde-funding-150: unreadable funding entry)",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": true,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": 0.07434819645390014,
+   "primary_S1_liquidations": 0,
+   "us_S1_annualized_x": null,
+   "us_S1_components": null,
+   "us_coverage": 0.9999021813557664,
+   "us_gate": false,
+   "us_months": 14,
+   "us_problems": [
+    "cde-funding-150: unreadable funding entry"
+   ],
+   "us_window": [
+    "2025-09-01T00:00:00Z",
+    "2026-11-01T00:00:00Z"
+   ]
+  }
+ },
+ "ds_store": {
+  "control_pass": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [],
+   "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; n",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": true,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": 0.07434819645390014,
+   "primary_S1_liquidations": 0,
+   "us_S1_annualized_x": 0.07497847459062174,
+   "us_S1_components": {
+    "costs": 0.0062640552435667355,
+    "funding": 0.09017601474267925,
+    "hedge_and_price_residual": 0.0030149923833895035,
+    "liquidation_penalties": 0.0,
+    "staking": 0.05599736387982831
+   },
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_months": 14,
+   "us_problems": [],
+   "us_window": [
+    "2025-09-01T00:00:00Z",
+    "2026-11-01T00:00:00Z"
+   ]
+  },
+  "with_.DS_Store_in_capture-009": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [],
+   "decision": "INCOMPLETE (data gate: A provenance/custody)",
+   "gate_A": false,
+   "gate_A_problems": [
+    "capture record: listed files differ from the files on disk"
+   ],
+   "gate_B": null,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": null,
+   "primary_S1_liquidations": null,
+   "us_S1_annualized_x": null,
+   "us_S1_components": null,
+   "us_coverage": null,
+   "us_gate": null,
+   "us_months": null,
+   "us_problems": [],
+   "us_window": null
+  }
+ },
+ "early_instrument": {
+  "first_session_2025-06-02": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [
+    "C8_us_venue_positive"
+   ],
+   "decision": "INCOMPLETE (US venue unverified: US funding covers 0.9367 of hours (min 0.95))",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": true,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": 0.07434819645390014,
+   "primary_S1_liquidations": 0,
+   "us_S1_annualized_x": null,
+   "us_S1_components": null,
+   "us_coverage": 0.9367261548971053,
+   "us_gate": false,
+   "us_months": 16,
+   "us_problems": [
+    "US funding covers 0.9367 of hours (min 0.95)"
+   ],
+   "us_window": [
+    "2025-07-01T00:00:00Z",
+    "2026-11-01T00:00:00Z"
+   ]
+  },
+  "first_session_2025-06-28": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [
+    "C8_us_venue_positive"
+   ],
+   "decision": "INCOMPLETE (US venue unverified: US funding covers 0.9367 of hours (min 0.95))",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": true,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": 0.07434819645390014,
+   "primary_S1_liquidations": 0,
+   "us_S1_annualized_x": null,
+   "us_S1_components": null,
+   "us_coverage": 0.9367261548971053,
+   "us_gate": false,
+   "us_months": 16,
+   "us_problems": [
+    "US funding covers 0.9367 of hours (min 0.95)"
+   ],
+   "us_window": [
+    "2025-07-01T00:00:00Z",
+    "2026-11-01T00:00:00Z"
+   ]
+  },
+  "first_session_2025-06-29": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [
+    "C8_us_venue_positive"
+   ],
+   "decision": "INCOMPLETE (US venue unverified: US funding covers 0.9367 of hours (min 0.95))",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": true,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": 0.07434819645390014,
+   "primary_S1_liquidations": 0,
+   "us_S1_annualized_x": null,
+   "us_S1_components": null,
+   "us_coverage": 0.9367261548971053,
+   "us_gate": false,
+   "us_months": 16,
+   "us_problems": [
+    "US funding covers 0.9367 of hours (min 0.95)"
+   ],
+   "us_window": [
+    "2025-07-01T00:00:00Z",
+    "2026-11-01T00:00:00Z"
+   ]
+  },
+  "first_session_2025-07-21": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [],
+   "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; n",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": true,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": 0.07434819645390014,
+   "primary_S1_liquidations": 0,
+   "us_S1_annualized_x": 0.07716278208370309,
+   "us_S1_components": {
+    "costs": 0.006450001883309773,
+    "funding": 0.09880572609578395,
+    "hedge_and_price_residual": 0.003495432611899111,
+    "liquidation_penalties": 0.0,
+    "staking": 0.061228052943724014
+   },
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_months": 15,
+   "us_problems": [],
+   "us_window": [
+    "2025-08-01T00:00:00Z",
+    "2026-11-01T00:00:00Z"
+   ]
+  }
+ },
+ "interrupt_before_fred": {
+  "ctrl_c_at_fred": {
+   "capture_exception": "KeyboardInterrupt",
+   "capture_exit": null,
+   "criteria_not_true": [
+    "C8_us_venue_positive"
+   ],
+   "decision": "INCOMPLETE (US venue unverified: plan2 absent (capture stopped before it))",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": true,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": 0.06128637085692073,
+   "primary_S1_liquidations": 0,
+   "us_S1_annualized_x": null,
+   "us_S1_components": null,
+   "us_coverage": null,
+   "us_gate": false,
+   "us_months": null,
+   "us_problems": [
+    "plan2 absent (capture stopped before it)"
+   ],
+   "us_window": null
+  }
+ },
+ "missing_spike_candle": {
+  "control_liquidation_world": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [
+    "C1_excess_ci_above_zero",
+    "C3_both_halves",
+    "C4_stress_costs_S3",
+    "C5_no_liquidation",
+    "C6_drawdown_within_10pct"
+   ],
+   "decision": "NOT SUPPORTED",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": true,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": 0.03132325255659289,
+   "primary_S1_liquidations": 1,
+   "us_S1_annualized_x": 0.07497847459062174,
+   "us_S1_components": {
+    "costs": 0.0062640552435667355,
+    "funding": 0.09017601474267925,
+    "hedge_and_price_residual": 0.0030149923833895035,
+    "liquidation_penalties": 0.0,
+    "staking": 0.05599736387982831
+   },
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_months": 14,
+   "us_problems": [],
+   "us_window": [
+    "2025-09-01T00:00:00Z",
+    "2026-11-01T00:00:00Z"
+   ]
+  },
+  "same_world_spike_candle_missing": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [],
+   "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; n",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": true,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": 0.07434819645390014,
+   "primary_S1_liquidations": 0,
+   "us_S1_annualized_x": 0.07497847459062174,
+   "us_S1_components": {
+    "costs": 0.0062640552435667355,
+    "funding": 0.09017601474267925,
+    "hedge_and_price_residual": 0.0030149923833895035,
+    "liquidation_penalties": 0.0,
+    "staking": 0.05599736387982831
+   },
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_months": 14,
+   "us_problems": [],
+   "us_window": [
+    "2025-09-01T00:00:00Z",
+    "2026-11-01T00:00:00Z"
+   ]
+  }
+ },
+ "precedence_world": {
+  "neg_funding_and_no_instrument": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [
+    "C1_excess_ci_above_zero",
+    "C2_economic_hurdle_2pct",
+    "C3_both_halves",
+    "C4_stress_costs_S3",
+    "C7_not_top3_driven",
+    "C8_us_venue_positive"
+   ],
+   "decision": "NOT SUPPORTED",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": true,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": -0.03491947539684072,
+   "primary_S1_liquidations": 0,
+   "us_S1_annualized_x": null,
+   "us_S1_components": null,
+   "us_coverage": null,
+   "us_gate": false,
+   "us_months": null,
+   "us_problems": [
+    "plan2 status US_SKIPPED_NO_UNIQUE_INSTRUMENT"
+   ],
+   "us_window": null
+  }
+ },
+ "prelaunch_kobe": {
+  "data_0": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [],
+   "decision": "INCOMPLETE (data gate: B series)",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": false,
+   "gate_B_problems": [
+    "kobe-ratio-000: ratio 0.0 at 2022-10-17T00:00:00Z outside [1.0, 2.0]",
+    "kobe-ratio-000: ratio 0.0 at 2022-10-18T00:00:00Z outside [1.0, 2.0]",
+    "kobe-ratio-000: ratio 0.0 at 2022-10-19T00:00:00Z outside [1.0, 2.0]"
+   ],
+   "primary_S1_annualized_x": null,
+   "primary_S1_liquidations": null,
+   "us_S1_annualized_x": null,
+   "us_S1_components": null,
+   "us_coverage": null,
+   "us_gate": null,
+   "us_months": null,
+   "us_problems": [],
+   "us_window": null
+  },
+  "data_null": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [],
+   "decision": "INCOMPLETE (data gate: B series)",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": false,
+   "gate_B_problems": [
+    "kobe-ratio-000: entry 0 unreadable",
+    "kobe-ratio-000: entry 1 unreadable",
+    "kobe-ratio-000: entry 2 unreadable"
+   ],
+   "primary_S1_annualized_x": null,
+   "primary_S1_liquidations": null,
+   "us_S1_annualized_x": null,
+   "us_S1_components": null,
+   "us_coverage": null,
+   "us_gate": null,
+   "us_months": null,
+   "us_problems": [],
+   "us_window": null
+  }
+ },
+ "sign_unit": {
+  "future_below_spot_but_rate_positive": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [],
+   "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; n",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": true,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": 0.07434819645390014,
+   "primary_S1_liquidations": 0,
+   "us_S1_annualized_x": 0.07497847459062174,
+   "us_S1_components": {
+    "costs": 0.0062640552435667355,
+    "funding": 0.09017601474267925,
+    "hedge_and_price_residual": 0.0030149923833895035,
+    "liquidation_penalties": 0.0,
+    "staking": 0.05599736387982831
+   },
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_months": 14,
+   "us_problems": [],
+   "us_window": [
+    "2025-09-01T00:00:00Z",
+    "2026-11-01T00:00:00Z"
+   ]
+  },
+  "rate_quoted_in_percent_100x": {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "criteria_not_true": [],
+   "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; n",
+   "gate_A": true,
+   "gate_A_problems": [],
+   "gate_B": true,
+   "gate_B_problems": [],
+   "primary_S1_annualized_x": 0.07434819645390014,
+   "primary_S1_liquidations": 0,
+   "us_S1_annualized_x": 9.151867405184634,
+   "us_S1_components": {
+    "costs": 7.5307082066149675,
+    "funding": 2850.9341287704115,
+    "hedge_and_price_residual": -0.45177501620054983,
+    "liquidation_penalties": 0.0,
+    "staking": 17.5496967310696
+   },
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_months": 14,
+   "us_problems": [],
+   "us_window": [
+    "2025-09-01T00:00:00Z",
+    "2026-11-01T00:00:00Z"
+   ]
+  }
+ }
+}

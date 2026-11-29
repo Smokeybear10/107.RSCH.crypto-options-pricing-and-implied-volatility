@@ -1,0 +1,13 @@
+LST recorder v2 pilot dq-001 freeze
+frozen_utc: 2026-11-15T18:09:39Z (regenerated after the folder README gained file notes; no pilot request has ever been made)
+statement: frozen after rec24 was verified stopped (final, 25/25 segments verified on the Mac, acknowledged at 18:01:42Z) and after the offline guard checks passed (22/22 mocked tests and the localhost real-clock integration under the Mac VM's Python 3.10.12 and the container's Python 3.10.20). The native-host check then found no host able to keep a 10-minute process alive from this session, so the pilot is NOT RUN (DATA GATE, see pilot-dq-001-result.md).
+sha256:
+  d315587baf33e68c29fdef4247a16e8e3c70ca4aac88cb8cb055d3af833f2e6a  pilot-dq-001.md
+  29db6a0e1e5612053add495f62dbc4daef6a9e7a2fedd8da4b8913e0469de41b  pilot-dq-001.config.json
+  97234e949230bced315ed4ffebe78e7cb195cac31f3973daaf882e6488dbff2c  lst_recorder_v2.py
+  ba55b097d478c3cf9e3becdabeba78976f81be3d49179869c587b4411cfec9bd  verify_run_v2.py
+  92683bec97eba47b2b59d25967dcfe273b930113b47d7fed6b098ea761390413  test_recorder_v2.py
+  b03eeda5f9da31e3d7ae7352e7131ba3c40940b146f94491ab32d7152b06aae1  integration_localhost_v2.py
+  f685df84b30bb349385c0a6ea776298f39b63a1f5f1e02b1bbc56a187d8e6cd9  README.md
+  0b60f0cd387dc5c93a5513c85d33fe33ad06658ed86a167408debe9ef0d743f4  offline-checks/container-py310-offline-tests.json
+  e40355021fe30adb19057f66f20b46e87d518ad308076ff8cb3a502e1e031333  offline-checks/container-py310-localhost-integration.json

@@ -1,0 +1,36 @@
+{
+  "reviewed_at_utc": "2026-11-15T21:36:56.793925+00:00",
+  "decision": "GO_FOR_ONE_BOUNDED_DATA_QUALITY_ATTEMPT_ONLY",
+  "python": "3.10.21",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "monotonic": {
+    "implementation": "mach_absolute_time()",
+    "monotonic": true,
+    "adjustable": false,
+    "resolution": 4.166666666666667e-08
+  },
+  "boot_clock_available": false,
+  "native_mock_checks": {
+    "passed": 64,
+    "total": 64,
+    "runs": 76,
+    "skipped": []
+  },
+  "combined_audit_mock_checks": {
+    "normal_fixture_accepted": true,
+    "wrong_stream_fixture_rejected": true,
+    "wrong_stream_failed_checks": [
+      "label_derived_stream_matches_recorded"
+    ],
+    "standalone_verifier_passed_wrong_stream": true,
+    "audit_source_sha256": "aeda7fb755cce7fa8e5ab1c5ec844f8e851ac895e545b7d7d132c796e38b5c7c",
+    "scope": "Existing mocked fixtures only; no network or new runs."
+  },
+  "known_standalone_verifier_gap": "Stream derived from recorded metadata; mitigated prospectively by frozen root label-derived audit. No ordinary recorder path found.",
+  "free_bytes": 24136957952,
+  "study_bytes": 1758322,
+  "external_timeout_s": 720,
+  "no_active_v2_run": true,
+  "source_url": "https://solana.com/upgrades/reduced-slot-times",
+  "alpha_validated": false
+}

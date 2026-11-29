@@ -1,0 +1,12 @@
+{
+  "accepted": 76,
+  "bytes_received": 2048171,
+  "detail": null,
+  "elapsed_mono_s": 82.96422429202357,
+  "elapsed_wall_s": 82.96440005302429,
+  "end_utc": "2026-11-15T23:40:05.776020+00:00",
+  "financial_outcomes_recomputed": false,
+  "original_timing_restored": false,
+  "reads": 76,
+  "reason": "COMPLETED"
+}

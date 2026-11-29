@@ -1,0 +1,22 @@
+{
+  "observed_at_utc": "2026-11-15T18:44:54.566462+00:00",
+  "status": "ROOT_OWNS_ONLY_NATIVE_PILOT_DQ002_SESSION",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "last_reviewed_result": "Oldrec24verifiedterminalSTOPDATA25segments1974records;v2.0.1guards34/34offlinechecks;original001pinsunchanged;nativeforegroundroute210.037spreflightpassed. No alpha established.",
+  "last_prompt": "Claude17:35closeout/hardening taskcomplete. No newClaude prompt thisturn yet; rootrunning authorizeddataqualitypilotitself toremoveunnecessarymanualTerminalgate.",
+  "active_experiment": {
+    "run_id": "pilot-dq-002-native",
+    "root_exec_session_id": 49716,
+    "runner": "nativeDarwinCPython3.10.21managedforegroundtool,noCLIbridge/caffeinate/detach",
+    "freeze": "/Users/thomasou/sol-research-staging-20261115/data/lst-recorder-v2-20261115/pilot-dq-002-native.frozen",
+    "frozen_utc": "2026-11-15T18:44:19.714250+00:00",
+    "bounds": "600s,52planned<=60reads,5MB,5GBfree,study100MB,global1010ms/Jupiter3010ms,stopanyerror/no redirects/no retry",
+    "ownership": "ROOTONLY. Claude/agentsmustnotlaunch any additionalcollector orrerunthisID.",
+    "old_collector": "Verifiedstopped18:01:03Z,no duplicate."
+  },
+  "consecutive_external_blocker_checks": 0,
+  "previous_blocker_qualification": "MacnativeUIlocknotrechecked;itnolongerblocksthisexistingauthorizedCLIroute. Desktopoldstop/exportalreadycompleted.",
+  "verified_alpha": false,
+  "notification_decision": "DONT_NOTIFY",
+  "next_step": "Poll rootexecsession49716 or STOPPED.json, inspectoneattemptresult;neverrestart. Afterterminal run frozenverifierplusindependentdeadlines/hosts/elapsed/rawhashaudit. ThenonefocusedClaudevalidationpromptaftermodelcheck. Do notrequestmanualTerminalrunwhile rootpilotactive."
+}

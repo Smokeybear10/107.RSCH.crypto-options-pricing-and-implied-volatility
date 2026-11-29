@@ -1,0 +1,209 @@
+{
+ "L1.5e-06_b+1.6e-06": {
+  "bias_bp": 0.384,
+  "frozen": {
+   "C8_by_reading": {},
+   "C8_published": null,
+   "decision": "INCOMPLETE (US venue unverified: US funding sign or unit check failed: corr 1, noise-corrected slope 1 (band [",
+   "level_ratio": 0.4838681409529821,
+   "us_gate": false,
+   "verdict": "failed"
+  },
+  "mean_premium_bp": 0.36,
+  "reviewer_variant": {
+   "C8_by_reading": {
+    "/100": false,
+    "/12": false,
+    "/24": false,
+    "x-1": false,
+    "x1/ratio": false
+   },
+   "C8_published": 0.00022912852781128583,
+   "decision": "NOT SUPPORTED",
+   "level_ratio": 0.4838681409529821,
+   "us_gate": true,
+   "verdict": "failed"
+  }
+ },
+ "L1.5e-06_b-8.0e-07": {
+  "bias_bp": -0.192,
+  "frozen": {
+   "C8_by_reading": {},
+   "C8_published": null,
+   "decision": "INCOMPLETE (US venue unverified: US funding sign or unit check failed: corr 1, noise-corrected slope 1 (band [",
+   "level_ratio": 2.1428849152806517,
+   "us_gate": false,
+   "verdict": "failed"
+  },
+  "mean_premium_bp": 0.36,
+  "reviewer_variant": {
+   "C8_by_reading": {
+    "/100": false,
+    "/12": false,
+    "/24": false,
+    "x-1": false,
+    "x1/ratio": false
+   },
+   "C8_published": 0.00022912852781128583,
+   "decision": "NOT SUPPORTED",
+   "level_ratio": 2.1428849152806517,
+   "us_gate": true,
+   "verdict": "failed"
+  }
+ },
+ "L4.0e-06_b+4.0e-06": {
+  "bias_bp": 0.96,
+  "frozen": {
+   "C8_by_reading": {},
+   "C8_published": null,
+   "decision": "INCOMPLETE (US venue unverified: US funding sign or unit check failed: corr 1, noise-corrected slope 1 (band [",
+   "level_ratio": 0.49999893791894195,
+   "us_gate": false,
+   "verdict": "failed"
+  },
+  "mean_premium_bp": 0.96,
+  "reviewer_variant": {
+   "C8_by_reading": {
+    "/100": false,
+    "/12": false,
+    "/24": false,
+    "x-1": false,
+    "x1/ratio": true
+   },
+   "C8_published": 0.013887936124892062,
+   "decision": "INCOMPLETE (US funding sign and unit unverifiable (None): the reading of the rate (x1, x-1, /100, /12, /24) de",
+   "level_ratio": 0.49999893791894195,
+   "us_gate": true,
+   "verdict": "failed"
+  }
+ },
+ "L4.0e-06_b+8.0e-06": {
+  "bias_bp": 1.92,
+  "frozen": {
+   "C8_by_reading": {},
+   "C8_published": null,
+   "decision": "INCOMPLETE (US venue unverified: US funding sign or unit check failed: corr 1, noise-corrected slope 1 (band [",
+   "level_ratio": 0.33333238823299083,
+   "us_gate": false,
+   "verdict": "failed"
+  },
+  "mean_premium_bp": 0.96,
+  "reviewer_variant": {
+   "C8_by_reading": {
+    "/100": false,
+    "/12": false,
+    "/24": false,
+    "x-1": false,
+    "x1/ratio": true
+   },
+   "C8_published": 0.013887936124892062,
+   "decision": "INCOMPLETE (US funding sign and unit unverifiable (None): the reading of the rate (x1, x-1, /100, /12, /24) de",
+   "level_ratio": 0.33333238823299083,
+   "us_gate": true,
+   "verdict": "failed"
+  }
+ },
+ "L5.0e-07_b+1.6e-06": {
+  "bias_bp": 0.384,
+  "frozen": {
+   "C8_by_reading": {},
+   "C8_published": null,
+   "decision": "INCOMPLETE (US venue unverified: US funding sign or unit check failed: corr 1, noise-corrected slope 1 (band [",
+   "level_ratio": 0.2380890698247305,
+   "us_gate": false,
+   "verdict": "failed"
+  },
+  "mean_premium_bp": 0.12,
+  "reviewer_variant": {
+   "C8_by_reading": {
+    "/100": false,
+    "/12": false,
+    "/24": false,
+    "x-1": false,
+    "x1/ratio": false
+   },
+   "C8_published": -0.00509887012054544,
+   "decision": "NOT SUPPORTED",
+   "level_ratio": 0.2380890698247305,
+   "us_gate": true,
+   "verdict": "failed"
+  }
+ },
+ "L5.0e-07_b+5.8e-07": {
+  "bias_bp": 0.139,
+  "frozen": {
+   "C8_by_reading": {},
+   "C8_published": null,
+   "decision": "INCOMPLETE (US venue unverified: US funding sign or unit check failed: corr 1, noise-corrected slope 1 (band [",
+   "level_ratio": 0.4629545210901734,
+   "us_gate": false,
+   "verdict": "failed"
+  },
+  "mean_premium_bp": 0.12,
+  "reviewer_variant": {
+   "C8_by_reading": {
+    "/100": false,
+    "/12": false,
+    "/24": false,
+    "x-1": false,
+    "x1/ratio": false
+   },
+   "C8_published": -0.00509887012054544,
+   "decision": "NOT SUPPORTED",
+   "level_ratio": 0.4629545210901734,
+   "us_gate": true,
+   "verdict": "failed"
+  }
+ },
+ "L5.0e-07_b-4.0e-07": {
+  "bias_bp": -0.096,
+  "frozen": {
+   "C8_by_reading": {},
+   "C8_published": null,
+   "decision": "INCOMPLETE (US venue unverified: US funding sign or unit check failed: corr 1, noise-corrected slope 1 (band [",
+   "level_ratio": 5.000679626752748,
+   "us_gate": false,
+   "verdict": "failed"
+  },
+  "mean_premium_bp": 0.12,
+  "reviewer_variant": {
+   "C8_by_reading": {
+    "/100": false,
+    "/12": false,
+    "/24": false,
+    "x-1": false,
+    "x1/ratio": false
+   },
+   "C8_published": -0.00509887012054544,
+   "decision": "NOT SUPPORTED",
+   "level_ratio": 5.000679626752748,
+   "us_gate": true,
+   "verdict": "failed"
+  }
+ },
+ "L5.0e-07_b-8.0e-07": {
+  "bias_bp": -0.192,
+  "frozen": {
+   "C8_by_reading": {},
+   "C8_published": null,
+   "decision": "INCOMPLETE (US venue unverified: US funding sign or unit check failed: corr 1, noise-corrected slope 1 (band [",
+   "level_ratio": -1.6665153878338699,
+   "us_gate": false,
+   "verdict": "failed"
+  },
+  "mean_premium_bp": 0.12,
+  "reviewer_variant": {
+   "C8_by_reading": {
+    "/100": false,
+    "/12": false,
+    "/24": false,
+    "x-1": false
+   },
+   "C8_published": -0.00509887012054544,
+   "decision": "NOT SUPPORTED",
+   "level_ratio": -1.6665153878338699,
+   "us_gate": true,
+   "verdict": "failed"
+  }
+ }
+}

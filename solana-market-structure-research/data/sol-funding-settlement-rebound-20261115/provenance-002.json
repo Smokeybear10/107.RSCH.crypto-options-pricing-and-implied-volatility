@@ -1,0 +1,79 @@
+{
+ "study": "sol-funding-settlement-rebound-20261115",
+ "protocol": {
+  "file": "protocol-002.md (original study folder, currently missing from the Mac)",
+  "sha256": "1f68ef96516b4bd3919a4ebcb7be2cbcd3ec30e2a909ef4e95a04f63b7755436",
+  "frozen_utc": "2026-11-15T01:35:45Z"
+ },
+ "decision": "NOT_SUPPORTED",
+ "criteria_passed": 0,
+ "criteria_total": 6,
+ "data_retrieved_utc": "2026-11-15T01:36Z to 01:45Z",
+ "route": "built-in browser pane on Thomas's Mac; public endpoints; no account, key or login",
+ "inputs": {
+  "raw/binance-SOLUSDT-fundingRate-2021-11_2026-10.encoded.txt": {
+   "sha256": "f4455b9baf5a612bcef4c25da0d1490982e023f892fc54bd090d2b2a7f8675b2",
+   "bytes": 138286,
+   "source": "Binance public data archive data.binance.vision/data/futures/um/monthly/fundingRate/SOLUSDT/ (60 monthly zips 2021-11..2026-10, each checked against its published .CHECKSUM); verbatim CSV rows, calc_time delta-encoded"
+  },
+  "raw/coinbase-SOL-USD-1h-opens-used.encoded.txt": {
+   "sha256": "2a4675ce987020cc81889801603976cc77ce669e8fbfc4977b8f40cfb64b75a4",
+   "bytes": 142547,
+   "source": "Coinbase Exchange public candles SOL-USD granularity 3600 (api.exchange.coinbase.com); opens of the 21,650 hours used, in 1e-3 USD units, delta-encoded"
+  },
+  "raw/coinbase-SOL-USD-1h-candles-traded.csv": {
+   "sha256": "0495ab082db780778bb742107c61846175177b237bc8eeaba33946a74b4505e9",
+   "bytes": 18661,
+   "source": "Same source; full OHLCV candles for the entry and exit hour of the 170 trades"
+  },
+  "raw/coinbase-SOL-USD-1m-candles-traded.csv": {
+   "sha256": "399d38459678416660d27f58ab7b37d5ed7c8e20524ed14fbb0cc21f22545f58",
+   "bytes": 21767,
+   "source": "Coinbase Exchange public candles granularity 60; entry (T+2 min) and exit (T+62 min) candles for the 170 trades"
+  },
+  "raw/provenance-inputs.json": {
+   "sha256": "d357fbf462a35aeea2bda28285e85fd6dfce85c2192b12077f69ba7bce30c5e5",
+   "bytes": 1649,
+   "source": "Export-time digests and request details written in the browser"
+  },
+  "raw/export-bundle-002.gz.b64": {
+   "sha256": "86711148f94764cfb8da501e86ed4f7aaf0855cb179f13507182f437cc2b5e84",
+   "bytes": 139576,
+   "source": "Exact bytes transferred from the browser (gzip+base64 bundle of the members above plus lead-1 primary candles)"
+  }
+ },
+ "shared_inputs": {
+  "../shared-coinbase-SOL-USD-1h/coinbase-SOL-USD-1h-2021-12-01_2026-11-15.csv": {
+   "sha256": "5e41eccf7a11f0493bcf6059671d42c1ac433bb2acc1c98debbe9933fc5dceae",
+   "note": "all 43,427 hourly candles fetched (both leads), rebuilt from the browser snapshot by tools/export_from_snapshot.py"
+  }
+ },
+ "derived_checks": {
+  "funding_verbatim_csvs_NUL_joined_sha256": "4fae2d110cc28c7c324a3ba128a0ec06c0de3838aaef3a06709837da98826d74",
+  "canonical_opens_csv_sha256": "19b05fdeef1adc50d95018a61caa0956edd18321128cf49292ac3c7e3b26dba6",
+  "funding_records": 5553
+ },
+ "code": {
+  "decode_inputs_002.py": "a12f39b630113c3775b77486f9e011d58cc62dcb6a41b18d4d6baec66f79962a",
+  "replay_002.py": "c2b4b8d57fe709eb43065fec3df824f31fe9dfb5694a2357d560040c84680917",
+  "analysis-browser-002.js": "18b860a7121d207fc3cf64ff330bec90366f21ce7ebfd51b27a1b3d29f686607"
+ },
+ "outputs": {
+  "replay-002-output.json": "c32a189cee1d8c2c5b8cabe314f8347dcd7ac8168ae26d71a4eb259532c750c5",
+  "replay-002-stdout.txt": "26e25bba31ec3e470a8a000e07d5fbf2e3039b47f9037490352d03af9c6205b1",
+  "results-002.md": "51d5ab4d2b31ed4291a4d43bb15ada2d9ef5ff12f889a0790a7af5624d02c573"
+ },
+ "replay": {
+  "python": "3.13.18",
+  "comparison_with_browser": "24 of 24 items identical",
+  "bootstrap": "mulberry32 seed 20261116, B=10000, month blocks (UTC YYYY-MM of T)"
+ },
+ "browser_state": {
+  "../../browser-state/browser-state-snapF-20261115T0215Z.json.gz": "152afa29f02f11850cdbe9cd9d8a72ecb3728fc850156e6c5976287badac25c6",
+  "json_sha256": "bcc4e19c25f3fea4ce7bb544b235ff7b7e5d844172feef857a8a8aa8ce6d02c3"
+ },
+ "not_done": [
+  "no orders, signatures, transfers, purchases or account actions",
+  "Binance data is offshore public data, not US trading eligibility"
+ ]
+}

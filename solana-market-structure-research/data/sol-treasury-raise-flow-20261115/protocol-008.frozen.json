@@ -1,0 +1,19 @@
+{
+  "protocol": "008",
+  "status": "AUTHOR_FROZEN_FOR_ROOT_INDEPENDENT_REVIEW",
+  "frozen_utc": "2026-11-16T02:39:00Z",
+  "scope": "Exploratory test of SOL-treasury capital-raise flow: EDGAR 8-K Item 3.02 filings mentioning a Solana/SOL treasury -> 14-day SOL return, against drift, same-issuer placebo 8-Ks and a prior-matured momentum benchmark. Frozen before any real-data computation: no filing retrieved, no real feature/threshold/coefficient/return/PnL computed, zero market-data requests. 007a v1.1 NOT SUPPORTED and all earlier studies preserved.",
+  "files": {
+    "protocol-008.md": "021ed6eceb0146f9d11ea093ddf7ce1aa24bfd4a2acad03e29a8902f9e339e6f",
+    "p008.py": "5ba3a840bdd555f733ac7b923e829fe2edd1e4f1c4714a830282084055075d64",
+    "test_p008.py": "c8ffcbba2bc6ba060a4a1c4b2b7abfbf8e4f4da409fc4cff25072098461df114",
+    "protocol-008-inputs.json": "6dc432c2db6fdbb91dfc6165dd4d0c0983558a3501d283f3b16a1a1ddfc9410f",
+    "edgar-request-manifest-008.json": "b8399425be3bde6fb6eb0203946aef6ef279eb233523547aff91e72f4424976c",
+    "source-contract-008.json": "eacdfa8d92d32576178d0ae9a6c0ec6dfbcb1cd5452e02ca9c1914b80e7a4409",
+    "synthetic-tests-008-001.json": "e4cac02db9d1753e6542e0b789f2bb253c64e16c86b66cf6ec96424e158e63f5"
+  },
+  "edgar_requests_canonical_sha256": "93175148d9231b8bdd1e19e9a98d2d67df6ca59b50529f38036509235df036ed",
+  "real_data_status": "Not run. EDGAR pages not retrieved; until root's separate retrieval exists, p008.py stops with DATA GATE in stage A (A2) without parsing any input value.",
+  "runtime": "Standard library only (test uses zoneinfo; NumPy optional for one cross-check). Root native: /Users/thomasou/Github/RSCH/quant-platform/.venv/bin/python -B -I (3.13.5). Fixtures run by the author: Anthropic cloud workspace Linux x86_64 CPython 3.13.18.",
+  "change_rule": "Any edit to a frozen file voids this freeze; no design change after any real-data outcome."
+}

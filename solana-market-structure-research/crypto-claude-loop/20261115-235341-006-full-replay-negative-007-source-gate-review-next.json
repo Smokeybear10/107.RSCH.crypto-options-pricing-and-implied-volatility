@@ -1,0 +1,75 @@
+{
+  "observed_at_utc": "2026-11-15T23:53:41.448927+00:00",
+  "previous_checkpoint": "20261115-234236-006-bodies-recovered-offline-replay-usdc-next.json",
+  "status": "006_SAME_INPUT_FULL_REPLAY_CONFIRMED_NOT_SUPPORTED_007_REPORTED_DATA_GATE_NEEDS_FEASIBILITY_REVIEW",
+  "chat_url": "https://claude.ai/chat/f7a93404-d0d5-4d31-ab74-375cebc80bab",
+  "model_visible": "Opus 5.5",
+  "effort_visible": "Max",
+  "ui_evidence": [
+    "One newdistinctUSDCshare researchprompt was sent afterverifyingidleOpus5.5Max.",
+    "Claude has sincecompleted007feasibility and isidle. No secondprompt sentthischeck."
+  ],
+  "last_reviewed_result": {
+    "006_result": "NOT SUPPORTED foronefixedcontinuationruleinreused2025-11..2026-10prices;fullsame-inputpipelineverificationcompleted.",
+    "source_recovery": "43Cbodyidentitiesverifiedoffline+76missingbodiesrecoveredundernewfrozenmanifest;all119originalhash/lengthidentitiesverified;2741031Btotal.76GETrecovery2048171B/82.9644s,all200,no retry.",
+    "input_grid": "12432hourC/B/U/X rows,completeCSVpersisted;exactoriginalcanonicaldigest0942f5a2dce444e7742ee80b6212cb1d016e4e5df5e13a44edbc51d028a906ae.",
+    "native_replay": "UnchangedfrozenJS+unchangedPythonHOURLYmodeonexistingnative3.13.5NumPy2.5.2;frozencompare0mismatches.",
+    "strict_comparison": "10645corecomparisons0mismatch;30additionalfullprecision-vs2decimaldescriptivedifferencesdocumentedseparately. Initialcomparisonaccepted=falsepreserved;nocoretoleranceorcriterionchanged. Rootseparately6019oldcore/tradefieldcomparisons0mismatch.",
+    "trades": 192,
+    "mean_common_gross_bps": -24.170382921822885,
+    "mean_incremental_bps": -5.171734315827161,
+    "incremental_95pct_interval_bps": [
+      -48.89952996173817,
+      39.99236075845581
+    ],
+    "mean_net_at10bps_side_bps": -44.35034202467111,
+    "criteria": "C1samplepasses,C2-C7fail.",
+    "limitations": "Original22:35per-requesttimestamps/pacingnotrestored,newreceiptsarenew;PITavailabilityunproved,reusedoutcomes,expostOLS/conditionalbootstrap,closeproxyfillsandeligibilitylimitsremain.Noall-premium/no-all-crypto-edgeclaim.",
+    "evidence": {
+      "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/replay-audit.json": "48eedb1c19a77de91a80abb0f73569a0f80de0ca3e26a0fdf146572356bc8f2f",
+      "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/comparison.json": "96bd21d6df62af388a02b4c50a6525d5509651e34975d5d78a112911abb0a929",
+      "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/comparison-adjudication.json": "ba0ee809667836a7735bb92afb5e64143c3b72f736db1fe39322cf5c781e4c38",
+      "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/aligned-hourly.csv": "58044846f5f3ae5554d1df534a70312f73f9aa99889f48bd444a137f9bf63ca0",
+      "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/js-full.json": "f4314d5cec150f2214492a09b974f9789f86f48764deb5399f14dd8e815c8400",
+      "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/python-hourly-full.json": "16db53c97141cacec0a8840144e8ce992e111927adcfca6516645f6ae770cfe8",
+      "/Users/thomasou/sol-research-staging-20261115/data/sol-us-premium-continuation-20261115/evidence-006b-replay/SHA256SUMS": "06a2a3577df36d43c80d8c2b2e8060301922af9f3f48e3e2f4e8ca39ea4e6226"
+    }
+  },
+  "last_prompt": {
+    "sent_this_check": true,
+    "scope": "ONE distinctUSDCcapital-allocationhypothesis;fullpromptsummaryinpreviouscheckpoint234236. Fixedstarting7daySolanasharegrowth,2daylag,7daySOLlong/cashhorizon;measurement/PIT/durablesavinggatesbeforeoutcomes.",
+    "outcome": "Claude reports007DATA GATE,nodataHTTPreads,nooutcomes,nofreeze;didnotswapvariables/assets."
+  },
+  "007_latest_report": {
+    "study_path": "/Users/thomasou/sol-research-staging-20261115/data/sol-usdc-share-capital-allocation-20261115",
+    "files": {
+      "feasibility-007.md": "5230b5681234f4f192d2845d4daa07c8dc66869d8d68b75de0e0e431755839b4",
+      "feasibility-007.json": "ecc48eee6295ac99b0f3b1b2aba006bdccfa8ac5b787d2cfb482ace4ea6db4d8"
+    },
+    "reported_gates": "Circlecurrentonly;historicalDefiLlamameasurement/native-bridgednetting/PIT/revisionsemanticsunverified;Claudebridgeexport-sizebarrier;claimednolocalBTC.",
+    "root_qualification": "This isnot an economicrejectionorproofallno-costsourcesimpossible. Native durableretrievalisprovenand17BTCspotmonthlyZIPsplusUSDTnormalizationarenowlocalin006b. Measurement/PITclaimshavenotbeenindependentlyvalidatedbyroot;refreshthemnext.",
+    "public_data_requests_reported": 0,
+    "predictors_or_outcomes_computed_reported": false
+  },
+  "active_experiments": {
+    "collectors": "NONE;historical006brecoveryandrootreplayterminal.",
+    "claude_work": "IDLE after007source-feasibilitygate;onepromptalreadycompletedthisheartbeat.",
+    "old_runs": "dq003acceptednarrowly;dq002FAIL;rec24STOP-DATA;005bscientificallyunavailable.",
+    "old_goal": "Paused untouched."
+  },
+  "canonical_inventory_update": {
+    "path": "/Users/thomasou/.codex/context/research-sources.json",
+    "updated_utc": "2026-11-15T23:52:24.117146+00:00",
+    "sha256": "8b9f1e669a405f9bdd36b8b3946bce275d1ec87058be0d03e791b99004185640",
+    "scope": "006recovery/fullreplaycurrentstatusplus007operationalqualificationonly;olderstatespreserved.Newfactslocalonly,currentClaudejobloadedearlierversion."
+  },
+  "new_prompt_sent": true,
+  "new_completed_research_result": true,
+  "new_completed_trading_result": false,
+  "verified_alpha": false,
+  "actual_funding_orders_transfers": 0,
+  "consecutive_external_blocker_checks": 0,
+  "notification_decision": "NOTIFY",
+  "notification_reason": "Thefixed006historicalrulehasnowbeenfullyreproducedandfailsitsacceptancecriteria;scopeanduncertaintyqualified.",
+  "next_step": "Atnextcheckrefreshinventoryand007artifacts;independentlyverifyexactUSDCmethodology/sourcegates andresolveonlygenuineblockersusingnative durable route. Chooseonefocusednextjob;donotretune006orretrieveduplicaterawinputs. Norealfundingordeployment."
+}

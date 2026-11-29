@@ -1,0 +1,94 @@
+{
+ "A_fred_fallback_decides": [
+  {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "cash_source": "FRED DGS3MO",
+   "criteria": {
+    "C1_excess_ci_above_zero": true,
+    "C2_economic_hurdle_2pct": true,
+    "C3_both_halves": true,
+    "C4_stress_costs_S3": true,
+    "C5_no_liquidation": true,
+    "C6_drawdown_within_10pct": true,
+    "C7_not_top3_driven": true,
+    "C8_us_venue_hurdle_and_funding": true,
+    "C9_us_10k_contracts": true
+   },
+   "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, margin and eligibility checks and a later unused window)",
+   "gate_A": true,
+   "gate_B": true,
+   "primary_S1_annualized_excess": 0.05871902447784534,
+   "stopped": {
+    "phase1-run-001": {
+     "bytes": 297257,
+     "elapsed_s": 116.65,
+     "reads": 107,
+     "reason": "COMPLETED",
+     "retries": 0,
+     "tool": "capture-009-1.1"
+    },
+    "phase2-run-001": {
+     "bytes": 1735776,
+     "elapsed_s": 264.05,
+     "reads": 441,
+     "reason": "COMPLETED",
+     "retries": 0,
+     "tool": "capture-009-1.1"
+    }
+   },
+   "us_S1_annualized_excess": 0.02480457427573584,
+   "us_S1_funding_component": 0.03889355691129929,
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_problems": [],
+   "us_slope": 1.000000012065534,
+   "world": "A1_fred_ok"
+  },
+  {
+   "capture_exception": null,
+   "capture_exit": 0,
+   "cash_source": "fallback constant 5.60% a year (the FRED DGS3MO CSV was not retrieved)",
+   "criteria": {
+    "C1_excess_ci_above_zero": true,
+    "C2_economic_hurdle_2pct": true,
+    "C3_both_halves": true,
+    "C4_stress_costs_S3": true,
+    "C5_no_liquidation": true,
+    "C6_drawdown_within_10pct": true,
+    "C7_not_top3_driven": true,
+    "C8_us_venue_hurdle_and_funding": false,
+    "C9_us_10k_contracts": false
+   },
+   "decision": "NOT SUPPORTED",
+   "gate_A": true,
+   "gate_B": true,
+   "primary_S1_annualized_excess": 0.042640984300238556,
+   "stopped": {
+    "phase1-run-001": {
+     "bytes": 279875,
+     "elapsed_s": 116.65,
+     "reads": 107,
+     "reason": "COMPLETED",
+     "retries": 0,
+     "tool": "capture-009-1.1"
+    },
+    "phase2-run-001": {
+     "bytes": 1735776,
+     "elapsed_s": 264.05,
+     "reads": 441,
+     "reason": "COMPLETED",
+     "retries": 0,
+     "tool": "capture-009-1.1"
+    }
+   },
+   "us_S1_annualized_excess": 0.008736203004877843,
+   "us_S1_funding_component": 0.03889355691129929,
+   "us_coverage": 1.0,
+   "us_gate": true,
+   "us_problems": [],
+   "us_slope": 1.000000012065534,
+   "world": "A2_fred_403"
+  }
+ ]
+}

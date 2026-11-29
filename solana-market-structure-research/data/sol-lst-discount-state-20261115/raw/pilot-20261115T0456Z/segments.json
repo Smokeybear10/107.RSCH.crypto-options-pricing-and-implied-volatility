@@ -1,0 +1,32 @@
+{
+ "0": {
+  "k": 0,
+  "n": 36,
+  "seq_from": 1,
+  "seq_to": 36,
+  "t_from": 1794718606825,
+  "t_to": 1794718982577,
+  "raw_bytes": 869252,
+  "raw_sha256": "76c953cd68074417ae48fbbe391dcf5b01ac30db618a917a29669f09f970843f",
+  "gz_bytes": 183701,
+  "sha256": "016c516fd08f95ade0b39fe0e7e4d00c90712cbec5cfc312cf5483ade380a020",
+  "why": "manual",
+  "made_ms": 1794718986242,
+  "exported": false
+ },
+ "1": {
+  "k": 1,
+  "n": 66,
+  "seq_from": 37,
+  "seq_to": 102,
+  "t_from": 1794719042002,
+  "t_to": 1794719762582,
+  "raw_bytes": 158915,
+  "raw_sha256": "6a23f02653e2172fc945f30ab95a3cff150213543d8874cd3b9b5f16604bcecc",
+  "gz_bytes": 14422,
+  "sha256": "939cb8a80f0458f76ca4612fc2327d0a194f308b491ddf41382e6103f42f126c",
+  "why": "stop",
+  "made_ms": 1794719807581,
+  "exported": false
+ }
+}

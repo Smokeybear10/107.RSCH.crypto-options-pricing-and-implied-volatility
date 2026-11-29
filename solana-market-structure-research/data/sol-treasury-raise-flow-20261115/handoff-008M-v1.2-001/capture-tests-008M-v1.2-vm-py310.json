@@ -1,0 +1,29 @@
+{
+  "all_pass": true,
+  "capture_sha256": "bb033758d449e184fd6d4c24030b9d195ac5d5983e929bb4ddc8ca570ba349c9",
+  "checks": {
+    "body_over_cap_stops_and_gates": true,
+    "e2e_baseline_two_pages_twelve_ciks_accepted": true,
+    "e2e_three_issuer_world_accepted": true,
+    "malformed_json_stops_and_gates": true,
+    "oversized_total_stops_after_page0": true,
+    "phase2_failure_no_retry_gates": true,
+    "plan2_feasibility_matches_capture_rule": true,
+    "real_byte_cap": true,
+    "real_deadline_enforced_during_a_read": true,
+    "real_redirect_not_followed": true,
+    "real_short_bodies_fail_full_body_passes": true,
+    "redirect_stops_and_gates": true,
+    "refuses_reused_run_dir_and_invalid_user_agents": true,
+    "scrub_removes_user_agent_and_its_words": true,
+    "server_error_no_retry_gates": true,
+    "user_agent_never_written": true
+  },
+  "p008m_sha256": "ae04e4b4deb87aa181a6f0ff646437031e798a87a45fd897238ebdf532a8d9a0",
+  "runtime": {
+    "machine": "aarch64",
+    "python": "3.10.12",
+    "system": "Linux"
+  },
+  "what": "capture_008m.py v1.1 offline tests (fake SEC, local real fetch, virtual clock; frozen p008m.py v1.2)"
+}

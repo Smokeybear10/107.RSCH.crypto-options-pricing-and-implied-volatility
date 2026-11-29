@@ -1,0 +1,40 @@
+{
+ "a_complete": {
+  "C8": false,
+  "C9": false,
+  "capture_exit": 0,
+  "decision": "NOT SUPPORTED",
+  "gate_A": true,
+  "gate_B": true,
+  "longest_missing_hours": 0,
+  "min_monthly_coverage": 1.0,
+  "non_200_receipts": 0,
+  "receipts": 441,
+  "requests": 441,
+  "us_S1_annualized_excess": 0.0031039828363176474,
+  "us_S1_funding_component": 0.012974972712804846,
+  "us_coverage": 1.0,
+  "us_gate": true,
+  "us_phase2_stopped": "COMPLETED",
+  "us_problems": []
+ },
+ "b_bad_dates_return_500": {
+  "C8": true,
+  "C9": true,
+  "capture_exit": 3,
+  "decision": "PROVISIONALLY SUPPORTED (paid carry premium under retail frictions; not alpha; needs live US-venue fee, fill, margin and eligibility checks and a later unused window)",
+  "gate_A": true,
+  "gate_B": true,
+  "longest_missing_hours": 24,
+  "min_monthly_coverage": 0.9,
+  "non_200_receipts": 38,
+  "receipts": 441,
+  "requests": 441,
+  "us_S1_annualized_excess": 0.022025734292475327,
+  "us_S1_funding_component": 0.03548352993817226,
+  "us_coverage": 0.9134304998532721,
+  "us_gate": true,
+  "us_phase2_stopped": "COMPLETED",
+  "us_problems": []
+ }
+}

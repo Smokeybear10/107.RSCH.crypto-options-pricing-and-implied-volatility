@@ -1,0 +1,191 @@
+{
+ "L_5.50e-06": {
+  "A": 7.5e-06,
+  "C8_corners": {
+   "0%_+A (NOT evaluated)": {
+    "C8": false,
+    "annualized_excess": 0.01891667983231612,
+    "funding": 0.03592531256269124
+   },
+   "0%_-A (not evaluated; implied)": {
+    "C8": false,
+    "annualized_excess": 0.011777305591060985,
+    "funding": 0.027341212931081483
+   },
+   "0%_zero (cash bound, evaluated)": {
+    "C8": false,
+    "annualized_excess": 0.0153757937786932,
+    "funding": 0.03162253370789999
+   },
+   "6%_+A (evaluated)": {
+    "C8": false,
+    "annualized_excess": -0.04125232366084838,
+    "funding": 0.03592531256269124
+   },
+   "6%_-A (evaluated)": {
+    "C8": false,
+    "annualized_excess": -0.048391697902103514,
+    "funding": 0.027341212931081483
+   },
+   "6%_zero (main, evaluated)": {
+    "C8": false,
+    "annualized_excess": -0.0447932097144713,
+    "funding": 0.03162253370789999
+   }
+  },
+  "capture_exit": 3,
+  "criteria": {
+   "C1_excess_ci_above_zero": true,
+   "C2_economic_hurdle_2pct": true,
+   "C3_both_halves": true,
+   "C4_stress_costs_S3": true,
+   "C5_no_liquidation": true,
+   "C6_drawdown_within_10pct": true,
+   "C7_not_top3_driven": true,
+   "C8_us_venue_hurdle_and_funding": false,
+   "C9_us_10k_contracts": null
+  },
+  "decision": "NOT SUPPORTED",
+  "gate_B": true,
+  "missing_hours": 913,
+  "p009_reported": {
+   "C8_at_0pct": false,
+   "C8_at_fallback": false,
+   "C8_fill_high": false,
+   "C8_fill_low": false,
+   "S1_annualized_at_0pct": 0.0153757937786932,
+   "S1_annualized_fill_high": -0.04125232366084838,
+   "S1_annualized_fill_low": -0.048391697902103514,
+   "S1_annualized_main": -0.0447932097144713
+  },
+  "reconstruction_matches_p009": true,
+  "us_gate": true,
+  "us_problems": []
+ },
+ "L_6.00e-06": {
+  "A": 8e-06,
+  "C8_corners": {
+   "0%_+A (NOT evaluated)": {
+    "C8": true,
+    "annualized_excess": 0.021602694058495527,
+    "funding": 0.039144221200604894
+   },
+   "0%_-A (not evaluated; implied)": {
+    "C8": false,
+    "annualized_excess": 0.013983573004939576,
+    "funding": 0.029964155852501114
+   },
+   "0%_zero (cash bound, evaluated)": {
+    "C8": false,
+    "annualized_excess": 0.01776441463359256,
+    "funding": 0.03454729394227005
+   },
+   "6%_+A (evaluated)": {
+    "C8": false,
+    "annualized_excess": -0.038566309434668974,
+    "funding": 0.039144221200604894
+   },
+   "6%_-A (evaluated)": {
+    "C8": false,
+    "annualized_excess": -0.046185430488224925,
+    "funding": 0.029964155852501114
+   },
+   "6%_zero (main, evaluated)": {
+    "C8": false,
+    "annualized_excess": -0.04240458885957194,
+    "funding": 0.03454729394227005
+   }
+  },
+  "capture_exit": 3,
+  "criteria": {
+   "C1_excess_ci_above_zero": true,
+   "C2_economic_hurdle_2pct": true,
+   "C3_both_halves": true,
+   "C4_stress_costs_S3": true,
+   "C5_no_liquidation": true,
+   "C6_drawdown_within_10pct": true,
+   "C7_not_top3_driven": true,
+   "C8_us_venue_hurdle_and_funding": null,
+   "C9_us_10k_contracts": null
+  },
+  "decision": "INCOMPLETE (cash series not retrieved: C9 differ between 6.00% and 0.00% cash | cash series not retrieved and hours without a US funding event together decide C8 (0.00% cash with the missing hours at -A or +A))",
+  "gate_B": true,
+  "missing_hours": 913,
+  "p009_reported": {
+   "C8_at_0pct": false,
+   "C8_at_fallback": false,
+   "C8_fill_high": false,
+   "C8_fill_low": false,
+   "S1_annualized_at_0pct": 0.01776441463359256,
+   "S1_annualized_fill_high": -0.038566309434668974,
+   "S1_annualized_fill_low": -0.046185430488224925,
+   "S1_annualized_main": -0.04240458885957194
+  },
+  "reconstruction_matches_p009": true,
+  "us_gate": true,
+  "us_problems": []
+ },
+ "L_6.50e-06": {
+  "A": 8.5e-06,
+  "C8_corners": {
+   "0%_+A (NOT evaluated)": {
+    "C8": true,
+    "annualized_excess": 0.024276854606622572,
+    "funding": 0.042354869360593385
+   },
+   "0%_-A (not evaluated; implied)": {
+    "C8": false,
+    "annualized_excess": 0.016189709445905462,
+    "funding": 0.0325932046630113
+   },
+   "0%_zero (cash bound, evaluated)": {
+    "C8": true,
+    "annualized_excess": 0.0202106271896551,
+    "funding": 0.03747479845006373
+   },
+   "6%_+A (evaluated)": {
+    "C8": false,
+    "annualized_excess": -0.03589214888654192,
+    "funding": 0.042354869360593385
+   },
+   "6%_-A (evaluated)": {
+    "C8": false,
+    "annualized_excess": -0.04397929404725904,
+    "funding": 0.0325932046630113
+   },
+   "6%_zero (main, evaluated)": {
+    "C8": false,
+    "annualized_excess": -0.0399583763035094,
+    "funding": 0.03747479845006373
+   }
+  },
+  "capture_exit": 3,
+  "criteria": {
+   "C1_excess_ci_above_zero": true,
+   "C2_economic_hurdle_2pct": true,
+   "C3_both_halves": true,
+   "C4_stress_costs_S3": true,
+   "C5_no_liquidation": true,
+   "C6_drawdown_within_10pct": true,
+   "C7_not_top3_driven": true,
+   "C8_us_venue_hurdle_and_funding": null,
+   "C9_us_10k_contracts": null
+  },
+  "decision": "INCOMPLETE (cash series not retrieved: C8, C9 differ between 6.00% and 0.00% cash)",
+  "gate_B": true,
+  "missing_hours": 913,
+  "p009_reported": {
+   "C8_at_0pct": true,
+   "C8_at_fallback": false,
+   "C8_fill_high": false,
+   "C8_fill_low": false,
+   "S1_annualized_at_0pct": 0.0202106271896551,
+   "S1_annualized_fill_high": -0.03589214888654192,
+   "S1_annualized_fill_low": -0.04397929404725904,
+   "S1_annualized_main": -0.0399583763035094
+  },
+  "reconstruction_matches_p009": true,
+  "us_gate": true,
+  "us_problems": []
+ }
+}

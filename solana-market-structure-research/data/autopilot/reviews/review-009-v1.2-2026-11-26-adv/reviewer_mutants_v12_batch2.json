@@ -1,0 +1,16 @@
+{
+ "mutants": 1,
+ "results": [
+  {
+   "caught": false,
+   "failed": [],
+   "how": "failed checks",
+   "kind": "p009",
+   "mutant": "fred_blank_not_missing",
+   "where": null
+  }
+ ],
+ "survivors": [
+  "p009:fred_blank_not_missing"
+ ]
+}

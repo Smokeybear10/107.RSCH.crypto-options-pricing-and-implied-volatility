@@ -1,0 +1,11 @@
+{
+ "metadata_statuses_full": {
+  "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY": 59,
+  "METADATA_ACCEPTED_NO_RESOLVED_PRIMARY": 1
+ },
+ "row_comparisons": 3800,
+ "skipped_runs": 0,
+ "violations": [],
+ "worlds": 60,
+ "worlds_with_table": 60
+}

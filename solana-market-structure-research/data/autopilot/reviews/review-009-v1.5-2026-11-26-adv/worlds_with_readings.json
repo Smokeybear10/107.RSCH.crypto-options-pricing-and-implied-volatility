@@ -1,0 +1,16 @@
+{
+ "all_checks_pass": true,
+ "unverifiable_any_gate": [
+  "fred_blocked_no_marks",
+  "no_funding_drift",
+  "us_low_noisy",
+  "us_no_marks"
+ ],
+ "with_readings": [
+  "fred_blocked_no_marks",
+  "no_funding_drift",
+  "us_low_noisy",
+  "us_no_marks"
+ ],
+ "worlds": 82
+}

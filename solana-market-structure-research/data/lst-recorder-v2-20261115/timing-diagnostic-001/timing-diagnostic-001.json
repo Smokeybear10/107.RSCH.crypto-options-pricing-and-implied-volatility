@@ -1,0 +1,1892 @@
+{
+ "decision": {
+  "frozen_band": [
+   1.5,
+   4.0
+  ],
+  "not_concluded": [
+   "whether the remaining 535 s of pilot-dq-002-native would have passed its other checks (the run stopped)",
+   "that the provider is faulty or healthy beyond these timing fields",
+   "that the run was a 600-second success: pilot-dq-002-native stays DATA-QUALITY FAIL under its frozen rule",
+   "anything about LST prices, discounts, flows or trading",
+   "why the measured rate sits below the 5.0 nominal (slots running longer than target would explain it, but this was not diagnosed)"
+  ],
+  "official_nominal_now": 5.0,
+  "pilot_inside_rec24_healthy_range": true,
+  "pilot_rate_mono": 4.671,
+  "reference_inside_frozen_band": false,
+  "reference_median": 4.6585,
+  "reference_over_nominal": 0.9317,
+  "reference_spread_rel": 0.0033,
+  "references_agree": true,
+  "references_agree_within": 0.05,
+  "references_slots_per_s": {
+   "official_schedule_anchor_mean_since_2026_10_09": 4.6512,
+   "rec24_chain_time_median": 4.6558,
+   "rec24_perf_samples_median": 4.6667,
+   "rec24_state_healthy_median_mono": 4.6611
+  },
+  "verdict": "NOT JUSTIFIED: four independent references agree on 4.658 slots/s (spread 0.3%), above the 4.0 ceiling; the frozen band would have tripped on 325 of 325 rec24 healthy one-minute intervals. The ceiling fits the pre-reduction 400 ms regime (2.5 slots/s nominal), not the official 200 ms regime in force since 2026-10-09 (5.0 nominal). The pilot reading of 4.671 slots/s is inside the rec24 healthy range.",
+  "verdict_label": "NOT_JUSTIFIED"
+ },
+ "inputs": {
+  "pilot_journal_sha256": "6bc706ee31ad354f99d5e5b01c851d6abb95297999fa7623d64e3e6ab4ab245c",
+  "pilot_stopped_json_sha256": "9f41e22cb2ea4a71dde1019972364cb0aa8b8827bd1f468b285398d2fc3ab5ba",
+  "rec24_records": 1974,
+  "rec24_rpc_counts": {
+   "clock": 62,
+   "epoch": 379,
+   "gma": 379,
+   "perf": 24
+  },
+  "rec24_segment_sha256_digest": "5040a6e34ef35ff2cc0cfdb575cf86f7ccc98d0397f391812283bcdd58ec1248",
+  "rec24_segments": 25,
+  "rec24_segments_sha256_verified": true
+ },
+ "official_docs_read_2026_11_15": [
+  "https://solana.com/upgrades/reduced-slot-times",
+  "https://solana.com/docs/rpc/http/getrecentperformancesamples",
+  "https://solana.com/docs/rpc/http/getblocktime",
+  "https://solana.com/docs/rpc/http/getepochinfo",
+  "https://solana.com/docs/rpc"
+ ],
+ "official_schedule": {
+  "activation_utc_approx": "2026-10-09T14:35:00Z",
+  "epoch_200ms": 1053,
+  "epoch_200ms_start_slot": 454896000,
+  "nominal_slots_per_s_before_reductions": 2.5,
+  "nominal_slots_per_s_now": 5.0,
+  "simd": "SIMD-0525",
+  "slot_ms_before_reductions": 400,
+  "slot_ms_now": 200,
+  "slots_per_epoch": 432000,
+  "source": "https://solana.com/upgrades/reduced-slot-times (read 2026-11-15)",
+  "steps_mainnet": [
+   {
+    "date": "2026-08-21",
+    "epoch": 1020,
+    "slot_ms": 350,
+    "start_slot": 440640000
+   },
+   {
+    "date": "2026-08-28",
+    "epoch": 1024,
+    "slot_ms": 300,
+    "start_slot": 442368000
+   },
+   {
+    "date": "2026-09-18",
+    "epoch": 1037,
+    "slot_ms": 250,
+    "start_slot": 447984000
+   },
+   {
+    "date": "2026-10-09",
+    "epoch": 1053,
+    "slot_ms": 200,
+    "start_slot": 454896000
+   }
+  ]
+ },
+ "pilot_dq_002_native": {
+  "config_sha256": "a664c8c80c25fea64cd04da15371aa8eba5d8cb1db9c4e803d6a452aee3c1d07",
+  "epoch_sample": {
+   "absoluteSlot": 469834563,
+   "epoch": 1087,
+   "matches_official_schedule": true,
+   "minus_first_gma_recv_s": 0.949,
+   "minus_first_gma_slot": 5,
+   "second_sample_epoch": "not sent: the guard stopped the run after the second getMultipleAccounts",
+   "slotIndex": 250563,
+   "slotsInEpoch": 432000
+  },
+  "frozen_config_canonical_json_sha256": "a664c8c80c25fea64cd04da15371aa8eba5d8cb1db9c4e803d6a452aee3c1d07",
+  "frozen_config_file_sha256": "cf0264a863deea1c89b8999f62cb7313846413e4c5a4b3cadbfd679c3e3052b4",
+  "frozen_guards_in_journal": {
+   "slot_rate_max": 4.0,
+   "slot_rate_min": 1.5,
+   "slot_rate_min_interval_s": 30,
+   "wall_mono_divergence_s": 2
+  },
+  "gma_pair": {
+   "dmono_s": 59.944,
+   "dserver_date_s": 60.0,
+   "dslot": 280,
+   "dwall_s": 59.969,
+   "note": "dmono uses send_rel_ms + dur_ms (millisecond floors); the guard used the exact monotonic receipt times",
+   "rate_mono": 4.671,
+   "rate_server_date_bounds": [
+    4.5902,
+    4.7458
+   ],
+   "rate_wall": 4.6691,
+   "reproduces_guard": true,
+   "slots": [
+    469834558,
+    469834838
+   ],
+   "wall_minus_mono_ms": 25
+  },
+  "guard": {
+   "detail": {
+    "dslot": 280,
+    "dt_s": 59.945,
+    "slots_per_s": 4.671
+   },
+   "guard": "SLOT_RATE_ANOMALY"
+  },
+  "journal_config_sha256_is_canonical_json_of_frozen_file": true,
+  "journal_sha256": "6bc706ee31ad354f99d5e5b01c851d6abb95297999fa7623d64e3e6ab4ab245c",
+  "jupiter_context_slot": {
+   "dslot": 156,
+   "endpoint_rate_wall": 4.7147,
+   "least_squares_rate_wall": 4.7208,
+   "minus_gma_interpolated_slots": {
+    "mad": 0.451,
+    "max": 6.8586,
+    "median": 3.9688,
+    "min": 2.0519,
+    "n": 12,
+    "p01": 2.0519,
+    "p05": 3.2616,
+    "p95": 6.5531,
+    "p99": 6.8586
+   },
+   "monotone_nondecreasing": true,
+   "n": 12,
+   "note": "recorder-extracted Jupiter contextSlot only (a second, independent provider); no quote field read",
+   "span_wall_s": 33.088
+  },
+  "notes": [
+   "HTTP Date has 1-s resolution and is truncated, so offsets in (-1000, 0] are what an accurate local wall clock shows",
+   "native macOS route: no CLOCK_BOOTTIME (t0_boot_ms is null), so there is no boot-versus-monotonic suspend check on this route"
+  ],
+  "rate_vs_rec24_healthy_mono": {
+   "inside_rec24_healthy_min_max": true,
+   "share_of_rec24_healthy_intervals_at_or_below": 0.5538
+  },
+  "reads": 18,
+  "rpc_rows": [
+   {
+    "age": null,
+    "cf_cache_status": "DYNAMIC",
+    "due_rel_ms": 5000,
+    "dur_ms": 167,
+    "http_date": "Sun, 15 Nov 2026 18:44:34 GMT",
+    "label": "state_gma",
+    "recv_rel_mono_ms": 5170,
+    "recv_wall_minus_t0_ms": 5170,
+    "recv_wall_ms": 1794768274305,
+    "send_rel_ms": 5003,
+    "send_wall_utc": "2026-11-15T18:44:34.13Z",
+    "seq": 3,
+    "server_offset_ms": -305,
+    "slot": 469834558,
+    "status": 200,
+    "valid_reason": "OK"
+   },
+   {
+    "age": null,
+    "cf_cache_status": "DYNAMIC",
+    "due_rel_ms": 5000,
+    "dur_ms": 100,
+    "http_date": "Sun, 15 Nov 2026 18:44:35 GMT",
+    "label": "state_epoch",
+    "recv_rel_mono_ms": 6118,
+    "recv_wall_minus_t0_ms": 6119,
+    "recv_wall_ms": 1794768275254,
+    "send_rel_ms": 6018,
+    "send_wall_utc": "2026-11-15T18:44:35.15Z",
+    "seq": 4,
+    "server_offset_ms": -254,
+    "slot": 469834563,
+    "status": 200,
+    "valid_reason": "OK"
+   },
+   {
+    "age": null,
+    "cf_cache_status": "DYNAMIC",
+    "due_rel_ms": 65000,
+    "dur_ms": 87,
+    "http_date": "Sun, 15 Nov 2026 18:45:34 GMT",
+    "label": "state_gma",
+    "recv_rel_mono_ms": 65114,
+    "recv_wall_minus_t0_ms": 65139,
+    "recv_wall_ms": 1794768334274,
+    "send_rel_ms": 65027,
+    "send_wall_utc": "2026-11-15T18:45:34.18Z",
+    "seq": 22,
+    "server_offset_ms": -274,
+    "slot": 469834838,
+    "status": 200,
+    "valid_reason": "OK"
+   }
+  ],
+  "server_date_offset_ms": {
+   "gt": {
+    "mad": 60.5,
+    "max": 60,
+    "median": -0.5,
+    "min": -61,
+    "n": 2,
+    "p01": -61,
+    "p05": -61,
+    "p95": 60,
+    "p99": 60
+   },
+   "jup": {
+    "mad": 54.5,
+    "max": -266,
+    "median": -371.5,
+    "min": -453,
+    "n": 12,
+    "p01": -453,
+    "p05": -445,
+    "p95": -310,
+    "p99": -266
+   },
+   "rpc": {
+    "mad": 20,
+    "max": -254,
+    "median": -274,
+    "min": -305,
+    "n": 3,
+    "p01": -305,
+    "p05": -305,
+    "p95": -254,
+    "p99": -254
+   }
+  },
+  "stop_reason": "GUARD_SLOT_RATE_ANOMALY",
+  "stopped_json_sha256": "9f41e22cb2ea4a71dde1019972364cb0aa8b8827bd1f468b285398d2fc3ab5ba",
+  "t0_boot_ms": null,
+  "t0_utc": "2026-11-15T18:44:29.13Z",
+  "version": "2.0.1"
+ },
+ "reads": "already-recorded metadata only; no network; inputs opened read-only",
+ "rec24": {
+  "clock_blocktime": {
+   "definition": "getBlockTime(slot) every 10 min on the latest state slot (retry slot-10 if null): official \"estimated production time ... stake-weighted mean of the Vote timestamps\", Unix seconds; pairs of consecutive distinct slots >= 300 s apart in chain time",
+   "gma_receipt_minus_block_time_note": "local wall time at which the provider returned confirmed slot s, minus the chain time of s; mixes confirmation lag, network latency, vote-timestamp bias and 1-s truncation; a stable small value means the local wall clock tracked chain time",
+   "gma_receipt_minus_block_time_s": {
+    "mad": 0.088,
+    "max": 1.437,
+    "median": 1.126,
+    "min": 0.229,
+    "n": 57,
+    "p01": 0.336,
+    "p05": 0.432,
+    "p95": 1.316,
+    "p99": 1.358
+   },
+   "mono_minus_chain_s_pairs_spanning_suspension": {
+    "mad": 230.6885,
+    "max": -251.232,
+    "median": -900.3485,
+    "min": -2701.971,
+    "n": 22,
+    "p01": -2701.971,
+    "p05": -1802.051,
+    "p95": -338.136,
+    "p99": -251.232
+   },
+   "null_or_invalid": 0,
+   "pairs": 53,
+   "pairs_awake": 31,
+   "pairs_rows": [
+    {
+     "dchain_s": 601,
+     "dmono_gma_s": 600.198,
+     "dslot": 2805,
+     "dwall_gma_s": 600.183,
+     "from_slot": 469611865,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": -0.802,
+     "rate_chain": 4.6672,
+     "to_slot": 469614670,
+     "wall_minus_chain_s": -0.817
+    },
+    {
+     "dchain_s": 599,
+     "dmono_gma_s": 600.005,
+     "dslot": 2811,
+     "dwall_gma_s": 599.954,
+     "from_slot": 469614670,
+     "local_suspension_s": -0.1,
+     "mono_minus_chain_s": 1.005,
+     "rate_chain": 4.6928,
+     "to_slot": 469617481,
+     "wall_minus_chain_s": 0.954
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.976,
+     "dslot": 2794,
+     "dwall_gma_s": 599.973,
+     "from_slot": 469617481,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": -0.024,
+     "rate_chain": 4.6567,
+     "to_slot": 469620275,
+     "wall_minus_chain_s": -0.027
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.988,
+     "dslot": 2791,
+     "dwall_gma_s": 600.032,
+     "from_slot": 469620275,
+     "local_suspension_s": 0.0,
+     "mono_minus_chain_s": -0.012,
+     "rate_chain": 4.6517,
+     "to_slot": 469623066,
+     "wall_minus_chain_s": 0.032
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.846,
+     "dslot": 2804,
+     "dwall_gma_s": 599.828,
+     "from_slot": 469623066,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": -0.154,
+     "rate_chain": 4.6733,
+     "to_slot": 469625870,
+     "wall_minus_chain_s": -0.172
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 600.128,
+     "dslot": 2774,
+     "dwall_gma_s": 600.123,
+     "from_slot": 469625870,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": 0.128,
+     "rate_chain": 4.6233,
+     "to_slot": 469628644,
+     "wall_minus_chain_s": 0.123
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.902,
+     "dslot": 2796,
+     "dwall_gma_s": 599.88,
+     "from_slot": 469628644,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": -0.098,
+     "rate_chain": 4.66,
+     "to_slot": 469631440,
+     "wall_minus_chain_s": -0.12
+    },
+    {
+     "dchain_s": 603,
+     "dmono_gma_s": 602.814,
+     "dslot": 2810,
+     "dwall_gma_s": 602.811,
+     "from_slot": 469631440,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": -0.186,
+     "rate_chain": 4.66,
+     "to_slot": 469634250,
+     "wall_minus_chain_s": -0.189
+    },
+    {
+     "dchain_s": 597,
+     "dmono_gma_s": 597.17,
+     "dslot": 2782,
+     "dwall_gma_s": 597.236,
+     "from_slot": 469634250,
+     "local_suspension_s": 0.1,
+     "mono_minus_chain_s": 0.17,
+     "rate_chain": 4.66,
+     "to_slot": 469637032,
+     "wall_minus_chain_s": 0.236
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 600.01,
+     "dslot": 2797,
+     "dwall_gma_s": 600.024,
+     "from_slot": 469637032,
+     "local_suspension_s": 0.0,
+     "mono_minus_chain_s": 0.01,
+     "rate_chain": 4.6617,
+     "to_slot": 469639829,
+     "wall_minus_chain_s": 0.024
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.998,
+     "dslot": 2792,
+     "dwall_gma_s": 600.003,
+     "from_slot": 469639829,
+     "local_suspension_s": 0.0,
+     "mono_minus_chain_s": -0.002,
+     "rate_chain": 4.6533,
+     "to_slot": 469642621,
+     "wall_minus_chain_s": 0.003
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 600.031,
+     "dslot": 2780,
+     "dwall_gma_s": 600.042,
+     "from_slot": 469642621,
+     "local_suspension_s": 0.0,
+     "mono_minus_chain_s": 0.031,
+     "rate_chain": 4.6333,
+     "to_slot": 469645401,
+     "wall_minus_chain_s": 0.042
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.981,
+     "dslot": 2790,
+     "dwall_gma_s": 599.954,
+     "from_slot": 469645401,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": -0.019,
+     "rate_chain": 4.65,
+     "to_slot": 469648191,
+     "wall_minus_chain_s": -0.046
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.941,
+     "dslot": 2806,
+     "dwall_gma_s": 599.934,
+     "from_slot": 469648191,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": -0.059,
+     "rate_chain": 4.6767,
+     "to_slot": 469650997,
+     "wall_minus_chain_s": -0.066
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 600.002,
+     "dslot": 2804,
+     "dwall_gma_s": 599.98,
+     "from_slot": 469650997,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": 0.002,
+     "rate_chain": 4.6733,
+     "to_slot": 469653801,
+     "wall_minus_chain_s": -0.02
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 600.068,
+     "dslot": 2807,
+     "dwall_gma_s": 600.067,
+     "from_slot": 469653801,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": 0.068,
+     "rate_chain": 4.6783,
+     "to_slot": 469656608,
+     "wall_minus_chain_s": 0.067
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 600.068,
+     "dslot": 2788,
+     "dwall_gma_s": 600.038,
+     "from_slot": 469656608,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": 0.068,
+     "rate_chain": 4.6467,
+     "to_slot": 469659396,
+     "wall_minus_chain_s": 0.038
+    },
+    {
+     "dchain_s": 601,
+     "dmono_gma_s": 600.243,
+     "dslot": 2803,
+     "dwall_gma_s": 600.207,
+     "from_slot": 469659396,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": -0.757,
+     "rate_chain": 4.6639,
+     "to_slot": 469662199,
+     "wall_minus_chain_s": -0.793
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.812,
+     "dslot": 2786,
+     "dwall_gma_s": 599.807,
+     "from_slot": 469662199,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": -0.188,
+     "rate_chain": 4.6433,
+     "to_slot": 469664985,
+     "wall_minus_chain_s": -0.193
+    },
+    {
+     "dchain_s": 599,
+     "dmono_gma_s": 599.926,
+     "dslot": 2796,
+     "dwall_gma_s": 599.905,
+     "from_slot": 469664985,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": 0.926,
+     "rate_chain": 4.6678,
+     "to_slot": 469667781,
+     "wall_minus_chain_s": 0.905
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 600.114,
+     "dslot": 2796,
+     "dwall_gma_s": 600.157,
+     "from_slot": 469667781,
+     "local_suspension_s": 0.0,
+     "mono_minus_chain_s": 0.114,
+     "rate_chain": 4.66,
+     "to_slot": 469670577,
+     "wall_minus_chain_s": 0.157
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.926,
+     "dslot": 2784,
+     "dwall_gma_s": 599.923,
+     "from_slot": 469670577,
+     "local_suspension_s": -0.0,
+     "mono_minus_chain_s": -0.074,
+     "rate_chain": 4.64,
+     "to_slot": 469673361,
+     "wall_minus_chain_s": -0.077
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.835,
+     "dslot": 2788,
+     "dwall_gma_s": 599.873,
+     "from_slot": 469673361,
+     "local_suspension_s": 0.0,
+     "mono_minus_chain_s": -0.165,
+     "rate_chain": 4.6467,
+     "to_slot": 469676149,
+     "wall_minus_chain_s": -0.127
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 600.064,
+     "dslot": 2809,
+     "dwall_gma_s": 600.065,
+     "from_slot": 469676149,
+     "local_suspension_s": 0.0,
+     "mono_minus_chain_s": 0.064,
+     "rate_chain": 4.6817,
+     "to_slot": 469678958,
+     "wall_minus_chain_s": 0.065
+    },
+    {
+     "dchain_s": 601,
+     "dmono_gma_s": 349.768,
+     "dslot": 2794,
+     "dwall_gma_s": 600.36,
+     "from_slot": 469678958,
+     "local_suspension_s": 250.6,
+     "mono_minus_chain_s": -251.232,
+     "rate_chain": 4.6489,
+     "to_slot": 469681752,
+     "wall_minus_chain_s": -0.64
+    },
+    {
+     "dchain_s": 1406,
+     "dmono_gma_s": 114.101,
+     "dslot": 6546,
+     "dwall_gma_s": 1406.273,
+     "from_slot": 469681752,
+     "local_suspension_s": 1292.2,
+     "mono_minus_chain_s": -1291.899,
+     "rate_chain": 4.6558,
+     "to_slot": 469688298,
+     "wall_minus_chain_s": 0.273
+    },
+    {
+     "dchain_s": 929,
+     "dmono_gma_s": 28.835,
+     "dslot": 4333,
+     "dwall_gma_s": 929.573,
+     "from_slot": 469688298,
+     "local_suspension_s": 900.7,
+     "mono_minus_chain_s": -900.165,
+     "rate_chain": 4.6642,
+     "to_slot": 469692631,
+     "wall_minus_chain_s": 0.573
+    },
+    {
+     "dchain_s": 922,
+     "dmono_gma_s": 19.003,
+     "dslot": 4267,
+     "dwall_gma_s": 921.585,
+     "from_slot": 469692649,
+     "local_suspension_s": 902.6,
+     "mono_minus_chain_s": -902.997,
+     "rate_chain": 4.628,
+     "to_slot": 469696916,
+     "wall_minus_chain_s": -0.415
+    },
+    {
+     "dchain_s": 938,
+     "dmono_gma_s": 38.652,
+     "dslot": 4353,
+     "dwall_gma_s": 938.441,
+     "from_slot": 469696916,
+     "local_suspension_s": 899.8,
+     "mono_minus_chain_s": -899.348,
+     "rate_chain": 4.6407,
+     "to_slot": 469701269,
+     "wall_minus_chain_s": 0.441
+    },
+    {
+     "dchain_s": 1844,
+     "dmono_gma_s": 42.942,
+     "dslot": 8567,
+     "dwall_gma_s": 1843.355,
+     "from_slot": 469701269,
+     "local_suspension_s": 1800.4,
+     "mono_minus_chain_s": -1801.058,
+     "rate_chain": 4.6459,
+     "to_slot": 469709836,
+     "wall_minus_chain_s": -0.645
+    },
+    {
+     "dchain_s": 684,
+     "dmono_gma_s": 23.252,
+     "dslot": 3177,
+     "dwall_gma_s": 684.861,
+     "from_slot": 469709836,
+     "local_suspension_s": 661.6,
+     "mono_minus_chain_s": -660.748,
+     "rate_chain": 4.6447,
+     "to_slot": 469713013,
+     "wall_minus_chain_s": 0.861
+    },
+    {
+     "dchain_s": 1847,
+     "dmono_gma_s": 46.067,
+     "dslot": 8572,
+     "dwall_gma_s": 1846.685,
+     "from_slot": 469713013,
+     "local_suspension_s": 1800.6,
+     "mono_minus_chain_s": -1800.933,
+     "rate_chain": 4.641,
+     "to_slot": 469721585,
+     "wall_minus_chain_s": -0.315
+    },
+    {
+     "dchain_s": 918,
+     "dmono_gma_s": 19.111,
+     "dslot": 4281,
+     "dwall_gma_s": 918.195,
+     "from_slot": 469721611,
+     "local_suspension_s": 899.1,
+     "mono_minus_chain_s": -898.889,
+     "rate_chain": 4.6634,
+     "to_slot": 469725892,
+     "wall_minus_chain_s": 0.195
+    },
+    {
+     "dchain_s": 1814,
+     "dmono_gma_s": 46.798,
+     "dslot": 8444,
+     "dwall_gma_s": 1813.462,
+     "from_slot": 469725892,
+     "local_suspension_s": 1766.7,
+     "mono_minus_chain_s": -1767.202,
+     "rate_chain": 4.6549,
+     "to_slot": 469734336,
+     "wall_minus_chain_s": -0.538
+    },
+    {
+     "dchain_s": 1849,
+     "dmono_gma_s": 46.949,
+     "dslot": 8617,
+     "dwall_gma_s": 1848.888,
+     "from_slot": 469734336,
+     "local_suspension_s": 1801.9,
+     "mono_minus_chain_s": -1802.051,
+     "rate_chain": 4.6604,
+     "to_slot": 469742953,
+     "wall_minus_chain_s": -0.112
+    },
+    {
+     "dchain_s": 888,
+     "dmono_gma_s": 29.071,
+     "dslot": 4147,
+     "dwall_gma_s": 887.801,
+     "from_slot": 469742953,
+     "local_suspension_s": 858.7,
+     "mono_minus_chain_s": -858.929,
+     "rate_chain": 4.67,
+     "to_slot": 469747100,
+     "wall_minus_chain_s": -0.199
+    },
+    {
+     "dchain_s": 2771,
+     "dmono_gma_s": 69.029,
+     "dslot": 12893,
+     "dwall_gma_s": 2771.376,
+     "from_slot": 469747100,
+     "local_suspension_s": 2702.3,
+     "mono_minus_chain_s": -2701.971,
+     "rate_chain": 4.6528,
+     "to_slot": 469759993,
+     "wall_minus_chain_s": 0.376
+    },
+    {
+     "dchain_s": 889,
+     "dmono_gma_s": 24.219,
+     "dslot": 4167,
+     "dwall_gma_s": 889.511,
+     "from_slot": 469759993,
+     "local_suspension_s": 865.3,
+     "mono_minus_chain_s": -864.781,
+     "rate_chain": 4.6873,
+     "to_slot": 469764160,
+     "wall_minus_chain_s": 0.511
+    },
+    {
+     "dchain_s": 951,
+     "dmono_gma_s": 50.715,
+     "dslot": 4433,
+     "dwall_gma_s": 950.715,
+     "from_slot": 469764160,
+     "local_suspension_s": 900.0,
+     "mono_minus_chain_s": -900.285,
+     "rate_chain": 4.6614,
+     "to_slot": 469768593,
+     "wall_minus_chain_s": -0.285
+    },
+    {
+     "dchain_s": 907,
+     "dmono_gma_s": 6.588,
+     "dslot": 4198,
+     "dwall_gma_s": 906.363,
+     "from_slot": 469768593,
+     "local_suspension_s": 899.8,
+     "mono_minus_chain_s": -900.412,
+     "rate_chain": 4.6284,
+     "to_slot": 469772791,
+     "wall_minus_chain_s": -0.637
+    },
+    {
+     "dchain_s": 1801,
+     "dmono_gma_s": 51.563,
+     "dslot": 8374,
+     "dwall_gma_s": 1802.005,
+     "from_slot": 469772791,
+     "local_suspension_s": 1750.4,
+     "mono_minus_chain_s": -1749.437,
+     "rate_chain": 4.6496,
+     "to_slot": 469781165,
+     "wall_minus_chain_s": 1.005
+    },
+    {
+     "dchain_s": 924,
+     "dmono_gma_s": 22.964,
+     "dslot": 4283,
+     "dwall_gma_s": 923.282,
+     "from_slot": 469781165,
+     "local_suspension_s": 900.3,
+     "mono_minus_chain_s": -901.036,
+     "rate_chain": 4.6353,
+     "to_slot": 469785448,
+     "wall_minus_chain_s": -0.718
+    },
+    {
+     "dchain_s": 361,
+     "dmono_gma_s": 22.864,
+     "dslot": 1682,
+     "dwall_gma_s": 361.403,
+     "from_slot": 469785448,
+     "local_suspension_s": 338.5,
+     "mono_minus_chain_s": -338.136,
+     "rate_chain": 4.6593,
+     "to_slot": 469787130,
+     "wall_minus_chain_s": 0.403
+    },
+    {
+     "dchain_s": 927,
+     "dmono_gma_s": 18.952,
+     "dslot": 4324,
+     "dwall_gma_s": 926.952,
+     "from_slot": 469787130,
+     "local_suspension_s": 908.0,
+     "mono_minus_chain_s": -908.048,
+     "rate_chain": 4.6645,
+     "to_slot": 469791454,
+     "wall_minus_chain_s": -0.048
+    },
+    {
+     "dchain_s": 1020,
+     "dmono_gma_s": 341.428,
+     "dslot": 4725,
+     "dwall_gma_s": 1020.087,
+     "from_slot": 469791454,
+     "local_suspension_s": 678.7,
+     "mono_minus_chain_s": -678.572,
+     "rate_chain": 4.6324,
+     "to_slot": 469796179,
+     "wall_minus_chain_s": 0.087
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.988,
+     "dslot": 2807,
+     "dwall_gma_s": 599.991,
+     "from_slot": 469796179,
+     "local_suspension_s": 0.0,
+     "mono_minus_chain_s": -0.012,
+     "rate_chain": 4.6783,
+     "to_slot": 469798986,
+     "wall_minus_chain_s": -0.009
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.936,
+     "dslot": 2811,
+     "dwall_gma_s": 599.952,
+     "from_slot": 469798986,
+     "local_suspension_s": 0.0,
+     "mono_minus_chain_s": -0.064,
+     "rate_chain": 4.685,
+     "to_slot": 469801797,
+     "wall_minus_chain_s": -0.048
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 600.075,
+     "dslot": 2774,
+     "dwall_gma_s": 600.088,
+     "from_slot": 469801797,
+     "local_suspension_s": 0.0,
+     "mono_minus_chain_s": 0.075,
+     "rate_chain": 4.6233,
+     "to_slot": 469804571,
+     "wall_minus_chain_s": 0.088
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.939,
+     "dslot": 2776,
+     "dwall_gma_s": 599.943,
+     "from_slot": 469804571,
+     "local_suspension_s": 0.0,
+     "mono_minus_chain_s": -0.061,
+     "rate_chain": 4.6267,
+     "to_slot": 469807347,
+     "wall_minus_chain_s": -0.057
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.971,
+     "dslot": 2793,
+     "dwall_gma_s": 599.981,
+     "from_slot": 469807347,
+     "local_suspension_s": 0.0,
+     "mono_minus_chain_s": -0.029,
+     "rate_chain": 4.655,
+     "to_slot": 469810140,
+     "wall_minus_chain_s": -0.019
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 599.996,
+     "dslot": 2804,
+     "dwall_gma_s": 600.003,
+     "from_slot": 469810140,
+     "local_suspension_s": 0.0,
+     "mono_minus_chain_s": -0.004,
+     "rate_chain": 4.6733,
+     "to_slot": 469812944,
+     "wall_minus_chain_s": 0.003
+    },
+    {
+     "dchain_s": 600,
+     "dmono_gma_s": 600.019,
+     "dslot": 2789,
+     "dwall_gma_s": 600.024,
+     "from_slot": 469812944,
+     "local_suspension_s": 0.0,
+     "mono_minus_chain_s": 0.019,
+     "rate_chain": 4.6483,
+     "to_slot": 469815733,
+     "wall_minus_chain_s": 0.024
+    },
+    {
+     "dchain_s": 701,
+     "dmono_gma_s": 89.16,
+     "dslot": 3244,
+     "dwall_gma_s": 700.818,
+     "from_slot": 469815733,
+     "local_suspension_s": 611.7,
+     "mono_minus_chain_s": -611.84,
+     "rate_chain": 4.6277,
+     "to_slot": 469818977,
+     "wall_minus_chain_s": -0.182
+    }
+   ],
+   "pairs_spanning_local_suspension": 22,
+   "rate_chain_all": {
+    "mad": 0.0111,
+    "max": 4.6928,
+    "median": 4.6558,
+    "min": 4.6233,
+    "n": 53,
+    "p01": 4.6233,
+    "p05": 4.6277,
+    "p95": 4.6817,
+    "p99": 4.6873
+   },
+   "rate_chain_awake_pairs": {
+    "mad": 0.0133,
+    "max": 4.6928,
+    "median": 4.66,
+    "min": 4.6233,
+    "n": 31,
+    "p01": 4.6233,
+    "p05": 4.6267,
+    "p95": 4.6817,
+    "p99": 4.6928
+   },
+   "rate_chain_pairs_spanning_local_suspension": {
+    "mad": 0.0104,
+    "max": 4.6873,
+    "median": 4.6512,
+    "min": 4.6277,
+    "n": 22,
+    "p01": 4.6277,
+    "p05": 4.628,
+    "p95": 4.67,
+    "p99": 4.6873
+   },
+   "records": 62,
+   "valid_distinct_slots": 57,
+   "wall_minus_chain_s_awake_pairs": {
+    "mad": 0.068,
+    "max": 0.954,
+    "median": -0.009,
+    "min": -0.817,
+    "n": 31,
+    "p01": -0.817,
+    "p05": -0.193,
+    "p95": 0.236,
+    "p99": 0.954
+   },
+   "wall_minus_chain_s_pairs_spanning_suspension": {
+    "mad": 0.457,
+    "max": 1.005,
+    "median": -0.08,
+    "min": -0.718,
+    "n": 22,
+    "p01": -0.718,
+    "p05": -0.645,
+    "p95": 0.861,
+    "p99": 1.005
+   },
+   "whole_span": {
+    "dchain_s": 44520,
+    "from_slot": 469611865,
+    "rate_chain": 4.6541,
+    "to_slot": 469819065
+   }
+  },
+  "epoch_counters": {
+   "all_match_official_schedule": true,
+   "definition": "getEpochInfo (confirmed) sent right after each state getMultipleAccounts; official: epochs are a fixed 432,000 slots",
+   "epoch_minus_gma_recv_s": {
+    "mad": 0.038,
+    "max": 103.638,
+    "median": 0.459,
+    "min": 0.025,
+    "n": 378,
+    "p01": 0.055,
+    "p05": 0.159,
+    "p95": 0.56,
+    "p99": 1.859
+   },
+   "epoch_minus_gma_residual_slots": {
+    "mad": 0.7227,
+    "max": 15.1676,
+    "median": -0.2047,
+    "min": -23.3072,
+    "n": 378,
+    "p01": -9.0944,
+    "p05": -4.5729,
+    "p95": 1.3898,
+    "p99": 2.6784
+   },
+   "epoch_minus_gma_slot": {
+    "mad": 1.0,
+    "max": 481,
+    "median": 2.0,
+    "min": -21,
+    "n": 378,
+    "p01": -6,
+    "p05": -2,
+    "p95": 3,
+    "p99": 7
+   },
+   "epoch_start_slots_seen": [
+    469584000
+   ],
+   "epochs_seen": [
+    1087
+   ],
+   "negative_d_slot": 43,
+   "paired_with_preceding_gma": 378,
+   "records_valid": 379,
+   "residual_note": "d_slot minus (healthy median rate x receipt gap): the slot offset between two requests about 1 s apart (commitment lag and backend differences)",
+   "slotsInEpoch_values": [
+    432000
+   ]
+  },
+  "frozen_band_replay_on_rec24_healthy": {
+   "above_max": 325,
+   "below_min": 0,
+   "definition": "the frozen v2 slot-rate guard ([1.5, 4.0] slots/s on the monotonic base, intervals >= 30 s) replayed on rec24 healthy one-minute intervals",
+   "n": 325,
+   "share_tripped": 1.0
+  },
+  "healthy_runs": {
+   "definition": "maximal runs of >= 10 consecutive healthy intervals; endpoint rate over the run",
+   "n": 2,
+   "rate_mono": {
+    "mad": 0.0029,
+    "max": 4.6598,
+    "median": 4.6569,
+    "min": 4.654,
+    "n": 2,
+    "p01": 4.654,
+    "p05": 4.654,
+    "p95": 4.6598,
+    "p99": 4.6598
+   },
+   "runs": [
+    {
+     "dmono_s": 14999.8,
+     "dslot": 69897,
+     "dwall_s": 14999.8,
+     "from_utc": "2026-11-15T05:19:02.29Z",
+     "intervals": 250,
+     "rate_mono": 4.6598,
+     "rate_wall": 4.6599,
+     "to_utc": "2026-11-15T09:29:02.10Z"
+    },
+    {
+     "dmono_s": 4500.0,
+     "dslot": 20943,
+     "dwall_s": 4500.1,
+     "from_utc": "2026-11-15T16:22:02.08Z",
+     "intervals": 75,
+     "rate_mono": 4.654,
+     "rate_wall": 4.6539,
+     "to_utc": "2026-11-15T17:37:02.14Z"
+    }
+   ]
+  },
+  "perf_samples": {
+   "definition": "getRecentPerformanceSamples (limit 1) every 30 min: the newest 60-second sample of the serving node; rate = numSlots / samplePeriodSecs (official: \"recent 60-second performance samples ... the number of transactions and slots recorded in that time window\")",
+   "numSlots": {
+    "mad": 2.5,
+    "max": 284,
+    "median": 280.0,
+    "min": 274,
+    "n": 24,
+    "p01": 274,
+    "p05": 274,
+    "p95": 283,
+    "p99": 284
+   },
+   "rate": {
+    "mad": 0.0417,
+    "max": 4.7333,
+    "median": 4.6667,
+    "min": 4.5667,
+    "n": 24,
+    "p01": 4.5667,
+    "p05": 4.5667,
+    "p95": 4.7167,
+    "p99": 4.7333
+   },
+   "records_valid": 24,
+   "rows": [
+    {
+     "numSlots": 282,
+     "rate": 4.7,
+     "recv_utc": "2026-11-15T05:47:40.03Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469617535
+    },
+    {
+     "numSlots": 281,
+     "rate": 4.6833,
+     "recv_utc": "2026-11-15T06:17:40.03Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469625925
+    },
+    {
+     "numSlots": 278,
+     "rate": 4.6333,
+     "recv_utc": "2026-11-15T06:47:40.29Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469634297
+    },
+    {
+     "numSlots": 279,
+     "rate": 4.65,
+     "recv_utc": "2026-11-15T07:17:40.20Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469642681
+    },
+    {
+     "numSlots": 283,
+     "rate": 4.7167,
+     "recv_utc": "2026-11-15T07:47:40.08Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469651060
+    },
+    {
+     "numSlots": 280,
+     "rate": 4.6667,
+     "recv_utc": "2026-11-15T08:17:40.08Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469659372
+    },
+    {
+     "numSlots": 277,
+     "rate": 4.6167,
+     "recv_utc": "2026-11-15T08:47:40.03Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469667848
+    },
+    {
+     "numSlots": 277,
+     "rate": 4.6167,
+     "recv_utc": "2026-11-15T09:17:40.39Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469676217
+    },
+    {
+     "numSlots": 282,
+     "rate": 4.7,
+     "recv_utc": "2026-11-15T10:00:29.68Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469688153
+    },
+    {
+     "numSlots": 274,
+     "rate": 4.5667,
+     "recv_utc": "2026-11-15T10:31:23.15Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469696890
+    },
+    {
+     "numSlots": 276,
+     "rate": 4.6,
+     "recv_utc": "2026-11-15T11:02:21.00Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469705431
+    },
+    {
+     "numSlots": 280,
+     "rate": 4.6667,
+     "recv_utc": "2026-11-15T11:17:46.35Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469709616
+    },
+    {
+     "numSlots": 284,
+     "rate": 4.7333,
+     "recv_utc": "2026-11-15T11:59:57.16Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469721416
+    },
+    {
+     "numSlots": 280,
+     "rate": 4.6667,
+     "recv_utc": "2026-11-15T12:30:10.22Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469729982
+    },
+    {
+     "numSlots": 283,
+     "rate": 4.7167,
+     "recv_utc": "2026-11-15T13:00:56.77Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469738373
+    },
+    {
+     "numSlots": 277,
+     "rate": 4.6167,
+     "recv_utc": "2026-11-15T13:31:10.26Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469747049
+    },
+    {
+     "numSlots": 280,
+     "rate": 4.6667,
+     "recv_utc": "2026-11-15T14:17:40.07Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469759890
+    },
+    {
+     "numSlots": 281,
+     "rate": 4.6833,
+     "recv_utc": "2026-11-15T14:47:40.27Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469768307
+    },
+    {
+     "numSlots": 274,
+     "rate": 4.5667,
+     "recv_utc": "2026-11-15T15:18:38.35Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469776941
+    },
+    {
+     "numSlots": 275,
+     "rate": 4.5833,
+     "recv_utc": "2026-11-15T15:48:33.83Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469785301
+    },
+    {
+     "numSlots": 275,
+     "rate": 4.5833,
+     "recv_utc": "2026-11-15T16:21:39.91Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469794617
+    },
+    {
+     "numSlots": 280,
+     "rate": 4.6667,
+     "recv_utc": "2026-11-15T16:47:40.07Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469801903
+    },
+    {
+     "numSlots": 281,
+     "rate": 4.6833,
+     "recv_utc": "2026-11-15T17:17:40.03Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469810254
+    },
+    {
+     "numSlots": 277,
+     "rate": 4.6167,
+     "recv_utc": "2026-11-15T17:48:43.77Z",
+     "samplePeriodSecs": 60,
+     "sample_slot": 469818902
+    }
+   ],
+   "samplePeriodSecs_values": [
+    60
+   ]
+  },
+  "rule_v1_design_check": {
+   "band_at_60s_slots_per_s": [
+    4.2418,
+    5.0752
+   ],
+   "definition": "proposed clock-coverage-calibration-rule-v1 interval guard: for consecutive valid state samples with max(dmono, dwall) >= 30 s, require |dslot - r_ref x dt| <= max(25 slots, 5% of r_ref x dt) on both the monotonic and the wall base; r_ref = the diagnostic reference median; the existing 2-s wall-versus-monotonic guard shown alongside",
+   "healthy_intervals": 325,
+   "healthy_tripped": 0,
+   "r_ref": 4.6585,
+   "suspended_eligible": 41,
+   "suspended_eligible_under_2_0_1_rule_dmono_ge_30s": 8,
+   "suspended_intervals": 42,
+   "suspended_missed_by_both": 0,
+   "suspended_tripped_either": 42,
+   "suspended_tripped_slot_rule": 41,
+   "suspended_tripped_wall_mono_guard": 42
+  },
+  "since_official_200ms_activation": {
+   "first": {
+    "rate": 4.6511,
+    "slot": 469609616,
+    "utc": "2026-11-15T05:19:02.29Z"
+   },
+   "last": {
+    "rate": 4.6512,
+    "slot": 469822413,
+    "utc": "2026-11-15T18:01:02.21Z"
+   },
+   "note": "rate = (slot - 454,896,000) / (receipt time - 2026-10-09T14:35Z); the official time is approximate, and a 30-minute error changes the rate by under 0.06%"
+  },
+  "state_gma": {
+   "first_slot": 469609616,
+   "first_utc": "2026-11-15T05:19:02.29Z",
+   "last_slot": 469822413,
+   "last_utc": "2026-11-15T18:01:02.21Z",
+   "records": 379,
+   "valid_context_slot": 378
+  },
+  "state_intervals": {
+   "awake_gap": {
+    "largest": [],
+    "rate_mono": {
+     "n": 0
+    },
+    "rate_wall": {
+     "n": 0
+    }
+   },
+   "counts": {
+    "awake_gap": 0,
+    "healthy": 325,
+    "other": 10,
+    "suspended": 42
+   },
+   "definition": "consecutive valid getMultipleAccounts (confirmed) context slots; healthy = 50-70 s apart on the wall clock with |wall - monotonic| < 1 s; suspended = wall advanced >= 1 s more than monotonic (the browser monotonic clock stops while the Mac sleeps); awake_gap = > 70 s apart without suspension",
+   "healthy_rate_mono": {
+    "mad": 0.0403,
+    "max": 5.0307,
+    "median": 4.6611,
+    "min": 4.3182,
+    "n": 325,
+    "p01": 4.5033,
+    "p05": 4.5625,
+    "p95": 4.7524,
+    "p99": 4.7861
+   },
+   "healthy_rate_wall": {
+    "mad": 0.0403,
+    "max": 5.0307,
+    "median": 4.6611,
+    "min": 4.3182,
+    "n": 325,
+    "p01": 4.5032,
+    "p05": 4.5625,
+    "p95": 4.7523,
+    "p99": 4.7861
+   },
+   "healthy_residual_slots_vs_median_rate": {
+    "mad": 2.4174,
+    "max": 20.6449,
+    "median": 0.0005,
+    "min": -22.1537,
+    "n": 325,
+    "p01": -9.5003,
+    "p05": -5.9678,
+    "p95": 5.495,
+    "p99": 7.5183
+   },
+   "other": [
+    {
+     "dmono_s": 3.705,
+     "dwall_s": 3.704,
+     "from_utc": "2026-11-15T10:15:58.35Z",
+     "rate_mono": 4.8584,
+     "rate_wall": 4.8596,
+     "to_utc": "2026-11-15T10:16:02.06Z"
+    },
+    {
+     "dmono_s": 9.222,
+     "dwall_s": 9.222,
+     "from_utc": "2026-11-15T10:46:52.86Z",
+     "rate_mono": 4.7713,
+     "rate_wall": 4.7712,
+     "to_utc": "2026-11-15T10:47:02.08Z"
+    },
+    {
+     "dmono_s": 16.591,
+     "dwall_s": 16.589,
+     "from_utc": "2026-11-15T11:17:45.44Z",
+     "rate_mono": 4.822,
+     "rate_wall": 4.8225,
+     "to_utc": "2026-11-15T11:18:02.03Z"
+    },
+    {
+     "dmono_s": 5.135,
+     "dwall_s": 5.132,
+     "from_utc": "2026-11-15T11:59:56.98Z",
+     "rate_mono": 5.0638,
+     "rate_wall": 5.0663,
+     "to_utc": "2026-11-15T12:00:02.12Z"
+    },
+    {
+     "dmono_s": 5.308,
+     "dwall_s": 5.313,
+     "from_utc": "2026-11-15T13:00:56.77Z",
+     "rate_mono": 4.71,
+     "rate_wall": 4.7054,
+     "to_utc": "2026-11-15T13:01:02.09Z"
+    },
+    {
+     "dmono_s": 22.702,
+     "dwall_s": 22.722,
+     "from_utc": "2026-11-15T14:47:39.34Z",
+     "rate_mono": 4.5812,
+     "rate_wall": 4.5771,
+     "to_utc": "2026-11-15T14:48:02.06Z"
+    },
+    {
+     "dmono_s": 2.753,
+     "dwall_s": 2.756,
+     "from_utc": "2026-11-15T16:09:59.31Z",
+     "rate_mono": 5.0859,
+     "rate_wall": 5.0798,
+     "to_utc": "2026-11-15T16:10:02.07Z"
+    },
+    {
+     "dmono_s": 21.771,
+     "dwall_s": 21.773,
+     "from_utc": "2026-11-15T16:21:40.31Z",
+     "rate_mono": 4.7769,
+     "rate_wall": 4.7766,
+     "to_utc": "2026-11-15T16:22:02.08Z"
+    },
+    {
+     "dmono_s": 6.681,
+     "dwall_s": 6.674,
+     "from_utc": "2026-11-15T17:41:55.40Z",
+     "rate_mono": 4.3405,
+     "rate_wall": 4.3452,
+     "to_utc": "2026-11-15T17:42:02.07Z"
+    },
+    {
+     "dmono_s": 36.339,
+     "dwall_s": 36.339,
+     "from_utc": "2026-11-15T18:00:25.87Z",
+     "rate_mono": 4.7056,
+     "rate_wall": 4.7057,
+     "to_utc": "2026-11-15T18:01:02.21Z"
+    }
+   ],
+   "suspended": {
+    "intervals": [
+     {
+      "dmono_s": 52.81,
+      "dwall_s": 68.177,
+      "from_utc": "2026-11-15T09:29:02.10Z",
+      "rate_mono": 5.9837,
+      "rate_wall": 4.635,
+      "to_utc": "2026-11-15T09:30:10.28Z",
+      "wall_minus_mono_s": 15.367
+     },
+     {
+      "dmono_s": 10.743,
+      "dwall_s": 201.633,
+      "from_utc": "2026-11-15T09:30:10.28Z",
+      "rate_mono": 87.5005,
+      "rate_wall": 4.6619,
+      "to_utc": "2026-11-15T09:33:31.91Z",
+      "wall_minus_mono_s": 190.89
+     },
+     {
+      "dmono_s": 23.037,
+      "dwall_s": 44.409,
+      "from_utc": "2026-11-15T09:33:31.91Z",
+      "rate_mono": 8.8989,
+      "rate_wall": 4.6162,
+      "to_utc": "2026-11-15T09:34:16.32Z",
+      "wall_minus_mono_s": 21.372
+     },
+     {
+      "dmono_s": 39.335,
+      "dwall_s": 46.492,
+      "from_utc": "2026-11-15T09:34:16.32Z",
+      "rate_mono": 5.4913,
+      "rate_wall": 4.646,
+      "to_utc": "2026-11-15T09:35:02.82Z",
+      "wall_minus_mono_s": 7.157
+     },
+     {
+      "dmono_s": 53.271,
+      "dwall_s": 59.308,
+      "from_utc": "2026-11-15T09:35:02.82Z",
+      "rate_mono": 5.275,
+      "rate_wall": 4.738,
+      "to_utc": "2026-11-15T09:36:02.12Z",
+      "wall_minus_mono_s": 6.037
+     },
+     {
+      "dmono_s": 50.637,
+      "dwall_s": 60.384,
+      "from_utc": "2026-11-15T09:36:02.12Z",
+      "rate_mono": 5.5493,
+      "rate_wall": 4.6536,
+      "to_utc": "2026-11-15T09:37:02.51Z",
+      "wall_minus_mono_s": 9.747
+     },
+     {
+      "dmono_s": 51.269,
+      "dwall_s": 59.616,
+      "from_utc": "2026-11-15T09:37:02.51Z",
+      "rate_mono": 5.2663,
+      "rate_wall": 4.529,
+      "to_utc": "2026-11-15T09:38:02.12Z",
+      "wall_minus_mono_s": 8.347
+     },
+     {
+      "dmono_s": 31.962,
+      "dwall_s": 149.836,
+      "from_utc": "2026-11-15T09:38:02.12Z",
+      "rate_mono": 21.9007,
+      "rate_wall": 4.6718,
+      "to_utc": "2026-11-15T09:40:31.96Z",
+      "wall_minus_mono_s": 117.874
+     },
+     {
+      "dmono_s": 16.189,
+      "dwall_s": 276.28,
+      "from_utc": "2026-11-15T09:40:31.96Z",
+      "rate_mono": 79.4386,
+      "rate_wall": 4.6547,
+      "to_utc": "2026-11-15T09:45:08.24Z",
+      "wall_minus_mono_s": 260.091
+     },
+     {
+      "dmono_s": 14.681,
+      "dwall_s": 920.541,
+      "from_utc": "2026-11-15T09:45:08.24Z",
+      "rate_mono": 292.2184,
+      "rate_wall": 4.6603,
+      "to_utc": "2026-11-15T10:00:28.78Z",
+      "wall_minus_mono_s": 905.86
+     },
+     {
+      "dmono_s": 28.835,
+      "dwall_s": 929.573,
+      "from_utc": "2026-11-15T10:00:28.78Z",
+      "rate_mono": 150.2698,
+      "rate_wall": 4.6613,
+      "to_utc": "2026-11-15T10:15:58.35Z",
+      "wall_minus_mono_s": 900.738
+     },
+     {
+      "dmono_s": 19.003,
+      "dwall_s": 921.585,
+      "from_utc": "2026-11-15T10:16:02.06Z",
+      "rate_mono": 224.5399,
+      "rate_wall": 4.6301,
+      "to_utc": "2026-11-15T10:31:23.64Z",
+      "wall_minus_mono_s": 902.582
+     },
+     {
+      "dmono_s": 29.43,
+      "dwall_s": 929.219,
+      "from_utc": "2026-11-15T10:31:23.64Z",
+      "rate_mono": 146.4127,
+      "rate_wall": 4.6372,
+      "to_utc": "2026-11-15T10:46:52.86Z",
+      "wall_minus_mono_s": 899.788
+     },
+     {
+      "dmono_s": 19.814,
+      "dwall_s": 918.943,
+      "from_utc": "2026-11-15T10:47:02.08Z",
+      "rate_mono": 215.3473,
+      "rate_wall": 4.6434,
+      "to_utc": "2026-11-15T11:02:21.03Z",
+      "wall_minus_mono_s": 899.129
+     },
+     {
+      "dmono_s": 23.128,
+      "dwall_s": 924.412,
+      "from_utc": "2026-11-15T11:02:21.03Z",
+      "rate_mono": 185.9226,
+      "rate_wall": 4.6516,
+      "to_utc": "2026-11-15T11:17:45.44Z",
+      "wall_minus_mono_s": 901.284
+     },
+     {
+      "dmono_s": 6.661,
+      "dwall_s": 668.272,
+      "from_utc": "2026-11-15T11:18:02.03Z",
+      "rate_mono": 464.9243,
+      "rate_wall": 4.6343,
+      "to_utc": "2026-11-15T11:29:10.30Z",
+      "wall_minus_mono_s": 661.611
+     },
+     {
+      "dmono_s": 23.069,
+      "dwall_s": 923.275,
+      "from_utc": "2026-11-15T11:29:10.30Z",
+      "rate_mono": 186.3965,
+      "rate_wall": 4.6573,
+      "to_utc": "2026-11-15T11:44:33.57Z",
+      "wall_minus_mono_s": 900.206
+     },
+     {
+      "dmono_s": 22.998,
+      "dwall_s": 923.41,
+      "from_utc": "2026-11-15T11:44:33.57Z",
+      "rate_mono": 185.7545,
+      "rate_wall": 4.6263,
+      "to_utc": "2026-11-15T11:59:56.98Z",
+      "wall_minus_mono_s": 900.412
+     },
+     {
+      "dmono_s": 19.111,
+      "dwall_s": 918.195,
+      "from_utc": "2026-11-15T12:00:02.12Z",
+      "rate_mono": 224.0036,
+      "rate_wall": 4.6624,
+      "to_utc": "2026-11-15T12:15:20.31Z",
+      "wall_minus_mono_s": 899.084
+     },
+     {
+      "dmono_s": 23.342,
+      "dwall_s": 889.993,
+      "from_utc": "2026-11-15T12:15:20.31Z",
+      "rate_mono": 177.4033,
+      "rate_wall": 4.6528,
+      "to_utc": "2026-11-15T12:30:10.30Z",
+      "wall_minus_mono_s": 866.651
+     },
+     {
+      "dmono_s": 23.456,
+      "dwall_s": 923.469,
+      "from_utc": "2026-11-15T12:30:10.30Z",
+      "rate_mono": 183.4491,
+      "rate_wall": 4.6596,
+      "to_utc": "2026-11-15T12:45:33.77Z",
+      "wall_minus_mono_s": 900.013
+     },
+     {
+      "dmono_s": 22.986,
+      "dwall_s": 923.001,
+      "from_utc": "2026-11-15T12:45:33.77Z",
+      "rate_mono": 187.6392,
+      "rate_wall": 4.6728,
+      "to_utc": "2026-11-15T13:00:56.77Z",
+      "wall_minus_mono_s": 900.015
+     },
+     {
+      "dmono_s": 18.655,
+      "dwall_s": 920.574,
+      "from_utc": "2026-11-15T13:01:02.09Z",
+      "rate_mono": 229.3706,
+      "rate_wall": 4.6482,
+      "to_utc": "2026-11-15T13:16:22.66Z",
+      "wall_minus_mono_s": 901.919
+     },
+     {
+      "dmono_s": 29.071,
+      "dwall_s": 887.801,
+      "from_utc": "2026-11-15T13:16:22.66Z",
+      "rate_mono": 142.6488,
+      "rate_wall": 4.6711,
+      "to_utc": "2026-11-15T13:31:10.46Z",
+      "wall_minus_mono_s": 858.73
+     },
+     {
+      "dmono_s": 22.918,
+      "dwall_s": 923.313,
+      "from_utc": "2026-11-15T13:31:10.46Z",
+      "rate_mono": 188.28,
+      "rate_wall": 4.6734,
+      "to_utc": "2026-11-15T13:46:33.78Z",
+      "wall_minus_mono_s": 900.395
+     },
+     {
+      "dmono_s": 46.111,
+      "dwall_s": 1848.063,
+      "from_utc": "2026-11-15T13:46:33.78Z",
+      "rate_mono": 186.0278,
+      "rate_wall": 4.6416,
+      "to_utc": "2026-11-15T14:17:21.84Z",
+      "wall_minus_mono_s": 1801.952
+     },
+     {
+      "dmono_s": 24.219,
+      "dwall_s": 889.511,
+      "from_utc": "2026-11-15T14:17:21.84Z",
+      "rate_mono": 172.0536,
+      "rate_wall": 4.6846,
+      "to_utc": "2026-11-15T14:32:11.35Z",
+      "wall_minus_mono_s": 865.292
+     },
+     {
+      "dmono_s": 28.014,
+      "dwall_s": 927.993,
+      "from_utc": "2026-11-15T14:32:11.35Z",
+      "rate_mono": 154.5304,
+      "rate_wall": 4.6649,
+      "to_utc": "2026-11-15T14:47:39.34Z",
+      "wall_minus_mono_s": 899.979
+     },
+     {
+      "dmono_s": 6.588,
+      "dwall_s": 906.363,
+      "from_utc": "2026-11-15T14:48:02.06Z",
+      "rate_mono": 637.2288,
+      "rate_wall": 4.6317,
+      "to_utc": "2026-11-15T15:03:08.43Z",
+      "wall_minus_mono_s": 899.775
+     },
+     {
+      "dmono_s": 28.913,
+      "dwall_s": 930.573,
+      "from_utc": "2026-11-15T15:03:08.43Z",
+      "rate_mono": 149.8267,
+      "rate_wall": 4.6552,
+      "to_utc": "2026-11-15T15:18:39.00Z",
+      "wall_minus_mono_s": 901.66
+     },
+     {
+      "dmono_s": 22.65,
+      "dwall_s": 871.432,
+      "from_utc": "2026-11-15T15:18:39.00Z",
+      "rate_mono": 178.4563,
+      "rate_wall": 4.6383,
+      "to_utc": "2026-11-15T15:33:10.43Z",
+      "wall_minus_mono_s": 848.782
+     },
+     {
+      "dmono_s": 22.964,
+      "dwall_s": 923.282,
+      "from_utc": "2026-11-15T15:33:10.43Z",
+      "rate_mono": 186.5118,
+      "rate_wall": 4.6389,
+      "to_utc": "2026-11-15T15:48:33.71Z",
+      "wall_minus_mono_s": 900.318
+     },
+     {
+      "dmono_s": 22.864,
+      "dwall_s": 361.403,
+      "from_utc": "2026-11-15T15:48:33.71Z",
+      "rate_mono": 73.5651,
+      "rate_wall": 4.6541,
+      "to_utc": "2026-11-15T15:54:35.12Z",
+      "wall_minus_mono_s": 338.539
+     },
+     {
+      "dmono_s": 16.199,
+      "dwall_s": 924.196,
+      "from_utc": "2026-11-15T15:54:35.12Z",
+      "rate_mono": 266.0642,
+      "rate_wall": 4.6635,
+      "to_utc": "2026-11-15T16:09:59.31Z",
+      "wall_minus_mono_s": 907.997
+     },
+     {
+      "dmono_s": 19.578,
+      "dwall_s": 698.239,
+      "from_utc": "2026-11-15T16:10:02.07Z",
+      "rate_mono": 165.0816,
+      "rate_wall": 4.6288,
+      "to_utc": "2026-11-15T16:21:40.31Z",
+      "wall_minus_mono_s": 678.661
+     },
+     {
+      "dmono_s": 36.228,
+      "dwall_s": 293.26,
+      "from_utc": "2026-11-15T17:37:02.14Z",
+      "rate_mono": 37.4576,
+      "rate_wall": 4.6273,
+      "to_utc": "2026-11-15T17:41:55.40Z",
+      "wall_minus_mono_s": 257.032
+     },
+     {
+      "dmono_s": 10.537,
+      "dwall_s": 60.066,
+      "from_utc": "2026-11-15T17:42:02.07Z",
+      "rate_mono": 26.2873,
+      "rate_wall": 4.6116,
+      "to_utc": "2026-11-15T17:43:02.14Z",
+      "wall_minus_mono_s": 49.529
+     },
+     {
+      "dmono_s": 5.877,
+      "dwall_s": 59.984,
+      "from_utc": "2026-11-15T17:43:02.14Z",
+      "rate_mono": 47.474,
+      "rate_wall": 4.6512,
+      "to_utc": "2026-11-15T17:44:02.12Z",
+      "wall_minus_mono_s": 54.107
+     },
+     {
+      "dmono_s": 14.662,
+      "dwall_s": 130.242,
+      "from_utc": "2026-11-15T17:44:02.12Z",
+      "rate_mono": 41.0591,
+      "rate_wall": 4.6222,
+      "to_utc": "2026-11-15T17:46:12.36Z",
+      "wall_minus_mono_s": 115.58
+     },
+     {
+      "dmono_s": 15.175,
+      "dwall_s": 150.592,
+      "from_utc": "2026-11-15T17:46:12.36Z",
+      "rate_mono": 46.1279,
+      "rate_wall": 4.6483,
+      "to_utc": "2026-11-15T17:48:42.96Z",
+      "wall_minus_mono_s": 135.417
+     },
+     {
+      "dmono_s": 14.443,
+      "dwall_s": 19.174,
+      "from_utc": "2026-11-15T17:48:42.96Z",
+      "rate_mono": 6.093,
+      "rate_wall": 4.5895,
+      "to_utc": "2026-11-15T17:49:02.13Z",
+      "wall_minus_mono_s": 4.731
+     },
+     {
+      "dmono_s": 11.408,
+      "dwall_s": 683.737,
+      "from_utc": "2026-11-15T17:49:02.13Z",
+      "rate_mono": 278.501,
+      "rate_wall": 4.6465,
+      "to_utc": "2026-11-15T18:00:25.87Z",
+      "wall_minus_mono_s": 672.329
+     }
+    ],
+    "rate_mono": {
+     "mad": 70.935,
+     "max": 637.2288,
+     "median": 159.806,
+     "min": 5.2663,
+     "n": 42,
+     "p01": 5.2663,
+     "p05": 5.4913,
+     "p95": 292.2184,
+     "p99": 637.2288
+    },
+    "rate_wall": {
+     "mad": 0.0126,
+     "max": 4.738,
+     "median": 4.6498,
+     "min": 4.529,
+     "n": 42,
+     "p01": 4.529,
+     "p05": 4.6116,
+     "p95": 4.6734,
+     "p99": 4.738
+    },
+    "total_wall_minus_mono_s_all_intervals": 25067.0,
+    "wall_minus_mono_s": {
+     "mad": 44.9175,
+     "max": 1801.952,
+     "median": 862.011,
+     "min": 4.731,
+     "n": 42,
+     "p01": 4.731,
+     "p05": 7.157,
+     "p95": 905.86,
+     "p99": 1801.952
+    }
+   }
+  }
+ },
+ "thresholds": {
+  "agree_rel": 0.05,
+  "clock_min_dt_s": 300,
+  "healthy": {
+   "abs_wall_minus_mono_max_s": 1.0,
+   "dwall_max_s": 70.0,
+   "dwall_min_s": 50.0
+  },
+  "run_min_intervals": 10,
+  "suspended_min_s": 1.0
+ },
+ "version": "timing-diagnostic-001"
+}

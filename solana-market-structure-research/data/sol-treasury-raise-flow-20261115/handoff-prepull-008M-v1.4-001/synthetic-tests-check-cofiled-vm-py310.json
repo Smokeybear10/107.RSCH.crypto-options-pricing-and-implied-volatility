@@ -1,0 +1,87 @@
+{
+ "all_pass": true,
+ "check_sha256": "c056ba31ab5ea3a77032c0aab4285058f957d4dae6179ad735856a168eb916c3",
+ "checks": {
+  "clean_cofiling_listed_once_and_clear": true,
+  "every_mutant_caught": true,
+  "every_world_reaches_its_path": true,
+  "statuses_as_expected": true,
+  "unfetched_coregistrant_not_listed": true
+ },
+ "expected": {
+  "W1_A": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+  "W1_B2": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+  "W3_B": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+  "W4_with_X": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+  "W5_backdated": "STAGE_NOT_ACCEPTED",
+  "before_older_page_end": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+  "cofiled_clean": "N1_CLEAR",
+  "single_cik": "N1_NOT_APPLICABLE"
+ },
+ "got": {
+  "W1_A": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+  "W1_B2": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+  "W3_B": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+  "W4_with_X": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+  "W5_backdated": "STAGE_NOT_ACCEPTED",
+  "before_older_page_end": "DATA_GATE_N1_COFILED_PRIMARY_ISSUERS",
+  "cofiled_clean": "N1_CLEAR",
+  "single_cik": "N1_NOT_APPLICABLE"
+ },
+ "metadata_status": {
+  "W1_A": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+  "W1_B2": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+  "W3_B": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+  "W4_with_X": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+  "W5_backdated": "DATA_GATE_SUBMISSIONS_DISAGREE",
+  "before_older_page_end": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+  "cofiled_clean": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY",
+  "single_cik": "METADATA_ACCEPTED_ASSUMED_LAG_SCREEN_ONLY"
+ },
+ "mutants": {
+  "conflict_rows_exempt": {
+   "differs_from_expected": [
+    "W1_A",
+    "W4_with_X"
+   ]
+  },
+  "coverage_unchecked": {
+   "differs_from_expected": [
+    "before_older_page_end"
+   ]
+  },
+  "older_page_end_ignored": {
+   "differs_from_expected": [
+    "before_older_page_end"
+   ]
+  },
+  "one_fetched_cik_enough": {
+   "differs_from_expected": [
+    "single_cik"
+   ]
+  },
+  "rows_unchecked": {
+   "differs_from_expected": [
+    "W1_A",
+    "W4_with_X"
+   ]
+  }
+ },
+ "p008m_sha256": "a77716f6ee404eeed70eca7469f2ee83d6be3aca176dbf9074e3ed390440879a",
+ "reach": {
+  "W1_A": true,
+  "W1_B2": true,
+  "W3_B": true,
+  "W4_with_X": true,
+  "W5_backdated": true,
+  "before_older_page_end": true,
+  "cofiled_clean": true,
+  "single_cik": true
+ },
+ "runtime": {
+  "machine": "aarch64",
+  "python": "3.10.12",
+  "system": "Linux"
+ },
+ "what": "fixtures for check_cofiled_008m.py (pre-pull rule R2); synthetic only"
+}

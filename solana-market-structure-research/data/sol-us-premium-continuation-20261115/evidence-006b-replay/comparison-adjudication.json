@@ -1,0 +1,65 @@
+{
+  "additional_rounded_descriptive_mismatches": 30,
+  "all_additional_mismatches_equal_original_when_rounded_to_two_decimals": true,
+  "core_checks": 10645,
+  "core_groups": {
+    "JS_identity": {
+      "checks": 2,
+      "mismatches": 0
+    },
+    "Python_hourly": {
+      "checks": 360,
+      "mismatches": 0
+    },
+    "ZIP_metadata": {
+      "checks": 70,
+      "mismatches": 0
+    },
+    "all_cash_fields": {
+      "checks": 140,
+      "mismatches": 0
+    },
+    "baseline_tables": {
+      "checks": 1128,
+      "mismatches": 0
+    },
+    "benchmark": {
+      "checks": 95,
+      "mismatches": 0
+    },
+    "data_gates": {
+      "checks": 49,
+      "mismatches": 0
+    },
+    "frozen_compare": {
+      "checks": 3,
+      "mismatches": 0
+    },
+    "input_identity": {
+      "checks": 188,
+      "mismatches": 0
+    },
+    "original_reports": {
+      "checks": 122,
+      "mismatches": 0
+    },
+    "selected_trades": {
+      "checks": 6162,
+      "mismatches": 0
+    },
+    "trade_prices": {
+      "checks": 2306,
+      "mismatches": 0
+    },
+    "training": {
+      "checks": 20,
+      "mismatches": 0
+    }
+  },
+  "core_mismatch_count": 0,
+  "explanation": "The optional signal-descriptive group compared full-precision P6.describe values to original results rounded to two decimals. The strict 1e-6 comparison correctly records those display differences. All requested core quantities match at the original strict tolerance; these reporting differences are not trading-rule or outcome differences.",
+  "initial_comparison_accepted": false,
+  "initial_comparison_report_preserved": true,
+  "original_tolerance_unchanged": "abs(reference-replay)<=1e-6*max(1,abs(reference)); booleans/counts/indices/strings/keys/lengths exact",
+  "scope": "Reporting precision adjudication only; no statistical criterion, outcome, numerical tolerance or original result is changed."
+}

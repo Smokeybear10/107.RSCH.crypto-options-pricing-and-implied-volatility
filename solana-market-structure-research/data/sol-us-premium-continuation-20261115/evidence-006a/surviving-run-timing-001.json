@@ -1,0 +1,16 @@
+{
+ "what": "The only per-run timing evidence that survives for the protocol-006 retrieval: values returned by the live browser tool calls during the run (2026-11-15), transcribed from those outputs. Per-request start/end times existed only in browser page memory (P6.state.receipts) and were lost when the tab was closed after the run.",
+ "first_request_start_utc": "2026-11-15T22:35:03.090Z",
+ "last_response_end_utc": "2026-11-15T22:37:50.747Z",
+ "elapsed_from_first_request_start_s": 167.657,
+ "batches": [
+  {"call": 1, "requests_done_cumulative": 12, "bytes_cumulative": 453228, "elapsed_s_at_return": null, "note": "elapsed not reported by this call"},
+  {"call": 2, "requests_done_cumulative": 34, "bytes_cumulative": 1371330, "elapsed_s_at_return": 44.882},
+  {"call": 3, "requests_done_cumulative": 39, "bytes_cumulative": 1454274, "elapsed_s_at_return": 57.576},
+  {"call": 4, "requests_done_cumulative": 65, "bytes_cumulative": 1873727, "elapsed_s_at_return": 93.266},
+  {"call": 5, "requests_done_cumulative": 92, "bytes_cumulative": 2308816, "elapsed_s_at_return": 130.336},
+  {"call": 6, "requests_done_cumulative": 119, "bytes_cumulative": 2741031, "elapsed_s_at_return": 167.657, "all_200": true}
+ ],
+ "implied_mean_spacing_s": 1.42,
+ "limits": "Batch-level only. Consistent with the frozen >=1.1 s sequential pacing on average, but individual request spacing, start/end times and the absence of overlap cannot be audited from these values."
+}
