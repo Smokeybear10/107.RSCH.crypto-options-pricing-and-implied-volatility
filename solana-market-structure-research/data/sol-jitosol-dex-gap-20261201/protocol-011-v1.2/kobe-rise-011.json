@@ -1,0 +1,31 @@
+{
+ "all_history": {
+  "largest_rise_bp_over_1_snapshot": 8.95,
+  "largest_rise_bp_over_2_snapshots": 8.29,
+  "rise_7d_bp_max": 25.17,
+  "rise_7d_bp_min": 7.48,
+  "spans": 1278
+ },
+ "files_with_ratios": 97,
+ "first": "2022-11-16T23:01:55Z",
+ "from_2025_06_15": {
+  "largest_rise_bp_over_1_snapshot": 3.9,
+  "largest_rise_bp_over_2_snapshots": 7.39,
+  "rise_7d_bp_max": 15.28,
+  "rise_7d_bp_min": 8.3,
+  "spans": 357
+ },
+ "from_2026_01_01": {
+  "largest_rise_bp_over_1_snapshot": 3.27,
+  "largest_rise_bp_over_2_snapshots": 6.21,
+  "rise_7d_bp_max": 12.79,
+  "rise_7d_bp_min": 8.3,
+  "spans": 157
+ },
+ "last": "2026-06-14T23:09:40Z",
+ "snapshots": 1296,
+ "source": "study 009 capture (capture-009-v1.6)",
+ "source_record_sha256": "6ddfeee079865a8df9815620d8dc2285e5210ba0c627955227d7611379099c4b",
+ "what": "Kobe JitoSOL/SOL ratio before the protocol 011 window only",
+ "window_start": "2026-06-15T00:00:00Z"
+}

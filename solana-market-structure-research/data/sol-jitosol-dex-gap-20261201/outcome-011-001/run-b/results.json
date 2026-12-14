@@ -1,0 +1,335 @@
+{
+ "benchmark_jitosol_multiple": 1.018311048,
+ "capture": {
+  "capture_record": {
+   "bytes": 1219261,
+   "reads": 25,
+   "reason": "COMPLETED",
+   "retries": 0,
+   "sha256": "74f44764976d68c90e59ee480c8071cc9db11caa5e49c20304ca6c27fdd44ff9",
+   "utc": "2026-12-14T19:00:55.053368+00:00"
+  },
+  "list_sha256": "8ecb350b1b273f0bd2dbe3a1fc88f875ffc62a480878c38a920016533ce0b025",
+  "receipts": 25
+ },
+ "code_sha256": "419fad8fbb9df0e85b8585a15ce97c14d3505d2ba1b63bd26d2b7051b36fd1f4",
+ "decision": {
+  "D": "NOT SUPPORTED",
+  "P": "NOT SUPPORTED"
+ },
+ "descriptive": {
+  "D": {
+   "best_pool_price": {
+    "excess_annual": -0.06754426581,
+    "mean_g": -0.001317781755,
+    "n": 6
+   },
+   "cost_0": {
+    "excess_annual": -0.0475323191,
+    "mean_g": null,
+    "n": 0
+   },
+   "entry_delay_3h": {
+    "excess_annual": -0.0475323191,
+    "mean_g": null,
+    "n": 0
+   },
+   "lock_168h": {
+    "excess_annual": -0.0475323191,
+    "mean_g": null,
+    "n": 0
+   },
+   "no_entry_delay": {
+    "excess_annual": -0.0475323191,
+    "mean_g": null,
+    "n": 0
+   },
+   "raw_median_close": {
+    "excess_annual": -0.0475323191,
+    "mean_g": null,
+    "n": 0
+   },
+   "theta_10_bp": {
+    "excess_annual": -0.05097588254,
+    "mean_g": -0.0006744102626,
+    "missed": 0,
+    "n": 2
+   },
+   "theta_15_bp": {
+    "excess_annual": -0.04720502709,
+    "mean_g": 0.0001280219361,
+    "missed": 0,
+    "n": 1
+   },
+   "theta_50_bp": {
+    "excess_annual": -0.0475323191,
+    "mean_g": null,
+    "missed": 0,
+    "n": 0
+   },
+   "weekly_block_ci95": [
+    null,
+    null
+   ]
+  },
+  "P": {
+   "best_pool_price": {
+    "excess_annual": -0.04663760302,
+    "mean_g": -0.001975297231,
+    "n": 9
+   },
+   "cooldown_1h": {
+    "excess_annual": 0.0,
+    "mean_g": null,
+    "n": 0
+   },
+   "cost_0": {
+    "excess_annual": 0.0,
+    "mean_g": null,
+    "n": 0
+   },
+   "entry_delay_3h": {
+    "excess_annual": 0.0,
+    "mean_g": null,
+    "n": 0
+   },
+   "no_entry_delay": {
+    "excess_annual": 0.0,
+    "mean_g": null,
+    "n": 0
+   },
+   "raw_median_close": {
+    "excess_annual": 0.0,
+    "mean_g": null,
+    "n": 0
+   },
+   "theta_10_bp": {
+    "excess_annual": 0.0,
+    "mean_g": null,
+    "missed": 0,
+    "n": 0
+   },
+   "theta_15_bp": {
+    "excess_annual": 0.0,
+    "mean_g": null,
+    "missed": 0,
+    "n": 0
+   },
+   "theta_50_bp": {
+    "excess_annual": 0.0,
+    "mean_g": null,
+    "missed": 0,
+    "n": 0
+   },
+   "weekly_block_ci95": [
+    null,
+    null
+   ]
+  },
+  "hours_d_price_below_r_lo_by_theta": 0,
+  "hours_p_price_above_r_hi_by_theta": 0,
+  "raw_median_over_r_lo_minus_1_quantiles": {
+   "p01": -0.001278549081,
+   "p05": -0.001007298765,
+   "p50": -0.0006245572512,
+   "p95": -8.889217417e-05,
+   "p99": 3.882229846e-05
+  }
+ },
+ "design": {
+  "active_min": 0.5,
+  "agree_min_hours": 100,
+  "bootstrap": {
+   "interval": "sorted[floor(q*(R-1)+0.5)], q = 0.025, 0.975",
+   "prng": "mulberry32",
+   "reps": 10000,
+   "resample": "trades, iid",
+   "seed": 20261201
+  },
+  "capture_by": "2026-12-18T00:00:00Z",
+  "chain_band": [
+   -0.0001,
+   0.0007
+  ],
+  "cool_p_h": 24,
+  "cost": 0.001,
+  "cost_stress": 0.0025,
+  "coverage_min": 0.95,
+  "deposit_fee": 0.0,
+  "entry_wait_max_h": 6,
+  "fees": [
+   0.0001,
+   0.0001,
+   0.0001
+  ],
+  "hurdle_annual": 0.01,
+  "kobe_rise_7d_band": [
+   0.0002,
+   0.002
+  ],
+  "kobe_rise_stale_h": 49,
+  "lock_h": 72,
+  "n_min": 15,
+  "pool_agree_max": 0.002,
+  "pool_orient_max": 0.02,
+  "pools_hour_min": 2,
+  "pools_used_min": 2,
+  "price": "each used pool close moved by 2 x its fee to the trader side; median of 3, less favourable of 2, none of 1",
+  "priced_min": 0.8,
+  "theta": 0.0025,
+  "top_drop": 3,
+  "week_priced_min": 0.5,
+  "window": [
+   "2026-07-01T00:00:00Z",
+   "2026-11-14T00:00:00Z"
+  ],
+  "withdraw_fee": 0.001
+ },
+ "gates": {
+  "A": {
+   "n_problems": 0,
+   "pass": true,
+   "problems": []
+  },
+  "B": {
+   "n_problems": 0,
+   "pass": true,
+   "problems": [],
+   "stats": {
+    "candles_per_pool": [
+     3258,
+     2786,
+     3172
+    ],
+    "coverage": 1.0,
+    "fair_value_level": {
+     "chain_over_last_kobe_minus_1": 7.088329923e-12,
+     "chain_rate": 1.31672738,
+     "kobe_rise_7d": [
+      0.0005671624552,
+      0.001173049668
+     ],
+     "kobe_rise_spans": 166
+    },
+    "hours_with_a_trade": 3264,
+    "hours_with_price": 3238,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 174,
+    "lowest_weekly_priced_share": 0.9285714286,
+    "pools": [
+     {
+      "agreement_median_abs": 7.170537086e-05,
+      "candles": 3258,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0006288833002,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3236,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 7.895030896e-05,
+      "candles": 2786,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0006354960379,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 2784,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 6.468104217e-05,
+      "candles": 3172,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0006289518521,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3170,
+      "used": true
+     }
+    ],
+    "priced_share": 0.9920343137,
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   }
+  }
+ },
+ "legs": {
+  "D": {
+   "criteria": {
+    "C1": false,
+    "C2": false,
+    "C3": false,
+    "C4": false,
+    "C5": false,
+    "C6": false
+   },
+   "stats": {
+    "ci95": [
+     null,
+     null
+    ],
+    "excess_annual": -0.0475323191,
+    "excess_annual_stress": -0.0475323191,
+    "mean_g": null,
+    "mean_g_stress": null,
+    "mean_g_without_top3": null,
+    "median_g": null,
+    "missed_signals": 0,
+    "n": 0,
+    "n_halves": [
+     0,
+     0
+    ],
+    "sum_g_halves": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "P": {
+   "criteria": {
+    "C1": false,
+    "C2": false,
+    "C3": false,
+    "C4": false,
+    "C5": true,
+    "C6": false
+   },
+   "stats": {
+    "ci95": [
+     null,
+     null
+    ],
+    "excess_annual": 0.0,
+    "excess_annual_stress": 0.0,
+    "mean_g": null,
+    "mean_g_stress": null,
+    "mean_g_without_top3": null,
+    "median_g": null,
+    "missed_signals": 0,
+    "n": 0,
+    "n_halves": [
+     0,
+     0
+    ],
+    "sum_g_halves": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "outputs_sha256": {
+  "trades-D.csv": "9063d46485e326354ac4c9b81b367b3ce1afb3557325d47a6fbee5306fe49842",
+  "trades-P.csv": "9063d46485e326354ac4c9b81b367b3ce1afb3557325d47a6fbee5306fe49842"
+ },
+ "pins": {
+  "list": "8ecb350b1b273f0bd2dbe3a1fc88f875ffc62a480878c38a920016533ce0b025",
+  "record": "74f44764976d68c90e59ee480c8071cc9db11caa5e49c20304ca6c27fdd44ff9"
+ },
+ "protocol": "011 v1.2",
+ "qualification": "An edge is claimed only for a leg that is SUPPORTED, and only provisionally: hourly closes are trade prices, not quotes; the base cost, the 72 h lock and the absence of a SOL deposit fee are assumptions; the window is the free six months; and a later, separately frozen, unused window must confirm it before any money is used.",
+ "results_canonical_sha256": "2f3a2364e5c65b41dc8cb597a099acc4c5ebc6f36f89acbb169367bcbd6c171a",
+ "version": "p011-1.2"
+}

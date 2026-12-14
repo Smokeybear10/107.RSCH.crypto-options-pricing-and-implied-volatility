@@ -1,0 +1,5129 @@
+{
+ "all_pass": true,
+ "capture_sha256": "469e3ead5144e8983773fde5153fdc83af09393d20c654a1e2b8decc92bf5dce",
+ "cases": {
+  "base_d_supported": {
+   "D": {
+    "C": {
+     "C1": true,
+     "C2": true,
+     "C3": true,
+     "C4": true,
+     "C5": true,
+     "C6": true
+    },
+    "stats": {
+     "ci95": [
+      0.003786160471,
+      0.003828262828
+     ],
+     "excess_annual": 0.2382860732,
+     "excess_annual_stress": 0.1277680413,
+     "mean_g": 0.00380816118,
+     "mean_g_stress": 0.002306203832,
+     "mean_g_without_top3": 0.003799244136,
+     "median_g": 0.003831729463,
+     "missed_signals": 0,
+     "n": 26,
+     "n_halves": [
+      14,
+      12
+     ],
+     "sum_g_halves": [
+      0.05341348682,
+      0.04559870387
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.00986784,
+   "capture_exit": 0,
+   "decision": {
+    "D": "SUPPORTED (provisional)",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": 0.2410668676,
+      "mean_g": 0.003844227704,
+      "n": 26
+     },
+     "cost_0": {
+      "excess_annual": 0.318020828,
+      "mean_g": 0.004811969341,
+      "n": 26
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.2362572624,
+      "mean_g": 0.003781799476,
+      "n": 26
+     },
+     "lock_168h": {
+      "excess_annual": 0.1002212041,
+      "mean_g": 0.003822211833,
+      "n": 13
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.2375926544,
+      "mean_g": 0.003799156289,
+      "n": 26
+     },
+     "raw_median_close": {
+      "excess_annual": 0.2538437311,
+      "mean_g": 0.004008922812,
+      "n": 26
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.06998121096,
+      "mean_g": 0.001190891296,
+      "missed": 0,
+      "n": 32
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.2001823826,
+      "mean_g": 0.003306765052,
+      "missed": 0,
+      "n": 26
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.2382860732,
+      "mean_g": 0.00380816118,
+      "missed": 0,
+      "n": 26
+     },
+     "weekly_block_ci95": [
+      0.003784757883,
+      0.003828690814
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": -0.000931199268,
+      "mean_g": -0.0003878925084,
+      "missed": 0,
+      "n": 1
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 208,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.006028959098,
+     "p05": -0.005858422549,
+     "p50": -0.0004618066219,
+     "p95": 0.0003764256289,
+     "p99": 0.0006813416209
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3648,
+     3648
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.226367468e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004981790054,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.214653184e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005026407849,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.190562801e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004998952635,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3648,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "ds_store": {
+   "D": {
+    "C": {
+     "C1": true,
+     "C2": true,
+     "C3": true,
+     "C4": true,
+     "C5": true,
+     "C6": true
+    },
+    "stats": {
+     "ci95": [
+      0.003786160471,
+      0.003828262828
+     ],
+     "excess_annual": 0.2382860732,
+     "excess_annual_stress": 0.1277680413,
+     "mean_g": 0.00380816118,
+     "mean_g_stress": 0.002306203832,
+     "mean_g_without_top3": 0.003799244136,
+     "median_g": 0.003831729463,
+     "missed_signals": 0,
+     "n": 26,
+     "n_halves": [
+      14,
+      12
+     ],
+     "sum_g_halves": [
+      0.05341348682,
+      0.04559870387
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.00986784,
+   "decision": {
+    "D": "SUPPORTED (provisional)",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": 0.2410668676,
+      "mean_g": 0.003844227704,
+      "n": 26
+     },
+     "cost_0": {
+      "excess_annual": 0.318020828,
+      "mean_g": 0.004811969341,
+      "n": 26
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.2362572624,
+      "mean_g": 0.003781799476,
+      "n": 26
+     },
+     "lock_168h": {
+      "excess_annual": 0.1002212041,
+      "mean_g": 0.003822211833,
+      "n": 13
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.2375926544,
+      "mean_g": 0.003799156289,
+      "n": 26
+     },
+     "raw_median_close": {
+      "excess_annual": 0.2538437311,
+      "mean_g": 0.004008922812,
+      "n": 26
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.06998121096,
+      "mean_g": 0.001190891296,
+      "missed": 0,
+      "n": 32
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.2001823826,
+      "mean_g": 0.003306765052,
+      "missed": 0,
+      "n": 26
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.2382860732,
+      "mean_g": 0.00380816118,
+      "missed": 0,
+      "n": 26
+     },
+     "weekly_block_ci95": [
+      0.003784757883,
+      0.003828690814
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": -0.000931199268,
+      "mean_g": -0.0003878925084,
+      "missed": 0,
+      "n": 1
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 208,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.006028959098,
+     "p05": -0.005858422549,
+     "p50": -0.0004618066219,
+     "p95": 0.0003764256289,
+     "p99": 0.0006813416209
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3648,
+     3648
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.226367468e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004981790054,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.214653184e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005026407849,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.190562801e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004998952635,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3648,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "entry_gaps": {
+   "D": {
+    "C": {
+     "C1": true,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": false,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      -0.001969591036,
+      -0.001674556696
+     ],
+     "excess_annual": -0.09590266029,
+     "excess_annual_stress": -0.1525644774,
+     "mean_g": -0.001816569666,
+     "mean_g_stress": -0.003310110958,
+     "mean_g_without_top3": -0.001892999766,
+     "median_g": -0.001783183015,
+     "missed_signals": 2,
+     "n": 18,
+     "n_halves": [
+      9,
+      9
+     ],
+     "sum_g_halves": [
+      -0.01741679955,
+      -0.01528145443
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.009298629,
+   "capture_exit": 0,
+   "decision": {
+    "D": "NOT SUPPORTED",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": -0.09411148221,
+      "mean_g": -0.001770863212,
+      "n": 18
+     },
+     "cost_0": {
+      "excess_annual": -0.05598777334,
+      "mean_g": -0.0008183862352,
+      "n": 18
+     },
+     "entry_delay_3h": {
+      "excess_annual": -0.1095473066,
+      "mean_g": -0.001951108976,
+      "n": 20
+     },
+     "lock_168h": {
+      "excess_annual": -0.09590266029,
+      "mean_g": -0.001816569666,
+      "n": 18
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.1738945789,
+      "mean_g": 0.003808331307,
+      "n": 20
+     },
+     "raw_median_close": {
+      "excess_annual": -0.08805388513,
+      "mean_g": -0.001616932979,
+      "n": 18
+     },
+     "theta_10_bp": {
+      "excess_annual": -0.1037848872,
+      "mean_g": -0.001298169351,
+      "missed": 1,
+      "n": 28
+     },
+     "theta_15_bp": {
+      "excess_annual": -0.08960681779,
+      "mean_g": -0.001569055186,
+      "missed": 2,
+      "n": 19
+     },
+     "theta_50_bp": {
+      "excess_annual": -0.09590266029,
+      "mean_g": -0.001816569666,
+      "missed": 2,
+      "n": 18
+     },
+     "weekly_block_ci95": [
+      -0.001969591036,
+      -0.001674556696
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 20,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.001561125921,
+     "p05": -0.001150477087,
+     "p50": -0.0003737018805,
+     "p95": 0.0003792364996,
+     "p99": 0.0006532754149
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3626,
+     3626,
+     3626
+    ],
+    "coverage": 0.9939692982,
+    "hours_with_price": 3626,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.123289208e-05,
+      "candles": 3626,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004234697453,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3626,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.158532927e-05,
+      "candles": 3626,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004193778188,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3626,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.198743733e-05,
+      "candles": 3626,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004195714089,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3626,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "extra_file": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "capture record: listed files differ from the files on disk"
+   ]
+  },
+  "few_big": {
+   "D": {
+    "C": {
+     "C1": false,
+     "C2": true,
+     "C3": true,
+     "C4": true,
+     "C5": true,
+     "C6": true
+    },
+    "stats": {
+     "ci95": [
+      0.02860660895,
+      0.02866926011
+     ],
+     "excess_annual": 0.6823438463,
+     "excess_annual_stress": 0.6346398623,
+     "mean_g": 0.02863877913,
+     "mean_g_stress": 0.02709966873,
+     "mean_g_without_top3": 0.0286116135,
+     "median_g": 0.02864316547,
+     "missed_signals": 0,
+     "n": 8,
+     "n_halves": [
+      5,
+      3
+     ],
+     "sum_g_halves": [
+      0.1431409894,
+      0.08596924359
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.009307655,
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (fewer than 15 trades; every other criterion met)",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": 0.683253672,
+      "mean_g": 0.02866773027,
+      "n": 8
+     },
+     "cost_0": {
+      "excess_annual": 0.7149585224,
+      "mean_g": 0.02966741791,
+      "n": 8
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.6814972596,
+      "mean_g": 0.02861182786,
+      "n": 8
+     },
+     "lock_168h": {
+      "excess_annual": 0.6823438463,
+      "mean_g": 0.02863877913,
+      "n": 8
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.6821753542,
+      "mean_g": 0.02863341778,
+      "n": 8
+     },
+     "raw_median_close": {
+      "excess_annual": 0.6888193727,
+      "mean_g": 0.02884450688,
+      "n": 8
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.05201284557,
+      "mean_g": 0.001114271363,
+      "missed": 0,
+      "n": 28
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.5585212326,
+      "mean_g": 0.01514392111,
+      "missed": 0,
+      "n": 13
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.6823438463,
+      "mean_g": 0.02863877913,
+      "missed": 0,
+      "n": 8
+     },
+     "weekly_block_ci95": [
+      0.02860660895,
+      0.02866926011
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 64,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.02997803346,
+     "p05": -0.001310502733,
+     "p50": -0.0004395976588,
+     "p95": 0.0003349888023,
+     "p99": 0.0006220200746
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3648,
+     3648
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.123504029e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004674845456,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 3.977560111e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004678589207,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.022410538e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004729143549,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3648,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "few_small": {
+   "D": {
+    "C": {
+     "C1": false,
+     "C2": true,
+     "C3": true,
+     "C4": false,
+     "C5": false,
+     "C6": true
+    },
+    "stats": {
+     "ci95": [
+      0.00170245394,
+      0.001812866285
+     ],
+     "excess_annual": 0.003317372263,
+     "excess_annual_stress": -0.01809646589,
+     "mean_g": 0.001763713352,
+     "mean_g_stress": 0.0002648150275,
+     "mean_g_without_top3": 0.001707400466,
+     "median_g": 0.001787017712,
+     "missed_signals": 0,
+     "n": 6,
+     "n_halves": [
+      4,
+      2
+     ],
+     "sum_g_halves": [
+      0.007008244687,
+      0.003574035423
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.009236142,
+   "capture_exit": 0,
+   "decision": {
+    "D": "NOT SUPPORTED",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": 0.004271975972,
+      "mean_g": 0.001829837607,
+      "n": 6
+     },
+     "cost_0": {
+      "excess_annual": 0.0178703755,
+      "mean_g": 0.002765477065,
+      "n": 6
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.003753331072,
+      "mean_g": 0.001793917556,
+      "n": 6
+     },
+     "lock_168h": {
+      "excess_annual": 0.003317372263,
+      "mean_g": 0.001763713352,
+      "n": 6
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.003580935284,
+      "mean_g": 0.0017819754,
+      "n": 6
+     },
+     "raw_median_close": {
+      "excess_annual": 0.006212390096,
+      "mean_g": 0.001964066094,
+      "n": 6
+     },
+     "theta_10_bp": {
+      "excess_annual": -0.06801114101,
+      "mean_g": -0.000745286194,
+      "missed": 0,
+      "n": 27
+     },
+     "theta_15_bp": {
+      "excess_annual": -0.0002453870938,
+      "mean_g": 0.001011251323,
+      "missed": 0,
+      "n": 9
+     },
+     "theta_50_bp": {
+      "excess_annual": -0.02183518173,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      0.00170245394,
+      0.001812866285
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 48,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.003941352525,
+     "p05": -0.001307553375,
+     "p50": -0.0005021004678,
+     "p95": 0.0002381661181,
+     "p99": 0.0005801499156
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3648,
+     3648
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.188832583e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005197986272,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.151016756e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005175084675,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.086773195e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005175977196,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3648,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "first_half_only": {
+   "D": {
+    "C": {
+     "C1": true,
+     "C2": true,
+     "C3": false,
+     "C4": true,
+     "C5": true,
+     "C6": true
+    },
+    "stats": {
+     "ci95": [
+      0.003752354215,
+      0.00382014471
+     ],
+     "excess_annual": 0.1718856875,
+     "excess_annual_stress": 0.090570018,
+     "mean_g": 0.00378754428,
+     "mean_g_stress": 0.00228561778,
+     "mean_g_without_top3": 0.003771322076,
+     "median_g": 0.003813997619,
+     "missed_signals": 0,
+     "n": 20,
+     "n_halves": [
+      20,
+      0
+     ],
+     "sum_g_halves": [
+      0.0757508856,
+      0.0
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.009600511,
+   "capture_exit": 0,
+   "decision": {
+    "D": "NOT SUPPORTED",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": 0.1734451011,
+      "mean_g": 0.003815339499,
+      "n": 20
+     },
+     "cost_0": {
+      "excess_annual": 0.2295109255,
+      "mean_g": 0.004791331824,
+      "n": 20
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.1718370675,
+      "mean_g": 0.003786676618,
+      "n": 20
+     },
+     "lock_168h": {
+      "excess_annual": 0.05098331205,
+      "mean_g": 0.00378999348,
+      "n": 8
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.1715396068,
+      "mean_g": 0.003781370507,
+      "n": 20
+     },
+     "raw_median_close": {
+      "excess_annual": 0.1831950548,
+      "mean_g": 0.003988301789,
+      "n": 20
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.05882603679,
+      "mean_g": 0.0009296478195,
+      "missed": 0,
+      "n": 36
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.1454508063,
+      "mean_g": 0.003154073552,
+      "missed": 0,
+      "n": 21
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.1718856875,
+      "mean_g": 0.00378754428,
+      "missed": 0,
+      "n": 20
+     },
+     "weekly_block_ci95": [
+      0.003760730155,
+      0.003813080663
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 160,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.006014114705,
+     "p05": -0.001604754662,
+     "p50": -0.0004798361386,
+     "p95": 0.000311213183,
+     "p99": 0.0006796449491
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3648,
+     3648
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 3.967077864e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005052146015,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.098712003e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005045962054,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.091474999e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005063406923,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3648,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "foreign_tools_sha": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "capture record: protocol or tool hashes are not the frozen ones"
+   ]
+  },
+  "formats": {
+   "D": {
+    "C": {
+     "C1": true,
+     "C2": true,
+     "C3": true,
+     "C4": true,
+     "C5": true,
+     "C6": true
+    },
+    "stats": {
+     "ci95": [
+      0.003772679153,
+      0.003828762009
+     ],
+     "excess_annual": 0.1515912826,
+     "excess_annual_stress": 0.07941846252,
+     "mean_g": 0.003801209636,
+     "mean_g_stress": 0.002299262689,
+     "mean_g_without_top3": 0.003785320286,
+     "median_g": 0.003812024946,
+     "missed_signals": 0,
+     "n": 18,
+     "n_halves": [
+      10,
+      8
+     ],
+     "sum_g_halves": [
+      0.03809303376,
+      0.03032873968
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.009559358,
+   "capture_exit": 0,
+   "decision": {
+    "D": "SUPPORTED (provisional)",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": 0.1538472709,
+      "mean_g": 0.00384666237,
+      "n": 18
+     },
+     "cost_0": {
+      "excess_annual": 0.2024327505,
+      "mean_g": 0.004805010845,
+      "n": 18
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.1512492392,
+      "mean_g": 0.003794311351,
+      "n": 18
+     },
+     "lock_168h": {
+      "excess_annual": 0.1515912826,
+      "mean_g": 0.003801209636,
+      "n": 18
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.1511747229,
+      "mean_g": 0.003792808282,
+      "n": 18
+     },
+     "raw_median_close": {
+      "excess_annual": 0.1615886365,
+      "mean_g": 0.004001969878,
+      "n": 18
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.02782191073,
+      "mean_g": 0.0005686769415,
+      "missed": 0,
+      "n": 37
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.08582869229,
+      "mean_g": 0.001908707044,
+      "missed": 0,
+      "n": 23
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.1515912826,
+      "mean_g": 0.003801209636,
+      "missed": 0,
+      "n": 18
+     },
+     "weekly_block_ci95": [
+      0.003772679153,
+      0.003828762009
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 144,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.00601754818,
+     "p05": -0.001670035699,
+     "p50": -0.0005702249451,
+     "p95": 0.0002436103629,
+     "p99": 0.0005157184154
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3596,
+     3581,
+     3571
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.200537189e-05,
+      "candles": 3596,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005811781915,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3593,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.074161678e-05,
+      "candles": 3581,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005775730508,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3581,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.105554102e-05,
+      "candles": 3571,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005837671326,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3570,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "gate_500": {
+   "capture_exit": 3,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "gt-pool2-page1: not retrieved with HTTP 200"
+   ]
+  },
+  "gate_close_range": {
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "gt-pool2-page3: close 5.0 at 2026-07-05T20:00:00Z outside [0.5, 3.0]"
+   ]
+  },
+  "gate_coverage": {
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "a used pool traded in 0.7999 of window hours, below 0.95"
+   ]
+  },
+  "gate_disagree": {
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "pool 1 disagrees: median |close/median(others) - 1| = 0.003983585466286466, above 0.002",
+    "pool 2 disagrees: median |close/median(others) - 1| = 0.003985239754026648, above 0.002",
+    "pool 3 disagrees: median |close/median(others) - 1| = 0.008000000311795152, above 0.002"
+   ]
+  },
+  "gate_dup_conflict": {
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "Hp53XEtt: conflicting duplicate candle at 2026-07-26T15:00:00Z",
+    "ERgpKaq5: conflicting duplicate candle at 2026-07-26T15:00:00Z",
+    "2uoKbPEi: conflicting duplicate candle at 2026-07-26T15:00:00Z"
+   ]
+  },
+  "gate_inverted_active_pool": {
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "pool 1 disagrees: median |close/median(others) - 1| = 0.24996440737332537, above 0.002",
+    "pool 2 disagrees: median |close/median(others) - 1| = 0.24997662574708612, above 0.002",
+    "pool 3 orientation: median |close/r_lo - 1| = 0.4001977504012273, above 0.02"
+   ]
+  },
+  "gate_kobe_404": {
+   "capture_exit": 3,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "kobe-04: not retrieved with HTTP 200",
+    "fair value missing for 385 window hours (first 2026-08-06T22:00:00Z)"
+   ]
+  },
+  "gate_kobe_bad": {
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "kobe-02: ratio 2.5 at 2026-07-15T22:37:53Z unreadable or outside [1.0, 2.0]"
+   ]
+  },
+  "gate_kobe_bad_unused": {
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "kobe-11: ratio 2.5 at 2026-11-21T22:59:50Z unreadable or outside [1.0, 2.0]"
+   ]
+  },
+  "gate_kobe_drop": {
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "kobe: ratio falls by more than 1 bp from 2026-08-23T23:00:27Z to 2026-08-24T22:53:16Z"
+   ]
+  },
+  "gate_kobe_gap": {
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "fair value missing for 97 window hours (first 2026-08-03T22:00:00Z)"
+   ]
+  },
+  "gate_little_overlap": {
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "pool 1: only 50 hours shared with another used pool (need 100)",
+    "pool 2: only 50 hours shared with another used pool (need 100)"
+   ]
+  },
+  "gate_meta": {
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "gt-pool1-page0: meta does not name JitoSOL and wSOL",
+    "gt-pool1-page1: meta does not name JitoSOL and wSOL",
+    "gt-pool1-page2: meta does not name JitoSOL and wSOL"
+   ]
+  },
+  "gate_network": {
+   "capture_exit": 3,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "gt-pool1-page3: not retrieved with HTTP 200"
+   ]
+  },
+  "gate_non200_valid_body": {
+   "capture_exit": 3,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "gt-pool3-page0: not retrieved with HTTP 200"
+   ]
+  },
+  "gate_not_json": {
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "gt-pool1-page2: body is not JSON",
+    "gt-pool2-page2: body is not JSON",
+    "gt-pool3-page2: body is not JSON"
+   ]
+  },
+  "gate_one_used_pool": {
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "only 1 pools have a candle in at least 50% of window hours (need 2)",
+    "pool 1: only 0 hours shared with another used pool (need 100)"
+   ]
+  },
+  "gate_orientation": {
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "pool 1 orientation: median |close/r_lo - 1| = 0.40027129323071514, above 0.02",
+    "pool 2 orientation: median |close/r_lo - 1| = 0.40027538237134486, above 0.02",
+    "pool 3 orientation: median |close/r_lo - 1| = 0.40026187819063275, above 0.02"
+   ]
+  },
+  "inputs_fee_too_high": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "inputs: fees is not one fee tier in [0, 0.0005] per pool",
+    "capture record, plan or pools absent or unreadable"
+   ]
+  },
+  "inputs_pools_swapped": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "the capture plan is not reproduced by make_plan(inputs pools)",
+    "capture record: frozen list sha256 differs"
+   ]
+  },
+  "marginal_costs": {
+   "D": {
+    "C": {
+     "C1": true,
+     "C2": true,
+     "C3": true,
+     "C4": true,
+     "C5": false,
+     "C6": true
+    },
+    "stats": {
+     "ci95": [
+      0.0007673729079,
+      0.0008070832908
+     ],
+     "excess_annual": 0.02798631864,
+     "excess_annual_stress": -0.06376229043,
+     "mean_g": 0.0007883780654,
+     "mean_g_stress": -0.0007090609043,
+     "mean_g_without_top3": 0.0007797668618,
+     "median_g": 0.0007962770538,
+     "missed_signals": 0,
+     "n": 26,
+     "n_halves": [
+      14,
+      12
+     ],
+     "sum_g_halves": [
+      0.01126419072,
+      0.009233638979
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.009035824,
+   "capture_exit": 0,
+   "decision": {
+    "D": "NOT SUPPORTED",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": 0.03135402565,
+      "mean_g": 0.0008408065131,
+      "n": 26
+     },
+     "cost_0": {
+      "excess_annual": 0.09417961503,
+      "mean_g": 0.001789166443,
+      "n": 26
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.02821652961,
+      "mean_g": 0.0007919672206,
+      "n": 26
+     },
+     "lock_168h": {
+      "excess_annual": 0.0027695578,
+      "mean_g": 0.0007808452091,
+      "n": 13
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.02840093693,
+      "mean_g": 0.0007948413866,
+      "n": 26
+     },
+     "raw_median_close": {
+      "excess_annual": 0.04090179897,
+      "mean_g": 0.000988535741,
+      "n": 26
+     },
+     "theta_10_bp": {
+      "excess_annual": -0.0671265123,
+      "mean_g": -0.000664205557,
+      "missed": 0,
+      "n": 30
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.02458878326,
+      "mean_g": 0.0007353471318,
+      "missed": 0,
+      "n": 26
+     },
+     "theta_50_bp": {
+      "excess_annual": -0.02136880692,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      0.0007701989362,
+      0.0008046398796
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": -0.0003045709262,
+      "mean_g": -0.0001268462892,
+      "missed": 0,
+      "n": 1
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 208,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.003028501691,
+     "p05": -0.002925298799,
+     "p50": -0.0005636703688,
+     "p95": 0.0002330532951,
+     "p99": 0.0005636621321
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3648,
+     3648
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.173788001e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005720711833,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.188340295e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005807314912,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.160055172e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005753879787,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3648,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "missing_file": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "capture record: listed files differ from the files on disk",
+    "capture record: raw/003.body does not match",
+    "body 003.body does not match its receipt"
+   ]
+  },
+  "missing_hours": {
+   "D": {
+    "C": {
+     "C1": true,
+     "C2": true,
+     "C3": true,
+     "C4": true,
+     "C5": true,
+     "C6": true
+    },
+    "stats": {
+     "ci95": [
+      0.003741622232,
+      0.003797799883
+     ],
+     "excess_annual": 0.1924788224,
+     "excess_annual_stress": 0.1017823454,
+     "mean_g": 0.003768729627,
+     "mean_g_stress": 0.002266831278,
+     "mean_g_without_top3": 0.003749720865,
+     "median_g": 0.003742363561,
+     "missed_signals": 0,
+     "n": 22,
+     "n_halves": [
+      12,
+      10
+     ],
+     "sum_g_halves": [
+      0.04536390726,
+      0.03754814453
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.00949355,
+   "capture_exit": 0,
+   "decision": {
+    "D": "SUPPORTED (provisional)",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": 0.1947060181,
+      "mean_g": 0.003804184862,
+      "n": 22
+     },
+     "cost_0": {
+      "excess_annual": 0.2571367759,
+      "mean_g": 0.004772498356,
+      "n": 22
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.1916045058,
+      "mean_g": 0.003754793778,
+      "n": 22
+     },
+     "lock_168h": {
+      "excess_annual": 0.07975849218,
+      "mean_g": 0.003771202294,
+      "n": 11
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.1907558419,
+      "mean_g": 0.003741256868,
+      "n": 22
+     },
+     "raw_median_close": {
+      "excess_annual": 0.2053295123,
+      "mean_g": 0.003972411502,
+      "n": 22
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.03296714299,
+      "mean_g": 0.000698560007,
+      "missed": 0,
+      "n": 33
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.1655625876,
+      "mean_g": 0.003190932288,
+      "missed": 0,
+      "n": 23
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.1924788224,
+      "mean_g": 0.003768729627,
+      "missed": 0,
+      "n": 22
+     },
+     "weekly_block_ci95": [
+      0.003738220282,
+      0.003800409637
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 176,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.006012888068,
+     "p05": -0.001769430264,
+     "p50": -0.0004910919217,
+     "p95": 0.0002907612811,
+     "p99": 0.0006412733142
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3504,
+     3495,
+     3514
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.195359795e-05,
+      "candles": 3504,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005136541839,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3495,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.179917787e-05,
+      "candles": 3495,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005028119308,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3492,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.058023754e-05,
+      "candles": 3514,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005135393379,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3509,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "mixed_both": {
+   "D": {
+    "C": {
+     "C1": true,
+     "C2": true,
+     "C3": true,
+     "C4": true,
+     "C5": false,
+     "C6": true
+    },
+    "stats": {
+     "ci95": [
+      0.001058843144,
+      0.001961984662
+     ],
+     "excess_annual": 0.1209787075,
+     "excess_annual_stress": -0.02218399733,
+     "mean_g": 0.001498899973,
+     "mean_g_stress": 3.978779736e-07,
+     "mean_g_without_top3": 0.001257861167,
+     "median_g": 0.001321610165,
+     "missed_signals": 0,
+     "n": 38,
+     "n_halves": [
+      19,
+      19
+     ],
+     "sum_g_halves": [
+      0.03229956326,
+      0.0246586357
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": true,
+     "C2": true,
+     "C3": true,
+     "C4": true,
+     "C5": true,
+     "C6": true
+    },
+    "stats": {
+     "ci95": [
+      0.002414490357,
+      0.003700887036
+     ],
+     "excess_annual": 0.5896750431,
+     "excess_annual_stress": 0.261875533,
+     "mean_g": 0.003024100938,
+     "mean_g_stress": 0.001518058745,
+     "mean_g_without_top3": 0.002622744311,
+     "median_g": 0.002338384062,
+     "missed_signals": 0,
+     "n": 64,
+     "n_halves": [
+      37,
+      27
+     ],
+     "sum_g_halves": [
+      0.126043315,
+      0.06749914508
+     ]
+    }
+   },
+   "bench": 1.009362904,
+   "capture_exit": 0,
+   "decision": {
+    "D": "NOT SUPPORTED",
+    "P": "SUPPORTED (provisional)"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": 0.1201895107,
+      "mean_g": 0.00149114559,
+      "n": 38
+     },
+     "cost_0": {
+      "excess_annual": 0.2280242231,
+      "mean_g": 0.002500398873,
+      "n": 38
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.1268848406,
+      "mean_g": 0.001600952615,
+      "n": 37
+     },
+     "lock_168h": {
+      "excess_annual": 0.03370253726,
+      "mean_g": 0.001218274136,
+      "n": 19
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.1432540143,
+      "mean_g": 0.001714775384,
+      "n": 38
+     },
+     "raw_median_close": {
+      "excess_annual": 0.1288178732,
+      "mean_g": 0.001535214161,
+      "n": 39
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.09365413889,
+      "mean_g": 0.001167274149,
+      "missed": 0,
+      "n": 40
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.08139706304,
+      "mean_g": 0.001049726435,
+      "missed": 0,
+      "n": 40
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.2271795984,
+      "mean_g": 0.003644974512,
+      "missed": 0,
+      "n": 26
+     },
+     "weekly_block_ci95": [
+      0.001064290591,
+      0.001919193231
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.5888138498,
+      "mean_g": 0.003020606818,
+      "n": 64
+     },
+     "cooldown_1h": {
+      "excess_annual": 80.0685095,
+      "mean_g": 0.004153433602,
+      "n": 442
+     },
+     "cost_0": {
+      "excess_annual": 0.8538985087,
+      "mean_g": 0.004028129067,
+      "n": 64
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.4542668391,
+      "mean_g": 0.00269617781,
+      "n": 58
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.6795203749,
+      "mean_g": 0.003330660753,
+      "n": 65
+     },
+     "raw_median_close": {
+      "excess_annual": 0.6183485497,
+      "mean_g": 0.00304564771,
+      "n": 66
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.4478594576,
+      "mean_g": 0.001756450831,
+      "missed": 0,
+      "n": 88
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.5413633668,
+      "mean_g": 0.002231142658,
+      "missed": 0,
+      "n": 81
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.5527022782,
+      "mean_g": 0.004835206892,
+      "missed": 0,
+      "n": 38
+     },
+     "weekly_block_ci95": [
+      0.002429185684,
+      0.003631454265
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 1028,
+    "hours_p_price_above_r_hi_by_theta": 818,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.01267963226,
+     "p05": -0.007934652089,
+     "p50": -0.0005592286971,
+     "p95": 0.007391388106,
+     "p99": 0.01171093396
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3648,
+     3648
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.177134572e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.002756455931,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.157582826e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.00276241667,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.140742924e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.002765130769,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3648,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "noisy_d": {
+   "D": {
+    "C": {
+     "C1": true,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": false,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      -0.001173949935,
+      0.001512675541
+     ],
+     "excess_annual": -0.01723438897,
+     "excess_annual_stress": -0.09848716196,
+     "mean_g": 9.628832761e-05,
+     "mean_g_stress": -0.001400115096,
+     "mean_g_without_top3": -0.0007280391894,
+     "median_g": -0.001630048269,
+     "missed_signals": 0,
+     "n": 24,
+     "n_halves": [
+      13,
+      11
+     ],
+     "sum_g_halves": [
+      0.00769230398,
+      -0.005381384118
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.00946108,
+   "capture_exit": 0,
+   "decision": {
+    "D": "NOT SUPPORTED",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": -0.01546076002,
+      "mean_g": 0.0001275903288,
+      "n": 24
+     },
+     "cost_0": {
+      "excess_annual": 0.04103785453,
+      "mean_g": 0.001096384616,
+      "n": 24
+     },
+     "entry_delay_3h": {
+      "excess_annual": -0.01263046409,
+      "mean_g": 0.0001772387863,
+      "n": 24
+     },
+     "lock_168h": {
+      "excess_annual": -0.001424596497,
+      "mean_g": 0.0007420970874,
+      "n": 12
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.3656632341,
+      "mean_g": 0.005816667292,
+      "n": 24
+     },
+     "raw_median_close": {
+      "excess_annual": -0.005842333253,
+      "mean_g": 0.0002963075853,
+      "n": 24
+     },
+     "theta_10_bp": {
+      "excess_annual": -0.06691275707,
+      "mean_g": -0.000604540044,
+      "missed": 0,
+      "n": 32
+     },
+     "theta_15_bp": {
+      "excess_annual": -0.01842113667,
+      "mean_g": 7.231474317e-05,
+      "missed": 0,
+      "n": 25
+     },
+     "theta_50_bp": {
+      "excess_annual": -0.01723438897,
+      "mean_g": 9.628832761e-05,
+      "missed": 0,
+      "n": 24
+     },
+     "weekly_block_ci95": [
+      -0.001182950297,
+      0.001654971385
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 66,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.007983861126,
+     "p05": -0.001289039028,
+     "p50": -0.0004863600121,
+     "p95": 0.0002729136616,
+     "p99": 0.0005782968754
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3648,
+     3648
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.12362244e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005062771113,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.27242754e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005003853014,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.140086735e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005034789574,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3648,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "null": {
+   "D": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": false,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": -0.02270278663,
+     "excess_annual_stress": -0.02270278663,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.009609158,
+   "capture_exit": 0,
+   "decision": {
+    "D": "NOT SUPPORTED",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": -0.02270278663,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": -0.02270278663,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": -0.02270278663,
+      "mean_g": null,
+      "n": 0
+     },
+     "lock_168h": {
+      "excess_annual": -0.02270278663,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": -0.02270278663,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": -0.02270278663,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": -0.07104837333,
+      "mean_g": -0.0009181493736,
+      "missed": 0,
+      "n": 23
+     },
+     "theta_15_bp": {
+      "excess_annual": -0.02862268531,
+      "mean_g": -0.0006323217602,
+      "missed": 0,
+      "n": 4
+     },
+     "theta_50_bp": {
+      "excess_annual": -0.02270278663,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 0,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.001493540536,
+     "p05": -0.001221682095,
+     "p50": -0.0004286665879,
+     "p95": 0.0003562801273,
+     "p99": 0.0007080216182
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3648,
+     3648
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.145282872e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004692014874,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.327688299e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004642711873,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.11274507e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004697221987,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3648,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "p011_edited": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "frozen list: p011.py does not match",
+    "this p011.py is not the frozen one named in the list",
+    "capture record: protocol or tool hashes are not the frozen ones"
+   ]
+  },
+  "plan_edited": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "the capture plan is not reproduced by make_plan(inputs pools)",
+    "capture record: frozen list sha256 differs",
+    "receipt 13 does not match the plan"
+   ]
+  },
+  "plan_limits_edited": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "the capture plan is not reproduced by make_plan(inputs pools)"
+   ]
+  },
+  "premium_p_supported": {
+   "D": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": false,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": -0.02197406675,
+     "excess_annual_stress": -0.02197406675,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": true,
+     "C2": true,
+     "C3": true,
+     "C4": true,
+     "C5": true,
+     "C6": true
+    },
+    "stats": {
+     "ci95": [
+      0.003729362309,
+      0.003778273297
+     ],
+     "excess_annual": 0.3099406683,
+     "excess_annual_stress": 0.1755465387,
+     "mean_g": 0.003754726878,
+     "mean_g_stress": 0.002247587648,
+     "mean_g_without_top3": 0.003744565902,
+     "median_g": 0.003766149146,
+     "missed_signals": 0,
+     "n": 30,
+     "n_halves": [
+      16,
+      14
+     ],
+     "sum_g_halves": [
+      0.06014300264,
+      0.0524988037
+     ]
+    }
+   },
+   "bench": 1.009295823,
+   "capture_exit": 0,
+   "decision": {
+    "D": "NOT SUPPORTED",
+    "P": "SUPPORTED (provisional)"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": -0.02197406675,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": -0.02197406675,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": -0.02197406675,
+      "mean_g": null,
+      "n": 0
+     },
+     "lock_168h": {
+      "excess_annual": -0.02197406675,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": -0.02197406675,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": -0.02197406675,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": -0.03545677611,
+      "mean_g": -0.001155474889,
+      "missed": 0,
+      "n": 5
+     },
+     "theta_15_bp": {
+      "excess_annual": -0.02197406675,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": -0.02197406675,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.3141674052,
+      "mean_g": 0.003799614135,
+      "n": 30
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.5640286367,
+      "mean_g": 0.002074538221,
+      "n": 90
+     },
+     "cost_0": {
+      "excess_annual": 0.4078410522,
+      "mean_g": 0.004759486364,
+      "n": 30
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.3095781083,
+      "mean_g": 0.003750869387,
+      "n": 30
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.3125241649,
+      "mean_g": 0.003782179227,
+      "n": 30
+     },
+     "raw_median_close": {
+      "excess_annual": 0.3289526895,
+      "mean_g": 0.003955517981,
+      "n": 30
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.2983372756,
+      "mean_g": 0.00320381072,
+      "missed": 0,
+      "n": 34
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.3099406683,
+      "mean_g": 0.003754726878,
+      "missed": 0,
+      "n": 30
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      0.003728109666,
+      0.003781501629
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 0,
+    "hours_p_price_above_r_hi_by_theta": 150,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.001031271993,
+     "p05": -0.0006967368068,
+     "p50": 3.368052782e-05,
+     "p95": 0.001164706727,
+     "p99": 0.005038938611
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3648,
+     3648
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.01112271e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0003333813065,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.169262365e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0003325994123,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.063489564e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0003326333434,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3648,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "print_side_only_d": {
+   "D": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": false,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": -0.0221095314,
+     "excess_annual_stress": -0.0221095314,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.009354045,
+   "capture_exit": 0,
+   "decision": {
+    "D": "NOT SUPPORTED",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": -0.0221095314,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": -0.0221095314,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": -0.0221095314,
+      "mean_g": null,
+      "n": 0
+     },
+     "lock_168h": {
+      "excess_annual": -0.0221095314,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": -0.0221095314,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.04909544954,
+      "mean_g": 0.0009761366288,
+      "n": 30
+     },
+     "theta_10_bp": {
+      "excess_annual": -0.02378766676,
+      "mean_g": -2.38395317e-05,
+      "missed": 0,
+      "n": 30
+     },
+     "theta_15_bp": {
+      "excess_annual": -0.02378766676,
+      "mean_g": -2.38395317e-05,
+      "missed": 0,
+      "n": 30
+     },
+     "theta_50_bp": {
+      "excess_annual": -0.0221095314,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 0,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.003039591575,
+     "p05": -0.002984759499,
+     "p50": 3.530214137e-06,
+     "p95": 0.0002179863225,
+     "p99": 0.000287921352
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3648,
+     3648
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.058391879e-05,
+      "candles": 3648,
+      "fee": 0.0005,
+      "orientation_median_abs": 0.0001007715189,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.084258338e-05,
+      "candles": 3648,
+      "fee": 0.0005,
+      "orientation_median_abs": 0.0001028960754,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.141930597e-05,
+      "candles": 3648,
+      "fee": 0.0005,
+      "orientation_median_abs": 0.0001011525201,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3648,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "print_side_only_p": {
+   "D": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": false,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": -0.02229345159,
+     "excess_annual_stress": -0.02229345159,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.009433111,
+   "capture_exit": 0,
+   "decision": {
+    "D": "NOT SUPPORTED",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": -0.02229345159,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": -0.02229345159,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": -0.02229345159,
+      "mean_g": null,
+      "n": 0
+     },
+     "lock_168h": {
+      "excess_annual": -0.02229345159,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": -0.02229345159,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": -0.02229345159,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": -0.02229345159,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_15_bp": {
+      "excess_annual": -0.02229345159,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": -0.02229345159,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.1522916861,
+      "mean_g": 0.001969648177,
+      "n": 30
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.07216204489,
+      "mean_g": 0.0009676785288,
+      "missed": 0,
+      "n": 30
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.07216204489,
+      "mean_g": 0.0009676785288,
+      "missed": 0,
+      "n": 30
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 0,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.0002666675635,
+     "p05": -0.0001736026547,
+     "p50": 3.793953879e-05,
+     "p95": 0.002998254384,
+     "p99": 0.003129507021
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3648,
+     3648
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.21455787e-05,
+      "candles": 3648,
+      "fee": 0.0005,
+      "orientation_median_abs": 0.0001055187363,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.259989048e-05,
+      "candles": 3648,
+      "fee": 0.0005,
+      "orientation_median_abs": 0.0001059594025,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.241657414e-05,
+      "candles": 3648,
+      "fee": 0.0005,
+      "orientation_median_abs": 0.0001048530781,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3648,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "retry_429": {
+   "D": {
+    "C": {
+     "C1": true,
+     "C2": true,
+     "C3": true,
+     "C4": true,
+     "C5": true,
+     "C6": true
+    },
+    "stats": {
+     "ci95": [
+      0.003781152412,
+      0.003825899232
+     ],
+     "excess_annual": 0.2387455132,
+     "excess_annual_stress": 0.1281864758,
+     "mean_g": 0.003804569623,
+     "mean_g_stress": 0.002302617649,
+     "mean_g_without_top3": 0.003796120992,
+     "median_g": 0.003826779799,
+     "missed_signals": 0,
+     "n": 26,
+     "n_halves": [
+      14,
+      12
+     ],
+     "sum_g_halves": [
+      0.0531470107,
+      0.0457717995
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.009617917,
+   "capture_exit": 0,
+   "decision": {
+    "D": "SUPPORTED (provisional)",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": 0.242128737,
+      "mean_g": 0.003848422083,
+      "n": 26
+     },
+     "cost_0": {
+      "excess_annual": 0.3185098519,
+      "mean_g": 0.004808374193,
+      "n": 26
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.2384168364,
+      "mean_g": 0.00380030314,
+      "n": 26
+     },
+     "lock_168h": {
+      "excess_annual": 0.1012727623,
+      "mean_g": 0.003833818243,
+      "n": 13
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.2375639917,
+      "mean_g": 0.003789227098,
+      "n": 26
+     },
+     "raw_median_close": {
+      "excess_annual": 0.2543089434,
+      "mean_g": 0.004005330537,
+      "n": 26
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.04871032742,
+      "mean_g": 0.0009213451571,
+      "missed": 0,
+      "n": 32
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.1869534098,
+      "mean_g": 0.003119431098,
+      "missed": 0,
+      "n": 26
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.2387455132,
+      "mean_g": 0.003804569623,
+      "missed": 0,
+      "n": 26
+     },
+     "weekly_block_ci95": [
+      0.003782531068,
+      0.003825833103
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 208,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.00601956243,
+     "p05": -0.005872050061,
+     "p50": -0.000543285998,
+     "p95": 0.000244648698,
+     "p99": 0.0005441210107
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3648,
+     3648
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.129611619e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005546913077,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.24930296e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.000553876234,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 3.997830613e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005607766947,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3648,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "sigterm": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: B data)",
+    "P": "INCOMPLETE (data gate: B data)"
+   },
+   "gates": {
+    "A": true,
+    "B": false
+   },
+   "problems_A": [],
+   "problems_B": [
+    "kobe-07: not retrieved with HTTP 200",
+    "kobe-08: not retrieved with HTTP 200",
+    "kobe-09: not retrieved with HTTP 200"
+   ]
+  },
+  "stopped_edited": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "STOPPED.json reads do not equal the 24 receipts"
+   ]
+  },
+  "tamper_body": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "capture record: raw/015.body does not match",
+    "body 015.body does not match its receipt"
+   ]
+  },
+  "tamper_body_rehash_record": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "body 015.body does not match its receipt"
+   ]
+  },
+  "tamper_receipt_rehash": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "receipt 14 does not match the plan"
+   ]
+  },
+  "tamper_record": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "capture record sha256 differs from the pin given to analyze"
+   ]
+  },
+  "tamper_request_body_sha": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "receipt 0 does not match the plan"
+   ]
+  },
+  "thin_burst_pool": {
+   "D": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": false,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": -0.02263900987,
+     "excess_annual_stress": -0.02263900987,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.009581722,
+   "capture_exit": 0,
+   "decision": {
+    "D": "NOT SUPPORTED",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": -0.02263900987,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": -0.02263900987,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": -0.02263900987,
+      "mean_g": null,
+      "n": 0
+     },
+     "lock_168h": {
+      "excess_annual": -0.02263900987,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": -0.02263900987,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": -0.02263900987,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": -0.03363653392,
+      "mean_g": -0.0009420190225,
+      "missed": 0,
+      "n": 5
+     },
+     "theta_15_bp": {
+      "excess_annual": -0.02263900987,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": -0.02263900987,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": -0.001696196332,
+      "mean_g": -0.0001413565027,
+      "missed": 0,
+      "n": 5
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 0,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.001156906674,
+     "p05": -0.000852140689,
+     "p50": -1.340470143e-05,
+     "p95": 0.0007553965808,
+     "p99": 0.001061318987
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3100,
+     156
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.828201073e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0003257013382,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3100,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.828200821e-05,
+      "candles": 3100,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0003339548292,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3100,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 0.02999730914,
+      "candles": 156,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.03003966148,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 156,
+      "used": false
+     }
+    ],
+    "used_pools": [
+     1,
+     2
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "twelve_trades": {
+   "D": {
+    "C": {
+     "C1": false,
+     "C2": true,
+     "C3": true,
+     "C4": true,
+     "C5": true,
+     "C6": true
+    },
+    "stats": {
+     "ci95": [
+      0.003730108079,
+      0.003809027329
+     ],
+     "excess_annual": 0.09019533607,
+     "excess_annual_stress": 0.04415579225,
+     "mean_g": 0.003771316767,
+     "mean_g_stress": 0.002269414547,
+     "mean_g_without_top3": 0.003746921592,
+     "median_g": 0.00379940198,
+     "missed_signals": 0,
+     "n": 12,
+     "n_halves": [
+      7,
+      5
+     ],
+     "sum_g_halves": [
+      0.02625549212,
+      0.01900030908
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.009250855,
+   "capture_exit": 0,
+   "decision": {
+    "D": "INCOMPLETE (fewer than 15 trades; every other criterion met)",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": 0.09152924438,
+      "mean_g": 0.003813913067,
+      "n": 12
+     },
+     "cost_0": {
+      "excess_annual": 0.1220510204,
+      "mean_g": 0.004775088083,
+      "n": 12
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.09113915604,
+      "mean_g": 0.003801461928,
+      "n": 12
+     },
+     "lock_168h": {
+      "excess_annual": 0.09019533607,
+      "mean_g": 0.003771316767,
+      "n": 12
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.09067401761,
+      "mean_g": 0.003786608226,
+      "n": 12
+     },
+     "raw_median_close": {
+      "excess_annual": 0.09649581178,
+      "mean_g": 0.00397207103,
+      "n": 12
+     },
+     "theta_10_bp": {
+      "excess_annual": -0.01632834807,
+      "mean_g": 7.54296851e-05,
+      "missed": 0,
+      "n": 32
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.06202745293,
+      "mean_g": 0.002289451145,
+      "missed": 0,
+      "n": 15
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.09019533607,
+      "mean_g": 0.003771316767,
+      "missed": 0,
+      "n": 12
+     },
+     "weekly_block_ci95": [
+      0.003730108079,
+      0.003809027329
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 96,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.006001755306,
+     "p05": -0.001382670069,
+     "p50": -0.0005361922261,
+     "p95": 0.0002504697008,
+     "p99": 0.0005577803449
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     3648,
+     3648,
+     3648
+    ],
+    "coverage": 1.0,
+    "hours_with_price": 3648,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 3.943271857e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005507256997,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.177193868e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005518980519,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 3648,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.139032313e-05,
+      "candles": 3648,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0005476264581,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 3648,
+      "used": true
+     }
+    ],
+    "used_pools": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "two_pool_hours": {
+   "D": {
+    "C": {
+     "C1": true,
+     "C2": true,
+     "C3": true,
+     "C4": true,
+     "C5": true,
+     "C6": true
+    },
+    "stats": {
+     "ci95": [
+      0.003662430053,
+      0.003728277973
+     ],
+     "excess_annual": 0.1880411137,
+     "excess_annual_stress": 0.09768215592,
+     "mean_g": 0.003694618905,
+     "mean_g_stress": 0.002192831445,
+     "mean_g_without_top3": 0.003674244547,
+     "median_g": 0.003696444074,
+     "missed_signals": 0,
+     "n": 22,
+     "n_halves": [
+      12,
+      10
+     ],
+     "sum_g_halves": [
+      0.04443067409,
+      0.03685094182
+     ]
+    }
+   },
+   "P": {
+    "C": {
+     "C1": false,
+     "C2": false,
+     "C3": false,
+     "C4": false,
+     "C5": true,
+     "C6": false
+    },
+    "stats": {
+     "ci95": [
+      null,
+      null
+     ],
+     "excess_annual": 0.0,
+     "excess_annual_stress": 0.0,
+     "mean_g": null,
+     "mean_g_stress": null,
+     "mean_g_without_top3": null,
+     "median_g": null,
+     "missed_signals": 0,
+     "n": 0,
+     "n_halves": [
+      0,
+      0
+     ],
+     "sum_g_halves": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "bench": 1.009421111,
+   "capture_exit": 0,
+   "decision": {
+    "D": "SUPPORTED (provisional)",
+    "P": "NOT SUPPORTED"
+   },
+   "descriptive": {
+    "D": {
+     "best_pool_price": {
+      "excess_annual": 0.1904158197,
+      "mean_g": 0.003732557454,
+      "n": 22
+     },
+     "cost_0": {
+      "excess_annual": 0.2524584481,
+      "mean_g": 0.004698313523,
+      "n": 22
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.1880088706,
+      "mean_g": 0.003694103565,
+      "n": 22
+     },
+     "lock_168h": {
+      "excess_annual": 0.07744688429,
+      "mean_g": 0.003683215544,
+      "n": 11
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.1904889979,
+      "mean_g": 0.003733724724,
+      "n": 22
+     },
+     "raw_median_close": {
+      "excess_annual": 0.2018583269,
+      "mean_g": 0.003914330158,
+      "n": 22
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.05029203396,
+      "mean_g": 0.001107386472,
+      "missed": 0,
+      "n": 27
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.1641345369,
+      "mean_g": 0.003309256958,
+      "missed": 0,
+      "n": 22
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.1880411137,
+      "mean_g": 0.003694618905,
+      "missed": 0,
+      "n": 22
+     },
+     "weekly_block_ci95": [
+      0.00366165367,
+      0.00372787666
+     ]
+    },
+    "P": {
+     "best_pool_price": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cooldown_1h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "cost_0": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "entry_delay_3h": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "no_entry_delay": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "raw_median_close": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "n": 0
+     },
+     "theta_10_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_15_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "theta_50_bp": {
+      "excess_annual": 0.0,
+      "mean_g": null,
+      "missed": 0,
+      "n": 0
+     },
+     "weekly_block_ci95": [
+      null,
+      null
+     ]
+    },
+    "hours_d_price_below_r_lo_by_theta": 167,
+    "hours_p_price_above_r_hi_by_theta": 0,
+    "raw_median_over_r_lo_minus_1_quantiles": {
+     "p01": -0.005978547455,
+     "p05": -0.001639522066,
+     "p50": -0.0004325554807,
+     "p95": 0.0003173272155,
+     "p99": 0.0006987601951
+    }
+   },
+   "gateB_stats": {
+    "candles_per_pool": [
+     2979,
+     2923,
+     1121
+    ],
+    "coverage": 0.9649122807,
+    "hours_with_price": 3520,
+    "hours_without_fair_value": 0,
+    "kobe_snapshots": 167,
+    "pools": [
+     {
+      "agreement_median_abs": 4.853356963e-05,
+      "candles": 2979,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004631931592,
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "shared_hours": 2382,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.853357179e-05,
+      "candles": 2923,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004624184422,
+      "pool": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+      "shared_hours": 2382,
+      "used": true
+     },
+     {
+      "agreement_median_abs": 4.522771984e-05,
+      "candles": 1121,
+      "fee": 0.0001,
+      "orientation_median_abs": 0.0004490117444,
+      "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "shared_hours": 1080,
+      "used": false
+     }
+    ],
+    "used_pools": [
+     1,
+     2
+    ]
+   },
+   "gates": {
+    "A": true,
+    "B": true
+   }
+  },
+  "wrong_list_pin": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "frozen list sha256 differs from the pin given to analyze"
+   ]
+  },
+  "wrong_pin": {
+   "decision": {
+    "D": "INCOMPLETE (data gate: A provenance/custody)",
+    "P": "INCOMPLETE (data gate: A provenance/custody)"
+   },
+   "gates": {
+    "A": false
+   },
+   "problems_A": [
+    "capture record sha256 differs from the pin given to analyze"
+   ]
+  }
+ },
+ "cases_canonical_sha256": "8dd29d5f08fc1b5befdc5193666497c4aa5348b75b6cec378adcf80c06af4e5a",
+ "checks": 1009,
+ "failed": [],
+ "p011_sha256": "2f0f654dfccb31c42a052c71946296412867835f656c426587f384dd9b1ee2db",
+ "runtime": {
+  "platform": "darwin",
+  "python": "3.13.5"
+ },
+ "worlds": [
+  "base_d_supported",
+  "ds_store",
+  "entry_gaps",
+  "extra_file",
+  "few_big",
+  "few_small",
+  "first_half_only",
+  "foreign_tools_sha",
+  "formats",
+  "gate_500",
+  "gate_close_range",
+  "gate_coverage",
+  "gate_disagree",
+  "gate_dup_conflict",
+  "gate_inverted_active_pool",
+  "gate_kobe_404",
+  "gate_kobe_bad",
+  "gate_kobe_bad_unused",
+  "gate_kobe_drop",
+  "gate_kobe_gap",
+  "gate_little_overlap",
+  "gate_meta",
+  "gate_network",
+  "gate_non200_valid_body",
+  "gate_not_json",
+  "gate_one_used_pool",
+  "gate_orientation",
+  "inputs_fee_too_high",
+  "inputs_pools_swapped",
+  "marginal_costs",
+  "missing_file",
+  "missing_hours",
+  "mixed_both",
+  "noisy_d",
+  "null",
+  "p011_edited",
+  "plan_edited",
+  "plan_limits_edited",
+  "premium_p_supported",
+  "print_side_only_d",
+  "print_side_only_p",
+  "retry_429",
+  "sigterm",
+  "stopped_edited",
+  "tamper_body",
+  "tamper_body_rehash_record",
+  "tamper_receipt_rehash",
+  "tamper_record",
+  "tamper_request_body_sha",
+  "thin_burst_pool",
+  "twelve_trades",
+  "two_pool_hours",
+  "wrong_list_pin",
+  "wrong_pin"
+ ]
+}

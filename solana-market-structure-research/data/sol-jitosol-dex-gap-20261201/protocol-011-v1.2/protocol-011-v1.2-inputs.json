@@ -1,0 +1,14 @@
+{
+ "fees": [
+  0.0001,
+  0.0001,
+  0.0001
+ ],
+ "pools": [
+  "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+  "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+  "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc"
+ ],
+ "pools_rule": "probe 011-P3 selected_pools and selected_fees_pct / 100: up to 3 pools in the order of GET /networks/solana/tokens/<JitoSOL>/pools?page=1 (probe 011-P2) whose tokens are {JitoSOL, wSOL}, created on or before 2026-06-01, with reserve_in_usd of at least $1M (probe 011-P2) and a fee of at most 0.05% read from the chain (probe 011-P3)",
+ "protocol": "011 v1.2"
+}

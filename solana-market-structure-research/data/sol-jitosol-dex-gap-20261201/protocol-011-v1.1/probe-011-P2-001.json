@@ -1,0 +1,402 @@
+{
+ "eligibility": "tokens {JitoSOL, wSOL}; created <= 2026-06-01; fee tier in the name <= 0.05%; reserve_in_usd now >= $1,000,000; first 3 in the order GeckoTerminal returns",
+ "probe": "011-P2",
+ "requests": [
+  {
+   "bytes": 32235,
+   "content_type": "application/json",
+   "error": null,
+   "first_pool_attribute_keys": [
+    "address",
+    "base_token_price_native_currency",
+    "base_token_price_quote_token",
+    "base_token_price_usd",
+    "fdv_usd",
+    "market_cap_usd",
+    "name",
+    "pool_created_at",
+    "price_change_percentage",
+    "quote_token_price_base_token",
+    "quote_token_price_native_currency",
+    "quote_token_price_usd",
+    "reserve_in_usd",
+    "token_price_usd",
+    "transactions",
+    "volume_usd"
+   ],
+   "pools": [
+    {
+     "address": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+     "base": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "dex": "orca",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "no fee tier in the name"
+     ],
+     "name": "JitoSOL / SOL",
+     "pool_created_at": "2023-07-05T14:33:05Z",
+     "quote": "So11111111111111111111111111111111111111112",
+     "reserve_in_usd_now": 4019692.4086
+    },
+    {
+     "address": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+     "base": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "dex": "meteora",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "no fee tier in the name"
+     ],
+     "name": "JitoSOL / SOL",
+     "pool_created_at": "2024-03-20T03:23:17Z",
+     "quote": "So11111111111111111111111111111111111111112",
+     "reserve_in_usd_now": 1820103.9719
+    },
+    {
+     "address": "BoeMUkCLHchTD31HdXsbDExuZZfcUppSLpYtV3LZTH6U",
+     "base": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "dex": "meteora",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "JitoSOL / SOL",
+     "pool_created_at": "2024-03-19T03:11:43Z",
+     "quote": "So11111111111111111111111111111111111111112",
+     "reserve_in_usd_now": 776784.371
+    },
+    {
+     "address": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+     "base": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "dex": "raydium-clmm",
+     "eligible": true,
+     "fee_pct_from_name": 0.01,
+     "ineligible_because": [],
+     "name": "JitoSOL / SOL 0.01%",
+     "pool_created_at": "2024-02-08T02:04:35Z",
+     "quote": "So11111111111111111111111111111111111111112",
+     "reserve_in_usd_now": 1182269.0031
+    },
+    {
+     "address": "5hWJUNTtEtKmKgDXpthJXXRRmJrz5vJ7uJzrUNVdrwLg",
+     "base": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "dex": "orca",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "not JitoSOL/wSOL",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "USDC / JitoSOL",
+     "pool_created_at": "2023-07-05T14:35:05Z",
+     "quote": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "reserve_in_usd_now": 258149.008
+    },
+    {
+     "address": "G2FiE1yn9N9ZJx5e1E2LxxMnHvb1H3hCuHLPfKJ98smA",
+     "base": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+     "dex": "orca",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "not JitoSOL/wSOL",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "JTO / JitoSOL",
+     "pool_created_at": "2026-05-01T00:03:22Z",
+     "quote": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "reserve_in_usd_now": 659199.6307
+    },
+    {
+     "address": "5cvcHrD2uh2CXhmZnMHsTVWJW1qtyikVaN3MCJNaCKMh",
+     "base": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+     "dex": "meteora",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "not JitoSOL/wSOL",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "JupSOL / JitoSOL",
+     "pool_created_at": "2024-05-19T12:20:01Z",
+     "quote": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "reserve_in_usd_now": 263233.3059
+    },
+    {
+     "address": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+     "base": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     "dex": "meteora",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "not JitoSOL/wSOL",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "JUP / JitoSOL",
+     "pool_created_at": "2024-03-19T03:11:43Z",
+     "quote": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "reserve_in_usd_now": 361911.1504
+    },
+    {
+     "address": "Etb72AHGeCAcD72s3PVtzdQGnkYNd2ny4ULb6YgKi58",
+     "base": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "dex": "jup-lend-amm",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "created after 2026-06-01 or unreadable",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "JitoSOL / SOL",
+     "pool_created_at": "2026-08-10T05:38:01Z",
+     "quote": "So11111111111111111111111111111111111111112",
+     "reserve_in_usd_now": 475165.1237
+    },
+    {
+     "address": "3eDLxhhkW95xpaBMdGuNTCaP8T1QCPYT3jbM9zZgV5qZ",
+     "base": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+     "dex": "meteora",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "not JitoSOL/wSOL",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "JLP / JitoSOL",
+     "pool_created_at": "2024-07-24T13:11:00Z",
+     "quote": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "reserve_in_usd_now": 128998.4395
+    },
+    {
+     "address": "BM4rn7ES2JEo2BXLh62etYRHCk137NhLVsZ8Uhr91d9p",
+     "base": "5YMkXAYccHSGnHn9nob9xEvv6Pvka9DZWH7nTbotTu9E",
+     "dex": "orca",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "not JitoSOL/wSOL",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "hyUSD / JitoSOL",
+     "pool_created_at": "2026-05-01T00:00:09Z",
+     "quote": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "reserve_in_usd_now": 100278.3304
+    },
+    {
+     "address": "2nJjE2ba3iGtefN4UNM1KN5FdYCwssU4Bzhc8URceqh6",
+     "base": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+     "dex": "orca",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "not JitoSOL/wSOL",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "KMNO / JitoSOL",
+     "pool_created_at": "2025-02-06T20:30:23Z",
+     "quote": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "reserve_in_usd_now": 129684.8048
+    },
+    {
+     "address": "D2G7dVp1tSsxKx9hs4PLvG5nECszWLg5A1YzahmFx8Pp",
+     "base": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+     "dex": "orca",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "not JitoSOL/wSOL",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "JupSOL / JitoSOL",
+     "pool_created_at": "2025-07-16T05:38:07Z",
+     "quote": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "reserve_in_usd_now": 52977.3245
+    },
+    {
+     "address": "6WTbShSrtQfqNipe8xYUKbdNk31jVXwhaEeQWkMn8mtR",
+     "base": "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
+     "dex": "meteora",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "not JitoSOL/wSOL",
+      "created after 2026-06-01 or unreadable",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "ORE / JitoSOL",
+     "pool_created_at": "2026-10-07T15:21:25Z",
+     "quote": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "reserve_in_usd_now": 61246.2788
+    },
+    {
+     "address": "HZsTF6VHdQy2W6cfEEqqpoTFKocx7Ch5c4TnWucXkAYv",
+     "base": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+     "dex": "orca",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "not JitoSOL/wSOL",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "mSOL / JitoSOL",
+     "pool_created_at": "2024-03-13T11:13:24Z",
+     "quote": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "reserve_in_usd_now": 51605.1789
+    },
+    {
+     "address": "8dxebMPEZjYJvE5JfC9iicZt9pkATBLW1PFgRHi5wGGv",
+     "base": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+     "dex": "orca",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "not JitoSOL/wSOL",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "mSOL / JitoSOL",
+     "pool_created_at": "2023-07-05T14:33:04Z",
+     "quote": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "reserve_in_usd_now": 82846.5436
+    },
+    {
+     "address": "Fst56e9WtMH8ZDZpj5boWqrHrHZuJ2gmknNtsBSB39tK",
+     "base": "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
+     "dex": "meteora",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "not JitoSOL/wSOL",
+      "created after 2026-06-01 or unreadable",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "ORE / JitoSOL",
+     "pool_created_at": "2026-11-13T18:17:46Z",
+     "quote": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "reserve_in_usd_now": 41467.4874
+    },
+    {
+     "address": "4MKCGZ9X9VYcFqkTTJhWBEVScw1EVPcW1SUrHx5TrPzK",
+     "base": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+     "dex": "orca",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "not JitoSOL/wSOL",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "ONYC / JitoSOL",
+     "pool_created_at": "2026-05-01T00:00:10Z",
+     "quote": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "reserve_in_usd_now": 20972.6836
+    },
+    {
+     "address": "9K1R4DVYZjSH3JiegPfpWndp7RNjFzbtReQPHERoZar8",
+     "base": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "dex": "meteora",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "JitoSOL / SOL",
+     "pool_created_at": "2024-03-20T03:23:17Z",
+     "quote": "So11111111111111111111111111111111111111112",
+     "reserve_in_usd_now": 58285.5478
+    },
+    {
+     "address": "6Qa4N6dvQYAh6oZk7dMhPqMaGHBaFP3XTVpVQQLVX4Lx",
+     "base": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+     "dex": "orca",
+     "eligible": false,
+     "fee_pct_from_name": null,
+     "ineligible_because": [
+      "not JitoSOL/wSOL",
+      "no fee tier in the name",
+      "reserve below $1M or unreadable"
+     ],
+     "name": "WETH / JitoSOL",
+     "pool_created_at": "2023-11-02T01:53:02Z",
+     "quote": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+     "reserve_in_usd_now": 27742.0032
+    }
+   ],
+   "status": 200,
+   "tag": "pool_list",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn/pools?page=1"
+  },
+  {
+   "bytes": 720,
+   "candles": 3,
+   "candles_inside_window": 0,
+   "closes_in_1_2": true,
+   "content_type": "application/json",
+   "error": null,
+   "meta_base": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "meta_quote": "So11111111111111111111111111111111111111112",
+   "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+   "starts": [
+    "2026-06-14T21:00:00Z",
+    "2026-06-14T22:00:00Z",
+    "2026-06-14T23:00:00Z"
+   ],
+   "status": 200,
+   "tag": "pool1_before_window",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc/ohlcv/hour?aggregate=1&before_timestamp=1781481599&limit=3&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  },
+  {
+   "bytes": 721,
+   "candles": 3,
+   "candles_inside_window": 0,
+   "closes_in_1_2": true,
+   "content_type": "application/json",
+   "error": null,
+   "meta_base": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "meta_quote": "So11111111111111111111111111111111111111112",
+   "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+   "starts": [
+    "2026-11-14T00:00:00Z",
+    "2026-11-14T01:00:00Z",
+    "2026-11-14T02:00:00Z"
+   ],
+   "status": 200,
+   "tag": "pool1_after_window",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc/ohlcv/hour?aggregate=1&before_timestamp=1794625199&limit=3&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  },
+  {
+   "bytes": 0,
+   "content_type": "application/json",
+   "error": null,
+   "pool": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+   "status": 401,
+   "tag": "pool1_older_than_6_months",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc/ohlcv/hour?aggregate=1&before_timestamp=1779667200&limit=3&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  }
+ ],
+ "selected_fees_pct": [
+  0.01
+ ],
+ "selected_pools": [
+  "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc"
+ ],
+ "supersedes": "011-P1 (never run)",
+ "ua": "sol-research-probe-011/0.2 (public market data; no account)",
+ "what": "pool metadata, statuses and candle times outside the window only; no price or volume kept"
+}

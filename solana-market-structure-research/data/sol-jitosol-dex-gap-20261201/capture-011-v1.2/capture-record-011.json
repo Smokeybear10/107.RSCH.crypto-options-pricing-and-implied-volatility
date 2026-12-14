@@ -1,0 +1,51 @@
+{
+ "bytes": 1219261,
+ "files_sha256": {
+  "STOPPED.json": "99b602e7f535077764629ceebfebf6d640feca2e0e991d16fa5c8adf0faa87fb",
+  "raw/000.body": "a971a31a40158a07016d0d775e743aac60189b867d165fd7d09ed50bb2f167c4",
+  "raw/001.body": "4ed208f65b84d39eeff556061e5c50d5edfff42e699249c231da0390ea697ef6",
+  "raw/002.body": "457a06d396edf55d9c2edeae69a2f645ad16c4edb07cf24fe4b81af24ea67d0b",
+  "raw/003.body": "20948b187144c2fb79176fb28a571f9d01e7efb9e86c57dd4de3bc659208ab38",
+  "raw/004.body": "0c9e8862ab4b233a48423d3c64030320da57d959b65cdd25f16b2dd0586ebbb7",
+  "raw/005.body": "d2c6c0b5ff618d1824b7cbce4104b64c9c28d607112b91dcf99775112813fc99",
+  "raw/006.body": "62ece0f3ed0ec750d6a4d6673d4fdf9f68ab3d37d15f2c29129b0367cce0f0a5",
+  "raw/007.body": "7f2a279ed777b0c2bf4b90304dc7ee830296b574edd4e7b979d1d731138511ad",
+  "raw/008.body": "a5ee4c7b57b74ade221cee6b07164e52730f2c86fce11baaa2da09b0bd910dce",
+  "raw/009.body": "665a48550cf33bef766ef18762ffc1d14d81760c79b823e6a6348c97aa1689ad",
+  "raw/010.body": "9bc24f7f4c3aa6450fbde6bfa1977df2710b6df5efe65f93ad9caead7bf3cfba",
+  "raw/011.body": "f471357fc54e9765a75c87ed49c809119a9645174c30b9aaa9222ca97e02ec92",
+  "raw/012.body": "c639c53d12ff850026f57bf9ffb60ec717825b2f960657fc231c7840b7151f31",
+  "raw/013.body": "36d06265cf22cfdcb42408b2b4628cadb518fd2a431bdc1c4c7a387181401546",
+  "raw/014.body": "a3aaa2543e4db39b48df7d62d3536b913b425ea443488046209e3899db1a53fc",
+  "raw/015.body": "59ffbf1e15fa8705679aba178c36a19fd87ca41ad2a3f43ca7a966851da92f95",
+  "raw/016.body": "140179ca821f893a4db71ed07b36ea438a8d348889d4d5bd92b6d9c282006380",
+  "raw/017.body": "6215edf3a61230a88ae371be8dcf077a339edd63202a24e7682c5bd8ee070696",
+  "raw/018.body": "6c1e130c413a8306d44b929e559835b7ebc2fde04f3f9755ea59cedc6d246b86",
+  "raw/019.body": "3831a4a8a16aab87e4c1d161abd94c0e5303472f1d0c2dfab8292019186dd330",
+  "raw/020.body": "a9fada25f00c9578b5e68ebc873ec16365a5adb0a892e3059d0973bc1bc1e0d4",
+  "raw/021.body": "4bd4d7b99d384816c2be60d741462756fee548ff7f130bf80b7aa90831515a79",
+  "raw/022.body": "bd122f1c2e10aae8fbaa16ca709ea023eafc83766a7ec02b86d7786c007e2043",
+  "raw/023.body": "fd1c7fc7b91a5af0fc79de12a5ffed1f703d001fac36119db035716ca4ef112a",
+  "raw/024.body": "32befd04fa4ee46791ecb88ba17ac51061acea26d55d56db72f5b0200160790c",
+  "receipts.ndjson": "2a906b572dc7542150426a25db3342ef3a557b721550a72b7708b0bbd6bdb119"
+ },
+ "ok": 25,
+ "precheck": "PASSED",
+ "preflight": {
+  "api.geckoterminal.com": null,
+  "api.mainnet-beta.solana.com": null,
+  "kobe.mainnet.jito.network": null
+ },
+ "protocol": "011 v1.2",
+ "reads": 25,
+ "reason": "COMPLETED",
+ "retries": 0,
+ "sha256_list": "8ecb350b1b273f0bd2dbe3a1fc88f875ffc62a480878c38a920016533ce0b025",
+ "tool": "capture-011-1.2",
+ "tools_sha256": {
+  "capture_011.py": "9067d78d52b36feacaf1ae7c3b147141c6df96742e04bbcb4d09385c59cd4a44",
+  "p011.py": "419fad8fbb9df0e85b8585a15ce97c14d3505d2ba1b63bd26d2b7051b36fd1f4"
+ },
+ "utc": "2026-12-14T19:00:55.053368+00:00",
+ "what": "capture record written once by capture_011.py after the last request"
+}

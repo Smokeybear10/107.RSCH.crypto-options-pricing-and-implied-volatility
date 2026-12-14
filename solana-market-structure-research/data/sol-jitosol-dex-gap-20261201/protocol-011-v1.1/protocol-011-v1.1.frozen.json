@@ -1,0 +1,55 @@
+{
+ "candidate": false,
+ "files_sha256": {
+  "capture-plan-011.json": "fda65f6408b8158ef763e604cd6d40889a0d1ad49107822a0740b4700e14e0cf",
+  "capture_011.py": "f55e805f5f4fa205e592302b01c84ce0505a8c3c1d1b9d714e4c70022ec37cff",
+  "kobe-rise-011.json": "f2336178f6736a1c3099f7ef291483e564ebeccafffa2987cdf574de665c2c7b",
+  "kobe_rise_011.py": "76e87b354df1d337163e850a1f0233a2905ae40b2d75b01f96dccf766485ce83",
+  "mutate_p011.py": "19cc81af9ed3d285f66192ed3b4f25adaa4bd0680913feaa2227bdcd987732db",
+  "mutation-sensitivity-011-001.json": "cb545b41d2206ecd0e6f34c4ecba728a0fabad1725b7087a27a34e50e99c44af",
+  "p011.py": "946adfa7a160185f75335104a3ef70d74a22b2fba7e46b74814c7206bd6562bf",
+  "probe-011-P2-001.json": "cfd6f2aca239274992d5ec05e42663471156737a1c48386cd42846cb9808f996",
+  "probe-011-P3-001.json": "57bb9bd15ede63817d62a81f4302d742d28126c68e96cdbf874de94f04f1daf3",
+  "probe_jitosol_fees_011_p3.py": "718be6611ef2cb2f7f6ed107665e0b7834b2fee0eee0a3e1104a6c69583e85fc",
+  "probe_jitosol_pools_011_p2.py": "5deaabd7a534f0ddc246db9fa65f4d1a6df3571672b39291dd9db70e3468e52c",
+  "protocol-011-v1.1-inputs.json": "5a1a5b4d04ad75a129c3bf70a694da9c18aebc71385bdc8bccb110321d4e55bb",
+  "protocol-011-v1.1.md": "3c2deccbd9d540633eded31cc28550a9aa15d8822891d7952fcd1932584365ec",
+  "synthetic-tests-011-001.json": "77fce62bd367eee090ac5169d5fa766c4b9a5faf4b2826723a813c055ea51312",
+  "test_p011.py": "6499ab99a24be6fb549aa621c84c7e48f82ade935401715abeae1668bf5d45a1"
+ },
+ "fixtures": {
+  "cases_canonical_sha256": "1db032750217d843e2603a01ea2002fd455b1524dca18d5ba02613893d033c1a",
+  "checks": 1322,
+  "runtimes": [
+   {
+    "platform": "darwin",
+    "python": "3.13.5"
+   },
+   {
+    "platform": "darwin",
+    "python": "3.12.14"
+   },
+   {
+    "platform": "darwin",
+    "python": "3.11.16"
+   },
+   {
+    "platform": "darwin",
+    "python": "3.10.21"
+   }
+  ]
+ },
+ "frozen_utc": "2026-12-02T18:10:13Z",
+ "mutation": {
+  "caught": 151,
+  "mutants": 151
+ },
+ "pools": [
+  "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+  "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+  "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc"
+ ],
+ "probe_p2_record_sha256": "cfd6f2aca239274992d5ec05e42663471156737a1c48386cd42846cb9808f996",
+ "probe_record_sha256": "57bb9bd15ede63817d62a81f4302d742d28126c68e96cdbf874de94f04f1daf3",
+ "protocol": "011 v1.1"
+}

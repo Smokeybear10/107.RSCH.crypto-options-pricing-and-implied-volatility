@@ -1,0 +1,275 @@
+{
+ "finish_by": "2026-12-18T00:00:00Z",
+ "limits": {
+  "body_bytes": 5000000,
+  "consecutive_failures_stop": 6,
+  "retries_per_request": 3,
+  "retries_total": 30,
+  "retry_after_max_s": 90,
+  "retry_wait_s": 20,
+  "seconds": 2400,
+  "timeout_s": 30,
+  "total_bytes": 60000000
+ },
+ "preflight_hosts": [
+  "kobe.mainnet.jito.network",
+  "api.mainnet-beta.solana.com",
+  "api.geckoterminal.com"
+ ],
+ "protocol": "011 v1.2",
+ "requests": [
+  {
+   "body": {
+    "range_filter": {
+     "end": "2026-07-09T00:00:00Z",
+     "start": "2026-06-24T00:00:00Z"
+    }
+   },
+   "host": "kobe",
+   "id": "kobe-00",
+   "method": "POST",
+   "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+  },
+  {
+   "body": {
+    "range_filter": {
+     "end": "2026-07-24T00:00:00Z",
+     "start": "2026-07-09T00:00:00Z"
+    }
+   },
+   "host": "kobe",
+   "id": "kobe-01",
+   "method": "POST",
+   "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+  },
+  {
+   "body": {
+    "range_filter": {
+     "end": "2026-08-08T00:00:00Z",
+     "start": "2026-07-24T00:00:00Z"
+    }
+   },
+   "host": "kobe",
+   "id": "kobe-02",
+   "method": "POST",
+   "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+  },
+  {
+   "body": {
+    "range_filter": {
+     "end": "2026-08-23T00:00:00Z",
+     "start": "2026-08-08T00:00:00Z"
+    }
+   },
+   "host": "kobe",
+   "id": "kobe-03",
+   "method": "POST",
+   "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+  },
+  {
+   "body": {
+    "range_filter": {
+     "end": "2026-09-07T00:00:00Z",
+     "start": "2026-08-23T00:00:00Z"
+    }
+   },
+   "host": "kobe",
+   "id": "kobe-04",
+   "method": "POST",
+   "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+  },
+  {
+   "body": {
+    "range_filter": {
+     "end": "2026-09-22T00:00:00Z",
+     "start": "2026-09-07T00:00:00Z"
+    }
+   },
+   "host": "kobe",
+   "id": "kobe-05",
+   "method": "POST",
+   "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+  },
+  {
+   "body": {
+    "range_filter": {
+     "end": "2026-10-07T00:00:00Z",
+     "start": "2026-09-22T00:00:00Z"
+    }
+   },
+   "host": "kobe",
+   "id": "kobe-06",
+   "method": "POST",
+   "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+  },
+  {
+   "body": {
+    "range_filter": {
+     "end": "2026-10-22T00:00:00Z",
+     "start": "2026-10-07T00:00:00Z"
+    }
+   },
+   "host": "kobe",
+   "id": "kobe-07",
+   "method": "POST",
+   "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+  },
+  {
+   "body": {
+    "range_filter": {
+     "end": "2026-11-06T00:00:00Z",
+     "start": "2026-10-22T00:00:00Z"
+    }
+   },
+   "host": "kobe",
+   "id": "kobe-08",
+   "method": "POST",
+   "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+  },
+  {
+   "body": {
+    "range_filter": {
+     "end": "2026-11-21T00:00:00Z",
+     "start": "2026-11-06T00:00:00Z"
+    }
+   },
+   "host": "kobe",
+   "id": "kobe-09",
+   "method": "POST",
+   "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+  },
+  {
+   "body": {
+    "range_filter": {
+     "end": "2026-12-06T00:00:00Z",
+     "start": "2026-11-21T00:00:00Z"
+    }
+   },
+   "host": "kobe",
+   "id": "kobe-10",
+   "method": "POST",
+   "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+  },
+  {
+   "body": {
+    "range_filter": {
+     "end": "2026-12-18T00:00:00Z",
+     "start": "2026-12-06T00:00:00Z"
+    }
+   },
+   "host": "kobe",
+   "id": "kobe-11",
+   "method": "POST",
+   "url": "https://kobe.mainnet.jito.network/api/v1/jitosol_sol_ratio"
+  },
+  {
+   "body": {
+    "id": 1,
+    "jsonrpc": "2.0",
+    "method": "getAccountInfo",
+    "params": [
+     "Jito4APyf642JPZPx3hGc6WWJ8zPKtRbRs4P815Awbb",
+     {
+      "commitment": "finalized",
+      "encoding": "base64"
+     }
+    ]
+   },
+   "host": "rpc",
+   "id": "chain-stake-pool",
+   "method": "POST",
+   "url": "https://api.mainnet-beta.solana.com"
+  },
+  {
+   "body": null,
+   "host": "gt",
+   "id": "gt-pool1-page0",
+   "method": "GET",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp/ohlcv/hour?aggregate=1&before_timestamp=1794614399&limit=1000&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  },
+  {
+   "body": null,
+   "host": "gt",
+   "id": "gt-pool1-page1",
+   "method": "GET",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp/ohlcv/hour?aggregate=1&before_timestamp=1791014399&limit=1000&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  },
+  {
+   "body": null,
+   "host": "gt",
+   "id": "gt-pool1-page2",
+   "method": "GET",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp/ohlcv/hour?aggregate=1&before_timestamp=1787414399&limit=1000&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  },
+  {
+   "body": null,
+   "host": "gt",
+   "id": "gt-pool1-page3",
+   "method": "GET",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp/ohlcv/hour?aggregate=1&before_timestamp=1786463999&limit=1000&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  },
+  {
+   "body": null,
+   "host": "gt",
+   "id": "gt-pool2-page0",
+   "method": "GET",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw/ohlcv/hour?aggregate=1&before_timestamp=1794614399&limit=1000&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  },
+  {
+   "body": null,
+   "host": "gt",
+   "id": "gt-pool2-page1",
+   "method": "GET",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw/ohlcv/hour?aggregate=1&before_timestamp=1791014399&limit=1000&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  },
+  {
+   "body": null,
+   "host": "gt",
+   "id": "gt-pool2-page2",
+   "method": "GET",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw/ohlcv/hour?aggregate=1&before_timestamp=1787414399&limit=1000&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  },
+  {
+   "body": null,
+   "host": "gt",
+   "id": "gt-pool2-page3",
+   "method": "GET",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw/ohlcv/hour?aggregate=1&before_timestamp=1786463999&limit=1000&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  },
+  {
+   "body": null,
+   "host": "gt",
+   "id": "gt-pool3-page0",
+   "method": "GET",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc/ohlcv/hour?aggregate=1&before_timestamp=1794614399&limit=1000&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  },
+  {
+   "body": null,
+   "host": "gt",
+   "id": "gt-pool3-page1",
+   "method": "GET",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc/ohlcv/hour?aggregate=1&before_timestamp=1791014399&limit=1000&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  },
+  {
+   "body": null,
+   "host": "gt",
+   "id": "gt-pool3-page2",
+   "method": "GET",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc/ohlcv/hour?aggregate=1&before_timestamp=1787414399&limit=1000&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  },
+  {
+   "body": null,
+   "host": "gt",
+   "id": "gt-pool3-page3",
+   "method": "GET",
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc/ohlcv/hour?aggregate=1&before_timestamp=1786463999&limit=1000&currency=token&token=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+  }
+ ],
+ "spacing_s": {
+  "gt": 15.0,
+  "kobe": 2.0,
+  "rpc": 3.0
+ },
+ "start_by": "2026-12-17T23:00:00Z",
+ "what": "frozen capture plan for protocol 011 (public, keyless; no account or personal data)"
+}

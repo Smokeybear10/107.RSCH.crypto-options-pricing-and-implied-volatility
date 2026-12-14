@@ -1,0 +1,309 @@
+{
+ "decision": "SELECTED",
+ "eligibility": "P2 rules for tokens, creation date and reserve (from the P2 record); fee read from the chain <= 0.05%; first 3 in the order GeckoTerminal returned to P2; at least 2 needed",
+ "follows": "011-P2",
+ "p2_record_sha256": "cfd6f2aca239274992d5ec05e42663471156737a1c48386cd42846cb9808f996",
+ "pools": [
+  {
+   "address": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+   "dex": "orca",
+   "eligible": true,
+   "fee_fields": {
+    "fee_rate": 100,
+    "fee_tier_index": 1,
+    "tick_spacing": 1
+   },
+   "fee_pct": 0.01,
+   "fee_pct_from_name": null,
+   "ineligible_because": [],
+   "name": "JitoSOL / SOL",
+   "pool_created_at": "2023-07-05T14:33:05Z",
+   "program": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+   "program_label": "orca-whirlpool",
+   "reserve_in_usd_now": 4019692.4086
+  },
+  {
+   "address": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+   "dex": "meteora",
+   "eligible": true,
+   "fee_fields": {
+    "trade_fee_denominator": 1000000,
+    "trade_fee_numerator": 100
+   },
+   "fee_pct": 0.01,
+   "fee_pct_from_name": null,
+   "ineligible_because": [],
+   "name": "JitoSOL / SOL",
+   "pool_created_at": "2024-03-20T03:23:17Z",
+   "program": "Eo7WjKq67rjJQSZxS6z3YkapzY3eMj6Xy8X5EQVn5UaB",
+   "program_label": "meteora-damm-v1",
+   "reserve_in_usd_now": 1820103.9719
+  },
+  {
+   "address": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+   "dex": "raydium-clmm",
+   "eligible": true,
+   "fee_fields": {
+    "amm_config": "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+    "dynamic_fee_control": 0,
+    "max_volatility_accumulator": 0,
+    "trade_fee_rate": 100
+   },
+   "fee_pct": 0.01,
+   "fee_pct_from_name": 0.01,
+   "ineligible_because": [],
+   "name": "JitoSOL / SOL 0.01%",
+   "pool_created_at": "2024-02-08T02:04:35Z",
+   "program": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+   "program_label": "raydium-clmm",
+   "reserve_in_usd_now": 1182269.0031
+  }
+ ],
+ "probe": "011-P3",
+ "problems": [],
+ "requests": [
+  {
+   "accounts": [
+    {
+     "owner": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+     "slice_base64": "P5XRDOGAYwk=",
+     "space": 653
+    },
+    {
+     "owner": "Eo7WjKq67rjJQSZxS6z3YkapzY3eMj6Xy8X5EQVn5UaB",
+     "slice_base64": "8ZptBBGxbbw=",
+     "space": 944
+    },
+    {
+     "owner": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+     "slice_base64": "9+3j9dfD3kY=",
+     "space": 1544
+    }
+   ],
+   "bytes": 619,
+   "error": null,
+   "method": "getMultipleAccounts",
+   "params": [
+    [
+     "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+     "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+     "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc"
+    ],
+    {
+     "commitment": "finalized",
+     "dataSlice": {
+      "length": 8,
+      "offset": 0
+     },
+     "encoding": "base64"
+    }
+   ],
+   "slot": 476648739,
+   "status": 200,
+   "tag": "owners",
+   "utc": "2026-12-02T17:15:03Z"
+  },
+  {
+   "accounts": [
+    {
+     "owner": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+     "slice_base64": "P5XRDOGAYwkT5EH4ORPKaLBjT7Al/eqohzfoQRDRJV41ezN33e4czf8BAAEAZAAUBQ==",
+     "space": 653
+    }
+   ],
+   "bytes": 323,
+   "error": null,
+   "method": "getAccountInfo",
+   "params": [
+    "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+    {
+     "commitment": "finalized",
+     "dataSlice": {
+      "length": 49,
+      "offset": 0
+     },
+     "encoding": "base64"
+    }
+   ],
+   "slot": 476648753,
+   "status": 200,
+   "tag": "pool1_slice1",
+   "utc": "2026-12-02T17:15:06Z"
+  },
+  {
+   "accounts": [
+    {
+     "owner": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+     "slice_base64": "BpuIV/6rgYT7aH9jRhjANdrEOdwa6ztVmKDwAAAAAAE=",
+     "space": 653
+    }
+   ],
+   "bytes": 299,
+   "error": null,
+   "method": "getAccountInfo",
+   "params": [
+    "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+    {
+     "commitment": "finalized",
+     "dataSlice": {
+      "length": 32,
+      "offset": 101
+     },
+     "encoding": "base64"
+    }
+   ],
+   "slot": 476648766,
+   "status": 200,
+   "tag": "pool1_slice2",
+   "utc": "2026-12-02T17:15:10Z"
+  },
+  {
+   "accounts": [
+    {
+     "owner": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+     "slice_base64": "/NFB6YMsrxCtkXSVyg8nG1spPNRwJ+pzcAftQOs5oL0=",
+     "space": 653
+    }
+   ],
+   "bytes": 299,
+   "error": null,
+   "method": "getAccountInfo",
+   "params": [
+    "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+    {
+     "commitment": "finalized",
+     "dataSlice": {
+      "length": 32,
+      "offset": 181
+     },
+     "encoding": "base64"
+    }
+   ],
+   "slot": 476648780,
+   "status": 200,
+   "tag": "pool1_slice3",
+   "utc": "2026-12-02T17:15:13Z"
+  },
+  {
+   "accounts": [
+    {
+     "owner": "Eo7WjKq67rjJQSZxS6z3YkapzY3eMj6Xy8X5EQVn5UaB",
+     "slice_base64": "8ZptBBGxbbxx03THFQbqdG2A1+UVEAdg3k+6Hq9gRkTi3oLIKlm3xQabiFf+q4GE+2h/Y0YYwDXaxDncGus7VZig8AAAAAAB/NFB6YMsrxCtkXSVyg8nG1spPNRwJ+pzcAftQOs5oL3TdCF2uJxeFMlrdImYQh84EB4J5cWTMbFotiXNJxW7JsEeNoou9O110DOgte0jZ7N0siClAw/bBmMk/S9sLYTus88yXst4MasC+E81SJHkoJjdKJOMABBJxcYvTP8DNFUPyn2fF7NOjC/ovQGqFHfGnfAB91tYaEYq8MLIdltdBf8B+2q6fIVYP+ge38Y+Bt6iezDtrIFuDySPLBzwrRajMQwnH7sHAg1taxSzYgs5kNoS5Vyr85CTx/NhLc+7XDc3ZEj0Weo18CFGxFjKyXY/SxEFclXL7jxORa3uw9uLKhs3ZAAAAAAAAABAQg8AAAAAAAAAAAAAAAAAQEIPAAAAAAA=",
+     "space": 944
+    }
+   ],
+   "bytes": 739,
+   "error": null,
+   "method": "getAccountInfo",
+   "params": [
+    "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+    {
+     "commitment": "finalized",
+     "dataSlice": {
+      "length": 362,
+      "offset": 0
+     },
+     "encoding": "base64"
+    }
+   ],
+   "slot": 476648796,
+   "status": 200,
+   "tag": "pool2_slice1",
+   "utc": "2026-12-02T17:15:16Z"
+  },
+  {
+   "accounts": [
+    {
+     "owner": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+     "slice_base64": "9+3j9dfD3kb/gW5mYww7tyTcWeSfbMQwbmA6aqzKBvo+NOK0CtWXnY0VlllnugQzmUIOgmBRKHdU19MgsuTJjL6HgBAMIkW9CQabiFf+q4GE+2h/Y0YYwDXaxDncGus7VZig8AAAAAAB/NFB6YMsrxCtkXSVyg8nG1spPNRwJ+pzcAftQOs5oL0=",
+     "space": 1544
+    }
+   ],
+   "bytes": 443,
+   "error": null,
+   "method": "getAccountInfo",
+   "params": [
+    "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+    {
+     "commitment": "finalized",
+     "dataSlice": {
+      "length": 137,
+      "offset": 0
+     },
+     "encoding": "base64"
+    }
+   ],
+   "slot": 476648809,
+   "status": 200,
+   "tag": "pool3_slice1",
+   "utc": "2026-12-02T17:15:19Z"
+  },
+  {
+   "accounts": [
+    {
+     "owner": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+     "slice_base64": "AAAAAAAAAAAAAAAAAAA=",
+     "space": 1544
+    }
+   ],
+   "bytes": 279,
+   "error": null,
+   "method": "getAccountInfo",
+   "params": [
+    "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+    {
+     "commitment": "finalized",
+     "dataSlice": {
+      "length": 14,
+      "offset": 1096
+     },
+     "encoding": "base64"
+    }
+   ],
+   "slot": 476648823,
+   "status": 200,
+   "tag": "pool3_slice2",
+   "utc": "2026-12-02T17:15:22Z"
+  },
+  {
+   "accounts": [
+    {
+     "owner": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+     "slice_base64": "2vQhaMvLK2/5BAAMQp0XD//kFvH0bshXTH95CgVQFr7cVCJx/Cp2eMCy6cDUAQBkAAAAAQA=",
+     "space": 117
+    }
+   ],
+   "bytes": 327,
+   "error": null,
+   "method": "getAccountInfo",
+   "params": [
+    "9iFER3bpjf1PTTCQCfTRu17EJgvsxo9pVyA9QWwEuX4x",
+    {
+     "commitment": "finalized",
+     "dataSlice": {
+      "length": 53,
+      "offset": 0
+     },
+     "encoding": "base64"
+    }
+   ],
+   "slot": 476648837,
+   "status": 200,
+   "tag": "pool3_config",
+   "utc": "2026-12-02T17:15:25Z"
+  }
+ ],
+ "rpc": "https://api.mainnet-beta.solana.com",
+ "selected_fees_pct": [
+  0.01,
+  0.01,
+  0.01
+ ],
+ "selected_pools": [
+  "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+  "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
+  "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc"
+ ],
+ "ua": "sol-research-probe-011/0.3 (public chain data; no account)",
+ "what": "account type, mint and fee bytes only; no price, tick, liquidity, reserve or volume byte requested"
+}

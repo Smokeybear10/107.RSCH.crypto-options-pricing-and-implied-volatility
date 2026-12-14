@@ -1,0 +1,1537 @@
+{
+ "caught": 168,
+ "excluded": {
+  "cap_body_not_fsynced_dir": "folder fsync after the rename has no observable effect without a power loss, which no fixture can simulate (kept; reviewed by reading)",
+  "own_sha_ignored": "p011.py's own-hash check against the list is redundant with the capture record's tools check: both compare the running file, so removing either one alone changes no outcome (kept as defence in depth, not a mutant)",
+  "pools_used_min_1": "the 'at least 2 used pools' check is redundant with the per-pool shared-hours check (a single used pool shares no hours), so relaxing it alone changes no outcome (kept as defence in depth)"
+ },
+ "inputs_sha256": {
+  "capture-plan-011.json": "70eeabcd89abab92c687525c0b894d8d0db7f1fd2dad8025550a94befe97afb0",
+  "capture_011.py": "9067d78d52b36feacaf1ae7c3b147141c6df96742e04bbcb4d09385c59cd4a44",
+  "mutate_p011.py": "a17e2815b5faa71ba9a54b6a2142caf1fb242d304e9c41ce29e41a0ee1183f43",
+  "p011.py": "419fad8fbb9df0e85b8585a15ce97c14d3505d2ba1b63bd26d2b7051b36fd1f4",
+  "protocol-011-v1.2-inputs.json": "d67e5781d0b41a73c7d6a7dd5459066b63bb53c3d411d9fabf022f99c72305ec",
+  "test_p011.py": "d03daa16b63192c7e40d4a2f2a0e0f4829b67aa6a222c2014d0c538de93c30b2"
+ },
+ "inputs_unchanged_during_run": true,
+ "mutants": 168,
+ "results": [
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: simulate D entry next hour\n",
+   "kind": "p011",
+   "name": "theta_sign",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: simulate threshold inclusive\n",
+   "kind": "p011",
+   "name": "theta_strict",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: simulate P threshold inclusive\n",
+   "kind": "p011",
+   "name": "p_threshold_strict",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): premium_p_supported P: descriptive theta_10_bp\n",
+   "kind": "p011",
+   "name": "p_signal_uses_lo",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported D: descriptive theta_10_bp\n",
+   "kind": "p011",
+   "name": "d_signal_uses_hi",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: simulate D entry next hour\n",
+   "kind": "p011",
+   "name": "entry_same_hour",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: simulate D missed when the 6 hours after the signal have no price\n",
+   "kind": "p011",
+   "name": "entry_wait_7",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: simulate no entry after the window\n",
+   "kind": "p011",
+   "name": "entry_after_window",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): first_half_only D: n 20 vs 18\n",
+   "kind": "p011",
+   "name": "lock_short",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: simulate P cooldown (entry 11 h + 24 h) [1782900000, 1782982800]\n",
+   "kind": "p011",
+   "name": "cool_p_12h",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: simulate D gain\n",
+   "kind": "p011",
+   "name": "withdraw_fee_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: simulate D gain\n",
+   "kind": "p011",
+   "name": "cost_ignored_d",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: simulate P no delay gain\n",
+   "kind": "p011",
+   "name": "cost_ignored_p",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported D: mean_g 0.003897383452 vs 0.0037525366044090214\n",
+   "kind": "p011",
+   "name": "d_value_uses_hi",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): premium_p_supported P: mean_g 0.003868276369 vs 0.003748158012077796\n",
+   "kind": "p011",
+   "name": "p_value_uses_lo",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): few_small P: descriptive theta_10_bp\n",
+   "kind": "p011",
+   "name": "fair_lookahead",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: leg_prices D median of 3 / max of 2 {1782864000: 1.0003993333333334, 1782867600: 1.02}\n",
+   "kind": "p011",
+   "name": "median_to_mean",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: Fair stale\n",
+   "kind": "p011",
+   "name": "fair_stale_96h",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: Fair.lo\n",
+   "kind": "p011",
+   "name": "fair_lo_bisect",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: Fair.hi\n",
+   "kind": "p011",
+   "name": "fair_hi_bisect",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported: benchmark\n",
+   "kind": "p011",
+   "name": "bench_flipped",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: criteria D benchmark beats strategy\n",
+   "kind": "p011",
+   "name": "bench_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: annualize value\n",
+   "kind": "p011",
+   "name": "annualize_days",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: criteria P hurdle at 0.0099\n",
+   "kind": "p011",
+   "name": "hurdle_half",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): twelve_trades D: decision SUPPORTED (provisional) vs reference INCOMPLETE\n",
+   "kind": "p011",
+   "name": "n_min_10",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: criteria second half negative\n",
+   "kind": "p011",
+   "name": "c3_or",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: halves split by entry hour\n",
+   "kind": "p011",
+   "name": "half_third",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: criteria top-3 drop\n",
+   "kind": "p011",
+   "name": "top_drop_2",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported D: ci95\n",
+   "kind": "p011",
+   "name": "boot_seed",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported D: ci95\n",
+   "kind": "p011",
+   "name": "boot_quantile",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: decide C1 false\n",
+   "kind": "p011",
+   "name": "decide_few_swapped",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: decide C3 false\n",
+   "kind": "p011",
+   "name": "decide_c2_only",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): marginal_costs D: criteria {'C1': True, 'C2': True, 'C3': True, 'C4': False, 'C5': True, 'C6': True} vs {'C1': True, 'C2': True, 'C3': True, 'C4': False, 'C5': False, 'C6': True}\n",
+   "kind": "p011",
+   "name": "c5_base_costs",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported D: excess_annual_stress 0.2331857603 vs 0.11083788707215247\n",
+   "kind": "p011",
+   "name": "stress_equals_base",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): noisy_d D: criteria {'C1': True, 'C2': True, 'C3': False, 'C4': False, 'C5': False, 'C6': False} vs {'C1': True, 'C2': False, 'C3': False, 'C4': False, 'C5': False, 'C6': False}\n",
+   "kind": "p011",
+   "name": "c2_mean_only",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: criteria top-3 drop\n",
+   "kind": "p011",
+   "name": "c6_keeps_top",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: hours with a trade outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "coverage_gate",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: orientation outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "orientation_gate",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: agreement outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "agreement_gate",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: orientation outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "pool_orient_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: agreement outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "pool_agree_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "of window hours, below 0.80', 'the week from 2026-07-08T00:00:00Z has a price in 0.0000 of its hours, below 0.50', 'the week from 2026-07-15T00:00:00Z has a price in 0.0000 of its hours, below 0.50']\n",
+   "kind": "p011",
+   "name": "agree_min_hours_1",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_gt close below 0.5\n",
+   "kind": "p011",
+   "name": "close_min_0_2",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): foreign_tools_sha: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "record_tool_hash_unchecked",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: leg_prices D median of 3 / max of 2 {1782864000: 1.0, 1782867600: 1.02}\n",
+   "kind": "p011",
+   "name": "fee_adjust_ignored_d",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: leg_prices P median of 3 / min of 2 {1782864000: 1.0, 1782867600: 1.0}\n",
+   "kind": "p011",
+   "name": "fee_adjust_ignored_p",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: leg_prices D median of 3 / max of 2 {1782864000: 1.001, 1782867600: 1.0105}\n",
+   "kind": "p011",
+   "name": "two_pool_median",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: leg_prices D median of 3 / max of 2 {1782864000: 1.001, 1782867600: 1.001}\n",
+   "kind": "p011",
+   "name": "two_pool_favourable",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: a pool with 1631 hours, used [1, 2, 3]\n",
+   "kind": "p011",
+   "name": "active_min_0",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: a pool with 1631 hours, used [1, 2, 3]\n",
+   "kind": "p011",
+   "name": "used_pools_all",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): two_pool_hours: hours with a trade 3249 vs 3243\n",
+   "kind": "p011",
+   "name": "coverage_all_pools",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_gt duplicate differing only in volume\n",
+   "kind": "p011",
+   "name": "dup_volume_compared",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: decide few with C2 false\n",
+   "kind": "p011",
+   "name": "decide_few_rule_old",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported: D lock 168 h\n",
+   "kind": "p011",
+   "name": "lock_param_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: halves split by entry hour\n",
+   "kind": "p011",
+   "name": "halves_by_signal",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): inputs_fee_too_high: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "fees_unchecked",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: kobe drop outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "kobe_drop_gate",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_kobe range 0.999\n",
+   "kind": "p011",
+   "name": "kobe_range_unchecked",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_kobe conflict\n",
+   "kind": "p011",
+   "name": "kobe_dup_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_kobe unreadable date, outside window ignored\n",
+   "kind": "p011",
+   "name": "kobe_unreadable_date_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): gate_dup_conflict: expected gate B, got {'D': 'NOT SUPPORTED', 'P': 'NOT SUPPORTED'} []\n",
+   "kind": "p011",
+   "name": "gt_dup_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): gate_meta: expected gate B, got {'D': 'NOT SUPPORTED', 'P': 'NOT SUPPORTED'} []\n",
+   "kind": "p011",
+   "name": "gt_meta_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_gt close below 0.5\n",
+   "kind": "p011",
+   "name": "gt_close_range_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_gt zero volume, outside window, strings {1782864000: (1.26, 0.0), 1782867600: (1.27, 3.0)} []\n",
+   "kind": "p011",
+   "name": "gt_zero_volume_kept",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_gt zero volume, outside window, strings {1782867600: (1.27, 3.0)} ['x: close 9.0 at 2026-06-30T23:00:00Z outside [0.5, 3.0]']\n",
+   "kind": "p011",
+   "name": "gt_window_early",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_gt off-hour row\n",
+   "kind": "p011",
+   "name": "gt_offhour_accepted",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_gt NaN\n",
+   "kind": "p011",
+   "name": "gt_not_json_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): gate_500: expected gate B, got {'D': 'NOT SUPPORTED', 'P': 'NOT SUPPORTED'} []\n",
+   "kind": "p011",
+   "name": "not_retrieved_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): gate_chain_null: the pre-check stops the capture before any DEX request (exit 3)\n",
+   "kind": "p011",
+   "name": "not_retrieved_fair_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): gate_non200_valid_body: expected gate B, got {'D': 'NOT SUPPORTED', 'P': 'NOT SUPPORTED'} []\n",
+   "kind": "p011",
+   "name": "non200_accepted",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: gap between snapshots outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "fair_missing_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): wrong_pin: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "record_pin_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): wrong_list_pin: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "list_pin_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): extra_file: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "files_on_disk_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): tamper_request_body_sha: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "receipt_plan_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): tamper_body_rehash_record: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "body_sha_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): stopped_edited: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "stopped_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): plan_limits_edited: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "plan_not_reproduced_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: plan pages [1786103999, 1787414399, 1791014399, 1794614399]\n",
+   "kind": "p011",
+   "name": "page_ends",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: plan ids\n",
+   "kind": "p011",
+   "name": "kobe_windows_11",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: chain above outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "chain_level_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: chain above outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "chain_above_8bp",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: chain below outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "chain_below_2bp",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): gate_chain_other_pool: the pre-check stops the capture before any DEX request (exit 0)\n",
+   "kind": "p011",
+   "name": "chain_unreadable_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_chain\n",
+   "kind": "p011",
+   "name": "chain_rate_inverted",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_chain\n",
+   "kind": "p011",
+   "name": "chain_wrong_offset",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_chain refuses: owner\n",
+   "kind": "p011",
+   "name": "chain_owner_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_chain refuses: account type\n",
+   "kind": "p011",
+   "name": "chain_type_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_chain refuses: mint\n",
+   "kind": "p011",
+   "name": "chain_mint_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: parse_chain refuses: range\n",
+   "kind": "p011",
+   "name": "chain_range_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: age of the last snapshot outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "chain_no_snapshot_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: age of the snapshot 7 days on outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "rise_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: age of the snapshot 7 days on outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "rise_gap_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: slow rise outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "rise_min_0",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: fast rise outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "rise_max_25",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: age of the snapshot 7 days on outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "rise_window_only",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: one pool alone gives no price\n",
+   "kind": "p011",
+   "name": "lone_pool_price",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: one pool alone gives no price\n",
+   "kind": "p011",
+   "name": "lone_pool_price_legs",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: one pool alone gives no price\n",
+   "kind": "p011",
+   "name": "lone_pool_raw_median",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: priced hours outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "priced_min_78",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: priced hours outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "priced_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: first week outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "week_priced_min_45",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: first week outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "week_priced_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: the flat base passes ['the week from 2026-11-11T00:00:00Z has a price in 0.4286 of its hours, below 0.50']\n",
+   "kind": "p011",
+   "name": "last_week_7_days",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): late_record: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "late_record_accepted",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): late_receipt: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "late_receipt_accepted",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): receipt_time_unreadable: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "receipt_time_unreadable_accepted",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: plan kobe windows contiguous\n",
+   "kind": "p011",
+   "name": "deadline_moved",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: a pool with 1631 hours, used [1, 2, 3]\n",
+   "kind": "p011",
+   "name": "active_min_49",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: agreement outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "agree_max_23bp",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: orientation outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "orient_max_2_1pct",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: hours with a trade outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "coverage_min_94",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "in the agreement ['pool 1 disagrees: median |close/median(others) - 1| = 0.009900990099009799, above 0.002', 'pool 2 disagrees: median |close/median(others) - 1| = 0.009900990099009799, above 0.002']\n",
+   "kind": "p011",
+   "name": "agree_with_unused_pools",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): list_omits_inputs: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "inputs_list_unchecked",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): listed_capture_swapped: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "listed_capture_unchecked",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): record_list_sha: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "record_list_sha_unchecked",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): body_and_receipt_edited: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "record_file_hash_unchecked",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): receipt_index: expected gate A, got {'D': 'SUPPORTED (provisional)', 'P': 'NOT SUPPORTED'}\n",
+   "kind": "p011",
+   "name": "receipt_index_unchecked",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "61201/protocol-011-v1.2/p011.py\", line 896, in analyze\n    bench = fair.hi(T1) / fair.lo(T0)\n            ~~~~~~~~~~~~^~~~~~~~~~~~~\nTypeError: unsupported operand type(s) for /: 'float' and 'NoneType'\n",
+   "kind": "p011",
+   "name": "bench_missing_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported D: weekly block interval\n",
+   "kind": "p011",
+   "name": "desc_week_3d",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported D: descriptive cost 0\n",
+   "kind": "p011",
+   "name": "desc_cost_0_is_base",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): refuse: another copy of the tool\n",
+   "kind": "capture",
+   "name": "cap_self_hash_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": -1,
+   "file": "capture_011.py",
+   "first_failures": "",
+   "kind": "capture",
+   "name": "cap_sighup_unhandled",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): paths: a body shorter than its Content-Length is a network error\n",
+   "kind": "capture",
+   "name": "cap_short_body_accepted",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): retry_unusable_200: the pre-check passes before the first DEX request\n",
+   "kind": "capture",
+   "name": "cap_rpc_error_accepted",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): retry_unusable_200: the pre-check passes before the first DEX request\n",
+   "kind": "capture",
+   "name": "cap_rpc_error_not_retried",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported: the pre-check passes before the first DEX request\n",
+   "kind": "capture",
+   "name": "cap_rpc_check_every_host",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): retry_unusable_200: the pre-check passes before the first DEX request\n",
+   "kind": "capture",
+   "name": "cap_not_json_accepted",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): retry_unusable_200: the pre-check passes before the first DEX request\n",
+   "kind": "capture",
+   "name": "cap_not_json_not_retried",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): retry_unusable_200: the pre-check passes before the first DEX request\n",
+   "kind": "capture",
+   "name": "cap_rpc_null_accepted",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): retry_unusable_200: the pre-check passes before the first DEX request\n",
+   "kind": "capture",
+   "name": "cap_answer_not_checked",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported: the pre-check passes before the first DEX request\n",
+   "kind": "capture",
+   "name": "cap_precheck_not_run",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): gate_kobe_gap: the pre-check stops the capture before any DEX request (exit 0)\n",
+   "kind": "capture",
+   "name": "cap_precheck_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported: the pre-check passes before the first DEX request\n",
+   "kind": "capture",
+   "name": "cap_precheck_after_dex",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): gate_kobe_gap: the pre-check stops the capture before any DEX request (exit 3)\n",
+   "kind": "capture",
+   "name": "cap_precheck_exit_3",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): paths: the pre-check gets the answers with HTTP 200 and their times\n",
+   "kind": "capture",
+   "name": "cap_precheck_all_answers",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported: the pre-check passes before the first DEX request\n",
+   "kind": "capture",
+   "name": "cap_precheck_times_dropped",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): gate_kobe_gap: the pre-check stops the capture before any DEX request (exit 0)\n",
+   "kind": "p011",
+   "name": "precheck_empty",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: age of the snapshot 7 days on inside passes ['kobe: the rise over the 7 days from 2026-11-10T23:33:20Z is None, outside [0.0002, 0.002]']\n",
+   "kind": "p011",
+   "name": "rise_stale_48h",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: age of the snapshot 7 days on outside fails for that reason only []\n",
+   "kind": "p011",
+   "name": "rise_stale_50h",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: age of the snapshot 7 days on inside passes ['kobe: the rise over the 7 days from 2026-11-10T23:33:20Z is None, outside [0.0002, 0.002]']\n",
+   "kind": "p011",
+   "name": "rise_stale_unused",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): edge: age of the snapshot 7 days on inside passes ['kobe: the rise over the 7 days from 2026-11-10T23:33:20Z is None, outside [0.0002, 0.002]']\n",
+   "kind": "p011",
+   "name": "fair_lo_stale_param_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): unit: annualize value\n",
+   "kind": "p011",
+   "name": "window_start_moved",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): refuse: start at 2026-12-17T23:00:00Z gives 4\n",
+   "kind": "capture",
+   "name": "cap_late_start_allowed",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "p011.py",
+   "first_failures": "FAIL (fail-fast): base: the canonical digest is the sha256 of the rounded results\n",
+   "kind": "p011",
+   "name": "canonical_unrounded",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): base: api.geckoterminal.com spacing >= 15.0 s\n",
+   "kind": "capture",
+   "name": "cap_no_spacing",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): retry_429: the pre-check passes before the first DEX request\n",
+   "kind": "capture",
+   "name": "cap_no_retry",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported: gates pass (['capture record: listed files differ from the files on disk'] [])\n",
+   "kind": "capture",
+   "name": "cap_record_omits_raw",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): refuse: preflight failure sends nothing and creates nothing\n",
+   "kind": "capture",
+   "name": "cap_preflight_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): refuse: frozen list mismatch\n",
+   "kind": "capture",
+   "name": "cap_list_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): refuse: plan not built by make_plan\n",
+   "kind": "capture",
+   "name": "cap_plan_check_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "  ~~~~~~~~~~~^^^^^\n  File \"<frozen os>\", line 228, in makedirs\nFileExistsError: [Errno 17] File exists: 'mut2/cap_exists_ignored-w/base_d_supported/data/sol-jitosol-dex-gap-20261201/capture-011-v1.2'\n",
+   "kind": "capture",
+   "name": "cap_exists_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): gate_not_json: capture exit 3\n",
+   "kind": "capture",
+   "name": "cap_exit_always_0",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported: gates pass (['body 000.body does not match its receipt', 'body 001.body does not match its receipt'] [])\n",
+   "kind": "capture",
+   "name": "cap_body_not_saved",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported: gates pass (['receipt 0 does not match the plan', 'receipt 1 does not match the plan'] [])\n",
+   "kind": "capture",
+   "name": "cap_receipt_url",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): base_d_supported: gates pass (['STOPPED.json reads do not equal the 25 receipts'] [])\n",
+   "kind": "capture",
+   "name": "cap_stopped_reads",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): paths: a redirect is recorded and not followed\n",
+   "kind": "capture",
+   "name": "cap_redirects_followed",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): paths: preflight refuses ('SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)')\n",
+   "kind": "capture",
+   "name": "cap_preflight_refusal_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): paths: retry budget [4, 4, 4]\n",
+   "kind": "capture",
+   "name": "cap_retry_budget_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): paths: at most 3 retries a request [11, 1, 1]\n",
+   "kind": "capture",
+   "name": "cap_retries_per_request_10",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): base: api.geckoterminal.com spacing >= 15.0 s\n",
+   "kind": "capture",
+   "name": "cap_spacing_half",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): paths: an oversize body is not retried, even with a 5xx status\n",
+   "kind": "capture",
+   "name": "cap_body_too_large_retried",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): paths: time cap stops the run (COMPLETED, 25)\n",
+   "kind": "capture",
+   "name": "cap_time_cap_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): paths: byte cap stops the run\n",
+   "kind": "capture",
+   "name": "cap_byte_cap_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): paths: 6 failures stop, 404 not retried\n",
+   "kind": "capture",
+   "name": "cap_consecutive_stop_ignored",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": " 'ok': 7, 'precheck': 'NOT_RUN', 'precheck_problems': [], 'reads': 7, 'reason': 'COMPLETED', 'retries': 0, 'tool': 'capture-011-1.2'} 40558a152fdf57ed5042c9ac6d53cc25867c6ff8f5da054d2ac3dfe9d7e2aad0)\n",
+   "kind": "capture",
+   "name": "cap_interrupt_recorded_as_completed",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): capture exits 3 after a signal\n",
+   "kind": "capture",
+   "name": "cap_exit_3_on_interrupt_removed",
+   "status": "ran"
+  },
+  {
+   "caught": true,
+   "exit": 1,
+   "file": "capture_011.py",
+   "first_failures": "FAIL (fail-fast): paths: retry wait bounds\n",
+   "kind": "capture",
+   "name": "cap_retry_wait_floor",
+   "status": "ran"
+  }
+ ],
+ "runtime": {
+  "platform": "darwin",
+  "python": "3.13.5"
+ },
+ "survivors": []
+}

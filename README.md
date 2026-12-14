@@ -20,4 +20,4 @@ There are no reproduction commands at this stage. The pitch records intended wor
 
 ## Solana market-structure research
 
-`solana-market-structure-research/` is a separate study: pre-registered tests of Solana trading mechanisms for a small US account (protocols 001-009, independent reviews, raw public market data and results). None found an edge. Start with [the no-edge summary](solana-market-structure-research/NO-EDGE-SUMMARY-2026-11-27.md). The options proposal above is unchanged.
+`solana-market-structure-research/` is a separate study: pre-registered tests of Solana trading mechanisms for a small US account (protocols 001-009 and 011, independent reviews, public market data and results; 011's raw DEX responses stay offline). None found an edge. Start with [the no-edge summary](solana-market-structure-research/NO-EDGE-SUMMARY-2026-11-27.md). The options proposal above is unchanged.

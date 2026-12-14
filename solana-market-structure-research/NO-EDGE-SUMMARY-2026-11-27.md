@@ -1,4 +1,4 @@
-# Solana market-structure research: no edge found (summary, 2026-11-27)
+# Solana market-structure research: no edge found (summary, 2026-11-27; updated 2026-12-14 with 011)
 
 **Bottom line.** No mechanism screened so far has credible evidence of a tradable edge for a US account of $1k–$10k without a speed race. Every pre-registered test that reached real data came back NOT SUPPORTED or INCOMPLETE. The feasibility and data probes found no verified profit. No result was retuned after its outcome was seen. This is the defensible failure the project's rules prefer to a false claim of alpha.
 
@@ -13,6 +13,7 @@
 | 007a | Solana's share of USDC supply predicts SOL | NOT SUPPORTED | 78 trades; fails five of seven criteria; excess +0.41%, CI −2.32% .. +3.20%; second half −2.77% |
 | 008 | SOL-treasury 8-K filings (Item 3.02): mandated buying | INCOMPLETE | 5 trades against 15 needed; mean +7.60%, CI −6.18% .. +27.44%; −3.75% without the top 3 |
 | 009 | Staked carry: long JitoSOL, short SOL perp, against T-bills | NOT SUPPORTED | −0.56%/yr excess at 25 bp, CI includes 0; +1.23%/yr with no costs (hurdle 2%); 4 liquidations; total +17.1% against T-bills +20.0% over 47 months |
+| 011 | JitoSOL DEX price vs stake-pool value (buy below and redeem; sell above and re-mint), 0.01% pools, hourly | NOT SUPPORTED (both legs) | 0 trades in 136 days at θ = 25 bp; DEX price / fair − 1 between −12.8 and +0.4 bp in 98% of hours (median −6.2 bp), inside the 10 bp unstake fee; Kobe matched the chain exactly |
 
 ## Earlier screens and probes (no verified profit)
 - **Hylo rebalance:** all 172 usable conversion margins were negative.
@@ -33,6 +34,7 @@
 
 ## What the evidence says
 - **Price-signal rules on SOL (001–004, 006, 007a) did not survive retail costs.** Where there was gross movement (003, 004), costs, halves or the top-few-trades checks removed it.
+- **The JitoSOL DEX price is held to its stake-pool value (011).** Over 2026-07-01..11-14 it stayed within about 13 bp of fair value, tighter than the cost of redeeming, so a slow-capital arbitrage had nothing to take. This also bears on the untested LST discount state (005): on hourly DEX closes, JitoSOL showed no discount worth trading in that window.
 - **Structural carry (009) is real but too small.** Staking plus funding earned about 6.5% a year of capital. Rebalancing, liquidations in rallies and a 4–5% T-bill rate took all of it.
 - **Two mechanisms were never truly tested:**
   - LST discount state (data gate);
@@ -49,6 +51,7 @@
 - **Workflow and queue:** `data/autopilot/WORKFLOW.md`.
 - **Independent reviews:** `data/autopilot/reviews/`.
 - **009 outcome:** `data/sol-staked-carry-20261126/outcome-009-v1.6-001/REPORT-009-v1.6-001.md`.
+- **011 outcome:** `data/sol-jitosol-dex-gap-20261201/outcome-011-001/REPORT-011-v1.2-001.md`.
 
 ## Next
 Nothing new starts without the operator's decision (workflow Queue 2). Options worth a decision, none started:
